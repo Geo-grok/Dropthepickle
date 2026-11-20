@@ -656,6 +656,55 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
         desc=("Best full foam pickleball paddles for 2026: CRBN TruFoam, Engage X2, Selkirk Boomstik and OMNI, Six Zero, Paddletek, Luzz and Volair CMD, "
               "grouped by each maker's own core wording, with latest maker prices. Not a playtest."),
         extra=foam_extra, extra_schema=foam_schema)
+    # Lightweight: lightest published weight option at or under 7.8 oz, which is the top of Pickleball Central's
+    # "Lightweight: 7.6 - 7.8" static-weight band (pickleballcentral.com/paddle-guide, read Nov 20, 2026). Maker weights re-read Nov 20, 2026.
+    LIGHT_WHY = {
+        "CMD EL 16mm": "Volair lists a 7.8 oz static weight, its only published weight.",
+        "CMD WB 16mm": "Volair lists a 7.8 oz static weight, its only published weight.",
+        "SLK HALO Power": "Selkirk lists a 7.7 - 8.0 oz weight range, so only the lighter end is in the 7.6 - 7.8 band.",
+        "Double Black Diamond Control": "Six Zero sells a light-weight edition at 7.7 to 7.9 oz, next to standard (8.0-8.2) and pro-weight (8.3-8.5) editions.",
+        "Bantam TKO-C": "Paddletek lists a 7.7 - 8.1 oz static weight.",
+        "Tempest Wave Pro-C": "Paddletek lists a 7.8 - 8.2 oz static weight.",
+        "Pro 1": "Volair lists 7.8 oz average for the 14mm and 8.1 oz for the 16mm.",
+        "Pro 2": "Volair lists 7.7 oz average for the 14mm and 8 oz for the 16mm.",
+        "Mach 2 Forza": "Volair lists 7.7 oz average for the 14mm and 8 oz for the 16mm.",
+        "Mach 2": "Volair lists 7.8 oz average for the 14mm and 8.1 oz for the 16mm.",
+    }
+    def oz(p):
+        return [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)", p.get("weight") or "") if 6 < float(x) < 10]
+    light = [p for p in PP if oz(p) and min(oz(p)) <= 7.8]
+    light_all = sorted([p for p in light if max(oz(p)) <= 7.8], key=lambda p: (p["brand"].lower(), p["model"].lower()))
+    light_some = sorted([p for p in light if max(oz(p)) > 7.8], key=lambda p: (min(oz(p)), p["brand"].lower(), p["model"].lower()))
+    light_faq = [
+        ("What weight counts as a lightweight pickleball paddle?",
+         "There is no official cutoff, and charts disagree. Pickleball Central's paddle guide calls 7.5 oz and under featherweight, 7.6 to 7.8 oz lightweight, 7.9 to 8.2 oz mid-weight and 8.3 oz and over heavyweight. This page uses its 7.8 oz top end."),
+        ("Which paddles here are light in every version?",
+         "The Volair CMD EL 16mm and CMD WB 16mm. Volair publishes one static weight for each, 7.8 oz. The other paddles reach 7.8 oz or less only in a lighter version, such as a 14mm core, a light-weight edition or the low end of a weight range."),
+        ("Is a lighter paddle better for doubles?",
+         "Selkirk says its lightweight models allow quicker hands at the net, its midweight models generate more power, and that many players choose a lightweight paddle for doubles and a midweight paddle for singles. That is the maker's guidance, not a test by us."),
+        ("Does a light static weight mean a light swing?",
+         "Not always. Static weight is what the paddle weighs on a scale. Swing weight also depends on where the weight sits, so a long, head-heavy paddle can swing heavier than its static weight suggests. See our swing weight guide."),
+        ("Is this a ranking?",
+         "No. It is a filter of the paddles in our database by each maker's published weight, listed with the latest maker price we checked. It is not a playtest or a scored ranking."),
+    ]
+    light_extra = (
+        '<h2>How we built this list</h2><p>We re-read the published weight on each maker\'s product page on November 20, 2026 and kept every paddle in our database whose lightest listed option is 7.8 oz or less, the top of the lightweight band in <a href="https://pickleballcentral.com/paddle-guide/" target="_blank" rel="noopener">Pickleball Central\'s paddle guide</a>. Makers mix static weight, average weight and ranges, and we show their wording as published. '
+        + f'Just over the line: the {plink("CMD HYB 16mm (Dylan Frazier)", "Volair CMD HYB 16mm")} at 7.85 oz static and the {plink("Glider 2026 Hybrid", "Luzz Glider 2026 Hybrid")} at 7.94 oz average. Several paddles in our database have no published weight and are left out.</p>'
+        + '<p>Light is not automatically better. Pickleball Central notes that a paddle that is too light can cost power and stability. Pair this list with the <a href="guides/pickleball-swing-weight.html">swing weight guide</a> and <a href="guides/paddle-weight-and-core.html">paddle weight and core</a>, and see <a href="best-paddles-for-tennis-players.html">elongated 16mm paddles</a> if you want reach more than hand speed.</p>'
+        + '<h2>Before you buy</h2><p>Check <a href="/discount-codes">pickleball discount codes</a> for Volair, Selkirk, Six Zero and Paddletek, and see <a href="deals.html">current paddle deals</a> for maker-site price drops. Not sure what weight suits you? Take the <a href="paddle-quiz.html">paddle quiz</a>.</p>'
+        + '<h2>Lightweight paddle FAQ</h2>' + "".join(f'<details class="faq"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in light_faq)
+    )
+    light_schema = [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in light_faq]}]
+    light_intro = (f"These are the {len(light)} paddles in our database whose makers publish a weight of 7.8 oz or less for at least one version. "
+                   "That is the lightweight band (7.6 to 7.8 oz) in Pickleball Central's paddle guide. None of them is under 7.6 oz, and most are light only in a 14mm or light-weight edition. "
+                   "Weights and prices come from each brand's product page. It is not a playtest or a performance ranking.")
+    lst("Best lightweight pickleball paddles (2026)", "best-lightweight-paddles.html", light_intro, light_all + light_some,
+        lambda p: LIGHT_WHY.get(p["model"], "Maker weight: " + (p.get("weight") or "not published") + "."),
+        groups=[("Light in every published version", "The maker publishes a single weight, and it is 7.8 oz or less.", light_all),
+                ("Light in its lightest version", "A 14mm core, a light-weight edition or the low end of the maker's range is 7.8 oz or less. Heavier versions are also sold. Sorted lightest first.", light_some)],
+        desc=("Lightweight pickleball paddles for 2026 at 7.8 oz or less by maker-published weight: Volair, Selkirk HALO Power, Six Zero, Paddletek. "
+              "Latest maker prices. Not a playtest."),
+        extra=light_extra, extra_schema=light_schema)
     for brand in ("CRBN", "Engage", "Gearbox", "JOOLA", "Luzz", "Paddletek", "Selkirk", "Six Zero"):
         items = [p for p in PP if p["brand"] == brand]
         slugb = re.sub(r"[^a-z0-9]+", "-", brand.lower()).strip("-")
