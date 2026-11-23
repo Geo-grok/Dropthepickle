@@ -71,7 +71,7 @@ def make(page, e, fmt, OWN, PD, H, paddle_slug):
              f'<h2>Head to head</h2><p><a href="../vs-volair-mach-2-forza-vs-volair-pro-1.html">Volair Mach 2 Forza vs Pro 1: specs side by side →</a></p>'
              f'<h2>Volair promo code</h2>{callout}'
              f'{_faq_html(e, gqa, "Best Volair paddle FAQ")}'
-             f'<p class="meta">More: <a href="/discount-codes/volair">Volair promo code</a> · <a href="../paddle-quiz.html">Paddle quiz</a> · <a href="../best-paddles-for-power.html">Best paddles for power</a> · <a href="../best-paddles-for-control.html">Best paddles for control</a> · <a href="../best-paddles-for-beginners.html">Best paddles for beginners</a> · <a href="../disclosure.html">Disclosure</a></p>')
+             f'<p class="meta">More: <a href="/discount-codes/volair">Volair promo code</a> · <a href="../paddle-quiz.html">Paddle quiz</a> · <a href="../best-paddles-for-power.html">Best paddles for power</a> · <a href="../best-paddles-for-control.html">Best paddles for control</a> · <a href="../best-paddles-for-spin.html">Best paddles for spin</a> · <a href="../best-paddles-for-beginners.html">Best paddles for beginners</a> · <a href="../disclosure.html">Disclosure</a></p>')
     page("guides/best-volair-paddles.html", "Best Volair Paddle by Player Type (2026)", gbody,
          f"Best Volair paddle by player type: power, control, all-court, beginner. Real volair.com specs and prices ({usd(lo)}-{usd(hi)}), plus code {oc['code'] if oc else ''}."[:155],
          fresh={"volair": [(p["model"], now(p)) for p in pp.values()]}, schema=_faq(gqa), raw_title=True)
