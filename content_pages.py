@@ -53,6 +53,7 @@ GUIDES = [
     ("guides/pickleball-erne.html", "What is an erne in pickleball"),
     ("guides/tennis-vs-pickleball.html", "Tennis vs pickleball"),
     ("guides/pickleball-swing-weight.html", "Pickleball swing weight"),
+    ("guides/pickleball-eye-protection.html", "Pickleball eye protection"),
     ("guides/how-to-watch-pro-pickleball.html", "How to watch pro pickleball"),
     ("guides/pickleball-gift-guide-2026.html", "Pickleball gift guide 2026"),
 ]
@@ -961,7 +962,7 @@ def make(page, e, fmt, PP, cur, ph):
 <p>Selkirk says there is no single answer: it depends on how often and how long you play, your playing style and whether you play indoors or outdoors, so pickleball shoes can last from a few months to a few years. The AAOS adds that cushioning can become less effective over time, even in shoes that have sat unused on a shelf.</p>
 <h2>Shoe discount codes</h2>
 <p>{f"These brands have a tracked discount code whose terms mention shoes: {shoe_links}. Each brand page shows the code, its source and the terms." if shoe_links else "Check the brand pages on our discount code list for codes that cover shoes."} Check the terms before you buy.</p>
-<p>New player? Start with <a href="pickleball-rules-for-beginners.html">pickleball rules for beginners</a>, <a href="how-to-dink.html">how to dink</a> and <a href="how-to-choose-a-paddle.html">how to choose a paddle</a>.</p>
+<p>New player? Start with <a href="pickleball-rules-for-beginners.html">pickleball rules for beginners</a>, <a href="how-to-dink.html">how to dink</a> and <a href="how-to-choose-a-paddle.html">how to choose a paddle</a>. USA Pickleball pairs court shoes with eye protection in its safety tips: see <a href="pickleball-eye-protection.html">pickleball eye protection</a>.</p>
 {money_links()}
 {shoe_faq_html}
 {sources([("AAPSM: Footwear – Court Sport Shoes", SH_AAPSM, f"American Academy of Podiatric Sports Medicine, read {sh_checked}"),
@@ -2548,6 +2549,100 @@ def make(page, e, fmt, PP, cur, ph):
          f"What pickleball paddle swing weight means, how it differs from static and twist weight, light vs heavy ranges, and maker-published numbers for {len(SW_ROWS)} paddle versions.",
          fresh={"checked": SW_CHECKED, "rows": SW_ROWS, "faq": sw_faq},
          schema=[sw_faq_ld])
+
+    # ----- Pickleball eye protection (Nov 24, 2026) -----
+    # Evergreen safety guide, Growth-approved P2 "pickleball eye protection" (news hook: BMJ Case Reports angle-recession
+    # glaucoma case, covered by The Guardian and Medical Xpress Nov 23-24, 2026). All sources read on EP_CHECKED.
+    # USA Pickleball: the 2026 Official Rulebook PDF has no eyewear rule (searched for eye/goggle/glasses); the Health &
+    # Safety Hub "highly recommends" eye protection; rule-change 1383 (mandatory eyewear at sanctioned events) was disapproved.
+    # Standard: ASTM F3164-24 (ASTM press release Dec 17, 2024 + ASTM store scope). No products, prices or brands named.
+    EP_CHECKED = "2026-11-24"
+    ep_checked = _dt.date.fromisoformat(EP_CHECKED).strftime("%B %-d, %Y")
+    EP_GUARDIAN = "https://www.theguardian.com/society/2026/nov/24/pickleball-eye-injuries-disease-doctors-warn"
+    EP_MX = "https://medicalxpress.com/news/2026-11-eye-trauma-high-velocity-pickleball.html"
+    EP_BMJ = "https://doi.org/10.1136/bcr-2026-275922"
+    EP_JAMA = "https://jamanetwork.com/journals/jamaophthalmology/fullarticle/2839640"
+    EP_AAO = "https://www.aao.org/eye-health/tips-prevention/pickleball-eye-protection-black-eye"
+    EP_EYENET = "https://www.aao.org/Assets/eac75ac6-cc8b-4397-a127-5f49fd17ba79/638441521548200000/march-2024-clinical-update-trauma-pdf"
+    EP_USAP_HS = "https://usapickleball.org/health-and-safety-hub/"
+    EP_USAP_1383 = "https://rules.usapickleball.org/view/rule-changes-view-all/entry/1383/"
+    EP_USAP_RB = "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf"
+    EP_ASTM_PR = "https://www.astm.org/news/press-releases/f3164-eye-protection"
+    EP_ASTM = "https://store.astm.org/f3164-24.html"
+    ep_faq = [
+        ("Do you need eye protection for pickleball?",
+         "It isn't required, but it is recommended. USA Pickleball's Health & Safety Hub says proper eye protection is highly recommended for all players, and the American Academy of Ophthalmology says eye protection may reduce the risk of injury. Its reviewing ophthalmologist, Raj Maturi, MD, calls polycarbonate safety goggles with front and side coverage the ideal protection."),
+        ("Does USA Pickleball require eye protection?",
+         "No. We found no rule requiring eyewear in the 2026 USA Pickleball Official Rulebook. A 2024 proposal to make protective eyewear mandatory at sanctioned tournaments was disapproved by both the USA Pickleball Rules Committee and Board, which said eye protection is a good idea and should be recommended but would be extremely difficult to enforce."),
+        ("What standard should pickleball eye protection meet?",
+         "ASTM F3164, the standard for racket-sport eye protectors. Its 2024 revision, F3164-24, added test methods for pickleball eyewear (ASTM, December 2024). It covers both non-prescription and prescription protectors, and it says polycarbonate is the most impact-resistant spectacle lens material and should be used."),
+        ("Are regular glasses or sunglasses enough for pickleball?",
+         "They are better than nothing, according to the American Academy of Ophthalmology, but wrap-around polycarbonate goggles give the most protection. Everyday frames are not the same as eye protectors made to ASTM F3164, the racket-sport standard, so look for that standard on the label or ask the seller or your optician."),
+        ("What should I do if I get hit in the eye with a pickleball?",
+         "The American Academy of Ophthalmology says to see an ophthalmologist right away if you notice a change or loss in vision or have substantial pain, bleeding or bruising, and to ask your doctor if you are unsure. In a 2026 BMJ Case Reports case, a player's symptoms seemed to be improving after emergency care, then worsened two weeks later, so keep any follow-up visits you are given."),
+        ("How common are pickleball eye injuries?",
+         "Still uncommon, but rising. A JAMA Ophthalmology study of U.S. emergency department data estimated 3,112 pickleball-related eye injuries from 2005 to 2024, including 1,262 in 2024 alone, and found the yearly number grew by an estimated 405 cases a year from 2021 to 2024. More of the injuries were in patients 50 or older than in younger patients."),
+    ]
+    ep_faq_html, ep_faq_ld = faq(ep_faq)
+    eye = f'''<h1>Pickleball eye protection: do you need goggles?</h1>
+<p class="meta">Based on the <a href="{EP_AAO}" target="_blank" rel="noopener">American Academy of Ophthalmology</a>, a <a href="{EP_JAMA}" target="_blank" rel="noopener">JAMA Ophthalmology</a> study, USA Pickleball's <a href="{EP_USAP_HS}" target="_blank" rel="noopener">Health &amp; Safety Hub</a> and the <a href="{EP_ASTM_PR}" target="_blank" rel="noopener">ASTM F3164-24</a> standard. All read {ep_checked}. This is general information, not medical advice.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>Not required:</b> USA Pickleball's rules don't make eyewear mandatory, at any level.</li>
+<li><b>Recommended:</b> USA Pickleball says proper eye protection is highly recommended for all players.</li>
+<li><b>What to wear:</b> polycarbonate sports goggles with front and side coverage, made to ASTM F3164 (the 2024 version adds pickleball tests).</li>
+<li><b>Regular glasses or sunglasses:</b> better than nothing, per the AAO, but not the same as rated eye protectors.</li>
+<li><b>If you're hit:</b> see an ophthalmologist right away if your vision changes or you have real pain, bleeding or bruising.</li>
+</ul>
+<h2>Why it's in the news</h2>
+<p>On November 23, 2026, doctors from UMass Chan Medical School in Worcester, Massachusetts, published a case in <a href="{EP_BMJ}" target="_blank" rel="noopener">BMJ Case Reports</a>: a woman in her early 50s, playing without protective eyewear, took a direct hit to her left eye. As reported by <a href="{EP_MX}" target="_blank" rel="noopener">Medical Xpress</a> and <a href="{EP_GUARDIAN}" target="_blank" rel="noopener">The Guardian</a>, she had immediate blurred vision, severe pain and light sensitivity, high pressure inside the eye, and bleeding in the front of the eye (hyphema). Her symptoms seemed to be easing after emergency treatment, then got worse two weeks later. Three months after the hit she had optic nerve damage and impaired vision from glaucoma, which persisted despite surgery. She had no glaucoma risk factors before the injury.</p>
+<p>The authors stress it is one case, but they call it part of an emerging pattern and say "the development of sport-specific safety guidelines, similar to those established for other racket sports, may be warranted."</p>
+<h2>Why your eyes are at risk on a pickleball court</h2>
+<p>The <a href="{EP_AAO}" target="_blank" rel="noopener">AAO</a> says that by some estimates a pickleball can travel up to 40 miles per hour on a serve and takes less than half a second to get from one paddle to the other. The BMJ case authors add that modern paddles "can generate shots exceeding 60 miles per hour." Ophthalmologist Raj Maturi, MD, points to how close players stand to the net: "A ball directed to the eye can come faster than you have time to reflexively react to." In doubles, the most common format, two players are usually near the net with less time to duck. An eye can also be hit by a paddle, not just the ball.</p>
+<p>The <a href="{EP_JAMA}" target="_blank" rel="noopener">JAMA Ophthalmology study</a> (Lacher, Koc and Tsui, published October 16, 2025) used the U.S. Consumer Product Safety Commission's NEISS emergency department sample. It estimated 3,112 pickleball-related eye injuries nationally from 2005 to 2024, with 1,262 in 2024 alone, and an increase of an estimated 405 cases a year from 2021 to 2024. Injuries came from being hit by the ball, being hit by a paddle, and falls. Severe injuries included retinal detachment, orbital fracture, globe trauma and hyphema. The AAO also lists corneal abrasions, Berlin's edema (damage to the retina's outer layers) and retinal tears.</p>
+<p>For perspective: an AAO <a href="{EP_EYENET}" target="_blank" rel="noopener">EyeNet clinical update</a> (March 2024) cites a study of players 60 and older in which eye injuries made up 0.5% of pickleball injuries, mostly from being hit with the ball. Eye injuries are a small share of pickleball injuries, but they can be serious.</p>
+<h2>Who is most at risk</h2>
+<ul>
+<li><b>Players 50 and older.</b> The JAMA study found more eye injuries among patients 50 or older than among younger patients. The AAO notes older players may not have the speed or agility to avoid a ball.</li>
+<li><b>Mixed skill levels.</b> When players of different levels play together, as often happens in pickleball, less experienced players may be more prone to eye injury, Dr. Maturi says.</li>
+<li><b>Doubles players at the kitchen line.</b> Less distance means less time to react (AAO).</li>
+<li><b>People with existing eye conditions.</b> The AAO names myopia (nearsightedness) and previous eye surgery. In the EyeNet update, ophthalmologists add pre-existing retinal problems such as lattice degeneration, recent eye surgery and thin sclera, and say players on blood thinners may be more likely to have significant bleeding inside the eye after trauma. If that's you, ask your eye doctor which protection suits you.</li>
+</ul>
+<h2>What eye protection to look for</h2>
+<ul>
+<li><b>The ASTM F3164 standard.</b> F3164 is the standard specification for racket-sport eye protectors. ASTM's December 2024 revision, <a href="{EP_ASTM}" target="_blank" rel="noopener">F3164-24</a>, added test methods for pickleball eyewear, and its scope covers protection against impact from paddles and balls. Ophthalmologist Amy Coburn, MD, of Houston Methodist, quoted in EyeNet, recommends F3164 eyewear for pickleball. Check the label or product listing for the standard and, ideally, the 24 revision.</li>
+<li><b>Polycarbonate lenses.</b> The F3164-24 scope says polycarbonate "is the most impact resistant spectacle lens material and should be used," and Dr. Maturi says "the ideal protection would be polycarbonate safety goggles."</li>
+<li><b>Front and side coverage.</b> Wrap-around goggles give the maximum protection, per the AAO.</li>
+<li><b>A frame that stays put.</b> Dr. Coburn notes that F3164 lenses are inserted from the front of the frame to keep the lens from dislodging on impact, and the frame is built to resist breaking and can be secured with a strap.</li>
+<li><b>Your prescription.</b> F3164 covers both prescription and non-prescription protectors, and EyeNet notes prescription lenses can be fitted and tinted for UV and glare.</li>
+</ul>
+<p>The standard also notes that eye protectors protect only the eyes and the area around them, not the rest of the head.</p>
+<h2>Regular glasses and sunglasses vs protective eyewear</h2>
+<p>Dr. Maturi's advice, via the AAO: even sunglasses or regular glasses are better than nothing, and prescription lenses or an anti-glare coating can help you see the ball. But everyday frames are not racket-sport eye protectors. The standard written for a ball or paddle hitting your eyewear in play is ASTM F3164, so for rated protection, look for eyewear made to it. For outdoor play, USA Pickleball also recommends a hat and sunscreen to cut sun and glare.</p>
+<h2>What USA Pickleball says</h2>
+<p>USA Pickleball's <a href="{EP_USAP_HS}" target="_blank" rel="noopener">Health &amp; Safety Hub</a> says: "Proper eye protection is highly recommended for all players." It is not a rule. We found no eyewear requirement in the <a href="{EP_USAP_RB}" target="_blank" rel="noopener">2026 Official Rulebook</a>, and a rule-change proposal created March 2, 2024 (<a href="{EP_USAP_1383}" target="_blank" rel="noopener">ID 1383</a>) to require protective eyewear at sanctioned events was disapproved by the Rules Committee and the Board. The committee's reason: eye protection "is a good idea and should be recommended but it is not appropriate to mandate it," because it would be "extremely difficult logistically to enforce." The committee recommended the Board adopt a comprehensive eye-protection policy. The JAMA study authors note that, as of their writing, that guidance had not been issued. For the rules that are in the book, see our <a href="pickleball-rules-for-beginners.html">pickleball rules for beginners</a> and <a href="pickleball-rules-cheat-sheet-2026.html">2026 rules cheat sheet</a>.</p>
+<h2>What to do if you're hit in the eye</h2>
+<p>The <a href="{EP_AAO}" target="_blank" rel="noopener">AAO</a> says players hit in the eye should see an ophthalmologist right away if they notice a change or loss in vision, or if they have substantial pain, bleeding or bruising, and to ask a doctor if you're unsure what to do. The BMJ case is a reminder not to judge by the first day alone: that player's symptoms seemed to be resolving after emergency care, then worsened two weeks later, and glaucoma showed up at three months. Her doctors told her regular eye checks would be critically important. Keep any follow-up appointments you are given.</p>
+<h2>Safer play, beyond eyewear</h2>
+<p>Good positioning helps too. Learn <a href="how-to-dink.html">how to dink</a>, the <a href="pickleball-reset.html">reset shot</a> and the <a href="pickleball-kitchen-rules.html">kitchen rules</a>, and a good <a href="pickleball-split-step.html">split step</a> helps you get set before the ball arrives. USA Pickleball's safety tips pair eye protection with court shoes: see <a href="how-to-choose-pickleball-shoes.html">how to choose pickleball shoes</a>.</p>
+{money_links()}
+{ep_faq_html}
+{sources([("BMJ Case Reports: Traumatic angle-recession glaucoma following pickleball injury (Teebagy, Matte, Teng; published Nov 23, 2026)", EP_BMJ, f"case details as summarized by Medical Xpress and The Guardian, read {ep_checked}"),
+          ("Medical Xpress: Eye trauma from high-velocity pickleball may heighten glaucoma risk, doctors warn (Nov 23, 2026)", EP_MX, f"BMJ release: symptoms, hyphema, 60 mph quote, call for sport-specific guidelines, read {ep_checked}"),
+          ("The Guardian: Soaring popularity of pickleball linked to eye injuries and disease, doctors warn (Nov 24, 2026)", EP_GUARDIAN, f"woman in her early 50s, no protective eyewear, glaucoma at three months, read {ep_checked}"),
+          ("American Academy of Ophthalmology: Wear eye protection when playing pickleball (Mar 31, 2026)", EP_AAO, f"ball speed estimate, risk factors, injury types, polycarbonate goggles, glasses vs goggles, when to see an ophthalmologist, read {ep_checked}"),
+          ("JAMA Ophthalmology: Pickleball-related ocular injuries among patients presenting to emergency departments (Oct 16, 2025)", EP_JAMA, f"NEISS estimates 2005-2024, 405 more cases a year 2021-2024, age 50+, mechanisms, read {ep_checked}"),
+          ("AAO EyeNet: U.S. sport may pose ocular injury risks (Clinical Update, March 2024)", EP_EYENET, f"0.5% of injuries in players 60+, F3164 recommendation, frame and strap design, existing conditions, read {ep_checked}"),
+          ("USA Pickleball: Health & Safety Hub", EP_USAP_HS, f"eye protection highly recommended for all players, read {ep_checked}"),
+          ("USA Pickleball: Rule change 1383, Mandatory Eye Protection (created Mar 2, 2024)", EP_USAP_1383, f"disapproved by Rules Committee and Board, reason, read {ep_checked}"),
+          ("USA Pickleball: 2026 Official Rulebook", EP_USAP_RB, f"no eyewear requirement found, read {ep_checked}"),
+          ("ASTM: Sports equipment committee revises eye protector standard (Dec 17, 2024)", EP_ASTM_PR, f"F3164-24 adds pickleball test methods, read {ep_checked}"),
+          ("ASTM F3164-24: Standard specification for eye protectors for racket sports", EP_ASTM, f"scope: paddles and balls, prescription and plano, polycarbonate, eyes and adnexa only, read {ep_checked}")])}
+{more("guides/pickleball-eye-protection.html")}'''
+    page("guides/pickleball-eye-protection.html", "Pickleball Eye Protection: Do You Need Goggles?", eye,
+         "Pickleball eye protection explained: USA Pickleball's stance, the ASTM F3164 standard, goggles vs glasses, who's most at risk and what to do if you're hit.",
+         fresh={"checked": EP_CHECKED, "faq": ep_faq},
+         schema=[ep_faq_ld])
 
     # ----- How to watch pro pickleball (Oct 29, 2026) -----
     # Every fact below was read on the linked official page on WT_CHECKED. Broadcast windows move; no invented times.
