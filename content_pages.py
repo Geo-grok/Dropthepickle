@@ -608,13 +608,28 @@ def make(page, e, fmt, PP, cur, ph):
     DUPR_ALGO = "https://www.dupr.com/post/dupr-algo-update-win-or-lose-your-rating-can-go-up"
     DUPR_PCT = "https://www.dupr.com/post/dupr-rating-percentiles-see-how-your-rating-stacks-up-2"
     DINK_PCT = "https://www.thedinkpickleball.com/dupr-rating-percentiles-where-does-your-rating-rank/"
+    # Nov 25, 2026 update: DUPR's half-point rule (live Nov 4, explained Nov 24) and sandbagging / match validation.
+    # Every rule, date and example below was read on the linked DUPR / WPM page on 2026-11-25. No invented thresholds.
+    DUPR_HALF = "https://www.dupr.com/post/dupr-algorithm-update-when-a-win-wont-change-your-rating"
+    WPM_HALF = "https://worldpickleballmagazine.com/dupr-algorithm-update-playing-down-half-point-rule/"
+    DUPR_INTEG = "https://www.dupr.com/post/upa-integration-and-dupr-algorithm-faqs---all-you-need-to-know"
+    DUPR_VALID = "https://www.dupr.com/post/ensuring-fair-play-the-importance-of-match-validation-on-dupr"
+    HALF_ROWS = [("4.0/4.0 beats 3.3/3.3, 11-9", "0.7", "Higher-rated team won", "All four ratings stay the same"),
+                 ("4.0/4.0 loses to 3.3/3.3, 7-11", "0.7", "Upset", "Lower-rated team goes up, higher-rated team goes down"),
+                 ("4.0/4.0 beats 3.7/3.7, 11-8", "0.3", "Gap under 0.5", "Normal math: beat the expected score to go up")]
     PCT = [("3.0", "31st", "Top 69%"), ("3.5", "60th", "Top 40%"), ("4.0", "84th", "Top 16%"), ("4.5", "95th", "Top 5%"), ("5.0", "99th", "Top 1%")]
     DIST_ROWS = [("2.000 to 2.499", "11%"), ("2.500 to 2.999", "20%"), ("3.000 to 3.499", "29%"), ("3.500 to 3.999", "24%"), ("4.000 to 4.499", "11%"), ("4.500 to 4.999", "4%"), ("5.000+", "1%")]
     dupr_faq = [
         ("What is the DUPR scale?",
          "DUPR ratings run from 2.000 to 8.000. New players start as NR, meaning not rated, until they have enough results."),
         ("Can my DUPR go up if I lose?",
-         "Yes. Since July 8, 2025, DUPR moves your rating on performance against the expected score. If you score more points than expected, your rating can go up even in a loss. If you score fewer, it can go down even in a win."),
+         "Yes, when the teams are within 0.5 of each other. Since July 8, 2025, DUPR moves your rating on performance against the expected score, so scoring more points than expected can raise it even in a loss. But since November 4, 2026, if the other side is rated 0.5 or more higher and they win, all ratings stay unchanged, however close you kept it."),
+        ("Can winning lower my DUPR?",
+         "Only in a close matchup. Since DUPR's November 4, 2026 update, if your team's average rating is 0.5 or more above your opponents' and you win, all four ratings stay unchanged regardless of the score. When the teams are within 0.5, a win by fewer points than expected can still lower your rating."),
+        ("What is DUPR's 0.5 (half-point) rule?",
+         "When the average ratings of the two doubles teams are 0.5 or more apart and the higher-rated team wins, none of the four ratings change, whatever the score. DUPR says it went live November 4, 2026 and applies to singles and doubles, traditional and rally scoring, tournament and self-posted matches. Upsets still count."),
+        ("What is sandbagging in DUPR?",
+         "Sandbagging means deliberately playing below your real level to enter events against players you expect to beat. DUPR says its rating system works to identify and flag sandbagging to event organizers and tournament directors, and its Community Guidelines bar manipulating ratings or results."),
         ("What percentile is a 4.0 DUPR?",
          "About the 84th percentile, so roughly the top 16% of active DUPR doubles players. That comes from a DUPR snapshot dated September 22, 2026, reported by DUPR and The Dink."),
         ("What is the DUPR reliability score?",
@@ -627,14 +642,16 @@ def make(page, e, fmt, PP, cur, ph):
     faq_html, faq_ld = faq(dupr_faq)
     pct_rows = "".join(f'<tr><th scope="row">{r}</th><td>{p}</td><td>{t}</td></tr>' for r, p, t in PCT)
     dist_rows = "".join(f'<tr><th scope="row">{r}</th><td>{s_}</td></tr>' for r, s_ in DIST_ROWS)
-    dupr = f'''<h1>How to read DUPR ratings: scale explained, calculation and percentiles</h1>
-<p class="meta">DUPR explained without the app: the 2.000 to 8.000 scale, how a rating moves, the reliability score, and 2026 doubles percentiles. Sourced from DUPR and The Dink.</p>
+    half_rows = "".join(f'<tr><th scope="row">{m}</th><td>{g}</td><td>{w}</td><td>{r}</td></tr>' for m, g, w, r in HALF_ROWS)
+    dupr = f'''<h1>How to read DUPR ratings: scale, calculation, the 0.5 rule and percentiles</h1>
+<p class="meta">DUPR explained without the app: the 2.000 to 8.000 scale, how a rating moves, the November 2026 half-point rule, sandbagging, the reliability score, and 2026 doubles percentiles. Sourced from DUPR, World Pickleball Magazine and The Dink.</p>
 <h2>DUPR at a glance</h2>
 <ul>
 <li><b>Scale:</b> 2.000 to 8.000. New players start as <b>NR</b> (not rated) until they have enough results.</li>
 <li><b>Separate numbers:</b> singles, gender doubles, and mixed doubles each get their own rating; 50 to 65+ players can also get an age-group rating.</li>
 <li><b>Reliability score:</b> 1 to 100% on your profile. Higher means the rating rests on fresher, thicker match data.</li>
 <li><b>Four factors:</b> performance vs. expectation, type of match, recency, and volume.</li>
+<li><b>Half-point rule (since November 4, 2026):</b> if your team is rated 0.5 or more higher and wins, nobody's rating changes. Upsets still count.</li>
 <li><b>Quick percentile:</b> a 4.0 doubles rating is about the 84th percentile (top 16%) in the September 22, 2026 snapshot.</li>
 </ul>
 <h2>The scale</h2>
@@ -648,7 +665,25 @@ def make(page, e, fmt, PP, cur, ph):
 <li><b>Recency.</b> Recent matches count the most.</li>
 <li><b>Volume.</b> More matches make your rating more stable, so one result moves it less.</li>
 </ol>
-<p>In doubles, the team rating is the average of both players' ratings, and that drives the expected score. Since <a href="{DUPR_ALGO}" target="_blank" rel="noopener">DUPR's July 8, 2025 update</a>, a win does not guarantee a rise. DUPR's own example: a 3.5 expected to lose 5-11 to a 4.0 who instead loses 9-11 will see the rating go up.</p>
+<p>In doubles, the team rating is the average of both players' ratings, and that drives the expected score. Since <a href="{DUPR_ALGO}" target="_blank" rel="noopener">DUPR's July 8, 2025 update</a>, a win does not guarantee a rise: beat the expected score and your rating can go up, even in a loss. DUPR's 2025 example was a 3.5 expected to lose 5-11 to a 4.0 who instead loses 9-11. That is a gap of exactly 0.5, so under the November 2026 rule below, read as published, the 4.0's win now leaves both ratings unchanged (a point <a href="{WPM_HALF}" target="_blank" rel="noopener">World Pickleball Magazine</a> also made).</p>
+<h2 id="half-point-rule">DUPR's half-point rule: when a win won't change your rating</h2>
+<p>DUPR explained the change in <a href="{DUPR_HALF}" target="_blank" rel="noopener">a November 24, 2026 post</a>; it went live on <b>November 4, 2026</b>. In DUPR's words: when the average ratings of the two doubles teams are <b>0.5 or more apart</b> and the higher-rated team wins, all four players' ratings stay unchanged, regardless of the score. Win 11-0 or 11-9, nothing moves.</p>
+<ul>
+<li><b>It covers every match type:</b> singles and doubles, traditional and rally scoring, tournament and self-posted matches.</li>
+<li><b>Upsets still count:</b> if the lower-rated side wins, it goes up and the favorite goes down.</li>
+<li><b>Close matchups are unchanged:</b> when teams are within 0.5, the margin still matters, and a win by fewer points than expected can lower your rating.</li>
+<li><b>It uses team averages:</b> in doubles, compare the two teams' average ratings, not the strongest player's number.</li>
+<li><b>Forecast tool:</b> DUPR said on November 24 it hoped to update the app's Forecast tool for the change within 7 to 10 days.</li>
+</ul>
+<div class="tbl"><table><thead><tr><th>DUPR's example</th><th>Gap</th><th>What applies</th><th>Result</th></tr></thead><tbody>{half_rows}</tbody></table></div>
+<p>What it means in practice: in a half-point mismatch, the favorite's rating can only move if they lose, and the underdog's can only move if they win. DUPR says it made the change because many players told it they were hesitant to play or record matches, worried that a win could lower their DUPR.</p>
+<h2 id="sandbagging">Sandbagging, self-posted games and match validation</h2>
+<p><b>Sandbagging</b> is deliberately playing below your real level so you can enter events against players you expect to beat. DUPR says in <a href="{DUPR_INTEG}" target="_blank" rel="noopener">its integrity FAQ</a> that its rating system works to identify and flag sandbagging to event organizers and tournament directors, that it happens more often at events that rely on self-ratings instead of checking DUPR, and that players who manipulate ratings or results can be restricted or suspended under its Community Guidelines.</p>
+<ul>
+<li><b>Self-posted games count, but less:</b> verified club, league, and tournament matches carry more weight than self-posted rec games (<a href="{DUPR_HOW}" target="_blank" rel="noopener">DUPR</a>).</li>
+<li><b>Every player must validate a rec match:</b> a self-posted match only affects ratings once all players confirm it. If anyone rejects it, it is removed (<a href="{DUPR_VALID}" target="_blank" rel="noopener">DUPR</a>).</li>
+<li><b>Organizers:</b> checking DUPR ratings instead of self-ratings at sign-up is the step DUPR itself points to.</li>
+</ul>
 <h2>What percentile is your DUPR?</h2>
 <p>DUPR shared a snapshot of doubles ratings dated September 22, 2026, covering players worldwide with at least one result in the previous 12 months. <a href="{DINK_PCT}" target="_blank" rel="noopener">The Dink</a> reported it on October 7, 2026, and DUPR published the same figures in <a href="{DUPR_PCT}" target="_blank" rel="noopener">its own post</a>. Percentages are rounded, so percentiles are approximate.</p>
 <div class="tbl"><table><thead><tr><th>DUPR rating</th><th>Percentile</th><th>Where that puts you</th></tr></thead><tbody>{pct_rows}</tbody></table></div>
@@ -667,12 +702,16 @@ def make(page, e, fmt, PP, cur, ph):
 {sources([("DUPR: How it works", DUPR_HOW, ""),
           ("DUPR: How your DUPR rating is calculated", DUPR_CALC, ""),
           ("DUPR: Algo update, win or lose your rating can go up", DUPR_ALGO, "July 8, 2025"),
+          ("DUPR: Important algorithm update that protects your wins", DUPR_HALF, "November 24, 2026 (rule live November 4, 2026)"),
+          ("World Pickleball Magazine: DUPR's new rule makes playing up free", WPM_HALF, "Chris Beaumont, November 25, 2026"),
+          ("DUPR: Integration, integrity, and info (sandbagging FAQ)", DUPR_INTEG, "May 9, 2024"),
+          ("DUPR: The importance of match validation", DUPR_VALID, "March 19, 2024"),
           ("DUPR: DUPR rating percentiles", DUPR_PCT, "snapshot September 22, 2026"),
           ("The Dink: DUPR rating percentiles, where does your rating rank?", DINK_PCT, "Thomas Shields, October 7, 2026")])}
 {more("guides/how-to-read-dupr-ratings.html")}'''
-    page("guides/how-to-read-dupr-ratings.html", "How to Read DUPR Ratings: Scale Explained and Percentiles", dupr,
-         "How to read DUPR ratings (DUPR explained): the 2.000 to 8.000 scale, four calculation factors, reliability score, and 2026 doubles percentiles from DUPR and The Dink.",
-         fresh={"pct": PCT, "dist": DIST_ROWS, "faq": dupr_faq},
+    page("guides/how-to-read-dupr-ratings.html", "How to Read DUPR Ratings: Scale, 0.5 Rule and Percentiles", dupr,
+         "DUPR explained: the 2.000 to 8.000 scale, how ratings move, the Nov 2026 0.5 rule (when a win won't change your rating), sandbagging and percentiles.",
+         fresh={"pct": PCT, "dist": DIST_ROWS, "faq": dupr_faq, "half": HALF_ROWS},
          schema=[faq_ld])
 
     # ----- Keyword pages, Oct 23, 2026 -----
