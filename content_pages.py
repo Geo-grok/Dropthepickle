@@ -43,6 +43,7 @@ GUIDES = [
     ("guides/pickleball-drills.html", "Pickleball drills"),
     ("guides/pickleball-split-step.html", "Pickleball split step"),
     ("guides/pickleball-kitchen-rules.html", "Pickleball kitchen rules"),
+    ("guides/how-to-keep-score-in-pickleball.html", "How to keep score in pickleball"),
     ("guides/third-shot-drop.html", "Third shot drop"),
     ("guides/pickleball-stacking.html", "Pickleball stacking"),
     ("guides/pickleball-doubles-strategy.html", "Pickleball doubles strategy"),
@@ -357,11 +358,12 @@ def make(page, e, fmt, PP, cur, ph):
 <h2>The kitchen</h2>
 <p>You can stand in the kitchen. You cannot hit a volley while touching it. If you volley from behind the line and your momentum carries you, your paddle, or your hat into the zone, that is still a fault, even if the ball is already dead. A ball that lands on a line is in, except a serve that lands on the kitchen line, which is short. Full NVZ faults walk-through: <a href="pickleball-kitchen-rules.html">pickleball kitchen rules</a>. The <a href="how-to-dink.html">dink guide</a> is the soft shot people hit into this zone once the two bounces are done.</p>
 <h2>Scoring</h2>
-<p>Standard scoring gives a point only to the serving side, and only if that side wins the rally. A typical game in the rulebook's introduction is the first to 11, with a lead of at least 2. Tournament sections also list games to 15 or 21, still win by two. Call two numbers in singles: server's score, then receiver's score. The game starts at zero-zero. Call three numbers in doubles: serving team's score, receiving team's score, then the server number. A doubles game starts at zero-zero-two, because the first server of the game is treated as the second server. When in doubt, ask before the serve. The rulebook says a player may ask who the correct server or receiver is before the ball is hit. Rally scoring and other 2026 updates are summarized on the <a href="pickleball-rules-cheat-sheet-2026.html">2026 rules cheat sheet</a>.</p>
+<p>Standard scoring gives a point only to the serving side, and only if that side wins the rally. A typical game in the rulebook's introduction is the first to 11, with a lead of at least 2. Tournament sections also list games to 15 or 21, still win by two. Call two numbers in singles: server's score, then receiver's score. The game starts at zero-zero. Call three numbers in doubles: serving team's score, receiving team's score, then the server number. A doubles game starts at zero-zero-two, because the first server of the game is treated as the second server. When in doubt, ask before the serve. The rulebook says a player may ask who the correct server or receiver is before the ball is hit. Rally scoring and other 2026 updates are summarized on the <a href="pickleball-rules-cheat-sheet-2026.html">2026 rules cheat sheet</a>. Step-by-step doubles and singles examples: <a href="how-to-keep-score-in-pickleball.html">how to keep score in pickleball</a>.</p>
 <h2>What to practice next</h2>
 <ul>
 <li><a href="pickleball-rules-cheat-sheet-2026.html">2026 rules cheat sheet</a> — one-page quick reference, including confirmed 2026 changes.</li>
 <li><a href="pickleball-kitchen-rules.html">Pickleball kitchen rules</a> — NVZ faults, paddle-touch, momentum and the kitchen line.</li>
+<li><a href="how-to-keep-score-in-pickleball.html">How to keep score in pickleball</a> — the three-number doubles call, 0-0-2, singles and rally scoring.</li>
 <li><a href="pickleball-stacking.html">How to stack in pickleball</a> — legal doubles positioning on the serve and return.</li>
 <li><a href="pickleball-drills.html">Pickleball drills</a> — USA Pickleball's four beginner drills, plus partner and solo wall work.</li>
 <li><a href="pickleball-court-dimensions.html">Pickleball court dimensions</a> — court size, kitchen depth, net height and layout tolerances.</li>
@@ -556,7 +558,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li><b>Two-bounce rule (10.A):</b> the serve and the return of serve must each bounce before being hit.</li>
 <li><b>Double bounce (10.B):</b> you must return the ball before its second bounce.</li>
 <li><b>Kitchen:</b> you may stand in it, but you may not volley while touching it. See the <a href="pickleball-rules-for-beginners.html">beginner rules guide</a> for the full kitchen walk-through.</li>
-<li><b>Standard scoring (4.A):</b> a point is scored by serving and winning the rally. A typical game is to 11, win by 2.</li>
+<li><b>Standard scoring (4.A):</b> a point is scored by serving and winning the rally. A typical game is to 11, win by 2. Worked examples: <a href="how-to-keep-score-in-pickleball.html">how to keep score in pickleball</a>.</li>
 </ul>
 <h2>Volley serve (7.C)</h2>
 <ul>
@@ -2386,7 +2388,7 @@ def make(page, e, fmt, PP, cur, ph):
 <p>This is where tennis players notice the difference first. In pickleball, the volley serve must be hit with an upward arc, contact can't be above the waist, and the paddle head can't be above the wrist. A drop serve, hit after the ball bounces, is also allowed. You serve diagonally, the ball has to clear the kitchen, and each server gets only one attempt (USA Pickleball rules summary). If the serve clips the net and still lands in the right box, it is in play (Rule 7.E).</p>
 <p>In tennis, the server releases the ball and hits it before it lands, gets a second service after a fault, and a serve that touches the net and is otherwise good is a let and replayed (ITF Rules 16, 20 and 22). Pickleball Warehouse describes the pickleball serve as essentially a groundstroke from the hand or off the bounce, a lot like a tennis feed.</p>
 <h2>Scoring</h2>
-<p>Traditional pickleball uses side-out scoring: only the serving side scores, and games are normally played to 11, win by 2 (tournaments may play to 15 or 21). In doubles, both partners serve before the serve passes to the other team, except at the start of each game. Rally scoring, where a point is scored on every rally, is provisionally approved as an option. Tennis scores 15, 30, 40 and game, with deuce and advantage, and a set goes to the first player to win six games with a two-game margin, with a tie-break at six games all in a tie-break set (ITF Rules 5 and 6). The full rundown: <a href="pickleball-rules-for-beginners.html">pickleball rules for beginners</a>.</p>
+<p>Traditional pickleball uses side-out scoring: only the serving side scores, and games are normally played to 11, win by 2 (tournaments may play to 15 or 21). In doubles, both partners serve before the serve passes to the other team, except at the start of each game. Rally scoring, where a point is scored on every rally, is provisionally approved as an option. Tennis scores 15, 30, 40 and game, with deuce and advantage, and a set goes to the first player to win six games with a two-game margin, with a tie-break at six games all in a tie-break set (ITF Rules 5 and 6). The full rundown: <a href="pickleball-rules-for-beginners.html">pickleball rules for beginners</a>, and for the three-number doubles call, <a href="how-to-keep-score-in-pickleball.html">how to keep score in pickleball</a>.</p>
 <h2>Two rules tennis doesn't have</h2>
 <p><b>The two-bounce rule.</b> The serve and the return must each bounce before being hit (Rule 10.A). USA Pickleball says the rule eliminates the serve-and-volley advantage and extends rallies. Pickleball Warehouse adds that the serve-and-volley instinct is one of the easiest ways to spot a new tennis convert, and that in doubles the serving team usually starts with both players back, not one at the net.</p>
 <p><b>The kitchen.</b> The non-volley zone extends 7 feet from the net on each side, and you can't volley while standing in it or let your momentum carry you into it after a volley. You can step in to play a ball that has bounced. Details and edge cases: <a href="pickleball-kitchen-rules.html">pickleball kitchen rules</a>.</p>
@@ -2417,6 +2419,118 @@ def make(page, e, fmt, PP, cur, ph):
          "Tennis vs pickleball side by side: court size (20x44 vs 78x36 ft), net height, paddle vs racket, serve, scoring, the kitchen, and tips for tennis converts.",
          fresh={"checked": TP_CHECKED, "cmp": TP_CMP, "faq": tp_faq},
          schema=[tp_faq_ld])
+
+    # ----- How to keep score in pickleball (Nov 26, 2026) -----
+    # Evergreen scoring guide, Growth-approved P2 "how to keep score in pickleball" (approved 2026-11-23; The Dink gap).
+    # Every rule below was read on KS_CHECKED in the 2026 USA Pickleball Official Rulebook (Sections 1, 4, 5, 6, 14.A,
+    # 15.C, 21.B, 21.F), the 2026 Rulebook Change Document (entries 2135, 2242, 2308) and two USA Pickleball how-to pages.
+    # No tour (PPA/MLP) deviations claimed; no invented rule numbers or quotes.
+    KS_CHECKED = "2026-11-26"
+    ks_checked = _dt.date.fromisoformat(KS_CHECKED).strftime("%B %-d, %Y")
+    KS_HOW = "https://usapickleball.org/pickleball-skills/level-one/how-to-keep-score-in-pickleball/"
+    KS_SIDEOUT = "https://usapickleball.org/blog-category/pickleball-scoring-positioning-side-out-scoring/"
+    ks_faq = [
+        ("How do you keep score in pickleball doubles?",
+         "Before each serve, call three numbers: the serving team's score, the receiving team's score, then the server number (1 or 2). Only the serving team can score a point, and it scores by winning the rally. Each game starts at 0-0-2. When the first server loses a rally, the partner serves; when the second server loses a rally, it's a side out and the other team serves."),
+        ("Why does a pickleball game start at 0-0-2?",
+         "To reduce the advantage of serving first, only one player on the starting team serves in the first service turn of each game. That player is treated as the second server, so the first lost rally is a side out. USA Pickleball's 2026 rulebook says the score is called \"zero - zero - two\" to start each game."),
+        ("How do you keep score in pickleball singles?",
+         "Call two numbers: the server's score, then the receiver's score, starting at 0-0. The server serves from the right when their own score is zero or even and from the left when it is odd, keeps serving while winning rallies, and loses the serve (a side out) when they lose a rally."),
+        ("What score do you play to in pickleball?",
+         "Usually 11, and you must lead by at least 2, so a game can go past 11. USA Pickleball's tournament formats also include games to 15 or 21, all win by two (team play may allow win by one)."),
+        ("Is rally scoring allowed in pickleball in 2026?",
+         "Yes, as a provisional option. In rally scoring, whoever wins the rally scores, even the receiving side, and the score is called with two numbers. New for 2026, the receiving side can win the game on a rally; in 2025 it couldn't. Sanctioned tournaments can't use it in double-elimination doubles events, 2026 Golden Ticket events or the 2026 National Championships."),
+        ("What happens if someone calls the wrong score?",
+         "Under the 2026 rulebook, a player may stop play to fix the score before the return of serve is hit; the rally is then replayed with the correct score. If you stop play to challenge a score that was actually correct, or wait until after the return of serve, it's a fault against you. If nobody stops the rally, its result stands and the score is fixed before the next serve."),
+        ("How can I tell if the score is right?",
+         "Use USA Pickleball's odd/even check: remember who served first for each team. When that player is on the right side, their team's score should be even; on the left side, it should be odd. If it doesn't line up, the score or the positions are off."),
+    ]
+    ks_faq_html, ks_faq_ld = faq(ks_faq)
+    keep = f'''<h1>How to keep score in pickleball: doubles, singles and rally scoring (2026)</h1>
+<p class="meta">Based on the <a href="{RULES}" target="_blank" rel="noopener">2026 USA Pickleball Official Rulebook</a> (Sections 4 to 6, 14 and 15), the <a href="{RULES_CHANGES}" target="_blank" rel="noopener">2026 Rulebook Change Document</a> and USA Pickleball's own <a href="{KS_HOW}" target="_blank" rel="noopener">how to keep score</a> guide. All read {ks_checked}. The rulebook wins if we ever disagree, and pro tours can publish their own rules.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>Doubles:</b> call three numbers before every serve: serving team's score, receiving team's score, server number (1 or 2). Start at 0-0-2.</li>
+<li><b>Singles:</b> call two numbers: server's score, then receiver's score. Start at 0-0.</li>
+<li><b>Who scores:</b> in standard (side-out) scoring, only the serving side, by winning the rally.</li>
+<li><b>Winning:</b> typically first to 11, leading by at least 2.</li>
+<li><b>Rally scoring:</b> a provisional option where every rally scores; call two numbers, even in doubles.</li>
+</ul>
+<h2>Standard scoring in one paragraph</h2>
+<p>Rule 4.A of the 2026 rulebook: "A point is scored by serving the ball and winning the rally." If the receiving side wins the rally, it gets no point; it only wins the serve back. The server alternates serving areas after each point and keeps serving until losing a rally. The rulebook's introduction says the first player or team to score 11 points with at least a 2-point lead typically wins, and USA Pickleball notes a game may run past the scheduled ending score to get that 2-point margin. The server normally calls the score, and the whole score must be called before the serve is hit (Rules 6.B and 6.C).</p>
+<h2>How to keep score in doubles</h2>
+<p>Call the score as three numbers (Rule 6.B.2): <b>serving team's score, receiving team's score, server number</b>. "4-2-1" means the serving team has 4, the receivers have 2, and the first server of this turn is serving.</p>
+<ul>
+<li><b>Start at 0-0-2.</b> Only the starting server serves in the opening turn of each game, as a "second server", so the first lost rally is a side out (Rules 5.B and 5.B.2). USA Pickleball says this minimizes the advantage of serving first.</li>
+<li><b>Server 1, then server 2.</b> After a side out, the player on the right side for the team's score is server 1 for that turn. Server 1 keeps serving, switching sides with the partner after each point won, until the team loses a rally. Then server 2 serves until the team loses a rally, which is a side out (Rules 5.B.5 and 5.B.6).</li>
+<li><b>The number is for that turn only.</b> Who is server 1 depends on who is on the right after the side out, so it can change from turn to turn. USA Pickleball calls assuming you keep the same server number all game a common beginner mistake.</li>
+<li><b>Who moves:</b> the serving partners switch sides only after winning a point. The receiving team never switches sides (USA Pickleball).</li>
+<li><b>Odd/even check:</b> the player who started the game on the right for each team (the starting server) must be on the right when that team's score is zero or even and on the left when it's odd, whether serving or receiving (Rule 5.B.3).</li>
+</ul>
+<h3>A worked example</h3>
+<p>Team A serves first. A1 starts on the right, A2 on the left; across the net B1 is on the right, B2 on the left.</p>
+<ol>
+<li><b>"0-0-2."</b> A1 serves from the right and wins the rally. A gets a point, and A1 and A2 swap sides.</li>
+<li><b>"1-0-2."</b> A1 serves from the left and loses the rally. A1 was a second server, so it's a side out.</li>
+<li><b>"0-1-1."</b> B's score is 0, so B1 is on the right and is server 1 for this turn. B1 wins the rally, and B1 and B2 swap sides.</li>
+<li><b>"1-1-1."</b> B1 serves from the left and loses. The serve passes to B2.</li>
+<li><b>"1-1-2."</b> B2 serves from the right and loses: side out.</li>
+<li><b>"1-1-1."</b> A's score is 1 (odd), so A1 is on the left and A2 is on the right. That makes <b>A2</b> server 1 this time, even though A1 served first in the game.</li>
+</ol>
+<h2>How to keep score in singles</h2>
+<p>Call two numbers: server's score, then receiver's score, starting at "zero - zero" (Rule 6.B.1). Where you stand depends only on the server's score (Rule 5.A.1):</p>
+<ul>
+<li><b>Server's score zero or even:</b> serve from the right, into the opponent's right service court.</li>
+<li><b>Server's score odd:</b> serve from the left, into the opponent's left service court.</li>
+</ul>
+<p>The receiver lines up by the server's score, not their own (USA Pickleball). The server keeps serving, alternating sides after each point won, until losing a rally; that's a side out, and the opponent serves (Rules 5.A.2 and 5.A.3). There is no server number in singles. For the half-court version, see Rule 14.B on mini-singles.</p>
+<h2>Rally scoring in 2026</h2>
+<p>Rally scoring is a <b>provisional</b> option in the 2026 rulebook (Rule 14.A), for singles and doubles. What changes from standard scoring:</p>
+<ul>
+<li><b>Every rally scores:</b> the player or team that wins the rally gets the point, serving or not (14.A.2).</li>
+<li><b>Two numbers, even in doubles:</b> server's score, then receiver's score. No server number (14.A.3).</li>
+<li><b>One server per side out in doubles:</b> after a side out, the player on the right for the team's score serves, switching sides after each point, and the serve goes to the opponents as soon as the serving team loses a rally (14.A.4, 14.A.5).</li>
+<li><b>New for 2026, receivers can win on game point.</b> Under the 2025 rule, game point could only be scored when serving. USA Pickleball's change document says research and polling showed most players and spectators preferred a point on every rally, so in 2026 a receiving team with game point can win the rally and the game.</li>
+<li><b>Not everywhere:</b> tournament directors may not use rally scoring in double-elimination doubles events, 2026 USA Pickleball Golden Ticket events or the 2026 National Championships (15.C.2).</li>
+</ul>
+<p>USA Pickleball says it will decide in 2027 whether to extend the provisional period, make rally scoring permanent, or stop using it in sanctioned tournaments.</p>
+<h2>Tournament formats and switching ends</h2>
+<p>All USA Pickleball tournament scoring options are win by two, except that team play may use win by one (Rule 15.C).</p>
+<ul>
+<li><b>Standard scoring (15.C.1):</b> best 2 of 3 games to 11; best 3 of 5 games to 11; one game to 15 or 21; or one game to 11 for round robins with six or more teams.</li>
+<li><b>Rally scoring (15.C.2):</b> one game, best 2 of 3, or best 3 of 5, each to 11, 15 or 21. For bad weather, the tournament director may approve games to 7 with an end change at 4.</li>
+<li><b>End changes (21.B):</b> in a single game or tie-breaker game, players change ends when the first side reaches 6 (game to 11), 8 (game to 15) or 11 (game to 21). Play continues with the same server.</li>
+<li><b>Between games (21.F.2):</b> players change ends, and initial service goes to the other side for the next game.</li>
+</ul>
+<h2>Calling the score: rules people miss</h2>
+<ul>
+<li><b>Finish the call before you serve.</b> Serving while the score is still being called is a fault on the server (6.C.1). USA Pickleball also suggests pausing briefly after the call so others can confirm or correct it.</li>
+<li><b>10 seconds.</b> The server must serve within 10 seconds after the score call is completed (6.D).</li>
+<li><b>Who calls it.</b> The server normally calls the score. If the server can't, the partner may, and the same player must call it for the whole game unless their voice becomes impaired (6.B and 6.B.2.a).</li>
+<li><b>You can ask.</b> Before the serve, you may ask the opponent for the score, the correct server or receiver, or whether players are in the right positions, and they must answer (6.E.1, 5.C).</li>
+<li><b>Fixing a wrong score.</b> Stop play before the return of serve and the rally is replayed with the correct score (6.F.1). Challenge a score that was actually right, or stop play after the return, and it's a fault against you (6.F.2, 6.F.3). If the rally finishes, its result stands and the score is corrected before the next serve (6.F.4).</li>
+</ul>
+<h2>Common scoring mistakes</h2>
+<ul>
+<li><b>Thinking you're server 1 all game.</b> The number resets every side out based on who is on the right (USA Pickleball).</li>
+<li><b>Starting at 0-0-1.</b> Doubles games start at 0-0-2 (6.B.2).</li>
+<li><b>Moving on the receiving side.</b> Receivers never switch sides; servers switch only after winning a point.</li>
+<li><b>Using three numbers in rally scoring.</b> Rally scoring is called with two numbers in doubles too (14.A.3).</li>
+<li><b>Stopping at 11-10.</b> You need a 2-point lead, except where team play allows win by one.</li>
+<li><b>Losing track of positions.</b> Run the odd/even check on your starting server before each serve.</li>
+</ul>
+<p>Scoring is one part of the game. For the rest, start with <a href="pickleball-rules-for-beginners.html">pickleball rules for beginners</a> and the <a href="pickleball-rules-cheat-sheet-2026.html">2026 rules cheat sheet</a>, then the <a href="pickleball-kitchen-rules.html">kitchen rules</a> and <a href="pickleball-court-dimensions.html">court dimensions</a>. Doubles partners who want to switch sides legally should read <a href="pickleball-stacking.html">pickleball stacking</a>, and if you're tracking results, see <a href="how-to-read-dupr-ratings.html">how to read DUPR ratings</a>. Coming from tennis? <a href="tennis-vs-pickleball.html">Tennis vs pickleball</a> compares the two scoring systems.</p>
+{money_links()}
+{ks_faq_html}
+{sources([("USA Pickleball: 2026 Official Rulebook (PDF)", RULES, f"Section 1 (typical game to 11, win by 2), 4.A-4.B, 5.A-5.C, 6.B-6.F, 14.A rally scoring, 15.C formats, 21.B and 21.F end changes, read {ks_checked}"),
+          ("USA Pickleball: 2026 Rulebook Change Document (PDF, published Dec 17, 2025)", RULES_CHANGES, f"entries 2135 (winning the game), 2242 (rally scoring winning point) and 2308 (wrong score called), read {ks_checked}"),
+          ("USA Pickleball: How to keep score in pickleball", KS_HOW, f"odd/even check, call the score before serving, pause after the call, read {ks_checked}"),
+          ("USA Pickleball: Pickleball scoring and positioning, side-out scoring", KS_SIDEOUT, f"first server exception, server number per turn, receivers never switch, singles receiver positioning, win by two, read {ks_checked}")])}
+{more("guides/how-to-keep-score-in-pickleball.html")}'''
+    page("guides/how-to-keep-score-in-pickleball.html", "How to Keep Score in Pickleball: Scoring Rules (2026)", keep,
+         "How to keep score in pickleball from the 2026 USA Pickleball rulebook: the doubles call, why games start 0-0-2, singles, rally scoring and common mistakes.",
+         fresh={"checked": KS_CHECKED, "faq": ks_faq},
+         schema=[ks_faq_ld])
 
     # ----- Pickleball swing weight (Nov 18, 2026) -----
     # Evergreen explainer for the approved P3 target "pickleball swing weight" (Geo, Growth chat, Nov 10).
