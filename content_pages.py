@@ -51,6 +51,7 @@ GUIDES = [
     ("guides/pickleball-return-of-serve.html", "Pickleball return of serve"),
     ("guides/how-to-serve-in-pickleball.html", "How to serve in pickleball"),
     ("guides/how-to-lob-in-pickleball.html", "How to lob in pickleball"),
+    ("guides/how-to-smash-in-pickleball.html", "How to smash in pickleball"),
     ("guides/pickleball-erne.html", "What is an erne in pickleball"),
     ("guides/tennis-vs-pickleball.html", "Tennis vs pickleball"),
     ("guides/pickleball-swing-weight.html", "Pickleball swing weight"),
@@ -2211,7 +2212,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li><b>If it clears you, use the question mark.</b> USA Pickleball's footwork: pivot to face the baseline, run straight back watching the ball, then curl around behind it to face the net and hit a drop.</li>
 <li><b>Call it.</b> Say "mine" or "yours" early so you and your partner don't collide (Pickleball.com).</li>
 </ul>
-<p>An overhead is a volley, so the <a href="pickleball-kitchen-rules.html">kitchen rules</a> apply if you are close to the line when you hit it.</p>
+<p>An overhead is a volley, so the <a href="pickleball-kitchen-rules.html">kitchen rules</a> apply if you are close to the line when you hit it. Technique, footwork and where to aim: <a href="how-to-smash-in-pickleball.html">how to smash in pickleball</a>.</p>
 <h2>Lob drills</h2>
 <p>These are our partner drills built on the tips above, not an official program:</p>
 <ul>
@@ -2233,6 +2234,104 @@ def make(page, e, fmt, PP, cur, ph):
          "How to lob in pickleball: when to lob, how to disguise it, where to aim, topspin, the lob return, how to defend a lob, plus drills and FAQs.",
          fresh={"checked": LB_CHECKED, "types": LB_TYPES, "faq": lb_faq},
          schema=[lb_faq_ld])
+
+    # ----- How to smash in pickleball (Nov 27, 2026) -----
+    # Evergreen page for the Growth-approved P2 target "how to smash in pickleball" (The Dink competitor gap, Nov 23).
+    # Every tip paraphrases the linked USA Pickleball, PickleballMAX and The Dink pages read on SM_CHECKED. The Rule
+    # 11.A.2 momentum point repeats what the live kitchen-rules guide already cites. No invented stats or quotes.
+    SM_CHECKED = "2026-11-27"
+    sm_checked = _dt.date.fromisoformat(SM_CHECKED).strftime("%B %-d, %Y")
+    SM_USAP1 = "https://usapickleball.org/pickleball-skills/level-three/pickleball-overhead-shots/"
+    SM_USAP2 = "https://usapickleball.org/pickleball-skills/level-three/how-to-recover-a-lob-that-goes-over-your-head-and-keys-to-hitting-an-overhead-slam/"
+    SM_USAP3 = "https://usapickleball.org/pickleball-skills/level-three/where-to-hit-overheads-and-where-to-lob/"
+    SM_MAX = "https://www.pickleballmax.com/pickleball-overhead-smash/"
+    SM_DINK = "https://www.thedinkpickleball.com/overhead-smash-pickleball-technique-the-complete-guide/"
+    SM_SPOTS = [
+        ("Short, soft lob and you are set", "Hit it out of the air, at an opponent's feet or into open court", "USA Pickleball"),
+        ("Lob drifting deep, or you need time", "Let it bounce, then set up the overhead", "USA Pickleball"),
+        ("Opponents pinned at the baseline", "Angle it off the side of the court; take some pace off if you need to", "USA Pickleball, PickleballMAX"),
+        ("Ball on your backhand side", "Expect less power; place it rather than trying to blast it", "USA Pickleball"),
+        ("Ball dropping below your shoulder, or you're still moving back off balance", "Skip the smash and reset", "The Dink"),
+        ("Lob is over your head", "Question-mark footwork, let it bounce, hit a drop", "USA Pickleball"),
+    ]
+    sm_faq = [
+        ("How do you hit an overhead smash in pickleball?",
+         "Turn sideways as soon as you see the lob, move back with side shuffles or crossover steps, and get into the trophy position: paddle arm bent at about 90 degrees with the triceps parallel to the ground, other arm pointing up at the ball (USA Pickleball). Contact the ball high and slightly in front of your hitting shoulder, snap the wrist, and follow through down and across your body (PickleballMAX, The Dink)."),
+        ("Where should you aim an overhead in pickleball?",
+         "At an opponent's feet or into open space, per USA Pickleball, rather than straight at a player. If your opponents are back at the baseline, USA Pickleball says to angle the overhead off the court even if you take some pace off, because strong players handle pace."),
+        ("Should you let a lob bounce before smashing it?",
+         "Take it out of the air when you can, for the most pressure. USA Pickleball says to let it bounce if you need more time to set up or the ball is drifting deep. If it goes over your head, use the question-mark footwork, let it bounce and hit a drop."),
+        ("Why do my overheads go long or into the net?",
+         "The Dink says overheads that sail long usually come from contact too far behind the shoulder with the paddle face tilted up, so move contact in front of you and snap the wrist down. PickleballMAX warns the opposite mistake: swinging only straight down puts the ball in the net, so swing out toward your target."),
+        ("Is it OK to backpedal for an overhead?",
+         "No. USA Pickleball and PickleballMAX both say never to backpedal for an overhead because you can fall backward. Turn sideways and side shuffle, which PickleballMAX calls the safest footwork, or use crossover steps, which are faster but take more practice."),
+        ("Should you jump to hit a smash?",
+         "The Dink says only if you are fully under control and the ball is out of reach flat-footed, and that most intermediate and advanced players keep both feet on the ground and reach up with a full arm extension instead."),
+        ("Can an overhead be a kitchen fault?",
+         "Yes. An overhead is a volley, so if you are touching the kitchen when you hit it, or your momentum carries you into the kitchen afterward, it is a fault even after the ball is dead (Rule 11.A.2)."),
+    ]
+    sm_faq_html, sm_faq_ld = faq(sm_faq)
+    sm_rows = "".join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td><td>{e(c)}</td></tr>' for a, b, c in SM_SPOTS)
+    smash = f'''<h1>How to smash in pickleball: overhead technique, footwork and where to aim</h1>
+<p class="meta">Tips from USA Pickleball's <a href="{SM_USAP1}" target="_blank" rel="noopener">overhead shots</a>, <a href="{SM_USAP2}" target="_blank" rel="noopener">overhead slam</a> and <a href="{SM_USAP3}" target="_blank" rel="noopener">where to hit overheads</a> lessons, <a href="{SM_MAX}" target="_blank" rel="noopener">PickleballMAX</a> (Todd Jungling, IPTPA-certified instructor) and <a href="{SM_DINK}" target="_blank" rel="noopener">The Dink</a>, all read {sm_checked}. No coaching stats are made up here.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>Feet first:</b> turn sideways and side shuffle back. Never backpedal (USA Pickleball).</li>
+<li><b>Load:</b> trophy position, with the paddle arm at about 90 degrees and the other arm pointing up at the ball.</li>
+<li><b>Contact:</b> high, with a straight arm, slightly in front of your hitting shoulder.</li>
+<li><b>Swing:</b> compact, snap the wrist, follow through down and across your body.</li>
+<li><b>Aim:</b> feet or open court, not the opponent's paddle. Placement beats pace.</li>
+</ul>
+<h2>What a smash is</h2>
+<p>The overhead, or smash, is a hard shot hit from above your head, usually off a weak <a href="how-to-lob-in-pickleball.html">lob</a> or a high, floating ball. USA Pickleball calls it one of the most powerful shots in the game. It is also easy to miss: PickleballMAX points out that a plastic pickleball doesn't fly as far or as fast as a tennis ball, so an overhead is much harder to put away on a pickleball court than on a tennis court. That is why every source here puts footwork and placement ahead of power.</p>
+<h2>Footwork: get behind the ball</h2>
+<ol>
+<li><b>Split step, then turn.</b> PickleballMAX starts with a <a href="pickleball-split-step.html">split step</a> as your opponent hits, then a pivot so your shoulders are sideways to the net.</li>
+<li><b>Move back sideways.</b> USA Pickleball: turn sideways and side shuffle if you have to move back, and never backpedal, because it's dangerous. PickleballMAX lists three patterns: the side shuffle (safest but slowest), the crossover step (quicker, takes more practice), or crossovers first and shuffles for the last couple of steps.</li>
+<li><b>Behind it, not under it.</b> The Dink's target is a spot where the ball will come down about one to two feet in front of your hitting shoulder. Standing right under it cramps the swing.</li>
+<li><b>Weight moving forward.</b> At contact your weight should be shifting from your back foot to your front foot (PickleballMAX, The Dink). Drifting backward means you're late.</li>
+</ol>
+<h2>The swing</h2>
+<ol>
+<li><b>Trophy position.</b> USA Pickleball's version: paddle arm at a 90-degree angle with the triceps parallel to the ground, and your non-hitting arm stretched straight up. USA Pickleball and PickleballMAX both say to point at the ball with the free hand to track it and keep your balance.</li>
+<li><b>Get the paddle up early.</b> The Dink says a late backswing is the most common reason overheads go long or wide.</li>
+<li><b>Contact with a straight arm.</b> USA Pickleball calls this one of the most underrated power tips: hitting with a bent arm keeps you from using your full kinetic chain. The Dink adds that you reach up and forward, not straight up, with the paddle face angled slightly down.</li>
+<li><b>Keep it compact and snap.</b> Overheads don't need a huge wind-up (USA Pickleball). Snap the wrist at contact; The Dink says that adds topspin, which keeps a hard ball in the court. PickleballMAX leads with the paddle edge and pronates the forearm just before contact.</li>
+<li><b>Finish across.</b> Follow through down and slightly across your body (PickleballMAX), toward your non-dominant hip (The Dink).</li>
+</ol>
+<h2>Where to aim, and which overhead to hit</h2>
+<p>USA Pickleball's rule of thumb: pace doesn't faze strong players, so beat them with placement. Aim at their feet or open space. If both opponents are back at the baseline, don't hit it right at them. Angle it off the side of the court, and it's fine to take some pace off to get the angle. An easy way to learn it is to stagger your stance toward where you want the ball to go, even though that tips off your target. PickleballMAX likes an angle that lands near the kitchen line and runs off the court.</p>
+<div class="tbl"><table><thead><tr><th>The ball you get</th><th>What to hit</th><th>Source</th></tr></thead><tbody>{sm_rows}</tbody></table></div>
+<p>The backhand side is the hard one. USA Pickleball says forehand overheads are the most powerful shots in pickleball, while most players can't wind up, snap or reach as well on a backhand overhead. That's also why good lobbers aim there.</p>
+<h2>Common mistakes</h2>
+<ul>
+<li><b>Backpedaling.</b> Slow and unsafe. Turn and shuffle.</li>
+<li><b>Hitting it long.</b> Usually contact behind your shoulder with the face tilted up (The Dink). Move contact in front and snap down.</li>
+<li><b>Hitting it into the net.</b> Swinging only straight down. Swing out toward the target (PickleballMAX).</li>
+<li><b>Going for pure power.</b> USA Pickleball says aim at feet or open space instead.</li>
+<li><b>Smashing a ball you shouldn't.</b> If it's dropping below shoulder height or you're still backing up off balance, The Dink says to <a href="pickleball-reset.html">reset</a> instead.</li>
+<li><b>Stepping into the kitchen.</b> An overhead is a volley. If your momentum carries you into the kitchen afterward, it's a fault even after the ball is dead (Rule 11.A.2; see <a href="pickleball-kitchen-rules.html">kitchen rules</a>).</li>
+</ul>
+<h2>Smash drills</h2>
+<p>The first two are The Dink's; the third is our partner drill built on USA Pickleball's footwork, not an official program:</p>
+<ul>
+<li><b>Feed and smash.</b> A partner or ball machine feeds lobs from mid-court. Go slowly: footwork first, speed second (The Dink).</li>
+<li><b>Hit to a target.</b> Put a cone or towel near where an opponent's feet would be and aim your overheads at it (The Dink).</li>
+<li><b>Shuffle and recover.</b> Start at the kitchen line. Your partner lobs over you; turn, shuffle back, then either smash it or, if it clears you, let it bounce and hit a drop. Return to the line after every rep.</li>
+</ul>
+<p>More drills: <a href="pickleball-drills.html">pickleball drills</a>. The other side of the shot: <a href="how-to-lob-in-pickleball.html">how to lob</a>. Picking a paddle for your game: <a href="pickleball-swing-weight.html">swing weight</a> and <a href="how-to-choose-a-paddle.html">how to choose a paddle</a>.</p>
+{money_links()}
+{sm_faq_html}
+{sources([("USA Pickleball: Pickleball overhead shots", SM_USAP1, f"when to hit it, letting it bounce, compact swing, aim at feet or open space, read {sm_checked}"),
+          ("USA Pickleball: Keys to hitting an overhead slam", SM_USAP2, f"no backpedaling, trophy position, straight-arm contact, question-mark footwork, read {sm_checked}"),
+          ("USA Pickleball: Where to hit overheads and where to lob", SM_USAP3, f"angle it off the court, staggered stance, backhand overheads are weaker, read {sm_checked}"),
+          ("PickleballMAX: Pickleball overhead smash", SM_MAX, f"split step, three footwork patterns, pronation, plastic ball vs tennis, angles near the kitchen line, read {sm_checked}"),
+          ("The Dink: Overhead smash pickleball technique", SM_DINK, f"behind not under, contact in front, why overheads go long, jumping, drills, read {sm_checked}")])}
+{more("guides/how-to-smash-in-pickleball.html")}'''
+    page("guides/how-to-smash-in-pickleball.html", "How to Smash in Pickleball: Overhead Technique and Aim", smash,
+         "How to hit an overhead smash in pickleball: footwork, the trophy position, contact, where to aim, when to let it bounce, common mistakes, drills and FAQs.",
+         fresh={"checked": SM_CHECKED, "spots": SM_SPOTS, "faq": sm_faq},
+         schema=[sm_faq_ld])
 
     # ----- What is an erne in pickleball (Dec 7, 2026) -----
     # Evergreen shot-and-rules page for the Growth-approved P2 target "what is an erne in pickleball" (PickleTip gap,
