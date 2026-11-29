@@ -169,14 +169,6 @@
    "date": "2026-11-18"
   },
   {
-   "channel": "Matt's Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
-   "title": "The Problem With “Durable Grit” on Pickleball Paddles From Brands to Viewers to Reviewers!",
-   "link": "https://www.youtube.com/watch?v=yMZ8P5l5cTs",
-   "video_id": "yMZ8P5l5cTs",
-   "date": "2026-11-18"
-  },
-  {
    "channel": "Pickleball Pursuit",
    "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
    "title": "$99 Paddles Take Over, Vatic V Sol Tour, Neonic FLX, Gherkin Draco OP, Testing Grit Durability",
@@ -239,14 +231,6 @@
    "link": "https://www.youtube.com/watch?v=pB6PugPPhI8",
    "video_id": "pB6PugPPhI8",
    "date": "2026-11-15"
-  },
-  {
-   "channel": "Matthew K Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "OWL's Quiet Paddles Are STILL Legal! | Plus, Are Grit Tiers DEAD?!?",
-   "link": "https://www.youtube.com/watch?v=tWQnqq73To8",
-   "video_id": "tWQnqq73To8",
-   "date": "2026-11-14"
   },
   {
    "channel": "All Drive No Drop Pickleball",
@@ -479,6 +463,22 @@
    "link": "https://www.youtube.com/watch?v=KoOb9tTRY2c",
    "video_id": "KoOb9tTRY2c",
    "date": "2026-10-23"
+  },
+  {
+   "channel": "PickleballPlaybook - Austin Hardy",
+   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
+   "title": "The BEST Pickleball Tips I’ve Learned From 5 Years of Coaching",
+   "link": "https://www.youtube.com/watch?v=aoAVYfoNLZE",
+   "video_id": "aoAVYfoNLZE",
+   "date": "2026-10-23"
+  },
+  {
+   "channel": "Pickleball Pursuit",
+   "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
+   "title": "RPM Jade, BnB Loco 2, What is Paddle Flex",
+   "link": "https://www.youtube.com/watch?v=se5MAWYgDBY",
+   "video_id": "se5MAWYgDBY",
+   "date": "2026-10-22"
   }
  ],
  "all_items": [
@@ -651,14 +651,6 @@
    "date": "2026-11-18"
   },
   {
-   "channel": "Matt's Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
-   "title": "The Problem With “Durable Grit” on Pickleball Paddles From Brands to Viewers to Reviewers!",
-   "link": "https://www.youtube.com/watch?v=yMZ8P5l5cTs",
-   "video_id": "yMZ8P5l5cTs",
-   "date": "2026-11-18"
-  },
-  {
    "channel": "Pickleball Pursuit",
    "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
    "title": "$99 Paddles Take Over, Vatic V Sol Tour, Neonic FLX, Gherkin Draco OP, Testing Grit Durability",
@@ -721,14 +713,6 @@
    "link": "https://www.youtube.com/watch?v=pB6PugPPhI8",
    "video_id": "pB6PugPPhI8",
    "date": "2026-11-15"
-  },
-  {
-   "channel": "Matthew K Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "OWL's Quiet Paddles Are STILL Legal! | Plus, Are Grit Tiers DEAD?!?",
-   "link": "https://www.youtube.com/watch?v=tWQnqq73To8",
-   "video_id": "tWQnqq73To8",
-   "date": "2026-11-14"
   },
   {
    "channel": "All Drive No Drop Pickleball",
@@ -1551,11 +1535,11 @@
   "Pickleball Kitchen": "ok (0)",
   "PickleballCentral": "ok (4)",
   "Pickleball Warehouse": "ok (6)",
-  "Matt's Pickleball": "ok (2)",
+  "Matt's Pickleball": "ok (1)",
   "Rackets & Runners - Pickleball": "ok (14)",
   "Pickleball Pursuit": "ok (7)",
   "All Drive No Drop Pickleball": "ok (7)",
-  "Matthew K Pickleball": "ok (2)",
+  "Matthew K Pickleball": "ok (1)",
   "Tickle My Pickleball": "ok (5)",
   "PickleBaller": "ok (8)",
   "Farmer Lanky Pickleball": "ok (11)",
@@ -1564,5 +1548,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (11)"
  },
- "updated": "2026-11-28T18:45"
+ "updated": "2026-11-29T19:05"
 }
