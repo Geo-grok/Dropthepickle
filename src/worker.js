@@ -1,7 +1,8 @@
 // Serves dist/ through env.ASSETS, stores email signups in D1 (binding DB),
 // and handles /go/<slug> outbound redirects (counted in D1 table go_clicks,
-// with user_agent and an is_bot flag, including same-country bursts and cross-country
-// same-slug pairs within a few seconds; HEAD requests are redirected but not logged).
+// with user_agent and an is_bot flag, including same-country bursts, cross-country
+// same-slug pairs within a few seconds, and multi-country sweeps; HEAD requests
+// are redirected but not logged).
 import GO from "./go-links.json";
 import PAGE_REDIRECTS from "./page-redirects.json";
 const WORLDS_301 = new Set(["/events/ppa-worlds-2026", "/events/ppa-worlds-2026.html", "/events/ppa-worlds-2026/"]);
@@ -332,6 +333,27 @@ export function pairWindowSec() {
   return PAIR_WINDOW_SEC;
 }
 
+// Multi-country sweep: 10+ distinct countries among /go clicks in 30 minutes,
+// any slug or source page. Growth's Nov 28-29 sweep (~201 clicks, 05:30-10:00 UTC
+// Nov 29 / 11:30 PM CT Nov 28 to 3:46 AM CT Nov 29) hit /discount-codes and a
+// few other pages from 56 countries, one slug at a time, so pair_burst (same
+// slug, 5s) and the same-country burst rule both missed it (182 of 201 stayed
+// is_bot_v2 = 0). A second wave the same afternoon (~18:45-21:00 UTC) looked
+// the same. Labels only; clicks are never blocked. At write time the worker
+// looks back 30 minutes and best-effort back-flags earlier rows; the
+// go_clicks_classified view (migration 0006) looks both ways so the first
+// clicks of a sweep and historical rows are flagged too.
+// Keep SWEEP_WINDOW_MIN and SWEEP_MIN_COUNTRIES in sync with
+// migrations/0006_go_clicks_country_sweep.sql.
+const SWEEP_WINDOW_MIN = 30;
+const SWEEP_MIN_COUNTRIES = 10;
+export function sweepWindowMin() {
+  return SWEEP_WINDOW_MIN;
+}
+export function sweepMinCountries() {
+  return SWEEP_MIN_COUNTRIES;
+}
+
 // Header-only reasons (no DB lookup). Each entry is a short label stored comma-joined in go_clicks.bot_reason.
 export function botReasons(request) {
   const out = [];
@@ -384,6 +406,24 @@ async function logClick(env, request, slug, ref) {
       console.error("go_clicks: pair_burst query failed", slug, country, e && e.message);
     }
   }
+  // Country-sweep lookback: 10+ distinct countries in the last 30 minutes (any slug/page).
+  // Runs even when this click has no country, so a row in the middle of a sweep is still labelled.
+  try {
+    const since = new Date(now - SWEEP_WINDOW_MIN * 60000).toISOString();
+    let row;
+    if (country) {
+      row = await env.DB.prepare(
+        "SELECT COUNT(*) AS n FROM (SELECT country FROM go_clicks WHERE country IS NOT NULL AND created_at >= ? UNION SELECT ?)"
+      ).bind(since, country).first();
+    } else {
+      row = await env.DB.prepare(
+        "SELECT COUNT(DISTINCT country) AS n FROM go_clicks WHERE country IS NOT NULL AND created_at >= ?"
+      ).bind(since).first();
+    }
+    if (row && Number(row.n) >= SWEEP_MIN_COUNTRIES) reasons.push("country_sweep");
+  } catch (e) {
+    console.error("go_clicks: country_sweep query failed", slug, e && e.message);
+  }
   const at = new Date(now).toISOString();
   const isBotFlag = reasons.length ? 1 : 0;
   let inserted = false;
@@ -416,6 +456,17 @@ async function logClick(env, request, slug, ref) {
       ).bind(slug, country, since).run();
     } catch (e) {
       console.error("go_clicks: pair_burst backflag failed", slug, e && e.message);
+    }
+  }
+  // Back-flag earlier clicks in the 30-minute sweep window. Best-effort; the classified view also catches them.
+  if (inserted && reasons.includes("country_sweep")) {
+    try {
+      const since = new Date(now - SWEEP_WINDOW_MIN * 60000).toISOString();
+      await env.DB.prepare(
+        "UPDATE go_clicks SET is_bot = 1, bot_reason = CASE WHEN bot_reason IS NULL OR bot_reason = '' THEN 'country_sweep' WHEN instr(bot_reason, 'country_sweep') > 0 THEN bot_reason ELSE bot_reason || ',country_sweep' END WHERE created_at >= ?"
+      ).bind(since).run();
+    } catch (e) {
+      console.error("go_clicks: country_sweep backflag failed", slug, e && e.message);
     }
   }
 }

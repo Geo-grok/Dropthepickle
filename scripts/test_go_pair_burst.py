@@ -36,11 +36,14 @@ def schema() -> sqlite3.Connection:
     db = sqlite3.connect(":memory:")
     db.row_factory = sqlite3.Row
     # 0002-0005 only (0001 is subscribers).
+    # 0006 replaces the classified view but keeps r_pair_burst; apply it so this
+    # file tests the view that actually ships after the country_sweep migration.
     for name in (
         "0002_go_clicks.sql",
         "0003_go_clicks_ua.sql",
         "0004_go_clicks_bot_reason.sql",
         "0005_go_clicks_pair_burst.sql",
+        "0006_go_clicks_country_sweep.sql",
     ):
         exec_script(db, ROOT / "migrations" / name)
     return db
