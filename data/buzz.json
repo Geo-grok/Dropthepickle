@@ -1,11 +1,285 @@
 {
- "updated": "2026-11-28T06:00-06:00",
- "date": "2026-11-28",
- "source_file": "dtp-newsroom/buzz-2026-11-28.json",
+ "updated": "2026-11-30T06:00-06:00",
+ "date": "2026-11-30",
+ "source_file": "dtp-newsroom/buzz-2026-11-30.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Worlds 2026, APP Mesa & PPA Daytona",
- "seo_desc": "PPA Worlds 2026 records and replays, APP Arizona Open results, PPA Daytona Beach Open, MLP's new commissioner, MLP Asia, DUPR's rating change, Brisbane 2032 and the Olympics, and The Picklr bankruptcy, all sourced.",
+ "seo_desc": "PPA Worlds 2026 records, APP Arizona Open results, PPA Daytona Beach Open, MLP's new commissioner, MLP Asia, DUPR's rating change, Brisbane 2032 and the Olympics, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "Vietnam Masters finals: Domenika Turkovic wins women's singles, Roos Van Reek takes the doubles and mixed titles and tops both D-Joy tables",
+   "summary": "Domenika Turkovic beat Roos Van Reek 11-6, 11-0 in the women's singles final of the D-Joy Vietnam Masters in Ho Chi Minh City on Nov. 29, World Pickleball Magazine reported, finishing the D-Joy season No. 1 in women's singles on 4,000 points. Van Reek then won two finals the same day: the mixed with Jack Munro, 14-12, 11-9, 5-11, 11-4 over Richard Livornese Jr. and Vivian Glozman, and the women's doubles with Glozman, 11-6, 11-5, 11-5 over Turkovic and Shelby Bates, to finish top of both the women's doubles (4,400) and mixed (3,800) tables. Livornese and Munro won the men's doubles 12-10, 9-11, 11-8, 11-7 over Harsh Mehta and Quang Duong, leaving Livornese the D-Joy men's doubles No. 1 on 4,800. In men's singles, champion Ly Hoang Nam finished second in the table (2,000) behind runner-up Phuc Huynh (3,625).",
+   "status": "confirmed",
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Vietnam Masters finals, Nam wins, Van Reek tops two tables",
+     "url": "https://worldpickleballmagazine.com/vietnam-masters-2026-finals-nam-title-van-reek-two-tables/"
+    },
+    {
+     "label": "World Pickleball Magazine: Vietnam Masters women's singles, Turkovic No. 1",
+     "url": "https://worldpickleballmagazine.com/vietnam-masters-2026-turkovic-number-one-van-reek-three-draws/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Lost the singles final 11-0 in the second game, then won two titles before dinner: Van Reek's Sunday in Saigon.",
+   "tags": [
+    "APP",
+    "Vietnam Masters",
+    "D-Joy Tour",
+    "Asia",
+    "Results"
+   ]
+  },
+  {
+   "title": "PPA Canada Toronto 125 mixed: Eric Oncins and Rachel Rettger win gold, and 14-year-old Kelly Goodnow leaves with one gold and two silvers",
+   "summary": "Eric Oncins and Rachel Rettger won pro mixed doubles at the PPA Canada Toronto 125 on Nov. 29 without losing a match (4-0), according to the official event standings on PickleballTournaments.com, ahead of Zane Navratil/Kelly Goodnow (silver) and Ryan Torresin/Alex Walker (bronze). World singles champion John Lucian Goins and women's singles winner Victoria DiMuzio finished fifth. Goodnow, 14, ends the week with women's doubles gold (with Mari Humberg) and silvers in singles and mixed, and Navratil adds mixed silver to his men's doubles title with Goins, Pickleballer and the official standings show. PPA Tour Canada moves to the Vancouver 125 in Delta, B.C., Dec. 3-6.",
+   "status": "confirmed",
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "label": "PickleballTournaments.com: PPA Canada Toronto 125, pro mixed doubles standings",
+     "url": "https://brackets.pickleballtournaments.com/tournaments/ppa-canada-toronto-125/events/A10DA99F-30CB-444D-BEA8-94C73DAA059E/standings"
+    },
+    {
+     "label": "Pickleballer: Goins and Navratil win Toronto 125 doubles; Goodnow takes gold and silver",
+     "url": "https://pickleballer.world/stories/goins-navratil-win-toronto-125-humberg-goodnow-dimuzio-finnerty/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "A 14-year-old pro's week in Toronto: three finals, one gold, two silvers.",
+   "tags": [
+    "PPA",
+    "PPA Canada",
+    "Toronto",
+    "Mixed Doubles",
+    "Kelly Goodnow",
+    "Results"
+   ]
+  },
+  {
+   "title": "MLP Asia Finals set: the Hong Kong Cannons face THE DOTS TOKYO and the Viet Panthers face the Dragon Warriors in the Dec. 11 semifinals",
+   "summary": "MLP Asia's first semifinals pair the top-seeded Hong Kong Cannons with fourth-seeded THE DOTS TOKYO and the second-seeded Viet Panthers with the third-seeded Dragon Warriors on Dec. 11 in Kuala Lumpur, Vietnam's state broadcaster VOV reported on Nov. 30. The Panthers swept the Dragon Warriors 4-0 in the regular season. The winners meet in the final and the losers play for bronze on Dec. 12; both days start at 6 p.m. local time at Tomaz Pickleball Club, Pickleballer reported, citing Pickleball News Asia.",
+   "status": "confirmed",
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "label": "VOV: Viet Panthers target MLP Asia 2026 final after 4-0 group-stage win",
+     "url": "https://english.vov.vn/en/sports/viet-panthers-target-mlp-asia-2026-final-after-4-0-group-stage-win-post1354384.vov"
+    },
+    {
+     "label": "Pickleballer: Vancouver 125, Junior PPA Finals and the APP finale fill a busy week",
+     "url": "https://pickleballer.world/stories/week-ahead-vancouver-125-junior-ppa-finals-app-tour-championships/"
+    },
+    {
+     "label": "MLP Asia: Cannons on top as DOTS grab the final ticket",
+     "url": "https://mlp-asia.com/cannons-on-top-as-dots-grab-the-final-ticket/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Unbeaten Hong Kong vs. the team that got in on a tiebreaker; a 4-0 rematch for Vietnam. Who wins the first MLP Asia title?",
+   "tags": [
+    "MLP",
+    "MLP Asia",
+    "Kuala Lumpur",
+    "Hong Kong Cannons",
+    "Viet Panthers",
+    "Schedule"
+   ]
+  },
+  {
+   "title": "Three events start Thursday: the APP Tour Championships and Atlantic Cup in Fort Lauderdale, the Junior PPA Finals in Newport Beach and PPA Canada's Vancouver 125",
+   "summary": "The APP closes its season with the Tour Championships at The Fort in Fort Lauderdale, Fla., Dec. 3-6, with the Team USA vs. Team Europe Atlantic Cup there on Friday, Dec. 4, and an hour on CBS on Saturday, Dec. 5, per the APP and Pickleballer. The Junior PPA Finals run Dec. 3-5 at TTC Newport Beach, Calif., per the PPA Tour's event page, and PPA Tour Canada's Vancouver 125 runs Dec. 3-6 at The Nest in Delta, B.C. On Nov. 29 the APP's Arizona Open highlight show aired on CBS Sports Network, the APP Tour posted.",
+   "status": "confirmed",
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "label": "APP: 2026 APP Tour Championships",
+     "url": "https://theapp.global/tour-schedule/2026-app-tour-championships"
+    },
+    {
+     "label": "PPA Tour: Junior PPA Finals 2026",
+     "url": "https://www.ppatour.com/events/2026/junior-ppa-finals/"
+    },
+    {
+     "label": "PPA Tour Canada: Vancouver 125",
+     "url": "https://ppatourcanada.ca/tournament/2026/vancouver-125/"
+    },
+    {
+     "label": "Pickleballer: Vancouver 125, Junior PPA Finals and the APP finale fill a busy week",
+     "url": "https://pickleballer.world/stories/week-ahead-vancouver-125-junior-ppa-finals-app-tour-championships/"
+    }
+   ],
+   "embeds": [
+    "https://x.com/OfficialAPPTour/status/2127205330455048566"
+   ],
+   "social_angle": "Pro, junior and Canadian titles all on the line the same weekend. Which one are you watching?",
+   "tags": [
+    "APP",
+    "PPA",
+    "PPA Canada",
+    "Juniors",
+    "Atlantic Cup",
+    "Schedule"
+   ]
+  },
+  {
+   "title": "Courts watch, Asia: Megaworld's resort arm plans 32 new courts in the Philippines, Bacolod's first mayor's tournament draws 532 players, and Gwacheon, South Korea opens three free courts",
+   "summary": "Global-Estate Resorts (GERI), Megaworld's leisure property arm, signed with Quantum Sports Center to add 32 pickleball courts across five Philippine townships, for about 42 in total, Pickleball News Asia and BusinessWorld reported; Southwoods City in Laguna (8 courts now, 14 planned in total) and Boracay Newcoast (2 now, 10 in total) lead. In Bacolod, the first Mayor Greg Gasataya Pickleball Tournament (Nov. 27-29) drew 532 players for a 1 million peso purse, and the mayor said the city will keep pickleball on its sports calendar, Negros Now Daily reported. Gwacheon, in Gyeonggi Province, converted three little-used badminton courts into pickleball courts that open Nov. 30, free until June 30, 2027, Newspim reported.",
+   "status": "confirmed",
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "label": "Pickleball News Asia: Megaworld's resort arm GERI plans 32 new pickleball courts",
+     "url": "https://pickleballnewsasia.com/megaworlds-resort-arm-geri-plans-32-new-pickleball-courts/"
+    },
+    {
+     "label": "BusinessWorld: Megaworld unit to expand sports facilities across five townships",
+     "url": "https://bworldonline.com/corporate/2026/11/26/797132/megaworld-unit-to-expand-sports-facilities-across-five-townships/"
+    },
+    {
+     "label": "Negros Now Daily: 532 paddlers wrap up inaugural Gasataya pickleball tournament",
+     "url": "https://negrosnowdaily.com/532-paddlers-wrap-up-inaugural-gasataya-pickleball-tournament/"
+    },
+    {
+     "label": "Newspim: Gwacheon opens dedicated pickleball courts Nov. 30 (Korean)",
+     "url": "https://www.newspim.com/news/view/20261130001263"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Developers, mayors and city parks across Asia are all building courts. Is your town keeping up?",
+   "tags": [
+    "Courts",
+    "Philippines",
+    "South Korea",
+    "Asia",
+    "Growth"
+   ]
+  },
+  {
+   "title": "MLP Asia regular season ends: the Hong Kong Cannons go 4-0 for the top seed, and THE DOTS TOKYO take the last Finals spot on a tiebreaker",
+   "summary": "The Hong Kong Cannons beat the Malayan Stripes 3-1 on Nov. 28 at Tomaz Pickleball Club in Kuala Lumpur to finish MLP Asia's first regular season as the only unbeaten team (4-0, 11 points) and take the top seed into the Finals, MLP Asia reported. Chao Yi Wang/Nok Yiu Tang won women's doubles 11-4, Armaan Bhatia/Hong Kit Wong won men's doubles 11-6, and Wang/Wong won the first mixed 11-0; Xiao Yi Wang-Beckvall/Eunggwon Kim took the second mixed 11-3 for the Stripes. That regulation loss ended the Stripes' Finals hopes, and although they then beat the Manila Helios 3-1 for the first win in their history, they finished level with THE DOTS TOKYO on 5 points, and the DOTS take fourth on the tiebreaker (two match wins to one). Final standings per MLP Asia: Cannons 11, Viet Panthers 9, Dragon Warriors 6, THE DOTS TOKYO 5, Malayan Stripes 5, Manila Helios 0. The Finals return to Tomaz Pickleball Club with the semifinals on Dec. 11 and the bronze-medal match and final on Dec. 12.",
+   "status": "confirmed",
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "label": "MLP Asia: Cannons on top as DOTS grab the final ticket",
+     "url": "https://mlp-asia.com/cannons-on-top-as-dots-grab-the-final-ticket/"
+    },
+    {
+     "label": "Pickleball News Asia: Hong Kong Cannons finish perfect, take top seed into MLP Asia Finals",
+     "url": "https://pickleballnewsasia.com/hong-kong-cannons-finish-perfect-take-top-seed-into-mlp-asia-finals/"
+    },
+    {
+     "label": "World Pickleball Magazine: MLP Asia final table, Cannons top, DOTS take last place",
+     "url": "https://worldpickleballmagazine.com/mlp-asia-final-table-cannons-top-seed-dots-fourth-dreambreakers/"
+    },
+    {
+     "label": "Pickleballer: Cannons finish first, The Dots Tokyo take last MLP Asia Finals spot",
+     "url": "https://pickleballer.world/stories/cannons-finish-first-dots-tokyo-take-last-mlp-asia-finals-spot/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Perfect season for Hong Kong; Tokyo gets in on a tiebreaker without hitting a ball. Who wins the first MLP Asia title on Dec. 12?",
+   "tags": [
+    "MLP",
+    "MLP Asia",
+    "Kuala Lumpur",
+    "Hong Kong Cannons",
+    "THE DOTS TOKYO",
+    "Malayan Stripes",
+    "Results"
+   ]
+  },
+  {
+   "title": "Vietnam Masters: Ly Hoang Nam beats Phuc Huynh 11-2, 11-7 to win the men's singles title",
+   "summary": "Ly Hoang Nam, the former No. 1 Vietnamese tennis player, beat Phuc Huynh 11-2, 11-7 in the men's singles final of the D-Joy Vietnam Masters in Ho Chi Minh City on Nov. 29, Kenh14 reported, citing Phu Nu Moi. Huynh had already clinched the season's D-Joy men's singles No. 1 before the final, per World Pickleball Magazine. In the women's singles final, Domenika Turkovic played Roos Van Reek with the D-Joy women's singles No. 1 already locked for Turkovic; that result, and the doubles and mixed finals, had not been confirmed by a reliable source at publication.",
+   "status": "confirmed",
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "label": "Kenh14 (via Phu Nu Moi): Ly Hoang Nam beats Phuc Huynh to win D-Joy Vietnam Masters 2026",
+     "url": "https://kenh14.vn/ly-hoang-nam-danh-bai-phuc-huynh-vo-dich-d-joy-vietnam-masters-2026-215261129180522262.chn"
+    },
+    {
+     "label": "Phu Nu Moi: Ly Hoang Nam beats Phuc Huynh",
+     "url": "https://phunumoi.net.vn/ly-hoang-nam-danh-bai-phuc-huynh-vo-dich-d-joy-vietnam-masters-2026-d387912.html"
+    },
+    {
+     "label": "World Pickleball Magazine: Vietnam Masters semifinals and D-Joy race",
+     "url": "https://worldpickleballmagazine.com/vietnam-masters-2026-turkovic-number-one-van-reek-three-draws/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "A former tennis No. 1 takes the D-Joy finale's singles crown in straight games.",
+   "tags": [
+    "APP",
+    "Vietnam Masters",
+    "D-Joy Tour",
+    "Asia",
+    "Singles",
+    "Results"
+   ]
+  },
+  {
+   "title": "PPA Canada Toronto 125 doubles: Zane Navratil and John Lucian Goins win men's, and Mari Humberg and Kelly Goodnow win women's",
+   "summary": "Zane Navratil and John Lucian Goins won pro men's doubles at the PPA Canada Toronto 125 on Nov. 28, ahead of Matt Burkhardt/Mike Radermacher (silver) and Garrison Eaby/Xavier Richard (bronze), according to the official event standings on PickleballTournaments.com. Mari Humberg and Kelly Goodnow won pro women's doubles ahead of Alex Walker/Anne-Sophie Courteau (silver) and singles champion Victoria DiMuzio with Maria Klokotzky (bronze). Pro mixed doubles closes the event on Sunday, Nov. 29, at Pickleplex Social Club Downsview in North York, Ont.",
+   "status": "confirmed",
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "label": "PickleballTournaments.com: PPA Canada Toronto 125, pro men's doubles standings",
+     "url": "https://brackets.pickleballtournaments.com/tournaments/ppa-canada-toronto-125/events/943F61E9-C85D-4C37-BAA3-BF8117367411/standings"
+    },
+    {
+     "label": "PickleballTournaments.com: PPA Canada Toronto 125, pro women's doubles standings",
+     "url": "https://brackets.pickleballtournaments.com/tournaments/ppa-canada-toronto-125/events/73F2012F-27A5-4786-84BD-2172600720F8/standings"
+    },
+    {
+     "label": "PPA Tour Canada: schedule",
+     "url": "https://ppatourcanada.ca/schedule/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Navratil and Goins add a Toronto title; Goodnow follows a Daytona run with doubles gold.",
+   "tags": [
+    "PPA",
+    "PPA Canada",
+    "Toronto",
+    "Doubles",
+    "Results"
+   ]
+  },
+  {
+   "title": "Japan: Mizuno and Asics move into a pickleball market estimated at 330,000 players, seven times a year ago",
+   "summary": "Japanese sportswear makers Mizuno and Asics have entered Japan's pickleball market in earnest, Kyodo News reported on Nov. 27, as the number of players rose about sevenfold from a year earlier to an estimated 330,000 this year, according to a survey by Pickleball One. Mizuno released paddles, shoes and dedicated bags in August. Asics opened a court near Tokyo Station in late October for about two months of public play (7 a.m. to 10 p.m.); it sells only shoes for the sport so far but plans paddles, apparel and a permanent court, Kyodo reported.",
+   "status": "confirmed",
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "label": "Kyodo News: Mizuno, Asics tap booming domestic pickleball market",
+     "url": "https://english.kyodonews.net/articles/-/92851"
+    },
+    {
+     "label": "Mizuno: pickleball market entry (news release)",
+     "url": "https://corp.mizuno.com/jp/news-release/2026/20260710"
+    },
+    {
+     "label": "Asics: ASICS PICKLEBALL CONNECT court at Tokyo Building TOKIA (press release)",
+     "url": "https://corp.asics.com/jp/press/article/2026-10-23_asics-pickleball-connect"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "330,000 players and two of Japan's biggest sports brands: is Japan the next pickleball boom?",
+   "tags": [
+    "Japan",
+    "Business",
+    "Gear",
+    "Growth",
+    "Mizuno",
+    "Asics"
+   ]
+  },
   {
    "title": "MLP Asia in Kuala Lumpur: the Dragon Warriors clinch a Finals spot, and the Viet Panthers sweep them 4-0 to retake first place",
    "summary": "The Dragon Warriors beat THE DOTS TOKYO 3-1 on Nov. 27 at Tomaz Pickleball Club in Kuala Lumpur to clinch a place in the MLP Asia Finals, which also put the Viet Panthers through, MLP Asia reported. Kong/Wei won women's doubles 11-4, Funemizu/Hatakeyama won men's doubles 11-9 for the DOTS, then Wei/Pham (11-5) and Kong/Goldin (11-8) took both mixed games. The Panthers then swept the Dragon Warriors 4-0 (Christian/Huynh 11-9, Shimabukuro/Truong 11-6, Shimabukuro/Christian 11-7, Huynh/Truong 11-3), their second 4-0 of the season, to finish the regular season first on 9 points. Standings per MLP Asia: Panthers 9 (done), Hong Kong Cannons 8 (one match left), Dragon Warriors 6 (done), THE DOTS TOKYO 5 (done), Malayan Stripes 2 (two left); Manila Helios are out. On the final night, Nov. 28 (6 PM local), the Stripes host the Cannons and then the Helios: any Cannons win makes them regular-season champions, and the Stripes take the last Finals spot only by winning both matches, or one in regulation and losing the other in a DreamBreaker; otherwise THE DOTS TOKYO go through. The Finals are Dec. 11-12.",
@@ -1960,348 +2234,6 @@
      "href": "/guides/how-to-watch-pro-pickleball",
      "label": "How to watch the Proton Daytona Beach Open"
     }
-   ]
-  },
-  {
-   "title": "APP Arizona Open: Kawka and Millet end Munro/Livornese's seven-title run, and Glozman and Van Reek win women's doubles",
-   "summary": "Patrick Kawka and Andre Millet beat Jack Munro and Richard Livornese Jr. 3-11, 11-3, 11-5 to win men's pro doubles at the APP Arizona Open in Mesa on Saturday, per the APP Tour. Munro and Livornese came in with seven straight APP men's doubles titles this season, per World Pickleball Magazine. Tanner Tomassi and Jay Devilliers took bronze 11-2, 11-8. In women's pro doubles, Vivian Glozman and Roos Van Reek beat Kat Stewart and Brooke Revuelta 11-6, 11-8 for the title, and Arielle Butler and Allison Harris took bronze 1-11, 11-2, 11-9, per the APP. Megan Fudge, who came to Mesa level with Simone Jardim on a record 33 women's pro golds (per WPM), won't get a 34th gold in Mesa: she and Aidan Schenk lost the mixed semifinal, and she and Jada Bui missed the women's doubles podium, so the record stays shared. Millet is also in Sunday's men's singles final against 41st seed Alvi Regalado; Stewart plays Domenika Turkovic for the women's singles title. Championship Sunday streams on ESPN+, with bronze matches from 11 a.m. ET, per the APP.",
-   "status": "confirmed",
-   "date": "2026-11-15",
-   "sources": [
-    {
-     "label": "APP Tour on X: Kawka & Millet win men's pro doubles, 3-11, 11-3, 11-5",
-     "url": "https://x.com/OfficialAPPTour/status/2121792933070336019"
-    },
-    {
-     "label": "APP Tour on X: Glozman & Van Reek win women's pro doubles, 11-6, 11-8",
-     "url": "https://x.com/OfficialAPPTour/status/2121773085141442889"
-    },
-    {
-     "label": "APP Tour on X: Tomassi & Devilliers take men's doubles bronze",
-     "url": "https://x.com/OfficialAPPTour/status/2121789974219460928"
-    },
-    {
-     "label": "APP Tour on X: Butler & Harris take women's doubles bronze",
-     "url": "https://x.com/OfficialAPPTour/status/2121786831620505784"
-    },
-    {
-     "label": "APP Tour on X: Championship Sunday lineup",
-     "url": "https://x.com/OfficialAPPTour/status/2121803128844566845"
-    },
-    {
-     "label": "World Pickleball Magazine: Mesa day two results and Saturday preview",
-     "url": "https://worldpickleballmagazine.com/app-arizona-open-2026-mesa-day-two/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/OfficialAPPTour/status/2121792933070336019",
-    "https://x.com/OfficialAPPTour/status/2121773085141442889"
-   ],
-   "social_angle": "Results post: 'The streak is over. Kawka/Millet beat Munro/Livornese, winners of 7 straight APP men's doubles titles, from a game down in Mesa. Millet goes for a second gold in Sunday's singles final.' Quote the APP result post. On X, no hashtags.",
-   "tags": [
-    "APP",
-    "Arizona Open",
-    "Andre Millet",
-    "Jack Munro",
-    "Megan Fudge",
-    "Results"
-   ]
-  },
-  {
-   "title": "Pickleball Hall of Fame inducts its Class of 2026: Matt Wright, Lucy Kovalova, Dave Weinbach and referees Marsha Freso and Linda Laymon",
-   "summary": "The Pickleball Hall of Fame's Class of 2026 was inducted during Hall of Fame Weekend in Gold Canyon, Ariz., with the induction ceremony scheduled at Gold Canyon Resort on Nov. 13, per the Hall, and the five were honored on Championship Court at the APP Arizona Open in Mesa on Saturday, per the APP Tour. The class is three players and two officials. Matt Wright won majors and more than 460 pro matches while working as a lawyer. Lucy Kovalova won titles in singles, women's doubles and mixed and reached No. 1. Dave Weinbach won across open pro, skill-and-age and senior pro play. Marsha Freso, one of the first 10 USA Pickleball certified referees, and Linda Laymon, who with her husband Lynn built what the Hall calls the sport's first comprehensive referee training program, are the first referees inducted, per AZ Big Media.",
-   "status": "confirmed",
-   "date": "2026-11-15",
-   "sources": [
-    {
-     "label": "APP Tour on X: Say hello to your newest Pickleball Hall of Fame inductees",
-     "url": "https://x.com/OfficialAPPTour/status/2121729344624046474"
-    },
-    {
-     "label": "pickleball.com: Pickleball Hall of Fame welcomes Class of 2026",
-     "url": "https://pickleball.com/news/pickleball-hall-of-fame-welcomes-class-of-2026"
-    },
-    {
-     "label": "Pickleballer: Wright, Kovalova and Weinbach lead the Hall of Fame's Class of 2026",
-     "url": "https://pickleballer.world/stories/pickleball-hall-of-fame-class-of-2026-inducted/"
-    },
-    {
-     "label": "AZ Big Media: As pickleball grows, the Hall of Fame serves to protect its legacy",
-     "url": "https://azbigmedia.com/lifestyle/as-pickleball-grows-the-hall-of-fame-serves-to-protect-its-legacy/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/OfficialAPPTour/status/2121729344624046474"
-   ],
-   "social_angle": "Milestone post: 'Hall of Fame Class of 2026: Matt Wright, Lucy Kovalova, Dave Weinbach, and the first two referees ever inducted, Marsha Freso and Linda Laymon.' Quote the APP post. On X, no hashtags.",
-   "tags": [
-    "Hall of Fame",
-    "Matt Wright",
-    "Lucy Kovalova",
-    "Dave Weinbach",
-    "Referees"
-   ]
-  },
-  {
-   "title": "The Picklr bankruptcy reaches the clubs: Newark, Del. closes abruptly, Denton, Texas shut in October, and more lease motions hit the docket",
-   "summary": "The Picklr's 12-court club at The Grove in Newark, Del. closed abruptly this week, just over a year after it opened, per the Newark Post; Delaware Online also reported the closure. The Newark Post says founder and CEO Jorge Barragan told Sports Business Journal that some of the company's problems trace back to guaranteeing lease payments for about 40 franchisees. In Texas, the Denton club closed for good on Oct. 16 after its landlord ended the lease based on the bankruptcy filing, said Murko Group, the franchise group that opened it; many members moved to its McKinney and Lewisville clubs, per Community Impact. In court, the debtors filed another motion to reject a lease on Nov. 13 (Dkt. 122) and on Nov. 14 filed a notice of hearing (Dkt. 124) covering the Naperville, Ill. lease rejection (Dkt. 109) and procedures to pay professionals (Dkt. 121), per the Omni docket. That follows the final DIP order signed Nov. 13.",
-   "status": "confirmed",
-   "date": "2026-11-15",
-   "sources": [
-    {
-     "label": "Newark Post: The Picklr closes after a year in The Grove at Newark",
-     "url": "http://www.newarkpostonline.com/news/the-picklr-closes-after-a-year-in-the-grove-at-newark/article_f740575a-fd3e-4f7c-a769-2144e3f7d7d4.html"
-    },
-    {
-     "label": "Delaware Online: Newark's pickleball club abruptly closes a year after opening",
-     "url": "https://www.delawareonline.com/story/money/business/2026/11/15/the-picklr-closes-the-grove-location-in-newark-following-company-bankruptcy-filing/92772897007/"
-    },
-    {
-     "label": "Community Impact: The Picklr closes Denton location",
-     "url": "https://communityimpact.com/denton/business/indoor-pickleball-club-the-picklr-closes-denton-location/"
-    },
-    {
-     "label": "Omni: The Picklr case documents (Dkt. 122, 124)",
-     "url": "https://cases.omniagentsolutions.com/documents?clientid=3812&tagid=1281"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Business post: 'The Picklr's bankruptcy is now closing clubs: Newark, Del. this week, Denton, Texas in October.' Link the Newark Post. Stick to reported closures; don't guess which clubs are next.",
-   "tags": [
-    "Business",
-    "The Picklr",
-    "Bankruptcy",
-    "Clubs"
-   ]
-  },
-  {
-   "title": "APP brings back the Atlantic Cup: Team USA vs. Team Europe on Dec. 4 at The Fort, with an hour on CBS",
-   "summary": "The APP Atlantic Cup returns for the first time since March 2024. Team USA plays Team Europe on Friday night, Dec. 4, at The Fort in Fort Lauderdale, Fla., alongside the APP Tour Championships (Dec. 3-6), and CBS airs it nationally from 4:30 to 5:30 p.m. ET on Saturday, Dec. 5, per the APP. It's the second Atlantic Cup; Team USA won the first in Miami. Every match is mixed doubles. Pickleballer reports six players a side, six eight-minute rally-scoring Sprints, then a 24-minute Championship Relay where each Sprint won is worth a starting point. Rosters are due in the coming weeks.",
-   "status": "confirmed",
-   "date": "2026-11-15",
-   "sources": [
-    {
-     "label": "APP: CBS to broadcast return of Atlantic Cup",
-     "url": "https://www.theapp.global/news/atlantic-cup-returns-2026"
-    },
-    {
-     "label": "Pickleballer: APP brings back the Atlantic Cup, USA vs. Europe, with an hour on CBS",
-     "url": "https://pickleballer.world/stories/atlantic-cup-returns-cbs-team-usa-team-europe/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Calendar post: 'USA vs. Europe is back. The APP Atlantic Cup returns Dec. 4 in Fort Lauderdale, on CBS Dec. 5.' Link the APP release. On X, no hashtags.",
-   "tags": [
-    "APP",
-    "Atlantic Cup",
-    "Team USA",
-    "Team Europe",
-    "TV"
-   ]
-  },
-  {
-   "title": "Courts watch: Oxford, Miss.'s 24-court pickleball complex draws a $7.6 million low bid, and aldermen vote Tuesday",
-   "summary": "Oxford, Miss.'s planned 24-court pickleball complex at the Stone Center (18 covered courts, six outdoor courts, two parking lots and a raised platform) drew a low bid of $7,632,240 from Wagner General Contractors of Bartlett, Tenn. That's $1.4 million under the architect's $9 million to $10 million estimate, per Oxford News Now. City staff recommend accepting it. The Board of Aldermen considers the bids at 5 p.m. Tuesday, Nov. 17. The city got 12 bids, all under $10 million.",
-   "status": "confirmed",
-   "date": "2026-11-15",
-   "sources": [
-    {
-     "label": "Oxford News Now: Oxford pickleball courts bid lands $1.4M under estimate",
-     "url": "https://oxfordnewsnow.com/oxford-pickleball-courts-low-bid/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Local-growth post: 'Oxford, Miss. could build 24 pickleball courts (18 covered) for $7.6M, under estimate. Vote is Tuesday.' Link Oxford News Now.",
-   "tags": [
-    "Courts",
-    "Oxford",
-    "Mississippi",
-    "Local"
-   ]
-  },
-  {
-   "title": "MLP Asia postpones Saturday's Hong Kong match day after a visa agency failed to file athletes' work visas",
-   "summary": "MLP Asia has postponed the Hong Kong Cannons' home match day, set for Saturday, Nov. 14 at 2 p.m. HKT, per an official league statement. The league says the visa agency handling work visas for visiting athletes and staff, Light Years Production, had not processed the applications, and that the visa records it supplied had been altered by its staff to conceal this; the league says the agency has acknowledged full responsibility in writing. MLP Asia says it postponed to comply with Hong Kong immigration rules, that all ticket holders will get full refunds, and that details on the affected matches (Hong Kong Cannons vs. Viet Panthers and Dragon Warriors) will be shared as soon as possible. No new date has been announced.",
-   "status": "confirmed",
-   "date": "2026-11-14",
-   "sources": [
-    {
-     "label": "MLP Asia: Official statement on the postponement of the Hong Kong Cannons home match day",
-     "url": "https://mlp-asia.com/official-statement-on-the-postponement-ofhong-kong-cannons-home-match-day/"
-    },
-    {
-     "label": "Lumi News: MLP Asia postpones Saturday's matches in Hong Kong after visa screw-up",
-     "url": "https://luminews.my/news/4865763"
-    },
-    {
-     "label": "MLP Asia: Preview, Hong Kong Cannons ready to fire on home court",
-     "url": "https://mlp-asia.com/preview-hong-kong-cannons-ready-to-fire-on-home-court/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "News post: 'MLP Asia's Hong Kong match day is off. The league says its visa agency never filed the players' work visas. Refunds for all ticket holders; new date TBA.' Link the MLP Asia statement. On X, no hashtags.",
-   "tags": [
-    "MLP Asia",
-    "MLP",
-    "Hong Kong",
-    "Postponed"
-   ]
-  },
-  {
-   "title": "The Picklr bankruptcy: judge signs the final DIP order approving up to $4.365 million in financing",
-   "summary": "The U.S. Bankruptcy Court for the Northern District of Texas signed and entered the final DIP order in The Picklr's Subchapter V case on Friday, Nov. 13 (Dkt. 119), per the public docket kept by claims agent Omni. It lets Picklr, Inc. and Picklr Clubs borrow up to $4,365,000 in total, including $3.51 million in new-money term loans, with part of the debtors' prepetition bridge loans rolled into the facility, per the order. That follows the Nov. 10 final hearing. The same day the court entered an order letting the debtors pay taxes (Dkt. 120), and the debtors filed a new motion to reject a lease (Dkt. 122).",
-   "status": "confirmed",
-   "date": "2026-11-14",
-   "sources": [
-    {
-     "label": "Omni: Final DIP order, Dkt. 119, signed Nov. 13, 2026 (PDF)",
-     "url": "https://casedocs.omniagentsolutions.com/cmsvol2/pub_47622/9f7fc4dc-b1e3-448c-a05f-fd6cccdde174_119.pdf"
-    },
-    {
-     "label": "Omni: The Picklr case documents list",
-     "url": "https://cases.omniagentsolutions.com/documents?clientid=3812&tagid=1281"
-    },
-    {
-     "label": "Inforuptcy: Picklr, Inc. docket, Case 3:26-bk-34687",
-     "url": "https://www.inforuptcy.com/browse-filings/texas-northern-bankruptcy-court/3:26-bk-34687/bankruptcy-case-picklr-inc"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Business post: 'The Picklr's bankruptcy financing is now final: up to $4.365M approved Nov. 13.' Link the court order. Keep it factual; no speculation on club closures.",
-   "tags": [
-    "Business",
-    "The Picklr",
-    "Bankruptcy",
-    "Clubs"
-   ]
-  },
-  {
-   "title": "APP Arizona Open: Glozman/Camron and Turkovic/Devilliers reach the mixed final, and Fudge's record chase moves to women's doubles",
-   "summary": "Vivian Glozman and Ronan Camron will meet Domenika Turkovic and Jay Devilliers in the APP Arizona Open mixed pro doubles final in Mesa, per the APP Tour. Friday's mixed day was interrupted by a weather delay, per the APP. Turkovic/Devilliers, the Louisville mixed silver medalists, beat Bobbi Oshiro and Dancuart 13-11, 11-4, and Glozman/Camron beat Harris/Emery 12-10, 11-3, per World Pickleball Magazine's live scores. Neither Jack Munro (with Roos Van Reek) nor Megan Fudge (with Aidan Schenk) made the final, so Fudge's shot at a record 34th APP women's pro gold moves to women's doubles with Jada Bui, which starts Saturday, per WPM. Alvi Regalado (seeded 41st) vs. Andre Millet and Katerina Stewart vs. Domenika Turkovic are the singles finals. Per the APP, the championship court streams on ESPN+ Saturday (12:30-7 p.m. ET) and Sunday (noon-6 p.m. ET).",
-   "status": "confirmed",
-   "date": "2026-11-14",
-   "sources": [
-    {
-     "label": "APP Tour on X: Mixed pro doubles finalists in AZ",
-     "url": "https://x.com/OfficialAPPTour/status/2121426456752341139"
-    },
-    {
-     "label": "APP Tour on X: Arizona Open weather delay",
-     "url": "https://x.com/OfficialAPPTour/status/2121370565005148643"
-    },
-    {
-     "label": "World Pickleball Magazine live: Devilliers/Turkovic v Oshiro/Dancuart",
-     "url": "https://worldpickleballmagazine.com/live/app-621811/"
-    },
-    {
-     "label": "World Pickleball Magazine live: Harris/Emery v Glozman/Camron",
-     "url": "https://worldpickleballmagazine.com/live/app-621815/"
-    },
-    {
-     "label": "World Pickleball Magazine: APP Arizona Open day one",
-     "url": "https://worldpickleballmagazine.com/app-arizona-open-2026-mesa-day-one-regalado/"
-    },
-    {
-     "label": "APPTV: Championship Court, Mixed Pro Doubles, Nov. 13",
-     "url": "https://www.youtube.com/watch?v=t-Wcy47y1n0"
-    }
-   ],
-   "embeds": [
-    "https://x.com/OfficialAPPTour/status/2121426456752341139"
-   ],
-   "social_angle": "Results post: 'Mesa mixed final: Glozman/Camron vs. Turkovic/Devilliers. Fudge's record chase now runs through women's doubles.' Quote the APP finalists post. On X, no hashtags.",
-   "tags": [
-    "APP",
-    "Arizona Open",
-    "Megan Fudge",
-    "Domenika Turkovic",
-    "Ronan Camron",
-    "Results"
-   ]
-  },
-  {
-   "title": "PPA Daytona Beach Open draws: Anna Bright and Christian Alshon reunite in mixed, and Goins goes for three straight",
-   "summary": "The PPA released draws for the Proton Daytona Beach Open, Nov. 16-22 at Pictona at Holly Hill in Holly Hill, Fla., per pickleball.com. Anna Bright and Christian Alshon are the No. 2 mixed seeds in their first event together since 2024, Federico Staksrud and Pablo Tellez reunite in men's doubles as the No. 4 seeds, and Catherine Parenteau/Casey Diamond are seeded No. 8 in mixed. Worlds champ John Lucian Goins is chasing a third straight singles title. With Anna Leigh Waters, Kate Fahey and Kaitlyn Christian out of women's singles, No. 2 seed Kiora Kunimoto is after her first PPA singles title. Waters and Bright go for a 19th straight title together. Alshon/Daescu are the top men's doubles seeds, and JW Johnson/Augie Ge defend their title. Qualifiers and early rounds stream on the PPA Tour YouTube Nov. 16-18; Pickleballtv coverage starts Nov. 19.",
-   "status": "confirmed",
-   "date": "2026-11-14",
-   "sources": [
-    {
-     "label": "pickleball.com: Draws released for the Proton Daytona Beach Open",
-     "url": "https://pickleball.com/news/draws-released-for-the-proton-daytona-beach-open"
-    },
-    {
-     "label": "Pickleballer: Bright and Alshon reunite in Daytona draw; Goins goes for three",
-     "url": "https://pickleballer.world/stories/daytona-draws-bright-alshon-reunite-goins-three-straight/"
-    },
-    {
-     "label": "PPA Tour: Proton Daytona Beach Open 2026",
-     "url": "https://www.ppatour.com/events/2026/proton-daytona-beach-open/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Preview post: 'Bright + Alshon are back together in Daytona. Goins goes for three straight, and women's singles is wide open.' Link pickleball.com. On X, no hashtags.",
-   "tags": [
-    "PPA",
-    "Daytona Beach Open",
-    "Anna Bright",
-    "Christian Alshon",
-    "John Lucian Goins",
-    "Draws"
-   ],
-   "links": [
-    {
-     "href": "/guides/how-to-watch-pro-pickleball",
-     "label": "How to watch the Proton Daytona Beach Open"
-    }
-   ]
-  },
-  {
-   "title": "Courts watch: Casa Grande, Ariz. doubles to 24 courts; Clermont, Fla. keeps talking about a $12 million covered-court hub",
-   "summary": "Casa Grande has opened 12 new pickleball courts at Dave White Regional Park, doubling the complex to 24, with LED lighting, larger courts and an oversized ADA-accessible court, at a projected $1.49 million (under its $1.51 million budget), per the city. In Florida, the Clermont City Council voted 4-1 to keep negotiating with Vasant Sports on a privately financed $12 million complex at the Arts and Recreation Center that would replace 12 outdoor courts with covered ones and add padel courts and a sports bar, per Hoodline citing GrowthSpotter. No lease has been approved.",
-   "status": "confirmed",
-   "date": "2026-11-14",
-   "sources": [
-    {
-     "label": "City of Casa Grande: Dave White Regional Park pickleball complex expands to 24 courts",
-     "url": "https://casagrandeaz.gov/m/NewsFlash/Home/Detail/575"
-    },
-    {
-     "label": "Hoodline: Clermont council advances $12M pickleball hub",
-     "url": "https://hoodline.com/2026/11/clermont-council-advances-12m-pickleball-hub-one-member-balks-at-30-year-deal/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Local-growth post: 'Casa Grande just doubled to 24 lit courts, under budget.' Link the city release.",
-   "tags": [
-    "Facilities",
-    "Arizona",
-    "Florida",
-    "Courts"
-   ]
-  },
-  {
-   "title": "Anna Bright says Anna Leigh Waters' viral 'Get off me' at Worlds was aimed at Christian Alshon's coach",
-   "summary": "Anna Leigh Waters' 'get off me' moment in her Worlds mixed quarterfinal with Ben Johns against Christian Alshon and Rachel Rohrabacher drew criticism online. Anna Bright said on the Let Her Cook podcast that Waters was answering Alshon's coach, Jesse Cooper, who was urging Alshon to target her, per pickleball.com. Waters and Johns won the match in two games. The column also asks whether women pros are criticized more than men for showing emotion.",
-   "status": "confirmed",
-   "date": "2026-11-14",
-   "sources": [
-    {
-     "label": "pickleball.com: Let's talk about Anna Leigh Waters' viral 'Get off me' clip",
-     "url": "https://pickleball.com/culture/lets-talk-about-anna-leigh-waters-viral-get-off-me-clip"
-    },
-    {
-     "label": "PickleballTV: Waters/Johns vs Alshon/Rohrabacher, Worlds",
-     "url": "https://www.youtube.com/watch?v=oF5dK5SvMG4"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Talk post: 'Context on the Waters \"get off me\" clip: per Anna Bright, it was aimed at the opposing coach.' Link pickleball.com. Keep it neutral.",
-   "tags": [
-    "PPA",
-    "Worlds",
-    "Anna Leigh Waters",
-    "Anna Bright",
-    "Culture"
    ]
   }
  ]
