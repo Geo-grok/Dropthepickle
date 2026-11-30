@@ -45,6 +45,7 @@ GUIDES = [
     ("guides/pickleball-kitchen-rules.html", "Pickleball kitchen rules"),
     ("guides/third-shot-drop.html", "Third shot drop"),
     ("guides/pickleball-stacking.html", "Pickleball stacking"),
+    ("guides/pickleball-doubles-strategy.html", "Pickleball doubles strategy"),
     ("guides/pickleball-reset.html", "Pickleball reset shot"),
     ("guides/pickleball-return-of-serve.html", "Pickleball return of serve"),
     ("guides/how-to-lob-in-pickleball.html", "How to lob in pickleball"),
@@ -1564,7 +1565,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li><b>When opponents keep punishing the switch.</b> The Kitchen suggests signaling to stay put for a while.</li>
 </ul>
 <h2>How to practice it</h2>
-<p>Start with the serve stack in casual games, expect a few mix-ups, and fix them before the next serve (The Kitchen). Then add the return stack with a deep, lofted return, which is the same soft control you build with <a href="third-shot-drop.html">third shot drops</a> and <a href="how-to-dink.html">dinks</a>. Partner warm-ups: <a href="pickleball-drills.html">pickleball drills</a>. Court layout and where the sidelines are: <a href="pickleball-court-dimensions.html">pickleball court dimensions</a>.</p>
+<p>Start with the serve stack in casual games, expect a few mix-ups, and fix them before the next serve (The Kitchen). Then add the return stack with a deep, lofted return, which is the same soft control you build with <a href="third-shot-drop.html">third shot drops</a> and <a href="how-to-dink.html">dinks</a>. Partner warm-ups: <a href="pickleball-drills.html">pickleball drills</a>. The bigger game plan: <a href="pickleball-doubles-strategy.html">pickleball doubles strategy</a>. Court layout and where the sidelines are: <a href="pickleball-court-dimensions.html">pickleball court dimensions</a>.</p>
 {money_links()}
 {sk_faq_html}
 {sources([("USA Pickleball 2026 Official Rulebook (PDF)", RULES, f"rules 5.B.1 to 5.B.4, 5.C, 5.C.1.a to 5.C.1.c, 5.C.2, 6.D.2, 7.A, 7.E.4, 14.A.4, 14.A.5, 18.C, read {sk_checked}"),
@@ -1577,6 +1578,124 @@ def make(page, e, fmt, PP, cur, ph):
          "How to stack in pickleball doubles: half stack vs full stack, serve and return setups, hand signals, the USA Pickleball position rules, common faults and when not to stack.",
          fresh={"checked": SK_CHECKED, "rules": SK_RULES, "faq": sk_faq},
          schema=[sk_faq_ld])
+
+    # ----- Pickleball doubles strategy (Nov 30, 2026) -----
+    # Evergreen strategy page for the approved P2 target "pickleball doubles strategy" (The Dink competitor gap, Nov 23).
+    # Every tip paraphrases the linked USA Pickleball, The Dink and Pickleheads pages read on DS_CHECKED. Pros named
+    # (Shea Underwood, Michael Loyd) are credited as The Dink credits them. No invented stats, quotes or rule numbers.
+    DS_CHECKED = "2026-11-30"
+    ds_checked = _dt.date.fromisoformat(DS_CHECKED).strftime("%B %-d, %Y")
+    DS_USAP_TIPS = "https://usapickleball.org/pickleball-skills/level-three/pickleball-doubles-strategy-tips/"
+    DS_USAP_POS = "https://usapickleball.org/pickleball-skills/level-two/pickleball-basics-positioning-tips/"
+    DS_USAP_POACH = "https://usapickleball.org/pickleball-skills/level-four/pickleball-poaching-planned-vs-opportunistic-strategy/"
+    DS_DINK_FIX = "https://www.thedinkpickleball.com/8-pickleball-doubles-strategy-fixes-to-become-a-real-threat/"
+    DS_DINK_MIS = "https://www.thedinkpickleball.com/10-pickleball-doubles-strategy-mistakes-beginners-make/"
+    DS_PH = "https://www.pickleheads.com/guides/pickleball-strategy-doubles"
+    DS_PHASES = [
+        ("Serve (shot 1)", "Serve deep, toward the weaker side (often the backhand), with margin. A missed serve is a free point.", "USA Pickleball"),
+        ("Return (shot 2)", "Return deep, to the middle or the weaker player, then follow it to the kitchen line. Your partner starts at the line.", "USA Pickleball"),
+        ("Third shot (serving team)", "Both start back because of the two-bounce rule. Drop or drive, then move up only if the shot was good.", "USA Pickleball, Pickleheads"),
+        ("Partner of the third-shot hitter", "Watch your partner's shot, not the opponents. Call \"go\" if it lands at their feet, \"back\" if it floats chest-high.", "The Dink (Shea Underwood)"),
+        ("Both at the kitchen line", "Dink crosscourt, use the middle, move as a unit about 6 to 8 feet apart, and wait for a ball to attack.", "USA Pickleball, The Dink"),
+        ("Under pressure", "Reset into the kitchen instead of forcing an attack. Only speed up a ball above net height.", "The Dink (Michael Loyd)"),
+    ]
+    ds_faq = [
+        ("What is the most important pickleball doubles strategy?",
+         "Get both partners to the kitchen (non-volley zone) line together. USA Pickleball says most doubles points are won at the kitchen line and that advancing together keeps you aligned, closes down angles and puts pressure on your opponents. The Dink's beginner-mistakes piece, built on pro Michael Loyd's tips, says that if one partner is at the kitchen and the other is at the baseline, you're losing that point."),
+        ("Who takes the ball down the middle in doubles?",
+         "The Dink's rule from Michael Loyd: forehands take the middle. If both players have backhands in the middle, someone calls it early. Pickleheads says to practice saying \"mine\" or \"yours\" so balls between you don't turn into hesitation and lost points."),
+        ("How far apart should doubles partners stand?",
+         "USA Pickleball says to stay linked with your partner at about 6 to 8 feet apart so you don't leave open gaps. Pickleheads adds that you should keep a consistent distance and move together: when your partner moves left, you move left."),
+        ("When should the serving team move up to the kitchen line?",
+         "After the third shot. Because of the two-bounce rule the serving team stays back for the return, then works forward. In The Dink's fixes from coach Shea Underwood, the partner watches the third shot: if it lands at the opponents' feet, call \"go\" and move up; if it floats up around chest height, call \"back\" and stay or retreat."),
+        ("Where should the returner's partner stand in doubles?",
+         "At the kitchen line. USA Pickleball says only the player receiving the serve should start behind the baseline; the non-receiving partner should already be at the kitchen line. The serving team's players both start back at the baseline."),
+        ("When should you speed up the ball in doubles?",
+         "The Dink, citing Michael Loyd, says to speed up only when the ball is above net height, your opponents are leaning or reaching, and you have balance and space. If you're hitting up on the ball, or you're back or moving up while your opponents are at the kitchen line, don't attack. Reset instead."),
+        ("What is poaching in pickleball?",
+         "Poaching is moving onto your partner's side of the court to cut off a shot. USA Pickleball describes planned poaches, set up with signals (an open hand behind the back means poach, a closed hand means stay), and opportunistic poaches on high, slow balls headed to a partner who is still in the backcourt. If the poacher goes far into the other side, the partner in back calls \"switch.\""),
+    ]
+    ds_faq_html, ds_faq_ld = faq(ds_faq)
+    ds_rows = "".join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td><td>{e(c)}</td></tr>' for a, b, c in DS_PHASES)
+    dbl = f'''<h1>Pickleball doubles strategy: positioning, the middle and partner calls</h1>
+<p class="meta">Tips from USA Pickleball's <a href="{DS_USAP_TIPS}" target="_blank" rel="noopener">doubles strategy tips</a>, <a href="{DS_USAP_POS}" target="_blank" rel="noopener">positioning basics</a> and <a href="{DS_USAP_POACH}" target="_blank" rel="noopener">poaching</a> lessons, The Dink's <a href="{DS_DINK_FIX}" target="_blank" rel="noopener">8 doubles fixes</a> (from coach Shea Underwood) and <a href="{DS_DINK_MIS}" target="_blank" rel="noopener">10 doubles mistakes</a> (from pro Michael Loyd), and <a href="{DS_PH}" target="_blank" rel="noopener">Pickleheads</a>, all read {ds_checked}. No coaching stats are made up here.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>Get to the kitchen line together.</b> USA Pickleball says most doubles points are won there.</li>
+<li><b>Serve and return deep,</b> toward the weaker side or the middle.</li>
+<li><b>Move as a unit:</b> about 6 to 8 feet apart, sliding together toward the ball.</li>
+<li><b>Own the middle:</b> forehands take it, and call it early (The Dink).</li>
+<li><b>Dink crosscourt, hit low, be patient.</b> Only speed up a ball above net height.</li>
+<li><b>Talk before the serve:</b> who takes lobs, who takes the middle, whether you stack.</li>
+</ul>
+<h2>Doubles strategy, shot by shot</h2>
+<div class="tbl"><table><thead><tr><th>Moment</th><th>What to do</th><th>Source</th></tr></thead><tbody>{ds_rows}</tbody></table></div>
+<h2>Getting to the kitchen line together</h2>
+<p>USA Pickleball's rule of thumb is to work your way up to the kitchen (non-volley zone) line as soon as possible, whether you are serving or receiving. The <a href="pickleball-rules-for-beginners.html">two-bounce rule</a> shapes how each team gets there:</p>
+<ul>
+<li><b>Returning team.</b> Only the receiver starts behind the baseline. The partner is already at the kitchen line, and the receiver follows a deep <a href="pickleball-return-of-serve.html">return of serve</a> forward (USA Pickleball). Pickleheads adds that standing a few feet behind the baseline to receive gives you more time to react.</li>
+<li><b>Serving team.</b> Both players stay back for the return, then work forward after the <a href="third-shot-drop.html">third shot</a>. USA Pickleball says you can move up aggressively right after the third shot or methodically only after a strong one.</li>
+<li><b>Read the third shot.</b> In The Dink's fixes from Shea Underwood, the partner of the player hitting the third shot watches that shot, not the opponents. If it lands around the opponents' feet, call "go." If it floats up around chest height, call "back." The earlier the call, the sooner your partner can move.</li>
+<li><b>Stay ready to go either way.</b> While you wait for that read, Underwood's tip is to turn toward your partner and shuffle sideways instead of running straight at the net, then <a href="pickleball-split-step.html">split step</a> after every move so you arrive balanced.</li>
+<li><b>Don't stall in the middle.</b> USA Pickleball calls the area between the baseline and the kitchen line the transition zone, or "no man's land." It's easy for opponents to hit hard, downward shots at your feet there, so move through it. If you get caught there, a <a href="pickleball-reset.html">reset</a> buys you time.</li>
+</ul>
+<p>You don't have to be perfectly in sync. The Dink, citing Michael Loyd, says one partner moving up a little ahead of the other is fine; what loses points is one player at the kitchen and the other stuck at the baseline, which opens a big gap in the middle.</p>
+<h2>Who covers what</h2>
+<ul>
+<li><b>Move as a unit.</b> When the ball goes to one side, both partners slide that way. Underwood's point is that you react to where you hit the ball, not just where the opponent hits it, because every shot you send to one side opens a gap on the other (The Dink). USA Pickleball's spacing is about 6 to 8 feet apart.</li>
+<li><b>The middle: forehands take it.</b> Loyd's rule via The Dink. If both of you have backhands in the middle, someone calls it early. His "X" idea: when the ball is going to your partner's side, you worry about the middle and your partner worries about their line.</li>
+<li><b>Your sideline is yours.</b> Underwood says never let a ball go down your sideline and trust your partner with the middle. If you keep creeping toward the center, you leave the line open.</li>
+<li><b>Paddle up, tracking the ball.</b> Underwood's cue is a "laser pointer" on the paddle tip that always points at the ball. A right-hander shades slightly to the left of the ball, a left-hander to the right, because the backhand covers more ground across the body.</li>
+<li><b>Lobs and overheads.</b> Decide before the point who takes lobs. Loyd's example: if one partner has a much better overhead, that player takes the ball every time (The Dink).</li>
+</ul>
+<h2>Where to hit it</h2>
+<ul>
+<li><b>Down the middle.</b> USA Pickleball: "down the middle solves the riddle." Middle shots reduce sharp angles, force opponents to communicate and often find their backhands. Pickleheads adds that once they pinch in to protect the middle, the sideline opens.</li>
+<li><b>Crosscourt dinks.</b> USA Pickleball calls the crosscourt <a href="how-to-dink.html">dink</a> one of the most reliable doubles shots: it crosses the lowest part of the net, gives more margin and pulls opponents wide. Mix in middle and straight dinks. The Dink adds a caveat: don't give so much angle that you open yourself to an attack.</li>
+<li><b>Feet, not faces.</b> Aim at your opponents' feet (Pickleheads, The Dink). Low balls force pop-ups. Aiming at the body risks hitting long.</li>
+<li><b>At weaknesses.</b> Look for a poor backhand, limited mobility or a weak third shot, and work with your partner to target it, while avoiding the other team's best shots (USA Pickleball).</li>
+</ul>
+<h2>When to attack and when to reset</h2>
+<p>The Dink's speed-up rule, from Michael Loyd: attack only when the ball is above net height, your opponents are leaning or reaching, and you have balance and space. If you are hitting up on the ball, or you're back or still moving up while they're at the kitchen line, don't attack. Loyd calls resets a smart play, not a bailout: a soft block into the kitchen lets you survive pressure, slow the game down and get back to the line. His last point is the boring one: most points are lost with errors, not won with winners, so keep the ball in play and make one fewer mistake than the other team.</p>
+<h2>Communication</h2>
+<ul>
+<li><b>Before the serve.</b> Loyd's checklist via The Dink: who takes lobs, who covers the middle, whether you're stacking, whether you're targeting one player, and who prefers drops or drives on the third shot.</li>
+<li><b>During the point.</b> "Mine" or "yours" on balls between you (Pickleheads). "Go" or "back" on the third shot (The Dink). "Switch" when the player in back wants partners to swap sides, said early because the player in front can't see you (USA Pickleball).</li>
+<li><b>Out balls.</b> Pickleheads suggests calling "no" for your partner when you have a better view of a ball heading out.</li>
+</ul>
+<h2>Advanced doubles tactics: stacking and poaching</h2>
+<p><b>Stacking</b> keeps each player on their preferred side, often to put both forehands in the middle. Pickleheads and The Dink both treat it as something to learn once the basics are solid. Full walkthrough with the position rules: <a href="pickleball-stacking.html">how to stack in pickleball</a>.</p>
+<p><b>Poaching</b> means crossing onto your partner's side to cut off a shot. USA Pickleball describes two kinds. A planned poach is set up before the point, usually by the receiving team: the player at the kitchen line signals behind the back (open hand to poach, closed hand to stay) and crosses once the opponent commits to a crosscourt shot. An opportunistic poach picks off a high, slow ball headed to a partner who is still in the backcourt. Time the move to the moment the hitter commits, don't overdo it, and if you cross well into the other side, the partner in back should call "switch."</p>
+<h2>Common doubles mistakes</h2>
+<ul>
+<li><b>One up, one back.</b> Move up together (USA Pickleball, The Dink).</li>
+<li><b>Charging in on a bad third shot.</b> Watch it, then call "go" or "back" (The Dink).</li>
+<li><b>Giving away the middle.</b> Forehands take it, and someone calls it early (The Dink).</li>
+<li><b>Hugging the center and leaving your sideline open</b> (The Dink).</li>
+<li><b>Speeding up a ball below the net.</b> Wait for a ball above net height (The Dink).</li>
+<li><b>Talking only mid-point.</b> Settle roles before the serve (The Dink).</li>
+</ul>
+<h2>Doubles drills</h2>
+<p>These are our partner drills built on the tips above, not an official program:</p>
+<ul>
+<li><b>Go/back calls.</b> One player hits third-shot drops from the baseline while a partner stands nearby; the partner calls "go" or "back" on every ball and both move on the call.</li>
+<li><b>Unit slides.</b> Both partners at the kitchen line; opponents dink to different spots and you both slide toward each ball, keeping about the same gap.</li>
+<li><b>Middle calls.</b> Opponents feed balls between you; the player with the forehand in the middle takes it and says "mine" every time.</li>
+</ul>
+<p>More: <a href="pickleball-drills.html">pickleball drills</a>, <a href="pickleball-kitchen-rules.html">kitchen rules</a> (so your volleys at the line are legal), and the shots that make the plan work: <a href="third-shot-drop.html">third shot drop</a>, <a href="how-to-dink.html">how to dink</a> and <a href="pickleball-reset.html">the reset</a>.</p>
+{money_links()}
+{ds_faq_html}
+{sources([("USA Pickleball: Top 7 pickleball doubles strategy tips", DS_USAP_TIPS, f"deep serve and return, kitchen line together, crosscourt dinks, the middle, play to strengths, read {ds_checked}"),
+          ("USA Pickleball: Positioning, patience and kitchen line strategy", DS_USAP_POS, f"two-bounce positioning, 6 to 8 feet spacing, split step, transition zone, read {ds_checked}"),
+          ("USA Pickleball: Pickleball poaching, planned vs opportunistic", DS_USAP_POACH, f"poach signals, timing, the switch call, read {ds_checked}"),
+          ("The Dink: 8 pickleball doubles strategy fixes (Shea Underwood)", DS_DINK_FIX, f"go/back calls, lateral shuffle, moving as a unit, sideline, paddle tracking, read {ds_checked}"),
+          ("The Dink: 10 pickleball doubles strategy mistakes beginners make (Michael Loyd)", DS_DINK_MIS, f"forehands take the middle, pre-serve talk, speed-up rule, resets, read {ds_checked}"),
+          ("Pickleheads: Best pickleball doubles strategies", DS_PH, f"return position, feet, middle, mine/yours, out-ball calls, read {ds_checked}")])}
+{more("guides/pickleball-doubles-strategy.html")}'''
+    page("guides/pickleball-doubles-strategy.html", "Pickleball Doubles Strategy: Positioning, Middle and Partner Calls", dbl,
+         "Pickleball doubles strategy: getting to the kitchen line together, who covers the middle, where to hit, when to speed up or reset, partner calls, stacking and poaching, with FAQs.",
+         fresh={"checked": DS_CHECKED, "phases": DS_PHASES, "faq": ds_faq},
+         schema=[ds_faq_ld])
 
     # ----- Pickleball reset shot (Nov 11, 2026) -----
     # Evergreen technique page for the approved P2 target "pickleball reset shot". Every tip paraphrases the linked
