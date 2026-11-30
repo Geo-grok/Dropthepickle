@@ -95,63 +95,8 @@
   "v": 3
  },
  "buzz.html": {
-  "hash": "6a082d4535d8b034aa3e8dd2a0394331fb9bc8984a91891d93ce8518fd64da36",
-  "updated": "2026-11-28",
-  "v": 3
- },
- "buzz/2026-11-14-anna-bright-says-anna-leigh-waters-viral-get.html": {
-  "hash": "49c5e19f469195d8c8212948e0ba36a3e58c7315aa75b06072eb47163c5a033b",
-  "updated": "2026-11-17",
-  "v": 3
- },
- "buzz/2026-11-14-app-arizona-open-glozman-camron-turkovic-devilliers-reach.html": {
-  "hash": "0effacfaca19ec194c1cd15b9823fdd22ff09d28229025c3b2e16308e8638778",
-  "updated": "2026-11-17",
-  "v": 3
- },
- "buzz/2026-11-14-courts-watch-casa-grande-ariz-doubles-24-courts.html": {
-  "hash": "4b1efb1c24c4d323f856a3aad5de55f3ddc2ae2dd606fdc86fe1b9d83c5457d0",
-  "updated": "2026-11-17",
-  "v": 3
- },
- "buzz/2026-11-14-mlp-asia-postpones-saturdays-hong-kong-match-day.html": {
-  "hash": "4f5e645ea0acdf49a53d36844d3590ae570b9705fed10c2de2f61ea9567ca8bc",
-  "updated": "2026-11-17",
-  "v": 3
- },
- "buzz/2026-11-14-picklr-bankruptcy-judge-signs-final-dip-order-approving.html": {
-  "hash": "7d803806a868d5654d3209ff04e83ee9dc024999675c7cb8a674062d22c84389",
-  "updated": "2026-11-17",
-  "v": 3
- },
- "buzz/2026-11-14-ppa-daytona-beach-open-draws-anna-bright-christian.html": {
-  "hash": "c1aba5b2225815d76bb659e9a9da4be5346df792d94b97b14ef4692792c3eefe",
-  "updated": "2026-11-19",
-  "v": 3
- },
- "buzz/2026-11-15-app-arizona-open-kawka-millet-end-munro-livorneses.html": {
-  "hash": "b16dc4eeafb39e52f30e23c3e1f93f49c57ddfc83ec4addbb6d397c3df00c13e",
-  "updated": "2026-11-17",
-  "v": 3
- },
- "buzz/2026-11-15-app-brings-back-atlantic-cup-team-usa-vs.html": {
-  "hash": "25d00f785d3f81a4fc78021a49b76c8ffb6996b63698b33db75bd3265c14d1d1",
-  "updated": "2026-11-17",
-  "v": 3
- },
- "buzz/2026-11-15-courts-watch-oxford-miss-s-24-court-pickleball.html": {
-  "hash": "42bc10a6f98a6e52802b39447aa2907e023a6f152bad683f26da6441302aaf9a",
-  "updated": "2026-11-17",
-  "v": 3
- },
- "buzz/2026-11-15-pickleball-hall-fame-inducts-its-class-2026-matt.html": {
-  "hash": "7413c9839556ddbe7b1195a58250eeed0c36ab5f056f5cf43fb2cd2f5e1e79b2",
-  "updated": "2026-11-17",
-  "v": 3
- },
- "buzz/2026-11-15-picklr-bankruptcy-reaches-clubs-newark-del-closes-abruptly.html": {
-  "hash": "4daa65a7222acc1dfafeda43a9d4ccef4fe1137d2c0af1ee40ac10b98dcc69cf",
-  "updated": "2026-11-17",
+  "hash": "5d904c10ba5c25db307aa317e25b52a7b7661713a8a526fb3de36bf30b3851f0",
+  "updated": "2026-11-30",
   "v": 3
  },
  "buzz/2026-11-16-app-arizona-open-41st-seed-alvi-regalado-wins.html": {
@@ -467,6 +412,51 @@
  "buzz/2026-11-28-vietnam-masters-semifinals-domenika-turkovic-clinches-d-joy.html": {
   "hash": "85980a7a92dbc02d93bd10609cfa61f836febe9b8fb80d2ad5a0274bf0e9a742",
   "updated": "2026-11-28",
+  "v": 3
+ },
+ "buzz/2026-11-29-japan-mizuno-asics-move-into-pickleball-market-estimated.html": {
+  "hash": "d9c03bb62575b19af7fe7a3b339b44eb1896c9229695a977a04c89e5e6a5ff6b",
+  "updated": "2026-11-30",
+  "v": 3
+ },
+ "buzz/2026-11-29-mlp-asia-regular-season-ends-hong-kong-cannons.html": {
+  "hash": "6ab218a8679050f7597a0c0fc4354a3c5f777eb2d818b1472a3e5e9235be8915",
+  "updated": "2026-11-30",
+  "v": 3
+ },
+ "buzz/2026-11-29-ppa-canada-toronto-125-doubles-zane-navratil-john.html": {
+  "hash": "805fc73717d29c6c602c7957533a6e2d0f58d62be4df0c2ff811281ebf0292ff",
+  "updated": "2026-11-30",
+  "v": 3
+ },
+ "buzz/2026-11-29-vietnam-masters-ly-hoang-nam-beats-phuc-huynh.html": {
+  "hash": "f85bcf18426be79a384e69654e5d367990daa644ca35d14ff4b8a3e2de814d8d",
+  "updated": "2026-11-30",
+  "v": 3
+ },
+ "buzz/2026-11-30-courts-watch-asia-megaworlds-resort-arm-plans-32.html": {
+  "hash": "f9e26e4b68de23408921eb0a0fffcd164ee71bd7891c6bfe751ab5864acc591e",
+  "updated": "2026-11-30",
+  "v": 3
+ },
+ "buzz/2026-11-30-mlp-asia-finals-set-hong-kong-cannons-face.html": {
+  "hash": "7ba3bfb8fddb94f929a5b5f64cf10deec0662b38dc006470e2cdc34248704bc9",
+  "updated": "2026-11-30",
+  "v": 3
+ },
+ "buzz/2026-11-30-ppa-canada-toronto-125-mixed-eric-oncins-rachel.html": {
+  "hash": "89950dea64f0406b4ca442d124e09903c5a58e69a0ee276e0e04493b2d08974d",
+  "updated": "2026-11-30",
+  "v": 3
+ },
+ "buzz/2026-11-30-three-events-start-thursday-app-tour-championships-atlantic.html": {
+  "hash": "052c4cae3b56d3fa60dd1b1acde0774c535b7bbe803a0740ef597af4f6b7a475",
+  "updated": "2026-11-30",
+  "v": 3
+ },
+ "buzz/2026-11-30-vietnam-masters-finals-domenika-turkovic-wins-womens-singles.html": {
+  "hash": "7e813feca41ed44d2d3b21a7c1aba793ad81f7e5a588f2ec84e730f7c2ff3118",
+  "updated": "2026-11-30",
   "v": 3
  },
  "community.html": {
@@ -1150,8 +1140,8 @@
   "v": 3
  },
  "guides.html": {
-  "hash": "d89bdfa72c08f50370394c2706f735777d1c5cdae8ebbed3730039c78eabc60d",
-  "updated": "2026-11-18",
+  "hash": "1a9d714f0001e5dd8b1c94bf1ec70d428928d66a9d40c16d077b05b81a7ec50b",
+  "updated": "2026-11-30",
   "v": 3
  },
  "guides/best-paddles-under-100.html": {
@@ -1212,6 +1202,11 @@
  "guides/pickleball-court-dimensions.html": {
   "hash": "12a85ccbeb2204e479b9157daff77ac33aa54eb5ed3b016ab723da38b82d4ce1",
   "updated": "2026-11-03",
+  "v": 3
+ },
+ "guides/pickleball-doubles-strategy.html": {
+  "hash": "4d3a6b3ea754a2a083b36891501c9256b7853420132870b0ed96be0760055b7e",
+  "updated": "2026-11-30",
   "v": 3
  },
  "guides/pickleball-drills.html": {
@@ -1290,13 +1285,13 @@
   "v": 3
  },
  "index.html": {
-  "hash": "cb293fa7b566a42460b5ed9f79f9b98bde3bde55f00602f0096fbb5bd3195d26",
-  "updated": "2026-11-29",
+  "hash": "a721a54a39799a9df1cf4d4f75472292936dd52ae349ae7d8067498521e345f1",
+  "updated": "2026-11-30",
   "v": 3
  },
  "news.html": {
-  "hash": "cc591afc67676bbe310a8f163441a2e36cc104916f9d73d2b84ce2af07956b87",
-  "updated": "2026-11-28",
+  "hash": "6ecfbf280893fce66394c315d3e9312398f8f2239dae8b03ca83c283783b3733",
+  "updated": "2026-11-30",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
@@ -1555,8 +1550,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "5697af45360d9c4e61244ab7979ba9e4c57a03ac53ca8a69a64849c72649a322",
-  "updated": "2026-11-29",
+  "hash": "32777da50be8d1c5d0ca6e282332ac8d33251b97197660d85ddf9d5b00a10044",
+  "updated": "2026-11-30",
   "v": 3
  },
  "science.html": {

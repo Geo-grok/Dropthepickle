@@ -2,6 +2,41 @@
  "items": [
   {
    "source": "Pickleball Union",
+   "title": "Why Pickleball Makes Your Lower Back Ache—and What to Change Before You Blame Age",
+   "link": "https://pickleballunion.com/pickleball-lower-back-pain/",
+   "date": "2026-11-30",
+   "summary": "Pickleball Union story from 2026-11-30, filed under Injury Prevention & Recovery, Injury Prevention, Lower Back Pain."
+  },
+  {
+   "source": "Pickleball Union",
+   "title": "You Don’t Need to Be “In the Zone” to Play Great Pickleball",
+   "link": "https://pickleballunion.com/pickleball-flow-state/",
+   "date": "2026-11-30",
+   "summary": "Pickleball Union story from 2026-11-30, filed under Tips & Strategy, Clutch Performance, Flow State."
+  },
+  {
+   "source": "Pickleball Union",
+   "title": "Why Some Players Get More Spin From the Same Paddle",
+   "link": "https://pickleballunion.com/how-to-generate-more-topspin-in-pickleball/",
+   "date": "2026-11-30",
+   "summary": "Pickleball Union story from 2026-11-30, filed under Gear, Guides & Gear, Tips & Strategy."
+  },
+  {
+   "source": "The Kitchen Pickle",
+   "title": "Why most pickleball players should STOP chasing lobs",
+   "link": "https://thekitchenpickle.com/blogs/tips/pickleball-instruction-defending-lobs/",
+   "date": "2026-11-30",
+   "summary": "The Kitchen Pickle story from 2026-11-30, filed under Tips, Pickleball instruction."
+  },
+  {
+   "source": "The Kitchen Pickle",
+   "title": "Is JW Johnson the best men’s doubles player right now?",
+   "link": "https://thekitchenpickle.com/blogs/news/jw-johnson-ben-johns-ppa-tour-best-mens-doubles-players/",
+   "date": "2026-11-30",
+   "summary": "The Kitchen Pickle story from 2026-11-30, filed under Opinion, PPA, Pro pickleball."
+  },
+  {
+   "source": "Pickleball Union",
    "title": "DUPR Confirms a Data Intrusion: Now Players Are Finding Matches They Don’t Recognize",
    "link": "https://pickleballunion.com/dupr-data-intrusion/",
    "date": "2026-11-27",
@@ -92,39 +127,11 @@
    "summary": "The Dink story from 2026-11-24, filed under Pickleball 101, pickleball tips, pickleball strategy."
   },
   {
-   "source": "Pickleball Union",
-   "title": "Franklin’s Mystery Paddle Has a Name: The Whip",
-   "link": "https://pickleballunion.com/franklin-whip-paddle/",
-   "date": "2026-11-24",
-   "summary": "Pickleball Union story from 2026-11-24, filed under Pickleball News, Gear."
-  },
-  {
-   "source": "Pickleball Union",
-   "title": "DUPR Changed the Math on Playing Down. Our Coach Doubts It Changes Who Plays",
-   "link": "https://pickleballunion.com/dupr-algorithm-update-playing-down/",
-   "date": "2026-11-24",
-   "summary": "Pickleball Union story from 2026-11-24, filed under Pickleball News, Pickleball Ratings."
-  },
-  {
    "source": "Major League Pickleball",
    "title": "2026 Opendoor Pickleball World Championships Is Biggest Event in PPA/MLP History",
    "link": "https://majorleaguepickleball.co/news/2026-opendoor-pickleball-world-championships-is-biggest-event-in-ppa-mlp-history/",
    "date": "2026-11-24",
    "summary": "Major League Pickleball story from 2026-11-24, filed under MLP Updates."
-  },
-  {
-   "source": "The Kitchen Pickle",
-   "title": "Best pickleball gifts for men (2026)",
-   "link": "https://thekitchenpickle.com/blogs/gear/best-pickleball-gifts-for-men-2026/",
-   "date": "2026-11-24",
-   "summary": "The Kitchen Pickle story from 2026-11-24, filed under Gear, pickleball gear, pickleball paddles."
-  },
-  {
-   "source": "The Kitchen Pickle",
-   "title": "Best pickleball gifts for women (2026)",
-   "link": "https://thekitchenpickle.com/blogs/gear/best-pickleball-gifts-for-women-2026/",
-   "date": "2026-11-24",
-   "summary": "The Kitchen Pickle story from 2026-11-24, filed under Gear, pickleball gear, pickleball paddles."
   },
   {
    "source": "The Dink",
@@ -139,13 +146,6 @@
    "link": "https://www.thedinkpickleball.com/how-to-make-opponents-miss-more-in-pickleball/",
    "date": "2026-11-23",
    "summary": "The Dink story from 2026-11-23, filed under Pickleball 101, pickleball tips, pickleball strategy."
-  },
-  {
-   "source": "Pickleball Union",
-   "title": "The Dink Deck Pickleball Card Game Review",
-   "link": "https://pickleballunion.com/dink-deck-pickleball-game-review/",
-   "date": "2026-11-23",
-   "summary": "Pickleball Union story from 2026-11-23, filed under Gear, Guides & Gear, Product Reviews."
   },
   {
    "source": "The Dink",
@@ -459,5 +459,5 @@
   "The Pickler – Inside the Den": "ok (8)",
   "Pickleball England": "ok (8)"
  },
- "updated": "2026-11-29T19:05"
+ "updated": "2026-11-30T23:58"
 }
