@@ -79,7 +79,7 @@ def make(page, e, fmt, PP, cur, ph):
 
     def sources(items):
         lis = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a>{(" — " + e(n)) if n else ""}</li>' for t, u, n in items)
-        return f'<h2>Sources</h2><ul>{lis}</ul>'
+        return f'<h2>Sources</h2><ul class="ll">{lis}</ul>'
 
     def money_links():
         return ('<p>Shopping for gear? Check today\'s <a href="../discount-codes.html">pickleball discount codes</a> '
@@ -250,7 +250,7 @@ def make(page, e, fmt, PP, cur, ph):
         vol_html = (f'<h2>Volair paddles under $100 with code {e(_voc["code"])}</h2>'
                     f'<p>{"Every paddle" if len(vol_under) == len(ok_under) else f"{len(vol_under)} of the {len(ok_under)} paddles"} that passed our under-$100 rule {"is a Volair" if len(vol_under) == len(ok_under) else "are Volairs"}. Our code <b>{e(_voc["code"])}</b> takes {e(_voc["discount"])} at checkout on volair.com. '
                     f'Volair doesn\'t publish whether the code stacks with sale prices, so check your cart total. {e(__import__("own_codes").earn_line(_voc))}</p>'
-                    f'<ul>{"".join(vrow(p) for p in vol_under)}</ul>'
+                    f'<ul class="vol">{"".join(vrow(p) for p in vol_under)}</ul>'
                     f'<p class="meta">Full code details: <a href="../discount-codes/volair.html">Volair promo code</a> · <a href="best-volair-paddles.html">Best Volair paddle by player type</a></p>')
     u100_faq += [
         ("Is there a discount code for paddles under $100?",

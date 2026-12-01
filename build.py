@@ -352,6 +352,17 @@ CSS += """
 .socials .btn.sm{display:inline-flex;align-items:center;min-height:44px}
 }
 """
+# Dec 1 mobile tap targets: the last ~20px-tall list links on phones. /podcasts episode lists, the /tournaments
+# amateur directories and guide "Sources" lists now use the ul.ll 44px rows; the Volair list on
+# /guides/best-paddles-under-100 gets 44px paddle-name links and its "Shop at Volair" link becomes its own 44px row;
+# the signup "Notify me" button (43.6px) gets a 44px minimum. Phone widths only; desktop, copy and links unchanged.
+CSS += """
+@media(max-width:720px){
+ul.vol b>a{display:inline-block;padding:12px 0;margin:-12px 0}
+ul.vol li>a[rel~=sponsored]{display:flex;align-items:center;min-height:44px;font-weight:700}
+#signup .btn{min-height:44px}
+}
+"""
 # Nov 23 mobile readability (Black Friday week): on phones a lot of the small print was still 15px (0.94rem):
 # price/spec tables on /price-index, the Black Friday deals table, code-card conditions, disclosures, card
 # brand/credit lines, tags, buttons. Phone widths only (<=720px), it all becomes 16px (desktop unchanged).
@@ -839,7 +850,7 @@ def build():
 <p>Going to Worlds? Read our <a href="events/opendoor-pickleball-world-championships.html">PPA Worlds 2026 guide</a> for dates, venue, parking and ticket prices. Watching the Oct 30 kickoff? See <a href="events/mlp-nations-cup-2026.html">MLP Nations Cup 2026 teams and how to watch</a>. Following amateurs and pros in San Diego? Read <a href="events/usa-pickleball-nationals-2026.html">USA Pickleball Nationals 2026: schedule, tickets and how to watch</a>.</p>
 <div class="grid">{"".join(tcard(t) for t in T["items"]) or "<p>No events right now.</p>"}</div>
 <h2>Find amateur tournaments near you</h2><p>These directories host signups for local and regional events (including West Texas). We link to them instead of copying their listings:</p>
-<ul><li><a href="https://pickleballtournaments.com/" target="_blank" rel="noopener">PickleballTournaments.com</a></li><li><a href="https://www.pickleballbrackets.com/" target="_blank" rel="noopener">PickleballBrackets.com</a></li><li><a href="https://usapickleball.org/" target="_blank" rel="noopener">USA Pickleball</a> (sanctioned events)</li></ul>''',
+<ul class="ll"><li><a href="https://pickleballtournaments.com/" target="_blank" rel="noopener">PickleballTournaments.com</a></li><li><a href="https://www.pickleballbrackets.com/" target="_blank" rel="noopener">PickleballBrackets.com</a></li><li><a href="https://usapickleball.org/" target="_blank" rel="noopener">USA Pickleball</a> (sanctioned events)</li></ul>''',
          "Upcoming Carvana PPA Tour pro pickleball events with dates, cities and links to the official event pages.",
          fresh=[{k: t.get(k) for k in ("name", "start", "end", "location", "link", "tickets", "source")} for t in T["items"]],
          schema=[sports_event(t) for t in T["items"]])
@@ -939,7 +950,7 @@ def build():
     for ep in PC.get("items", []): latest.setdefault(ep["show"], []).append(ep)
     def pcard(s):
         eps = "".join(f'<li><a href="{e(x["link"])}" target="_blank" rel="noopener">{e(x["title"])}</a> <span class="meta">{fmt(x["date"])}</span></li>' for x in latest.get(s["name"], [])[:2])
-        return f'<div class="card"><h3><a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["name"])}</a></h3><div class="meta">{e(s["audience"].get("episodes",""))} episodes · <a href="{e(s["feed"]["rss"])}" target="_blank" rel="noopener">RSS</a></div>{f"<ul>{eps}</ul>" if eps else ""}</div>'
+        return f'<div class="card"><h3><a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["name"])}</a></h3><div class="meta">{e(s["audience"].get("episodes",""))} episodes · <a href="{e(s["feed"]["rss"])}" target="_blank" rel="noopener">RSS</a></div>{f"<ul class=\"ll\">{eps}</ul>" if eps else ""}</div>'
     page("podcasts.html", "Pickleball podcasts", f'<h1>Pickleball podcasts</h1><p class="meta">Shows ordered by episode count, with their newest episodes pulled from each public podcast feed. Listen on the show\'s own page.</p><div class="grid">{"".join(pcard(s) for s in sorted(shows, key=lambda s: -(s["audience"].get("episodes") or 0)))}</div>',
          "Pickleball podcasts ordered by episode count, with the newest episodes pulled from each public show feed.",
          fresh={"shows": [(s["name"], s["url"], (s.get("audience") or {}).get("episodes")) for s in shows],
