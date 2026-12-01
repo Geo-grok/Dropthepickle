@@ -1,11 +1,162 @@
 {
- "updated": "2026-11-30T06:00-06:00",
- "date": "2026-11-30",
- "source_file": "dtp-newsroom/buzz-2026-11-30.json",
+ "updated": "2026-12-01T06:00-06:00",
+ "date": "2026-12-01",
+ "source_file": "dtp-newsroom/buzz-2026-12-01.json",
  "note": "Hand-curated; not touched by update.py.",
- "seo_title": "Pickleball Buzz: Worlds 2026, APP Mesa & PPA Daytona",
- "seo_desc": "PPA Worlds 2026 records, APP Arizona Open results, PPA Daytona Beach Open, MLP's new commissioner, MLP Asia, DUPR's rating change, Brisbane 2032 and the Olympics, and The Picklr bankruptcy, all sourced.",
+ "seo_title": "Pickleball Buzz: Worlds 2026 & PPA Daytona",
+ "seo_desc": "PPA Worlds 2026 records, PPA Daytona Beach Open, MLP's new commissioner, MLP Asia, DUPR's rating change, Brisbane 2032 and the Olympics, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "MLP Asia confirms its Finals bracket and a US$219,000 season purse, with US$71,175 and championship rings for the first champion",
+   "summary": "MLP Asia's official bracket has the top-seeded Hong Kong Cannons (4-0, 11 points) against THE DOTS TOKYO (2-2, 5 points) and the second-seeded Viet Panthers (3-1, 9 points) against the Dragon Warriors (2-2, 6 points) in the Dec. 11 semifinals at Tomaz Pickleball Club in Kuala Lumpur, starting at 6 p.m. local time; the Cannons and Panthers, as the top two, each drew their opponent at random from the third- and fourth-place teams, the league said. The season's US$219,000 prize pool is shared by all six teams, with US$71,175 and championship rings for the winner of the Dec. 12 final. Playoff ties go to the first team to win three games, with a DreamBreaker at 2-2. Pickleball.com lists the Panthers' Kaitlyn Christian and Tama Shimabukuro (both 7-1), the Cannons' Hong Kit Wong (6-0) and Armaan Bhatia (6-1) and the Malayan Stripes' Xiao Yi Wang-Beckvall (6-2) among the season's top performers. Pickleballer's season review notes two of the six home nights were played in Kuala Lumpur after the league's visa agency failed to file work visas for Hong Kong's Nov. 14 match day, as MLP Asia said at the time. Tickets are not on sale yet.",
+   "status": "confirmed",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "label": "MLP Asia: MLP Asia Finals bracket revealed",
+     "url": "https://mlp-asia.com/mlp-asia-finals-bracket-revealed/"
+    },
+    {
+     "label": "Pickleball.com: Teams, matchups set for MLP Asia Finals",
+     "url": "https://pickleball.com/news/teams-matchups-set-for-mlp-asia-finals"
+    },
+    {
+     "label": "Pickleballer: MLP Asia's first season, a $219,000 purse and a visa failure that moved the schedule",
+     "url": "https://pickleballer.world/stories/mlp-asia-first-season-219000-purse-visa-failure-moved-matches-kuala-lumpur/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "US$71,175 and a ring for the first MLP Asia champion. Unbeaten Hong Kong or a 4-0 Panthers rematch: who takes it?",
+   "tags": [
+    "MLP",
+    "MLP Asia",
+    "Kuala Lumpur",
+    "Prize Money",
+    "Schedule"
+   ]
+  },
+  {
+   "title": "How to watch the APP Tour Championships and Atlantic Cup: free YouTube streams Dec. 4-6, gold-medal matches on ESPN+, an hour on CBS Dec. 5",
+   "summary": "The APP has posted its free YouTube streams for this week's season finale at The Fort in Fort Lauderdale: mixed doubles from the Chex Mix Players Court on Friday, Dec. 4, gender doubles from the Players Court on Saturday, Dec. 5, and the Team USA vs. Team Europe Atlantic Cup on Friday night, Dec. 4. Gold-medal matches from the Championship Court are on ESPN+ on Dec. 5 (gender doubles) and Dec. 6, bronze-medal matches stream free on YouTube on Dec. 6, and ESPN2 airs highlights on Dec. 20 and Dec. 27, per the APP event page as summarized by Pickleballer. CBS shows an hour of the Atlantic Cup from 4:30 to 5:30 p.m. ET on Saturday, Dec. 5, the APP announced; the APP Tour posted on Nov. 30 that Atlantic Cup tickets are on sale. The Tour Championships carry US$125,000 in prize money, according to the APP.",
+   "status": "confirmed",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "label": "APP: 2026 APP Tour Championships",
+     "url": "https://theapp.global/tour-schedule/2026-app-tour-championships"
+    },
+    {
+     "label": "APPTV on YouTube: 2026 APP Atlantic Cup presented by Discover, Dec. 4",
+     "url": "https://www.youtube.com/watch?v=KBL0fMyg5vg"
+    },
+    {
+     "label": "APPTV on YouTube: Chex Mix Players Court, Dec. 4, mixed pro doubles",
+     "url": "https://www.youtube.com/watch?v=7g3KVRBjyJI"
+    },
+    {
+     "label": "APPTV on YouTube: Chex Mix Players Court, Dec. 5, gender doubles",
+     "url": "https://www.youtube.com/watch?v=D4e2517lrBo"
+    },
+    {
+     "label": "APP: CBS to broadcast return of Atlantic Cup",
+     "url": "https://www.theapp.global/news/atlantic-cup-returns-2026"
+    },
+    {
+     "label": "Pickleballer: APP Tour Championships, how to watch",
+     "url": "https://pickleballer.world/stories/app-tour-championships-fort-lauderdale-how-to-watch/"
+    }
+   ],
+   "embeds": [
+    "https://x.com/OfficialAPPTour/status/2127568231766335700"
+   ],
+   "social_angle": "Free streams Friday and Saturday, golds on ESPN+, USA vs. Europe on CBS. Where are you watching the APP finale?",
+   "tags": [
+    "APP",
+    "Atlantic Cup",
+    "Fort Lauderdale",
+    "How to Watch",
+    "Schedule"
+   ]
+  },
+  {
+   "title": "Gear: five new paddles landed over Thanksgiving week, from Six Zero, Gearbox, GRUVN, PAKLE and Volair, with Aireo, Pickleball Apes and Spartus due in December",
+   "summary": "New releases over Thanksgiving week include the Six Zero Coral Pro Flat Top Elongated ($220, out Nov. 27), Gearbox GBX Power V2 ($149.99, Nov. 26), GRUVN BRUZN-16X New Grit Elongated ($80, Nov. 26), PAKLE FUSE+ ($119, Nov. 22) and Volair CMD ($179.99, Nov. 22), all 16mm, Pickleballer reported from Nico the Lefty's release calendar. Listed for December: the Aireo Cyclone GrabTech ($209, Dec. 10), Pickleball Apes Zen ($199.99) and Spartus Spitfire Hybrid ($109.99); the Bread & Butter Loco 2 Standard ($220) was still listed as announced. Franklin's Anna Leigh Waters signature Whip remains set for Dec. 9. Pickleballer lists specs only and has not tested the paddles; check the USA Pickleball approved list before using a new paddle in sanctioned play.",
+   "status": "confirmed",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "label": "Pickleballer: Five paddles landed over Thanksgiving week, and four more are due in December",
+     "url": "https://pickleballer.world/stories/new-paddles-thanksgiving-week-december-release-calendar/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Five new paddles in one holiday week, from $80 to $220. Did anything make your cart?",
+   "tags": [
+    "Gear",
+    "Paddles",
+    "Releases"
+   ]
+  },
+  {
+   "title": "Asia watch: Bangkok opens three new public pickleball centres this month, Philippine film stars swap golf for a celebrity pickleball tournament, and Laos sets a junior pathway",
+   "summary": "Bangkok's city hall is opening three new public pickleball centres in December: covered courts at Nong Bon Lake from Dec. 1, outdoor courts at Lumpini Park Recreation Centre from Dec. 5 and a court at Ram Inthra Sports Centre before the new year, all bookable through the BKK Active app, the Bangkok Post reported. In the Philippines, the Metro Manila Film Festival replaced its usual golf day with its first celebrity pickleball tournament at Pickle Drop PH in Pasig, where actors played for their films and Perfect Marriage took gold, ahead of The Greatest Showdown and Amir, Pickleball News Asia reported. In Laos, juniors get a Dec. 13 tournament at Rio Sports Club ahead of the federation-sanctioned Laos Pickleball Major – Junior 2027 on Jan. 9 at Ruby Sports Pickleball Club, Pickleball News Asia reported.",
+   "status": "confirmed",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "label": "Bangkok Post: Three new pickleball courts in Bangkok",
+     "url": "https://www.bangkokpost.com/thailand/general/3364316/three-new-pickleball-courts-in-bangkok"
+    },
+    {
+     "label": "Pickleball News Asia: Film stars trade golf clubs for paddles at first MMFF Celebrity Pickleball Tournament",
+     "url": "https://pickleballnewsasia.com/first-mmff-celebrity-pickleball-tournament-in-pasig/"
+    },
+    {
+     "label": "Pickleball News Asia: Laos juniors get a two-step season opener",
+     "url": "https://pickleballnewsasia.com/laos-juniors-get-a-two-step-season-opener/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Public courts in Bangkok, movie stars in Manila, a junior major in Laos: pickleball's Asia boom keeps spreading.",
+   "tags": [
+    "Courts",
+    "Thailand",
+    "Philippines",
+    "Laos",
+    "Asia",
+    "Growth"
+   ]
+  },
+  {
+   "title": "Watch and listen: Ben Johns tries Michelin-star Indian food on the PPA's Pickleball Eats, Mari Humberg's flick advice is 'don't do it' (yet), and Pickleball Therapy on Serve for Strength",
+   "summary": "The PPA Tour's Pickleball Eats series released Episode 6 on Nov. 30, with Ben Johns taking on Michelin-star Indian cuisine. Pickleball.com wrote up Mari Humberg's advice from the Pickleballers podcast on her signature backhand flick: club players should first learn to get to the kitchen line, hit a reliable third shot and cut unforced errors, and she suggests a high 4.0 level before working on the flick. Tony Roig's Pickleball Therapy posted a special episode with Daniella Simon, CEO of Serve for Strength, a Tampa Bay nonprofit started by the Simon family.",
+   "status": "confirmed",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "label": "PPA Tour on YouTube: Ben Johns takes on Michelin-star Indian cuisine, Pickleball Eats Ep. 6",
+     "url": "https://www.youtube.com/watch?v=H9mqGLtR1ks"
+    },
+    {
+     "label": "Pickleball.com: Mari Humberg shares her most practical pickleball advice to level up",
+     "url": "https://pickleball.com/learn/mari-humberg-shares-her-most-practical-pickleball-advice-to-level-up"
+    },
+    {
+     "label": "Pickleball Therapy: Special episode, Serve for Strength with Daniella Simon",
+     "url": "https://share.transistor.fm/s/5a8f6a63"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "A pro who's famous for the flick says most of us shouldn't hit it yet. Agree?",
+   "tags": [
+    "Video",
+    "Podcast",
+    "PPA",
+    "Ben Johns",
+    "Mari Humberg",
+    "Tips"
+   ]
+  },
   {
    "title": "Vietnam Masters finals: Domenika Turkovic wins women's singles, Roos Van Reek takes the doubles and mixed titles and tops both D-Joy tables",
    "summary": "Domenika Turkovic beat Roos Van Reek 11-6, 11-0 in the women's singles final of the D-Joy Vietnam Masters in Ho Chi Minh City on Nov. 29, World Pickleball Magazine reported, finishing the D-Joy season No. 1 in women's singles on 4,000 points. Van Reek then won two finals the same day: the mixed with Jack Munro, 14-12, 11-9, 5-11, 11-4 over Richard Livornese Jr. and Vivian Glozman, and the women's doubles with Glozman, 11-6, 11-5, 11-5 over Turkovic and Shelby Bates, to finish top of both the women's doubles (4,400) and mixed (3,800) tables. Livornese and Munro won the men's doubles 12-10, 9-11, 11-8, 11-7 over Harsh Mehta and Quang Duong, leaving Livornese the D-Joy men's doubles No. 1 on 4,800. In men's singles, champion Ly Hoang Nam finished second in the table (2,000) behind runner-up Phuc Huynh (3,625).",
@@ -2107,133 +2258,6 @@
     "Noise",
     "Scotts Valley",
     "California"
-   ]
-  },
-  {
-   "title": "APP Arizona Open: 41st seed Alvi Regalado wins men's singles in his first APP event, Kat Stewart takes women's singles 11-4, 11-0",
-   "summary": "Alvi Regalado, the lowest seed (41st) in the men's pro singles draw and playing his first career APP Tour event, beat sixth seed Andre Millet 11-7, 4-11, 11-5 for the title at the APP Arizona Open in Mesa on Sunday, per the APP. Millet leaves with doubles gold and singles silver. Kat Stewart beat Domenika Turkovic 11-4, 11-0 for her fifth women's pro singles gold of the season, per the APP; Turkovic had won the APP's previous two women's singles titles, per World Pickleball Magazine. Turkovic still won gold: she and Jay Devilliers, the No. 12 seeds, beat No. 6 seeds Vivian Glozman and Ronan Camron 11-2, 11-9 in the mixed final. Bronzes went to Max Green (over Ryler DeHeart 1-11, 11-9, 11-9), Roos Van Reek (over Amanda Hendry 11-0, 12-10) and, in mixed, Megan Fudge and Aidan Schenk, per the APP. Fudge's bronze isn't a gold, so her APP record of 33 women's pro golds stays shared with Simone Jardim.",
-   "status": "confirmed",
-   "date": "2026-11-16",
-   "sources": [
-    {
-     "label": "APP: Regalado's Cinderella run highlights 2026 APP Arizona Open",
-     "url": "https://www.theapp.global/news/arizona-2026-recap"
-    },
-    {
-     "label": "APP Tour on X: Regalado beats Millet for men's pro singles, 11-7, 4-11, 11-5",
-     "url": "https://x.com/OfficialAPPTour/status/2122101103432991107"
-    },
-    {
-     "label": "APP Tour on X: Stewart beats Turkovic for women's pro singles, 11-4, 11-0",
-     "url": "https://x.com/OfficialAPPTour/status/2122102433731977399"
-    },
-    {
-     "label": "APP Tour on X: Devilliers & Turkovic win mixed pro doubles, 11-2, 11-9",
-     "url": "https://x.com/OfficialAPPTour/status/2122073310678704419"
-    },
-    {
-     "label": "APP Tour on X: Max Green wins men's singles bronze",
-     "url": "https://x.com/OfficialAPPTour/status/2122062619934613629"
-    },
-    {
-     "label": "APP Tour on X: Van Reek wins women's singles bronze",
-     "url": "https://x.com/OfficialAPPTour/status/2122034799875428392"
-    },
-    {
-     "label": "World Pickleball Magazine: Mesa day three and Sunday preview",
-     "url": "https://worldpickleballmagazine.com/app-arizona-open-2026-mesa-day-three/"
-    },
-    {
-     "label": "APPTV on YouTube: Regalado vs. Millet, men's pro singles final",
-     "url": "https://www.youtube.com/watch?v=zQ-toFAXy0s"
-    }
-   ],
-   "embeds": [
-    "https://x.com/OfficialAPPTour/status/2122101103432991107",
-    "https://x.com/OfficialAPPTour/status/2122073310678704419"
-   ],
-   "social_angle": "Upset post: 'Seeded 41st of 41. First APP event. Champion. Alvi Regalado beat Andre Millet 11-7, 4-11, 11-5 to win the APP Arizona Open.' Quote the APP result post. On X, no hashtags.",
-   "tags": [
-    "APP",
-    "Arizona Open",
-    "Alvi Regalado",
-    "Kat Stewart",
-    "Domenika Turkovic",
-    "Results"
-   ]
-  },
-  {
-   "title": "The Picklr bankruptcy: debtors move to reject five more closed-club leases in Utah and Illinois, with a hearing set for Dec. 8",
-   "summary": "The Picklr's Nov. 13 omnibus motion (Dkt. 122) asks the bankruptcy court to reject five leases for clubs the debtors call the 'Closed Clubs': Logan and Bluffdale, Utah, and Kildeer, Villa Park and Mundelein, Ill. The filing says those clubs 'have not supported the Debtors' operations' and that the debtors have surrendered, or will surrender, the premises. A Nov. 14 notice (Dkt. 124) sets a Dec. 8 hearing at 1:30 p.m. CT, by Webex, on that motion, the separate Naperville, Ill. lease rejection (Dkt. 109) and procedures for paying professionals (Dkt. 121), per the docket. Still on the court calendar: the 341 meeting of creditors on Nov. 18, a hearing on Nov. 23 and a status conference on Nov. 24, per Omni.",
-   "status": "confirmed",
-   "date": "2026-11-16",
-   "sources": [
-    {
-     "label": "Omni: Debtors' first omnibus lease rejection motion (Dkt. 122)",
-     "url": "https://casedocs.omniagentsolutions.com/cmsvol2/pub_47622/5190fd32-d996-4b66-ba1f-003ae31baa07_122.pdf"
-    },
-    {
-     "label": "BKalerts: Picklr, Inc. docket (Dkt. 122-125, Dec. 8 hearing notice)",
-     "url": "https://www.bkalerts.com/recent-bankruptcy-cases/texas-northern-bankruptcy-court/3:26-bk-34687/bankruptcy-case-picklr-inc"
-    },
-    {
-     "label": "Omni: Picklr, Inc. court calendar",
-     "url": "https://cases.omniagentsolutions.com/calendar?clientId=3812"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Business post: 'The Picklr wants out of five more club leases: Logan and Bluffdale, Utah; Kildeer, Villa Park and Mundelein, Ill. A judge takes it up Dec. 8.' Link the court filing. Stick to what's on the docket.",
-   "tags": [
-    "Business",
-    "The Picklr",
-    "Bankruptcy",
-    "Clubs"
-   ]
-  },
-  {
-   "title": "PPA Daytona Beach Open starts today at Pictona: Bright and Waters go for 19 straight, and Kunimoto gets a shot at a first singles title",
-   "summary": "The Proton Daytona Beach Open, a 1,000-point PPA Open with a listed $1,063,327 in payouts, runs Nov. 16-22 at Pictona at Holly Hill, Fla., per Pickleballer. Per the PPA's broadcast schedule, coverage starts at noon ET daily Nov. 17-22; the round of 64 and round of 32 are in the PickleballTV app, and PickleballTV has the round of 16 (Thursday, Nov. 19) through Championship Sunday. Anna Bright and Anna Leigh Waters are chasing a 19th straight tournament title and an unbeaten 2026. With Waters, Kate Fahey and Kaitlyn Christian out of women's singles, No. 2 seed Kiora Kunimoto is looking for her first PPA singles title. John Lucian Goins goes for a third straight men's singles title, and Christian Alshon and Andrei Daescu are the top men's doubles seeds after losing a two-game lead in the Worlds final, per pickleball.com.",
-   "status": "confirmed",
-   "date": "2026-11-16",
-   "sources": [
-    {
-     "label": "pickleball.com: Draws released for the Proton Daytona Beach Open",
-     "url": "https://pickleball.com/news/draws-released-for-the-proton-daytona-beach-open"
-    },
-    {
-     "label": "Pickleballer: Daytona preview, three questions after Worlds",
-     "url": "https://pickleballer.world/stories/daytona-breakdown-three-questions-after-worlds/"
-    },
-    {
-     "label": "Pickleballer: Daytona draws, Bright-Alshon reunite, Goins seeks third straight",
-     "url": "https://pickleballer.world/stories/daytona-draws-bright-alshon-reunite-goins-three-straight/"
-    },
-    {
-     "label": "PPA Tour on X: All five pro draws are out for Daytona",
-     "url": "https://x.com/PPAtour/status/2121677066223427671"
-    },
-    {
-     "label": "PPA Tour on X: Daytona broadcast schedule",
-     "url": "https://x.com/PPAtour/status/2122386058843496912"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2121677066223427671"
-   ],
-   "social_angle": "Week-ahead post: 'Daytona week. Bright/Waters go for 19 straight, Goins for three straight, and women's singles has no Waters, Fahey or Christian.' Quote the PPA draws post. On X, no hashtags.",
-   "tags": [
-    "PPA",
-    "Daytona Beach Open",
-    "Anna Bright",
-    "Anna Leigh Waters",
-    "Kiora Kunimoto",
-    "John Lucian Goins"
-   ],
-   "links": [
-    {
-     "href": "/guides/how-to-watch-pro-pickleball",
-     "label": "How to watch the Proton Daytona Beach Open"
-    }
    ]
   }
  ]
