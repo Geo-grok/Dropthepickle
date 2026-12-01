@@ -48,6 +48,7 @@ GUIDES = [
     ("guides/pickleball-doubles-strategy.html", "Pickleball doubles strategy"),
     ("guides/pickleball-reset.html", "Pickleball reset shot"),
     ("guides/pickleball-return-of-serve.html", "Pickleball return of serve"),
+    ("guides/how-to-serve-in-pickleball.html", "How to serve in pickleball"),
     ("guides/how-to-lob-in-pickleball.html", "How to lob in pickleball"),
     ("guides/tennis-vs-pickleball.html", "Tennis vs pickleball"),
     ("guides/pickleball-swing-weight.html", "Pickleball swing weight"),
@@ -348,7 +349,7 @@ def make(page, e, fmt, PP, cur, ph):
 <h2>The court and the net</h2>
 <p>A standard court is 20 feet wide and 44 feet long for singles and doubles. The net is 36 inches high at the sidelines and 34 inches high at the center. Each end has a non-volley zone 7 feet deep. All lines that bound that zone are part of the zone. Full measurements, space needed and layout tips: <a href="pickleball-court-dimensions.html">pickleball court dimensions</a>.</p>
 <h2>The serve</h2>
-<p>You serve diagonally into the opposite service court. The ball has to clear the kitchen and land in the correct box. On a volley serve, the paddle has to be moving upward, the paddle head must not be above your wrist, and the ball must not be above your waist when you hit it. A drop serve is the other legal motion: you drop the ball and hit it after it bounces, without propelling the ball on the way down. In singles, you start on the right when your score is even, and on the left when it is odd. Solo practice for this: <a href="pickleball-drills.html">Serving From a Basket</a> in our drills guide.</p>
+<p>You serve diagonally into the opposite service court. The ball has to clear the kitchen and land in the correct box. On a volley serve, the paddle has to be moving upward, the paddle head must not be above your wrist, and the ball must not be above your waist when you hit it. A drop serve is the other legal motion: you drop the ball and hit it after it bounces, without propelling the ball on the way down. In singles, you start on the right when your score is even, and on the left when it is odd. Full serve rules, technique and targets: <a href="how-to-serve-in-pickleball.html">how to serve in pickleball</a>. Solo practice for this: <a href="pickleball-drills.html">Serving From a Basket</a> in our drills guide.</p>
 <h2>Two bounces, then anything</h2>
 <p>The receiver has to let the serve bounce. The serving side then has to let that return bounce. After those two bounces, either side may volley or play a groundstroke. Hitting the ball before the required bounce is a fault. Letting the ball bounce twice on your side is a fault. Where to stand and aim when you receive: <a href="pickleball-return-of-serve.html">pickleball return of serve</a>.</p>
 <h2>The kitchen</h2>
@@ -1697,6 +1698,148 @@ def make(page, e, fmt, PP, cur, ph):
          fresh={"checked": DS_CHECKED, "phases": DS_PHASES, "faq": ds_faq},
          schema=[ds_faq_ld])
 
+    # ----- How to serve in pickleball (Dec 1, 2026) -----
+    # Evergreen how-to page for the approved P1 target "how to serve in pickleball" (PickleTip competitor gap, Nov 30).
+    # Rules quote the 2026 USA Pickleball rulebook, referee casebook, change document and rules summary, all read on
+    # SV_CHECKED. Technique paraphrases the linked USA Pickleball, PickleTip and The Dink pages read the same day.
+    # No invented stats, quotes or rule numbers.
+    SV_CHECKED = "2026-12-01"
+    sv_checked = _dt.date.fromisoformat(SV_CHECKED).strftime("%B %-d, %Y")
+    SV_CASES = "https://usapickleball.org/docs/referee/usa-pickleball-referee-casebook-2026-r1.pdf"
+    SV_USAP_TIPS = "https://usapickleball.org/pickleball-skills/level-three/pickleball-serve-tips/"
+    SV_USAP_POWER = "https://usapickleball.org/pickleball-skills/level-four/how-to-get-max-power-on-pickleball-serve/"
+    SV_PT_MECH = "https://pickletip.com/pickleball-serve/"
+    SV_PT_BEG = "https://pickletip.com/pickleball-serves-for-beginners/"
+    SV_DINK = "https://www.thedinkpickleball.com/pickleball-serving-strategy-spin-and-speed/"
+    SV_VIDEO = ("CqYegrbnoFY", "Pickleball Service Rule Clarification with Steve Paranto")
+    SV_COMPARE = [
+        ("How you hit it", "Out of the air, after releasing the ball", "After the ball bounces"),
+        ("Swing path", "Paddle moving in a clear upward arc at contact (7.C.1)", "No arc rule"),
+        ("Paddle head", "Clearly not above the top of your wrist joint at contact (7.C.2)", "No paddle-head rule"),
+        ("Contact height", "Ball clearly no higher than your waist (7.C.3)", "No height rule"),
+        ("The release", "One hand or only the paddle, visible, no added spin (7.B)", "Same, plus a natural (unaided) height and no throwing it down or up (7.D.1, 7.D.2)"),
+        ("Bounces before contact", "None, it is a volley", "Any number, anywhere (7.D.3, 7.D.4)"),
+        ("Forehand or backhand", "Either (7.C.4)", "Either (7.D.5)"),
+    ]
+    sv_faq = [
+        ("What are the rules for a legal pickleball serve in 2026?",
+         "Under the 2026 USA Pickleball rulebook, stand behind the baseline in the correct serving area with at least one foot on the ground and neither foot touching the court (Rule 7.A). Release the ball with one hand or only the paddle, without adding spin (7.B). On a volley serve, the paddle must move in a clear upward arc, the paddle head must clearly not be above your wrist, and the ball must clearly be no higher than your waist at contact (7.C). Serve diagonally so the ball clears the non-volley zone and lands in the correct service court (7.E)."),
+        ("What is the difference between a volley serve and a drop serve?",
+         "A volley serve is hit out of the air. A drop serve is dropped and hit after it bounces. The drop serve does not have the volley serve's upward-arc, paddle-below-wrist and below-waist rules, but you must release the ball from a natural height without propelling it (Rules 7.D.1 and 7.D.2), and it can bounce any number of times, anywhere, before you hit it."),
+        ("Can you put spin on a pickleball serve?",
+         "Yes, with the paddle. Rule 7.B.2 says you must not add spin to the ball with your hand, body or paddle while releasing it, but spin may be applied when the paddle contacts the ball. USA Pickleball's 2026 change document calls this one of the most misunderstood rules."),
+        ("Do you get a second serve in pickleball?",
+         "No. USA Pickleball's rules summary says only one serve attempt is allowed per server. A serving fault ends the rally. In doubles, the serve passes to your partner, or to the other team if your partner has already served (Rules 5.B.5 and 5.B.6)."),
+        ("Is a serve that hits the net a let in pickleball?",
+         "No. There are no lets on the serve. Rule 7.E says the served ball must clear the opponent's non-volley zone, with or without touching the net, and land in the correct service court. A serve that clips the net and lands in is in; one that lands in the kitchen or on the kitchen line is a fault."),
+        ("Can my foot touch the baseline when I serve?",
+         "No. Rule 7.A.2 says neither foot may touch the court when the serve is hit, and the baseline is part of the court. USA Pickleball's 2026 referee casebook treats a foot touching the baseline as a service foot fault. You also can't step outside the imaginary extensions of the sideline or centerline (7.A.3)."),
+        ("Where should I aim my serve?",
+         "Deep. USA Pickleball says a deep serve is generally most effective and suggests aiming 2 to 3 feet inside the baseline, often toward the receiver's backhand. Beginners can aim at the middle of the service box first, as PickleTip coach Sid Parfait suggests, and add depth once the serve is reliable."),
+    ]
+    sv_faq_html, sv_faq_ld = faq(sv_faq)
+    sv_rows = "".join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td><td>{e(c)}</td></tr>' for a, b, c in SV_COMPARE)
+    srv = f'''<h1>How to serve in pickleball: the 2026 rules, the motion and where to aim</h1>
+<p class="meta">Rules from the <a href="{RULES}" target="_blank" rel="noopener">2026 USA Pickleball Official Rulebook</a>, the <a href="{SV_CASES}" target="_blank" rel="noopener">2026 referee casebook</a>, the <a href="{RULES_CHANGES}" target="_blank" rel="noopener">2026 change document</a> and the <a href="{RULES_SUM}" target="_blank" rel="noopener">rules summary</a>. Technique from USA Pickleball's <a href="{SV_USAP_TIPS}" target="_blank" rel="noopener">serve tips</a> and <a href="{SV_USAP_POWER}" target="_blank" rel="noopener">serve power</a> lessons, PickleTip's <a href="{SV_PT_BEG}" target="_blank" rel="noopener">beginner serve</a> and <a href="{SV_PT_MECH}" target="_blank" rel="noopener">serve mechanics</a> guides (coach Sid Parfait), and <a href="{SV_DINK}" target="_blank" rel="noopener">The Dink</a> (Eric Roddy), all read {sv_checked}.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>Stand</b> behind the baseline on the correct side, with no foot touching the court or the baseline when you hit (Rule 7.A).</li>
+<li><b>Release</b> the ball with one hand or only the paddle, and don't spin it as you let go (7.B).</li>
+<li><b>Swing</b> either a volley serve (upward arc, paddle head below the wrist, contact below the waist) or a drop serve (drop it, let it bounce, then hit it).</li>
+<li><b>Aim</b> diagonally. The ball has to clear the kitchen and land in the correct service court (7.E). Clipping the net is fine.</li>
+<li><b>One try.</b> Only one serve attempt is allowed per server (USA Pickleball rules summary).</li>
+<li><b>Go deep,</b> about 2 to 3 feet inside the baseline, often toward the backhand (USA Pickleball).</li>
+</ul>
+<h2>Pickleball serve rules for 2026</h2>
+<p>These come from the 2026 USA Pickleball rulebook. Section 7 covers the serve.</p>
+<h3>Where you stand (7.A)</h3>
+<ul>
+<li><b>Behind the baseline.</b> At least one foot must be on the ground in the correct serving area when you hit (7.A.1), neither foot may touch the court (7.A.2), and neither foot may touch outside that serving area (7.A.3). The serving areas run behind the baseline between the imaginary extensions of the sideline and the centerline (3.A.4.g).</li>
+<li><b>The baseline counts as court.</b> The casebook treats a foot touching the baseline during the serve as a service foot fault (Case 1-21). Once you have hit the ball, you can step in.</li>
+<li><b>The correct side.</b> In singles you serve from the right when your score is even and from the left when it is odd (5.A.1). In doubles, each side out starts with the player correctly positioned on the right for the team's score (5.B.2). Not sure? You may ask your opponent who the correct server is before the serve (5.C).</li>
+</ul>
+<h3>Calling the score and the 10-second rule (6.C, 6.D)</h3>
+<p>The whole score must be called before you hit the serve; serving while it is still being called is a fault (6.C.1). After the call you have 10 seconds to serve (6.D). How to call the three numbers in doubles: <a href="pickleball-rules-for-beginners.html">pickleball rules for beginners</a>.</p>
+<h3>The release (7.B)</h3>
+<ul>
+<li><b>One hand or only the paddle</b> (7.B.1). The casebook says holding the ball against the paddle face with your other hand, then letting go with both, is illegal (Case 2-24).</li>
+<li><b>No spin from the release</b> (7.B.2). Some natural rotation is expected, and you may let the ball roll off the paddle face by gravity. You can add spin with the paddle at contact. If the receiver thinks you spun the release, they may call a replay before returning (7.B.2.a).</li>
+<li><b>Visible.</b> The receiver has to be able to see the release, or they may call a replay before the return (7.B.3).</li>
+</ul>
+<h3>Volley serve vs drop serve (7.C, 7.D)</h3>
+<div class="tbl"><table><thead><tr><th>Rule</th><th>Volley serve</th><th>Drop serve</th></tr></thead><tbody>{sv_rows}</tbody></table></div>
+<p>On the drop serve, the casebook's shorthand is "Stop and Drop": at the moment of release the ball must be motionless relative to the court, with gravity the only force on it. Walking forward while you drop the ball counts as propelling it and is illegal (Case 2-26).</p>
+<h3>Where it has to land (7.E)</h3>
+<ul>
+<li>Serve to the service court diagonally opposite you. The ball must clear the opponent's non-volley zone, <b>with or without touching the net</b>, and land in the correct service court. There are no lets.</li>
+<li>A serve that lands in the kitchen is a fault (7.E.2), and so is one that lands on the kitchen line (8.C). The rules summary says a ball touching any other line is in.</li>
+<li>It's a fault if the serve hits a permanent object before landing (7.E.3), your partner or you (7.E.4), or the net post or net support system (13.B.1). If it hits the receiver or the receiver's partner before landing, the fault is on the receiving team (7.E.5).</li>
+<li>Then the <a href="pickleball-rules-for-beginners.html">two-bounce rule</a> applies: the receiver must let the serve bounce (10.A).</li>
+</ul>
+<h3>How many serves you get</h3>
+<p>One attempt per server (rules summary). In standard doubles scoring, the first server keeps serving, switching sides after each point, until the team loses a rally; then the partner serves (5.B.5, 5.B.6). At the start of each game only one player on the serving team serves before the side out (5.B). Under the provisional rally scoring option, only one player serves before a side out (14.A.5). Server numbers and the score call: <a href="pickleball-rules-cheat-sheet-2026.html">2026 rules cheat sheet</a>.</p>
+<h3>What changed in 2026</h3>
+<p>USA Pickleball's 2026 change document lists two serve changes. The word "clearly" was added to the volley serve rules (7.C.1 to 7.C.3), which it says makes them stronger and more enforceable. And the spin rule (7.B.2) now says outright that spin may be applied at paddle contact. In tournaments with a referee, the referee calls service faults and may call a replay before the return when unsure whether a serve requirement was met (20.E). The same document says the 2027 rulebook is due on or about December 15, 2026, so check back then.</p>
+<h2>How to hit a pickleball serve, step by step</h2>
+<ol>
+<li><b>Pick one serve.</b> PickleTip's Sid Parfait tells beginners to choose whichever of the volley or drop serve gives the most repeatable contact. The drop serve gives you an extra moment and removes the volley-serve swing restrictions.</li>
+<li><b>Use a routine.</b> USA Pickleball suggests the same pre-serve rhythm each time, such as bouncing the ball or tapping it with the paddle.</li>
+<li><b>Set a stable base.</b> A relaxed athletic stance with a little room behind the baseline. For a right-hander, Parfait likes the left foot slightly forward.</li>
+<li><b>Grip like a handshake,</b> firm enough that the paddle face stays predictable but without a death grip (PickleTip).</li>
+<li><b>Control the ball.</b> On a volley serve, USA Pickleball says to lift the ball slightly before release so it isn't too low at contact. On a drop serve, release from a comfortable height just in front of you on your paddle side.</li>
+<li><b>Swing from the shoulder, low to high.</b> USA Pickleball's cue is a pendulum from the shoulder rather than a wrist flick or bent elbow. PickleTip's is "up and over beats hard and flat."</li>
+<li><b>Finish through the ball</b> and stay balanced for the return (PickleTip).</li>
+</ol>
+<h3>Video: volley serve vs drop serve rules</h3>
+<div class="vgrid">{embed(SV_VIDEO[0], SV_VIDEO[1], short=False)}</div>
+<p class="meta">Steve Paranto on the Pickleball Fountain of Youth channel walks through the volley serve's three elements and the drop serve release, including the 2026 "clearly" wording. The rulebook text above is what counts.</p>
+<h2>Where to aim and which serve to hit</h2>
+<ul>
+<li><b>Deep serve.</b> USA Pickleball says a deep serve is generally most effective: it pushes the returner back and often forces a weaker return. Aim 2 to 3 feet inside the baseline for safety. The Dink's Eric Roddy calls depth the most important feature a serve can have.</li>
+<li><b>Toward the backhand,</b> or away from the receiver. USA Pickleball's power lesson suggests making the returner take a step or two sideways, so they can't move forward into the return and reach the kitchen line as easily.</li>
+<li><b>Topspin over raw speed.</b> Roddy uses topspin to roll the serve deeper and says a higher, looping topspin serve that lands deep can be as effective as a fast one. Don't overspin it, or you'll miss in the net, wide or long.</li>
+<li><b>Slice as a change-up.</b> In singles, Roddy keeps the slice serve as an occasional mix-up because overusing it helps the returner.</li>
+<li><b>Variety once you're consistent.</b> USA Pickleball lists drive, lob, inside-out and wide serves as variations to add after the basic serve is reliable.</li>
+<li><b>Beginners: aim at the middle.</b> Parfait's first target is the middle of the service box, which leaves room for small misses. Add depth later.</li>
+</ul>
+<p>Doubles vs singles: Roddy's advice is a consistent, unattackable serve in doubles and a more aggressive, deep serve in singles, where shorter returns set up easier third shots. After the serve, the serving team stays back for the return because of the two-bounce rule. What comes next: <a href="third-shot-drop.html">the third shot drop</a> and <a href="pickleball-doubles-strategy.html">doubles strategy</a>. The other side of the rally: <a href="pickleball-return-of-serve.html">pickleball return of serve</a>.</p>
+<h2>Generating more power</h2>
+<p>USA Pickleball's power lesson says serve power starts in the legs, not the arm: start in a closed stance, open the hips before the arm swings, rotate so your chest faces the net at contact, follow through over your shoulder and stay relaxed. PickleTip's Sid Parfait adds a test: hit 5 easy, 5 normal and 5 slightly faster serves, and if the fastest set breaks down, train near the speed where the motion still holds up.</p>
+<h2>Common serve mistakes</h2>
+<ul>
+<li><b>Stepping on the baseline.</b> A service foot fault (7.A.2).</li>
+<li><b>Contact above the waist or paddle head above the wrist</b> on a volley serve. Switch to a drop serve if that keeps happening.</li>
+<li><b>Tossing or pushing a drop serve</b>, or walking forward as you drop it. Stop and drop (Case 2-26).</li>
+<li><b>Spinning the ball out of your hand.</b> Add spin with the paddle, not the release (7.B.2).</li>
+<li><b>Serving before the score is fully called</b> (6.C.1).</li>
+<li><b>Swinging harder after one good serve.</b> PickleTip says a hard, flat shove is where many beginner serves fall apart; slow down and swing up.</li>
+<li><b>Aiming at the lines.</b> A missed serve is a free point (USA Pickleball). Give yourself margin.</li>
+</ul>
+<h2>Serve practice drills</h2>
+<ul>
+<li><b>30-serve test.</b> PickleTip's beginner benchmark (a coaching line, not an official standard): make 24 of 30 legal serves with the same routine, twice, before adding depth.</li>
+<li><b>Basket of balls.</b> The Dink's Roddy makes 25 serves on each side, with a cone or water bottle as a target, mixing topspin and slice.</li>
+<li><b>One-variable drill.</b> Hit 10 normal serves, change one thing (stance, contact point, swing direction), hit 10 more and compare (PickleTip).</li>
+</ul>
+<p>More: <a href="pickleball-drills.html">pickleball drills</a>, the <a href="pickleball-kitchen-rules.html">kitchen rules</a> and the <a href="pickleball-court-dimensions.html">court dimensions</a> (so you know where the service courts are).</p>
+{money_links()}
+{sv_faq_html}
+{sources([("USA Pickleball: 2026 Official Rulebook (PDF)", RULES, f"rules 3.A.4.g, 5.A.1, 5.B, 5.B.2, 5.B.5, 5.B.6, 5.C, 6.C, 6.D, 7.A to 7.E, 8.C, 10.A, 13.B.1, 14.A.5, 20.E, read {sv_checked}"),
+          ("USA Pickleball: 2026 Official Referee Casebook (PDF)", SV_CASES, f"cases 1-21, 2-24 and 2-26, read {sv_checked}"),
+          ("USA Pickleball: 2026 Rulebook Change Document (PDF)", RULES_CHANGES, f"entries 2156 (serve spin) and 2299 (volley serve, clearly), 2027 rulebook timing, read {sv_checked}"),
+          ("USA Pickleball: Basic Rules Summary (PDF, rev. 1/1/2026)", RULES_SUM, f"one serve attempt per server, read {sv_checked}"),
+          ("USA Pickleball: Top 7 pickleball serve tips", SV_USAP_TIPS, f"routine, pendulum swing, toss and drop, deep to the backhand, 2 to 3 feet inside, variations, read {sv_checked}"),
+          ("USA Pickleball: How to get max power on your pickleball serve", SV_USAP_POWER, f"closed stance, hips, rotation, serving away from the returner, read {sv_checked}"),
+          ("PickleTip: Pickleball serve for beginners (Sid Parfait)", SV_PT_BEG, f"choosing a serve, stance, grip, middle-box target, 30-serve test, read {sv_checked}"),
+          ("PickleTip: Pickleball serve mechanics (Sid Parfait)", SV_PT_MECH, f"contact, path, finish, three-speed test, one-variable drill, read {sv_checked}"),
+          ("The Dink: Pickleball serving strategy, spin and speed (Eric Roddy)", SV_DINK, f"depth, topspin, slice, singles vs doubles, basket drill, read {sv_checked}"),
+          ("YouTube: Pickleball Service Rule Clarification with Steve Paranto (Pickleball Fountain of Youth)", f"https://www.youtube.com/watch?v={SV_VIDEO[0]}", f"embedded video, checked {sv_checked}")])}
+{more("guides/how-to-serve-in-pickleball.html")}'''
+    page("guides/how-to-serve-in-pickleball.html", "How to Serve in Pickleball: 2026 Serve Rules", srv,
+         "How to serve in pickleball: 2026 USA Pickleball rules for the volley and drop serve, feet, spin and net serves, plus technique, deep targets and drills.",
+         fresh={"checked": SV_CHECKED, "compare": SV_COMPARE, "faq": sv_faq},
+         schema=[sv_faq_ld])
+
     # ----- Pickleball reset shot (Nov 11, 2026) -----
     # Evergreen technique page for the approved P2 target "pickleball reset shot". Every tip paraphrases the linked
     # USA Pickleball, The Kitchen and Pickleheads pages read on RS_CHECKED. No invented stats, heights or percentages.
@@ -1977,7 +2120,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li><b>Step and swing.</b> Following the Pickleheads cue, say "step" as the ball comes and make your first step and your swing happen together. Start slow and build up.</li>
 <li><b>High-arc return.</b> Alternate one deep, flat return with one higher, slower return, and notice how much farther forward the high one lets you get.</li>
 </ul>
-<p>More partner and solo work: <a href="pickleball-drills.html">pickleball drills</a>. The serving team's side of the same rally: <a href="third-shot-drop.html">third shot drop</a>. A paddle that suits your game: <a href="how-to-choose-a-paddle.html">how to choose a paddle</a>.</p>
+<p>More partner and solo work: <a href="pickleball-drills.html">pickleball drills</a>. The serving team's side of the same rally: <a href="how-to-serve-in-pickleball.html">how to serve</a> and the <a href="third-shot-drop.html">third shot drop</a>. A paddle that suits your game: <a href="how-to-choose-a-paddle.html">how to choose a paddle</a>.</p>
 {money_links()}
 {rt_faq_html}
 {sources([("USA Pickleball: 2026 Official Rulebook", RULES, "Rules 5.B.3, 7.E.5, 10.A, 10.B and 10.C.1"),
