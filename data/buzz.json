@@ -1,11 +1,209 @@
 {
- "updated": "2026-12-01T06:00-06:00",
- "date": "2026-12-01",
- "source_file": "dtp-newsroom/buzz-2026-12-01.json",
+ "updated": "2026-12-02T06:00-06:00",
+ "date": "2026-12-02",
+ "source_file": "dtp-newsroom/buzz-2026-12-02.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Worlds 2026 & PPA Daytona",
- "seo_desc": "PPA Worlds 2026 records, PPA Daytona Beach Open, MLP's new commissioner, MLP Asia, DUPR's rating change, Brisbane 2032 and the Olympics, and The Picklr bankruptcy, all sourced.",
+ "seo_desc": "PPA Worlds 2026 records, PPA Daytona Beach Open, MLP Asia and MLP Australia, DUPR's rating change, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "MLP Australia: the Brisbane Breakers win the 2026 title in a DreamBreaker, 21-13 over Pacific Flame, a week after Flame swept them",
+   "summary": "The Brisbane Breakers are the 2026 MLP Australia champions after beating Pacific Flame in the playoff final in Sydney on Sunday, Nov. 29: the four doubles games were split 2-2 and Brisbane won the DreamBreaker 21-13, PIKL Australia reported. Flame's Sahra Dennehy and Bee Massih won the women's doubles 11-3; Harrison Brown and captain Joey Wild saved a match point at 9-10 to take the men's doubles 12-10; Wild and Brittany Yang beat the previously unbeaten mixed pair of Massih and Lucas Pascoe; and Dennehy and Nic Malegeneas won the second mixed 11-2. In the DreamBreaker, Kat Valos went on a 4-0 run against Massih from 6-6 and Brown closed it out, per PIKL. The fourth-seeded Breakers beat Bondi 3-1 in the quarterfinals and the top-seeded Northern Crocs in a 21-14 DreamBreaker in the semifinals. It is Brisbane's second title in four seasons, Forbes reported, and comes a week after Flame beat them 3-0 in the Round 3 final on the Gold Coast; PIKL said Brisbane had not won any of the season's three earlier events.",
+   "status": "confirmed",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "PIKL Australia: The Breakers complete the fairytale",
+     "url": "https://www.pikl.com.au/news/the-breakers-complete-the-fairytale"
+    },
+    {
+     "label": "Pickleballer: Brisbane Breakers win MLP Australia title, 21-13 in the DreamBreaker",
+     "url": "https://pickleballer.world/stories/brisbane-breakers-win-mlp-australia-title-dreambreaker-pacific-flame/"
+    },
+    {
+     "label": "Forbes via Yahoo Sports: MLP Australia 2026 season wraps up with the Brisbane Breakers winning the Premier title",
+     "url": "https://sports.yahoo.com/general/articles/mlp-australia-2026-season-wraps-133050043.html"
+    },
+    {
+     "label": "World Pickleball Magazine: Swept a week earlier, the Brisbane Breakers won MLP Australia in a DreamBreaker",
+     "url": "https://worldpickleballmagazine.com/brisbane-breakers-win-mlp-australia-2026-dreambreaker-final/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Swept 3-0 one week, champions the next. Is the DreamBreaker the fairest way to settle a final, or a coin flip?",
+   "tags": [
+    "MLP",
+    "MLP Australia",
+    "Brisbane Breakers",
+    "Pacific Flame",
+    "DreamBreaker",
+    "Results"
+   ]
+  },
+  {
+   "title": "APP Tour Championships start Thursday: Ammar Wazir is 6-0 in pro singles finals, and the Atlantic Cup goes Friday 6-7 p.m. ET in a sprint-and-relay format",
+   "summary": "The APP's season finale runs Dec. 3-6 at The Fort in Fort Lauderdale, with pro singles on Thursday, mixed doubles and the Atlantic Cup on Friday, gender doubles on Saturday and gold-medal matches on Championship Sunday, per the APP's ticket page; draws had not been posted as of Tuesday morning, Pickleballer said. In an APP profile published Nov. 30, 23-year-old Ammar Wazir, a University of Illinois Chicago dental student, is 6-0 in pro singles title matches with no silver medals; his 2026 golds came in Sacramento, Chicago and Overland Park, and one of his three 2025 titles was the AARP Open in Fort Lauderdale. The APP's official Atlantic Cup page lays out the Team USA vs. Team Europe format: three women and three men a side, all mixed doubles; six eight-minute rally-scoring Sprints, with each player in two; each Sprint win is a starting point in a 24-minute Championship Relay that changes pairings every four minutes, and whoever leads when the clock runs out wins (ties go to the next rally). The APP posted that the Cup is Friday, Dec. 4, from 6 to 7 p.m. ET; CBS airs an hour on Saturday, Dec. 5, 4:30-5:30 p.m. ET. The Tour Championships are also a USA Pickleball Golden Ticket National Qualifier, and USA Pickleball's list confirms two 2027 APP stops: the Seattle Open (Apr. 1-4) and the Sacramento Open (Apr. 29-May 2).",
+   "status": "confirmed",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "APP: Crowning Moments (Ammar Wazir profile)",
+     "url": "https://www.theapp.global/news/crowning-moments-ammar-wazir"
+    },
+    {
+     "label": "APP: 2026 APP Atlantic Cup presented by Discover",
+     "url": "https://theapp.global/tour-schedule/2026-app-atlantic-cup"
+    },
+    {
+     "label": "APP shop: 2026 APP Tour Championships schedule of play",
+     "url": "https://shop.theapp.global/products/2026-app-tour-championships"
+    },
+    {
+     "label": "Pickleballer: Ammar Wazir, unbeaten in six title matches, returns to Fort Lauderdale",
+     "url": "https://pickleballer.world/stories/ammar-wazir-unbeaten-six-title-matches-app-tour-championships/"
+    },
+    {
+     "label": "APPTV on YouTube: 2026 APP Atlantic Cup format of play",
+     "url": "https://www.youtube.com/shorts/NfFsZzClkWA"
+    },
+    {
+     "label": "USA Pickleball: Eight APP Tour events named 2027 Golden Ticket National Qualifiers",
+     "url": "https://usapickleball.org/usap-news/usa-pickleball-announces-eight-app-tour-events-as-2027-golden-ticket-national-qualifiers/"
+    },
+    {
+     "label": "APP: 2027 APP Sacramento Open",
+     "url": "https://www.theapp.global/tour-schedule/2027-app-sacramento"
+    }
+   ],
+   "embeds": [
+    "https://x.com/OfficialAPPTour/status/2127900858998300724",
+    "https://x.com/OfficialAPPTour/status/2127862379622875459"
+   ],
+   "social_angle": "A dental student who has never lost a final. Does Ammar Wazir make it 7-0 in Fort Lauderdale?",
+   "tags": [
+    "APP",
+    "APP Tour Championships",
+    "Atlantic Cup",
+    "Ammar Wazir",
+    "Fort Lauderdale",
+    "Schedule"
+   ]
+  },
+  {
+   "title": "The Picklr bankruptcy: debtors move to reject the leases of two closed Texas clubs, in Conroe (The Woodlands) and Austin, and Bosse reopens the former Picklr in Danvers, Mass.",
+   "summary": "Picklr Clubs filed a second omnibus motion on Nov. 30 to reject the leases of two clubs it has closed, in Conroe, Texas (The Woodlands) and Austin, and to abandon any property left behind; the filing says the company runs about six company-operated clubs and that the closed clubs did not cover their occupancy costs (Dkt. 149). A hearing is set for Dec. 21 at 2 p.m. CT before Judge Scott W. Everett (Dkt. 151). The first omnibus motion, covering five closed clubs in Utah and Illinois, and the Naperville lease motion are set for Dec. 8. Separately, Natick-based Bosse said it is taking over the former Picklr clubs in Burlington and Danvers, Mass.: Burlington has reopened as Bosse, and Danvers, a 12-court, 31,000-square-foot club on Endicott Street, opens under the Bosse name the first week of December with the same hours, Patch reported Dec. 1. Bosse says it will share membership and prepaid-credit details directly with players.",
+   "status": "confirmed",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "Court filing (Omni): Debtors' second omnibus motion to reject leases, Dkt. 149",
+     "url": "https://casedocs.omniagentsolutions.com/cmsvol2/pub_47622/686bfbd7-6e29-42c8-b97a-41fedaf94709_149.pdf"
+    },
+    {
+     "label": "Court filing (Omni): Notice of Dec. 21 hearing, Dkt. 151",
+     "url": "https://casedocs.omniagentsolutions.com/cmsvol2/pub_47622/f9fef5ed-f412-4155-b8d8-3898f878bb40_151.pdf"
+    },
+    {
+     "label": "Patch: North Shore pickleball venue to reopen under new ownership",
+     "url": "https://patch.com/massachusetts/danvers/north-shore-pickleball-venue-reopen-under-new-ownership"
+    },
+    {
+     "label": "ElevenFlo: Picklr case analysis (Dec. 8 hearing)",
+     "url": "https://elevenflo.com/cases/picklr-inc-20229/analysis"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Two more closed Picklr clubs head to court, while a Picklr club in Massachusetts gets a new name. Has your club changed hands?",
+   "tags": [
+    "Business",
+    "The Picklr",
+    "Bankruptcy",
+    "Clubs",
+    "Bosse",
+    "Texas",
+    "Massachusetts"
+   ]
+  },
+  {
+   "title": "Courts watch: Fairfax County, Va. leaders cool on new zoning rules for backyard pickleball courts and say noise is the issue",
+   "summary": "At a Nov. 24 meeting of the Fairfax County Board of Supervisors' Land Use Policy Committee, county planning staff said new zoning rules for home pickleball courts were not the right approach because the driving issue is noise, not the court itself, FFXnow reported Nov. 30. Mount Vernon Supervisor Dan Storck agreed (\"To me, it's all about noise\") and said constituents routinely complain about pickleball noise from nearby homes. Staff acknowledged noise limits are hard to enforce: complaints must be corroborated firsthand, and police sent on calls typically don't carry noise meters. Home courts are currently regulated under general accessory-structure rules; last year the county's Board of Zoning Appeals found a front-yard court in Great Falls violated setback rules and the ban on commercial uses in residential districts.",
+   "status": "confirmed",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "FFXnow: Fairfax leaders bat down idea of zoning regulations for home pickleball courts",
+     "url": "https://www.ffxnow.com/2026/11/30/fairfax-leaders-bat-down-idea-of-zoning-regulations-for-home-pickleball-courts/"
+    },
+    {
+     "label": "Fairfax County: Land Use Policy Committee presentation on accessory structures, Nov. 24",
+     "url": "https://www.fairfaxcounty.gov/boardofsupervisors/sites/boardofsupervisors/files/Assets/documents/LUPC_Accessory-Structures_11.24.2026.pdf"
+    },
+    {
+     "label": "FOX 5 DC: Fairfax County leaders recommend against new zoning rules for residential pickleball courts",
+     "url": "https://www.fox5dc.com/news/fairfax-county-leaders-recommend-against-new-zoning-rules-residential-pickleball-courts"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Backyard court next door: should towns regulate the court, or just the noise?",
+   "tags": [
+    "Courts",
+    "Noise",
+    "Virginia",
+    "Fairfax County",
+    "Public Policy"
+   ]
+  },
+  {
+   "title": "Gear: Taiwan's J-Star, a carbon-fiber and drone-frame maker, files two pickleball paddle patents and plans to mold paddles at a planned Houston plant",
+   "summary": "J-Star Holding (Nasdaq: YMAT) said Nov. 30 that it filed two patent applications on Nov. 27: one for a hollow interlocking skeleton design for composite pickleball paddles, built around its internal I-Beam structure, and one for an automated microcellular one-shot molding process that it says replaces manual layup and segmented core-to-shell assembly. The Taichung company says the approach brings structural ideas from its drone airframes to paddles and is meant to give consistent weight, core thickness and rebound from unit to unit. It plans compact paddle-molding cells alongside drone production at a planned Houston facility and says it is in talks with existing brand customers. These are patent applications and plans, not a paddle on sale.",
+   "status": "confirmed",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "GlobeNewswire: J-Star Holding extends UAV structural technologies into carbon fiber pickleball racquets",
+     "url": "https://www.globenewswire.com/news-release/2026/11/30/3411950/0/en/j-star-holding-extends-uav-structural-technologies-into-carbon-fiber-pickleball-racquets-with-two-new-patent-applications.html"
+    },
+    {
+     "label": "Pickleballer: J-Star files carbon-fiber pickleball paddle patents",
+     "url": "https://pickleballer.world/stories/j-star-files-carbon-fiber-pickleball-paddle-patents-houston/"
+    },
+    {
+     "label": "Pickleball News Asia: Taiwan's J-Star files patents on new paddle tech",
+     "url": "https://pickleballnewsasia.com/taiwans-j-star-files-patents/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Drone engineering meets paddle making. Would you pay more for a Made-in-USA paddle?",
+   "tags": [
+    "Gear",
+    "Paddles",
+    "Manufacturing",
+    "J-Star",
+    "Houston",
+    "Business"
+   ]
+  },
+  {
+   "title": "Listen: Blaine Hovenier joins PicklePod to talk herniated-disc recovery, the new prize-money model and the cost of chasing a pro career",
+   "summary": "On The Dink's PicklePod, released Dec. 1, Blaine Hovenier tells host Nico about recovering from a herniated disc and what the new prize-money model could mean for pro pickleball, per the episode notes. They also cover what a tour career costs, how players find partners, whether rising juniors will have an easier path than pros who fund themselves, PPA Toronto and a round of Guess My DUPR. The episode is titled \"Who's Leaving the PPA? Blaine Hovenier Names Names\"; any player moves discussed are Hovenier's opinions, not announcements.",
+   "status": "confirmed",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "The Dink: Who's Leaving the PPA? Blaine Hovenier Names Names (PicklePod)",
+     "url": "https://newsletter.thedinkpickleball.com/podcast/who-s-leaving-the-ppa-blaine-hovenier-names-names/fc7f2f8f-717b-4ada-be98-0d782789e00a"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "What does it really cost to chase a pro pickleball career? Hovenier gets honest on PicklePod.",
+   "tags": [
+    "Podcasts",
+    "PicklePod",
+    "Blaine Hovenier",
+    "Media",
+    "PPA"
+   ]
+  },
   {
    "title": "MLP Asia confirms its Finals bracket and a US$219,000 season purse, with US$71,175 and championship rings for the first champion",
    "summary": "MLP Asia's official bracket has the top-seeded Hong Kong Cannons (4-0, 11 points) against THE DOTS TOKYO (2-2, 5 points) and the second-seeded Viet Panthers (3-1, 9 points) against the Dragon Warriors (2-2, 6 points) in the Dec. 11 semifinals at Tomaz Pickleball Club in Kuala Lumpur, starting at 6 p.m. local time; the Cannons and Panthers, as the top two, each drew their opponent at random from the third- and fourth-place teams, the league said. The season's US$219,000 prize pool is shared by all six teams, with US$71,175 and championship rings for the winner of the Dec. 12 final. Playoff ties go to the first team to win three games, with a DreamBreaker at 2-2. Pickleball.com lists the Panthers' Kaitlyn Christian and Tama Shimabukuro (both 7-1), the Cannons' Hong Kit Wong (6-0) and Armaan Bhatia (6-1) and the Malayan Stripes' Xiao Yi Wang-Beckvall (6-2) among the season's top performers. Pickleballer's season review notes two of the six home nights were played in Kuala Lumpur after the league's visa agency failed to file work visas for Hong Kong's Nov. 14 match day, as MLP Asia said at the time. Tickets are not on sale yet.",
@@ -2130,134 +2328,6 @@
     "Podcast",
     "The Dink",
     "Zane Navratil"
-   ]
-  },
-  {
-   "title": "MLP names Tanner Groff its new commissioner, moving over from running events for the PPA Tour",
-   "summary": "Major League Pickleball named Tanner Groff its commissioner on Monday, Nov. 16, per the league. Groff, most recently Pickleball Inc.'s senior vice president of events, helped build the PPA Challenger Series (more than 30 events a year) and the Powerball Amateur State Championship Series. As commissioner he runs all MLP league operations, with a focus on owner relations and on-court competition. Chief tour officer Zach Gallin takes over MLP event operations, production, fan experience and financials, and Courtney Johnson was promoted to senior director of team competition for MLP and senior director of officiating for the PPA. Former commissioner Samin Odhwani stays on as a strategic advisor, per pickleball.com. MLP says more 2027 season information is coming in the next few weeks.",
-   "status": "confirmed",
-   "date": "2026-11-17",
-   "sources": [
-    {
-     "label": "MLP: Major League Pickleball names Tanner Groff commissioner",
-     "url": "https://majorleaguepickleball.co/news/major-league-pickleball-names-tanner-groff-commissioner/"
-    },
-    {
-     "label": "pickleball.com: Tanner Groff named MLP commissioner",
-     "url": "https://pickleball.com/news/tanner-groff-named-mlp-commissioner"
-    },
-    {
-     "label": "The Kitchen: Major League Pickleball names Tanner Groff new commissioner",
-     "url": "https://thekitchenpickle.com/blogs/news/major-league-pickleball-new-commissioner-tanner-groff/"
-    },
-    {
-     "label": "MLP on X: Tanner Groff named commissioner",
-     "url": "https://x.com/MajorLeaguePB/status/2122472204331880517"
-    }
-   ],
-   "embeds": [
-    "https://x.com/MajorLeaguePB/status/2122472204331880517"
-   ],
-   "social_angle": "Business post: 'MLP has a new commissioner: Tanner Groff, the PPA exec who built the Challenger Series. 2027 season details are due in the next few weeks.' Quote the MLP post.",
-   "tags": [
-    "MLP",
-    "Business",
-    "Tanner Groff",
-    "Pickleball Inc."
-   ]
-  },
-  {
-   "title": "Brisbane 2032 organizers say pickleball won't be considered for the Olympics because the sport has no recognized international federation",
-   "summary": "The Brisbane 2032 organizing committee told ABC News (Australia) that pickleball will not be considered for the 2032 Olympic program because it doesn't meet the criteria, including having a recognized international federation. The same ABC profile reported that committee president Andrew Liveris holds an interest in almost 70% of the equity in the holding company behind PPA Tour Australia, whose president is his son Anthony; Liveris declared a potential conflict in 2024 and declined to answer the ABC's questions about pickleball. The IOC only adds sports governed by IOC-recognized federations, and no pickleball body has that recognition yet, per World Pickleball Magazine and The Kitchen. The Kitchen notes the IOC's final vote on the Brisbane program is set for April 2027.",
-   "status": "confirmed",
-   "date": "2026-11-17",
-   "sources": [
-    {
-     "label": "ABC News: Andrew Liveris, Brisbane 2032 and pickleball conflicts",
-     "url": "https://www.abc.net.au/news/2026-11-16/andrew-liveris-brisbane-olympics-profile/107379516"
-    },
-    {
-     "label": "The Kitchen: Pickleball won't be considered for the 2032 Brisbane Olympics",
-     "url": "https://thekitchenpickle.com/blogs/news/pickleball-brisbane-2032-olympics-andrew-liveris-ppa-tour-australia/"
-    },
-    {
-     "label": "World Pickleball Magazine: Brisbane 2032 will not consider pickleball",
-     "url": "https://worldpickleballmagazine.com/brisbane-2032-will-not-consider-pickleball/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Explainer post: 'No Olympics in 2032. Brisbane's organizers say pickleball doesn't qualify, because the sport still has no IOC-recognized federation.' Link The Kitchen or WPM. Keep the Liveris stake factual and attributed to the ABC.",
-   "tags": [
-    "Olympics",
-    "Brisbane 2032",
-    "PPA Tour Australia",
-    "Governance"
-   ]
-  },
-  {
-   "title": "PPA Daytona Beach Open: Matt Burkhardt qualifies in two events, Johns plays only mixed, and the round of 64 starts today",
-   "summary": "Main-draw play at the Proton Daytona Beach Open starts today, Tuesday, Nov. 17, at Pictona at Holly Hill, Fla. Per the PPA, coverage starts at noon ET (11 a.m. CT) daily through Sunday; the round of 64 and round of 32 are in the PickleballTV app, and the round of 16 through Championship Sunday is on PickleballTV. Monday's qualifying sent Matt Burkhardt through in both men's singles (second of 37, behind Armaan Jiwa Mawji) and men's doubles with Mike Radermacher, per World Pickleball Magazine. Alvi Regalado, a day after winning the APP Arizona Open, finished 21st in the singles qualifier without a win, per WPM. Ben Johns is playing only mixed, with Anna Leigh Waters as the top seeds, and a Worlds-final rematch with Jorja and JW Johnson is possible in Saturday's semifinal, per WPM, citing the PPA's draw show. Fourth seed John Lucian Goins opens his bid for a third straight singles title today against qualifier Jemere Plummer, per WPM.",
-   "status": "confirmed",
-   "date": "2026-11-17",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Daytona qualifying, draws and week ahead",
-     "url": "https://worldpickleballmagazine.com/daytona-beach-open-2026-qualifying-burkhardt-wade-powell/"
-    },
-    {
-     "label": "PPA Tour on X: Daytona broadcast schedule",
-     "url": "https://x.com/PPAtour/status/2122386058843496912"
-    },
-    {
-     "label": "PPA Tour on X: What to watch for at the Proton Daytona Beach Open",
-     "url": "https://x.com/PPAtour/status/2122441132588367974"
-    },
-    {
-     "label": "PPA Tour on YouTube: Daytona draw reveal show",
-     "url": "https://www.youtube.com/watch?v=l9Z1wO2dUNs"
-    },
-    {
-     "label": "PPA Tour: Proton Daytona Beach Open event page",
-     "url": "https://www.ppatour.com/events/2026/proton-daytona-beach-open/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2122386058843496912"
-   ],
-   "social_angle": "Day-one post: 'Daytona main draw starts today. Johns is here for mixed only, with Waters. Goins starts his three-straight bid vs. a qualifier.' Quote the PPA broadcast post for where to watch.",
-   "tags": [
-    "PPA",
-    "Daytona Beach Open",
-    "Matt Burkhardt",
-    "Ben Johns",
-    "John Lucian Goins",
-    "How to watch"
-   ],
-   "links": [
-    {
-     "href": "/guides/how-to-watch-pro-pickleball",
-     "label": "How to watch the Proton Daytona Beach Open"
-    }
-   ]
-  },
-  {
-   "title": "Courts watch: Scotts Valley, Calif. council takes up noise and parking complaints about the Skypark pickleball courts Wednesday",
-   "summary": "The Scotts Valley City Council will discuss the pickleball courts at Skypark, which have drawn neighbor complaints about noise and parking, at its 6 p.m. meeting on Wednesday, Nov. 18, Bay City News reported. The city added a reservation system in 2024 and, in August, started a pilot with an 8 p.m. closing time and earlier lights-out. It is surveying neighbors and players this week, staff say options for courts elsewhere are limited and talks with school districts about shared courts are underway, and the Parks and Recreation Commission revisits the issue in December, per the report.",
-   "status": "confirmed",
-   "date": "2026-11-17",
-   "sources": [
-    {
-     "label": "Local News Matters (Bay City News): Scotts Valley council to discuss controversial pickleball courts",
-     "url": "https://localnewsmatters.org/2026/11/16/scotts-valley-pickleball-courts-noise-complaints/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Community post: 'Another town, another pickleball noise fight: Scotts Valley, Calif. weighs what to do about its Skypark courts Wednesday.' Link the story.",
-   "tags": [
-    "Courts",
-    "Noise",
-    "Scotts Valley",
-    "California"
    ]
   }
  ]
