@@ -2485,48 +2485,80 @@ def make(page, e, fmt, PP, cur, ph):
     WT_UN_LIVE = "https://usapickleballnationals.com/livestream/"
     WT_NC_MLP = "https://majorleaguepickleball.co/news/match-schedule-for-mlp-nations-cup-released/"
     WT_NC_UP = "https://worlds.unitedpickleball.com/nations-cup"
+    # Dec 2, 2026 refresh: APP Tour Championships (Dec 3-6) and MLP Asia Finals (Dec 11-12). Every fact read on the
+    # linked official page on WT_DEC_CHECKED. APP watch rows sit in data-start attributes with no data-tz, which the APP's
+    # own watch script reads as America/New_York (ET); Pickleballer's how-to-watch story also lists them as Eastern.
+    # CT = ET minus one hour; MYT (Kuala Lumpur) = UTC+8, so 6 p.m. MYT = 5 a.m. ET = 4 a.m. CT (arithmetic only).
+    WT_DEC_CHECKED = "2026-12-02"
+    wt_dec_checked = _dt.date.fromisoformat(WT_DEC_CHECKED).strftime("%B %-d, %Y")
+    WT_APP_EV = "https://theapp.global/tour-schedule/2026-app-tour-championships"
+    WT_APP_AC = "https://theapp.global/tour-schedule/2026-app-atlantic-cup"
+    WT_APP_ROS = "https://www.theapp.global/news/2026-atlantic-cup-rosters-announced"
+    WT_APP_WAZ = "https://www.theapp.global/news/crowning-moments-ammar-wazir"
+    WT_APP_X = "https://x.com/OfficialAPPTour/status/2127900858998300724"
+    WT_APP_YT = "https://www.youtube.com/@TheAPPTour/streams"
+    WT_AC_YT = "https://www.youtube.com/watch?v=KBL0fMyg5vg"
+    WT_APP_PB = "https://pickleballer.world/stories/app-tour-championships-fort-lauderdale-how-to-watch/"
+    WT_MA_BR = "https://mlp-asia.com/mlp-asia-finals-bracket-revealed/"
+    WT_MA_TV = "https://mlp-asia.com/broadcast/"
+    WT_MA_YT = "https://www.youtube.com/@PPAxMLPasia/streams"
     WT_WHO = [
-        ("PPA Tour", "PickleballTV streams every round of every event", "Select rounds on Tennis Channel, FS1 and FS2 in the PPA's 2026 schedule; CBS carried Championship Sunday at the Carvana Masters in January. No Tennis Channel window is listed for the Proton Daytona Beach Open.", WT_PPA_TV),
+        ("PPA Tour", "PickleballTV streams every round of every event", "Select rounds on Tennis Channel, FS1 and FS2 in the PPA's 2026 schedule, including all four TV days of the Veolia Malibu Showcase (Dec 17–20); CBS carried Championship Sunday at the Carvana Masters in January.", WT_PPA_TV),
         ("Major League Pickleball (MLP)", "PickleballTV", "MLP reports 2026 records on CBS (733K viewers, NYC Finals, Aug. 30) and FS1 (146K, Orlando, Aug. 1)", WT_MLP),
-        ("APP Tour", "APPTV on YouTube (Players Court) and ESPN+ (Championship Court)", "National windows on ESPN2 and CBS Sports Network at some 2026 events", WT_APP_DET),
+        ("APP Tour", "APPTV on YouTube (free, Chex Mix Players Court) and ESPN+ (Championship Court)", "Tour Championships: CBS airs the Atlantic Cup Dec 5; ESPN2 windows Dec 20 and 27", WT_APP_EV),
+        ("MLP Asia", "PPA x MLP Asia on YouTube (global), plus regional partners", "Regional partners only: Migu and Youku (China), ViuTVsix (Hong Kong), TBS Sports (Japan), Tonton (Malaysia), True Visions Now (Thailand), FPT Play, SCTV and VTVcab (Vietnam). No US TV listed.", WT_MA_TV),
         ("USA Pickleball Nationals", "VS Sports livestreams and records every match", "None listed", WT_UN_LIVE),
     ]
-    # Official PPA watch-page windows, all Eastern. CT is one hour earlier (arithmetic only).
-    WT_DAYTONA = [
-        ("Mon Nov 16", "Pro qualifiers · 20+ courts", "YouTube", "8 a.m.–4 p.m. ET (7 a.m.–3 p.m. CT)"),
-        ("Tue Nov 17", "Round of 64 · Humana Championship Court", "PickleballTV App", "12–8 p.m. ET (11 a.m.–7 p.m. CT)"),
-        ("Tue Nov 17", "Round of 64 · Carvana Grandstand + more pro courts", "YouTube", "12–8 p.m. ET (11 a.m.–7 p.m. CT)"),
-        ("Wed Nov 18", "Round of 32 · Humana Championship Court", "PickleballTV App", "12–8 p.m. ET (11 a.m.–7 p.m. CT)"),
-        ("Wed Nov 18", "Round of 32 · Carvana Grandstand + more pro courts", "YouTube", "12–8 p.m. ET (11 a.m.–7 p.m. CT)"),
-        ("Thu Nov 19", "Round of 16", "PickleballTV", "12–8 p.m. ET (11 a.m.–7 p.m. CT)"),
-        ("Fri Nov 20", "Quarterfinals", "PickleballTV", "12–8 p.m. ET (11 a.m.–7 p.m. CT)"),
-        ("Sat Nov 21", "Semifinals", "PickleballTV", "12–8 p.m. ET (11 a.m.–7 p.m. CT)"),
-        ("Sun Nov 22", "Championship Sunday", "PickleballTV", "12–5 p.m. ET (11 a.m.–4 p.m. CT)"),
+    # Official APP event-page watch rows (ET), plus the APP's own Atlantic Cup post and CBS listing.
+    WT_APP = [
+        ("Thu Dec 3", "Event opens at The Fort", "No stream or TV window listed", "—"),
+        ("Fri Dec 4", "Mixed doubles · Chex Mix Players Court", "YouTube (APPTV), free", "10 a.m.–4 p.m. ET (9 a.m.–3 p.m. CT)"),
+        ("Fri Dec 4", "Atlantic Cup: USA vs. Europe, played live at The Fort", "APPTV YouTube stream scheduled for 6 p.m. ET", "6–7 p.m. ET (5–6 p.m. CT)"),
+        ("Sat Dec 5", "Gender doubles · Chex Mix Players Court", "YouTube (APPTV), free", "8 a.m.–1 p.m. ET (7 a.m.–12 p.m. CT)"),
+        ("Sat Dec 5", "Gender doubles gold-medal matches · Championship Court", "ESPN+", "2–6 p.m. ET (1–5 p.m. CT)"),
+        ("Sat Dec 5", "Atlantic Cup, one-hour broadcast", "CBS", "4:30–5:30 p.m. ET (3:30–4:30 p.m. CT)"),
+        ("Sun Dec 6", "Bronze-medal matches · Chex Mix Players Court", "YouTube (APPTV), free", "8 a.m.–12 p.m. ET (7–11 a.m. CT)"),
+        ("Sun Dec 6", "Gold-medal matches · Championship Court", "ESPN+", "10 a.m.–4 p.m. ET (9 a.m.–3 p.m. CT)"),
+        ("Sun Dec 20", "2026 APP Tour Championships on ESPN2", "ESPN2", "7–9 p.m. ET (6–8 p.m. CT)"),
+        ("Sun Dec 27", "2026 APP Tour Championships on ESPN2", "ESPN2", "7–9 p.m. ET (6–8 p.m. CT)"),
+    ]
+    WT_MLPA = [
+        ("Fri Dec 11", "Semifinals: Hong Kong Cannons vs. THE DOTS TOKYO, then Viet Panthers vs. Dragon Warriors", "PPA x MLP Asia YouTube (global); regional partners", "From 6 p.m. Kuala Lumpur time (5 a.m. ET / 4 a.m. CT Friday)"),
+        ("Sat Dec 12", "Super Saturday: final and bronze-medal match", "PPA x MLP Asia YouTube (global); regional partners", "Start time not listed yet"),
     ]
     WT_NEXT = [
-        ("Dec 3–6", "APP Tour Championships, Fort Lauderdale, FL", "On the APP's 2026 nationally televised calendar"),
-        ("Dec 17–20", "PPA Veolia Malibu Showcase, Malibu, CA", "PickleballTV every day, plus Tennis Channel all four days"),
+        ("Dec 3–6", "APP Tour Championships, Fort Lauderdale, FL", "YouTube (APPTV) and ESPN+; Atlantic Cup on CBS Dec 5", WT_APP_EV),
+        ("Dec 11–12", "MLP Asia Finals, Kuala Lumpur, Malaysia", "PPA x MLP Asia YouTube and regional partners", WT_MA_TV),
+        ("Dec 17–20", "PPA Veolia Malibu Showcase, Malibu, CA", "PickleballTV every day, plus Tennis Channel all four days", WT_PPA_TV),
+        ("Dec 20 and 27", "APP Tour Championships on ESPN2", "ESPN2, 7–9 p.m. ET (6–8 p.m. CT)", WT_APP_EV),
     ]
     wt_who_rows = "".join(f'<tr><th scope="row">{e(t)}</th><td>{e(s)}</td><td>{e(n)}</td><td><a href="{e(u)}" target="_blank" rel="noopener">source</a></td></tr>' for t, s, n, u in WT_WHO)
-    wt_day_rows = "".join(f'<tr><th scope="row">{e(d)}</th><td>{e(w)}</td><td>{e(c)}</td><td>{e(t)}</td></tr>' for d, w, c, t in WT_DAYTONA)
-    wt_next_rows = "".join(f'<tr><th scope="row">{e(d)}</th><td>{e(w)}</td><td>{e(c)}</td></tr>' for d, w, c in WT_NEXT)
+    wt_app_rows = "".join(f'<tr><th scope="row">{e(d)}</th><td>{e(w)}</td><td>{e(c)}</td><td>{e(t)}</td></tr>' for d, w, c, t in WT_APP)
+    wt_mlpa_rows = "".join(f'<tr><th scope="row">{e(d)}</th><td>{e(w)}</td><td>{e(c)}</td><td>{e(t)}</td></tr>' for d, w, c, t in WT_MLPA)
+    wt_next_rows = "".join(f'<tr><th scope="row">{e(d)}</th><td>{e(w)}</td><td>{e(c)}</td><td><a href="{e(u)}" target="_blank" rel="noopener">source</a></td></tr>' for d, w, c, u in WT_NEXT)
     wt_faq = [
-        ("How do I watch PPA pickleball this week?",
-         "The Proton Daytona Beach Open streams on the PPA's published windows, all in ET: YouTube Monday 8 a.m.–4 p.m. for qualifying; PickleballTV App and YouTube Tuesday–Wednesday, 12–8 p.m.; PickleballTV Thursday–Saturday 12–8 p.m. and Sunday finals 12–5 p.m. Windows can move."),
-        ("Where is the Proton Daytona Beach Open, and when is it?",
-         "November 16–22, 2026, at Pictona at Holly Hill, 1060 Ridgewood Ave, Holly Hill, Florida 32117, per the official PPA event page. It is a 1,000-point PPA Open with a listed $1,063,327 total payout, including appearance fees."),
-        ("Is the Daytona Beach Open on Tennis Channel?",
-         "No. The PPA watch schedule, read November 17, 2026, does not list a Tennis Channel window for this event. The next listed Tennis Channel windows are at the Veolia Malibu Showcase, December 17–20, 2026."),
-        ("What time does Daytona coverage start?",
-         "The PPA event page lists first serve at 8 a.m. ET Monday, November 16, and 10 a.m. ET Tuesday through Sunday. Featured broadcast windows on the PPA watch page start at 12 p.m. ET Tuesday through Sunday. Confirm that day's order of play."),
+        ("How can I watch the APP Tour Championships 2026?",
+         "The APP lists free YouTube (APPTV) streams from the Chex Mix Players Court: mixed doubles Friday, Dec. 4, 10 a.m.–4 p.m. ET; gender doubles Saturday, Dec. 5, 8 a.m.–1 p.m. ET; and bronze-medal matches Sunday, Dec. 6, 8 a.m.–noon ET. Gold-medal matches on the Championship Court are on ESPN+, Saturday 2–6 p.m. ET and Sunday 10 a.m.–4 p.m. ET. CT is one hour earlier."),
+        ("When and where are the 2026 APP Tour Championships?",
+         "December 3–6, 2026, at The Fort in Fort Lauderdale, Florida, the APP's global headquarters, per the official event page. It is the APP Tour's season-ending event, with US$125,000 in listed prize money."),
+        ("Is the APP Atlantic Cup on TV?",
+         "Yes. USA plays Europe at The Fort on Friday, Dec. 4, from 6 to 7 p.m. ET, per the APP Tour. CBS airs it from 4:30 to 5:30 p.m. ET (3:30–4:30 p.m. CT) on Saturday, Dec. 5, per the APP. APPTV also has a YouTube stream scheduled for Friday at 6 p.m. ET."),
+        ("How does the Atlantic Cup work?",
+         "Two teams of six (three women, three men), all mixed doubles. Six eight-minute Sprints with rally scoring come first; each Sprint win is a starting point in a 24-minute Championship Relay with new pairings every four minutes. The team leading when the clock expires wins; if tied, the next rally wins the Cup."),
+        ("Is the APP Tour Championships on ESPN2?",
+         "Yes, later. The APP event page lists the 2026 APP Tour Championships on ESPN2 on Sunday, Dec. 20 and Sunday, Dec. 27, 7–9 p.m. ET (6–8 p.m. CT). Live gold-medal matches Dec. 5–6 are on ESPN+."),
+        ("How can I watch the MLP Asia Finals?",
+         "MLP Asia's broadcast page lists the PPA x MLP Asia YouTube channel for all regions, plus regional partners in China, Hong Kong, Japan, Malaysia, Thailand and Vietnam. It says all matches are broadcast live with replays on demand. No US TV channel is listed."),
+        ("When are the MLP Asia Finals?",
+         "Semifinals are Friday, Dec. 11, at Tomaz Pickleball Club in Kuala Lumpur from 6 p.m. local time (5 a.m. ET, 4 a.m. CT): Hong Kong Cannons vs. THE DOTS TOKYO, then Viet Panthers vs. Dragon Warriors. The final and bronze-medal match are on Super Saturday, Dec. 12; MLP Asia has not listed a start time for that day yet."),
+        ("How much prize money is at the MLP Asia Finals?",
+         "MLP Asia says the season's US$219,000 prize pool is shared across all six teams, with US$71,175 and MLP Asia 2026 championship rings for the champion."),
         ("Is PickleballTV free?",
          "Partly. PickleballTV's site, read November 17, 2026, bills a free 24/7 channel with no sign-up, also on Prime Video, The Roku Channel, Samsung TV Plus and more. Every court, full replays and DVR features need the paid PickleballTV app."),
         ("How much does the PickleballTV app cost?",
          "The official PickleballTV plans page, plus the App Store and Google Play listings, read November 17, 2026, list full access at $5.99 a month or $59.99 a year, with a 30-day free trial. Listings say the app streams up to six courts live per event, plus replays."),
         ("What channel is pro pickleball on?",
-         "Most pro pickleball streams on PickleballTV. In 2026 the PPA also put select rounds on Tennis Channel, FS1 and FS2, and CBS aired the Carvana Masters final. MLP aired on CBS and FS1. The APP Tour uses ESPN+, APPTV on YouTube, and some ESPN2 and CBS Sports Network windows."),
-        ("How can I watch USA Pickleball Nationals 2026?",
-         "The official Nationals site said every match at the 2026 Oceanview USA Pickleball National Championships, October 31 to November 8 in San Diego, was livestreamed and recorded by VS Sports."),
+         "Most PPA and MLP pickleball streams on PickleballTV, with select PPA rounds on Tennis Channel, FS1 and FS2; CBS aired the Carvana Masters final and MLP aired on CBS and FS1. The APP Tour uses free YouTube (APPTV), ESPN+, and some ESPN2 and CBS windows. MLP Asia streams on the PPA x MLP Asia YouTube channel."),
     ]
     wt_faq_html, wt_faq_ld = faq(wt_faq)
     import os as _os
@@ -2535,101 +2567,126 @@ def make(page, e, fmt, PP, cur, ph):
     build_day = _dt.date.fromisoformat(_bd) if _bd else _dt.datetime.now(_ZI("America/Chicago")).date()
     _built = build_day.strftime("%B %-d, %Y")
     _sat, _sun = _dt.date(2026, 11, 7), _dt.date(2026, 11, 8)  # used by the Worlds page below
-    _d_start, _d_end = _dt.date(2026, 11, 16), _dt.date(2026, 11, 22)
-    _d_rounds = {
-        _dt.date(2026, 11, 16): "pro qualifying, published on YouTube from 8 a.m. to 4 p.m. ET",
-        _dt.date(2026, 11, 17): "the round of 64: PickleballTV App for Humana Championship Court and YouTube for the Carvana Grandstand and more pro courts, 12–8 p.m. ET",
-        _dt.date(2026, 11, 18): "the round of 32: PickleballTV App for Humana Championship Court and YouTube for the Carvana Grandstand and more pro courts, 12–8 p.m. ET",
-        _dt.date(2026, 11, 19): "the round of 16 on PickleballTV, 12–8 p.m. ET",
-        _dt.date(2026, 11, 20): "quarterfinals on PickleballTV, 12–8 p.m. ET",
-        _dt.date(2026, 11, 21): "semifinals on PickleballTV, 12–8 p.m. ET",
-        _dt.date(2026, 11, 22): "Championship Sunday on PickleballTV, 12–5 p.m. ET",
+    _a_start, _a_end = _dt.date(2026, 12, 3), _dt.date(2026, 12, 6)
+    _m_start, _m_end = _dt.date(2026, 12, 11), _dt.date(2026, 12, 12)
+    _a_days = {
+        _dt.date(2026, 12, 3): "the event opens at The Fort; the APP lists no stream or TV window today",
+        _dt.date(2026, 12, 4): "mixed doubles free on YouTube (APPTV), 10 a.m.–4 p.m. ET (9 a.m.–3 p.m. CT), then the Atlantic Cup, 6–7 p.m. ET (5–6 p.m. CT)",
+        _dt.date(2026, 12, 5): "gender doubles free on YouTube (APPTV), 8 a.m.–1 p.m. ET; gold-medal matches on ESPN+, 2–6 p.m. ET; the Atlantic Cup on CBS, 4:30–5:30 p.m. ET (3:30–4:30 p.m. CT)",
+        _dt.date(2026, 12, 6): "bronze-medal matches free on YouTube (APPTV), 8 a.m.–noon ET, and gold-medal matches on ESPN+, 10 a.m.–4 p.m. ET (9 a.m.–3 p.m. CT)",
     }
-    if _d_start <= build_day <= _d_end:
-        today_round = _d_rounds[build_day]
-        wt_lead = (f'<p><b>Page built {_built}.</b> This week is the <b>Proton Daytona Beach Open</b> at Pictona at Holly Hill in Holly Hill, Florida (November 16–22, 2026). '
-                   f'Today on the published schedule: {today_round}. Windows can move — confirm on the {ext(WT_PPA, "PPA watch page")}.</p>')
-        wt_week_note = f'This page was built {_built}, during the Proton Daytona Beach Open (November 16–22). Today\'s published session is listed in the table.'
-        wt_bucket = "during"
-    elif build_day < _d_start:
-        wt_lead = (f'<p><b>Page built {_built}.</b> The next listed PPA event is the <b>Proton Daytona Beach Open</b>, November 16–22, 2026, at Pictona at Holly Hill in Holly Hill, Florida. '
-                   f'Published watch windows are in the table below, from the {ext(WT_PPA, "PPA watch page")}. They can move.</p>')
-        wt_week_note = f'This page was built {_built}, before the Proton Daytona Beach Open opens November 16.'
-        wt_bucket = "before"
+    if build_day < _a_start:
+        wt_lead = (f'<p><b>Page built {_built}.</b> Next up: the <b>2026 APP Tour Championships</b>, December 3–6 at The Fort in Fort Lauderdale, Florida, '
+                   f'with the <b>APP Atlantic Cup</b> (USA vs. Europe) on Friday night, December 4. Then the <b>MLP Asia Finals</b>, December 11–12 in Kuala Lumpur. '
+                   f'Windows are below in ET and CT. They can move, so confirm on the {ext(WT_APP_EV, "APP event page")} on the day.</p>')
+        wt_bucket = "before-app"
+    elif build_day <= _a_end:
+        wt_lead = (f'<p><b>Page built {_built}.</b> This week is the <b>2026 APP Tour Championships</b> at The Fort in Fort Lauderdale (December 3–6). '
+                   f'Today on the APP\'s published schedule: {_a_days[build_day]}. Confirm on the {ext(WT_APP_EV, "APP event page")}.</p>')
+        wt_bucket = "during-app"
+    elif build_day < _m_start:
+        wt_lead = (f'<p><b>Page built {_built}.</b> The 2026 APP Tour Championships ended December 6; the APP lists ESPN2 windows on December 20 and 27. '
+                   f'Next up: the <b>MLP Asia Finals</b>, December 11–12 at Tomaz Pickleball Club in Kuala Lumpur, on the PPA x MLP Asia YouTube channel.</p>')
+        wt_bucket = "before-mlpa"
+    elif build_day <= _m_end:
+        wt_lead = (f'<p><b>Page built {_built}.</b> The <b>MLP Asia Finals</b> are on now at Tomaz Pickleball Club in Kuala Lumpur (December 11–12), '
+                   f'streaming on the {ext(WT_MA_YT, "PPA x MLP Asia YouTube channel")}. Check the {ext(WT_MA_TV, "MLP Asia broadcast page")} for your region.</p>')
+        wt_bucket = "during-mlpa"
     else:
-        wt_lead = (f'<p><b>Page built {_built}, after Championship Sunday.</b> The Proton Daytona Beach Open ran November 16–22, 2026, at Pictona at Holly Hill. '
-                   f'The published windows below were on the {ext(WT_PPA, "PPA watch page")} when we read it on {wt_checked}. Later events are in the coming-up table.</p>')
-        wt_week_note = f'This page was built {_built}, after the Proton Daytona Beach Open (November 16–22, 2026).'
-        wt_bucket = "after"
-    watch = f'''<h1>How to watch PPA pickleball on TV and streaming (2026)</h1>
-<p class="meta">Where the PPA Tour, Major League Pickleball, the APP Tour and USA Pickleball Nationals stream and air, from the tours' own pages and the PickleballTV listings, read {wt_checked}. Broadcast windows move, so confirm on the linked schedule before you tune in. Times below follow the official PPA listings in Eastern (ET); Central (CT) is one hour earlier.</p>
+        wt_lead = (f'<p><b>Page built {_built}, after the MLP Asia Finals.</b> The next listed PPA event is the Veolia Malibu Showcase, December 17–20, '
+                   f'on PickleballTV and Tennis Channel, per the {ext(WT_PPA_TV, "PPA TV schedule")}. The APP lists ESPN2 windows for its Tour Championships on December 20 and 27.</p>')
+        wt_bucket = "after-mlpa"
+    watch = f'''<h1>How to watch pro pickleball: APP Tour Championships and MLP Asia Finals (2026)</h1>
+<p class="meta">Where the APP Tour, MLP Asia, the PPA Tour, Major League Pickleball and USA Pickleball Nationals stream and air, from the tours' own pages, read {wt_dec_checked} for the APP Tour Championships and MLP Asia Finals and {wt_checked} for PickleballTV. Broadcast windows move, so confirm on the linked schedule before you tune in. Times are Eastern (ET) with Central (CT) alongside; CT is one hour earlier.</p>
 {wt_lead}
 <h2>The short answer</h2>
 <ul>
-<li><b>This week — how to watch PPA pickleball:</b> the {ext(WT_PPA_EV, "Proton Daytona Beach Open")} runs <b>November 16–22, 2026</b> at Pictona at Holly Hill in Holly Hill, Florida. The {ext(WT_PPA, "PPA watch page")} lists <b>YouTube</b> for Monday qualifying and for Tuesday–Wednesday outer courts, the <b>PickleballTV app</b> for Tuesday–Wednesday Championship Court, and <b>PickleballTV</b> from the round of 16 through Championship Sunday. It does not list Tennis Channel for this event.</li>
-<li><b>PPA Tour and MLP in general:</b> stream on <b>PickleballTV</b>. The PPA says PickleballTV streams every round of every Carvana PPA Tour event, with select rounds on national TV at some stops — not this one, on the schedule we read.</li>
-<li><b>APP Tour:</b> <b>ESPN+</b> for Championship Court and <b>APPTV on YouTube</b> for the Players Court, per the {ext(WT_APP_DET, "APP")}.</li>
+<li><b>APP Tour Championships (Dec 3–6, Fort Lauderdale):</b> free <b>YouTube (APPTV)</b> streams from the Chex Mix Players Court Friday through Sunday, and <b>ESPN+</b> for gold-medal matches Saturday and Sunday, per the {ext(WT_APP_EV, "APP event page")}. The <b>Atlantic Cup</b> is Friday, Dec. 4, 6–7 p.m. ET, and airs on <b>CBS</b> Saturday, Dec. 5, 4:30–5:30 p.m. ET (3:30–4:30 p.m. CT). <a href="#app-tour-championships">Full schedule</a>.</li>
+<li><b>MLP Asia Finals (Dec 11–12, Kuala Lumpur):</b> the {ext(WT_MA_TV, "MLP Asia broadcast page")} lists the <b>PPA x MLP Asia YouTube</b> channel worldwide, plus regional partners. Semifinals start at 6 p.m. local time Friday, Dec. 11 (4 a.m. CT). <a href="#mlp-asia-finals">Bracket and times</a>.</li>
+<li><b>PPA Tour and MLP in general:</b> stream on <b>PickleballTV</b>. The PPA says PickleballTV streams every round of every Carvana PPA Tour event, with select rounds on national TV at some stops. Next up: the Veolia Malibu Showcase, December 17–20, on PickleballTV and Tennis Channel.</li>
 <li><b>USA Pickleball Nationals 2026</b> (October 31–November 8): every match was livestreamed and recorded by <b>VS Sports</b>, per the {ext(WT_UN_LIVE, "official Nationals site")}.</li>
 </ul>
-<h2 id="daytona">How to watch the Proton Daytona Beach Open (Nov 16–22)</h2>
-<p>The official event page lists a <b>1,000-point</b> PPA Open with a <b>$1,063,327</b> total payout, including appearance fees, at <b>Pictona at Holly Hill</b>, 1060 Ridgewood Ave, Holly Hill, FL 32117. {wt_week_note} Use these steps, then confirm the day's window — the PPA says windows are subject to change.</p>
+<h2 id="app-tour-championships">How to watch the APP Tour Championships 2026 (Dec 3–6)</h2>
+<p>The 2026 APP Tour Championships are the APP Tour's season-ending event, December 3–6, 2026, at <b>The Fort</b> in Fort Lauderdale, Florida, the APP's global headquarters. The {ext(WT_APP_EV, "official event page")} lists <b>US$125,000</b> in prize money, and the program also includes AARP Champions, AARP Masters, the Humana Cup and USA Pickleball Golden Ticket play. The APP has not posted a full match-by-match schedule; the broadcast windows below are what it lists.</p>
 <ol>
-<li><b>Check the official schedule</b> on the {ext(WT_PPA, "PPA watch page")} or the {ext(WT_PPA_EV, "event page")} before you tune in.</li>
-<li><b>Monday, November 16, qualifying:</b> watch on <b>YouTube</b>, 8 a.m.–4 p.m. ET (7 a.m.–3 p.m. CT). The event page lists first serve at 8 a.m. ET.</li>
-<li><b>Tuesday–Wednesday, rounds of 64 and 32:</b> <b>PickleballTV App</b> for Humana Championship Court and <b>YouTube</b> for the Carvana Grandstand and more pro courts, both 12–8 p.m. ET (11 a.m.–7 p.m. CT). First serve is listed at 10 a.m. ET.</li>
-<li><b>Thursday–Saturday, round of 16 through semifinals:</b> watch on <b>PickleballTV</b>, 12–8 p.m. ET (11 a.m.–7 p.m. CT).</li>
-<li><b>Sunday, November 22, Championship Sunday:</b> watch on <b>PickleballTV</b>, 12–5 p.m. ET (11 a.m.–4 p.m. CT).</li>
+<li><b>Thursday, December 3:</b> the event opens. The APP lists no stream or TV window.</li>
+<li><b>Friday, December 4:</b> mixed doubles from the Chex Mix Players Court, free on {ext(WT_APP_YT, "APPTV on YouTube")}, 10 a.m.–4 p.m. ET (9 a.m.–3 p.m. CT). The Atlantic Cup follows at night.</li>
+<li><b>Saturday, December 5:</b> gender doubles free on YouTube, 8 a.m.–1 p.m. ET (7 a.m.–12 p.m. CT); gender doubles gold-medal matches on <b>ESPN+</b>, 2–6 p.m. ET (1–5 p.m. CT); the Atlantic Cup on <b>CBS</b>, 4:30–5:30 p.m. ET.</li>
+<li><b>Sunday, December 6:</b> bronze-medal matches free on YouTube, 8 a.m.–noon ET (7–11 a.m. CT), and gold-medal matches on <b>ESPN+</b>, 10 a.m.–4 p.m. ET (9 a.m.–3 p.m. CT).</li>
+<li><b>Later on ESPN2:</b> the APP lists the 2026 APP Tour Championships on ESPN2 Sunday, December 20 and Sunday, December 27, 7–9 p.m. ET (6–8 p.m. CT).</li>
 </ol>
-<p>Early-round YouTube courts have run on the official {ext(WT_YT_SC, "PPA Streamed Courts")} channel. The {ext(WT_YT_PPA, "PPA Tour YouTube channel")} carries tour shows, including the draw reveal below.</p>
-<div class="tbl"><table><thead><tr><th>Day</th><th>Session</th><th>Where to watch</th><th>Published window</th></tr></thead><tbody>{wt_day_rows}</tbody></table></div>
-<p class="meta">Source: {ext(WT_PPA, "PPA watch page")} and {ext(WT_PPA_TV, "PPA TV schedule")}, read {wt_checked}. The event page also lists first serve at 8 a.m. ET Monday and 10 a.m. ET Tuesday–Sunday (local time at Holly Hill, which is Eastern in November). Those first-serve times are earlier than the featured broadcast windows on Tuesday through Sunday.</p>
-<h2 id="video">Draw reveal</h2>
-<p>The official PPA Tour YouTube channel posted this draw reveal show for the Proton Daytona Beach Open. It is a primer for the week, not a live court stream.</p>
-{embed("l9Z1wO2dUNs", "Draws are SET for the Proton Daytona Beach Open | Draw Reveal Show | Ensure Max Protein", short=False)}
+<div class="tbl"><table><thead><tr><th>Day</th><th>Session</th><th>Where to watch</th><th>Published window</th></tr></thead><tbody>{wt_app_rows}</tbody></table></div>
+<p class="meta">Source: the watch schedule on the {ext(WT_APP_EV, "APP event page")}, read {wt_dec_checked}. The APP's page shows these times in Eastern by default, and {ext(WT_APP_PB, "Pickleballer")} lists the same windows in ET. CT is our arithmetic. The Atlantic Cup row is from the {ext(WT_APP_X, "APP Tour's December 1 post")} and the {ext(WT_AC_YT, "APPTV YouTube listing")}; the CBS row is from the {ext(WT_APP_AC, "Atlantic Cup page")}.</p>
+<p><b>Who to watch:</b> the APP says men's singles pro Ammar Wazir, a dental student, is a perfect <b>6-0 in title matches</b> with zero silver medals, including 2026 golds in Sacramento, Chicago and Overland Park ({ext(WT_APP_WAZ, "APP profile")}).</p>
+<h3 id="atlantic-cup">APP Atlantic Cup 2026: USA vs. Europe</h3>
+<p>The 2026 APP Atlantic Cup presented by Discover is <b>Friday, December 4, 6–7 p.m. ET (5–6 p.m. CT)</b> at The Fort, per the {ext(WT_APP_X, "APP Tour")}; a Friday Tour Championships general admission ticket gets you in. <b>CBS airs it Saturday, December 5, 4:30–5:30 p.m. ET (3:30–4:30 p.m. CT)</b>, so the TV hour is the day after it is played ({ext(WT_APP_ROS, "APP roster announcement")}). The {ext(WT_APP_AC, "Atlantic Cup page")} says its own YouTube livestream link is still to be confirmed; APPTV has a {ext(WT_AC_YT, "YouTube stream")} scheduled for Friday at 6 p.m. ET.</p>
+<ul>
+<li><b>Teams:</b> USA and Europe, six players each (three women, three men). Every match is mixed doubles.</li>
+<li><b>Six Sprints:</b> eight-minute mixed doubles games with a new pairing each time; every player plays exactly two. Rally scoring, and a tie goes to a Golden Rally.</li>
+<li><b>Championship Relay:</b> each Sprint win is a starting point, so winning four Sprints means starting the Relay up 4–2. The Relay is a 24-minute mixed doubles match with new pairings every four minutes. Whoever leads when the clock runs out wins the Cup; if it is tied, the next rally wins.</li>
+</ul>
+<p>Rosters, ages and coaches are in the {ext(WT_APP_ROS, "APP's roster announcement")}.</p>
+<h2 id="mlp-asia-finals">How to watch the MLP Asia Finals (Dec 11–12)</h2>
+<p>The first MLP Asia Finals are at <b>Tomaz Pickleball Club in Kuala Lumpur</b>, Malaysia, per the {ext(WT_MA_BR, "official bracket announcement")}. The top two teams, Hong Kong Cannons and Viet Panthers, each drew an opponent at random from the third- and fourth-place teams.</p>
+<ul>
+<li><b>Semifinal 1:</b> Hong Kong Cannons (4-0 in the regular season, 11 points) vs. THE DOTS TOKYO. The two did not meet in the regular season.</li>
+<li><b>Semifinal 2:</b> Viet Panthers vs. Dragon Warriors, a rematch of the Panthers' 4-0 sweep two weeks earlier.</li>
+<li><b>Super Saturday, December 12:</b> the semifinal winners play the final and the losers play for bronze. Playoff matches go to the first team to win three games; at 2-2, a DreamBreaker decides it.</li>
+<li><b>Purse:</b> the season's <b>US$219,000</b> prize pool is shared across all six teams, with <b>US$71,175</b> and MLP Asia 2026 championship rings for the champion.</li>
+</ul>
+<div class="tbl"><table><thead><tr><th>Day</th><th>Matches</th><th>Where to watch</th><th>Start</th></tr></thead><tbody>{wt_mlpa_rows}</tbody></table></div>
+<p><b>Where to watch:</b> the {ext(WT_MA_TV, "MLP Asia broadcast page")} lists the {ext(WT_MA_YT, "PPA x MLP Asia YouTube channel")} for all regions, and says all matches are broadcast live with replays on demand. Regional partners: Migu and Youku (China), ViuTVsix (Hong Kong), TBS Sports (Japan), Tonton (Malaysia), True Visions Now (Thailand), and FPT Play, SCTV and VTVcab (Vietnam). No US TV channel is listed. Kuala Lumpur is 14 hours ahead of CT, so Friday's 6 p.m. start is 4 a.m. CT Friday morning. MLP Asia has not listed a Super Saturday start time yet, and says tickets go on sale soon.</p>
+<p>More on the season in our <a href="../buzz.html">pickleball Buzz</a> feed.</p>
 <h2>Who streams what</h2>
 <div class="tbl"><table><thead><tr><th>Tour or event</th><th>Streaming</th><th>National TV</th><th>Source</th></tr></thead><tbody>{wt_who_rows}</tbody></table></div>
-<p>The CBS window at the Carvana Masters ran 12 to 2 p.m. ET on Championship Sunday in January 2026, per {ext(WT_CBS, "Pickleball.com")}. MLP's viewer numbers are from its {ext(WT_MLP, "October 28, 2026 release")}.</p>
+<p>The CBS window at the Carvana Masters ran 12 to 2 p.m. ET on Championship Sunday in January 2026, per {ext(WT_CBS, "Pickleball.com")}. MLP's viewer numbers are from its {ext(WT_MLP, "October 28, 2026 release")}. The APP posts exact channels and times for each stop, like its {ext(WT_APP_OP, "Overland Park Championship Sunday post")} (APPTV, ESPN+ and ESPN2).</p>
 <h2>PickleballTV: free channel vs the app</h2>
 <p><b>The free channel.</b> {ext(WT_PBTV, "PickleballTV")}, read {wt_checked}, bills itself as live, 24/7 and free, with no sign-up required, and says it is also on <b>Prime Video, The Roku Channel, Samsung TV Plus and more</b>. The app listings describe a free FAST channel that carries selected matches and original shows.</p>
 <p><b>The paid app.</b> The official {ext(WT_PLANS, "PickleballTV plans page")}, plus the {ext(WT_IOS, "App Store")} and {ext(WT_PLAY, "Google Play")} listings, read {wt_checked}, say full access costs <b>$5.99 a month or $59.99 a year</b>, with a 30-day free trial. Paid access adds up to six live courts per event, full replays on demand, and pause and rewind. The listings say it covers more than 3,000 live hours from 32 PPA and MLP tournaments a year.</p>
-<p>So if you only want the feature court, the free channel may be enough. If you want to follow one player on an outer court, or rewatch a match, you need the app.</p>
-<h2>Coming up after Daytona</h2>
-<div class="tbl"><table><thead><tr><th>Dates</th><th>Event</th><th>Coverage listed</th></tr></thead><tbody>{wt_next_rows}</tbody></table></div>
-<p>PPA rows are from the {ext(WT_PPA_TV, "PPA TV schedule")}. APP rows are from the APP's {ext(WT_APP_CAL, "2026 nationally televised calendar")}. The APP posts exact channels and times in a broadcast post during each event, like its {ext(WT_APP_OP, "Overland Park Championship Sunday post")} (APPTV, ESPN+ and ESPN2). Full pro calendar: <a href="../tournaments.html">upcoming tournaments</a>.</p>
+<p>So if you only want the feature court, the free channel may be enough. If you want to follow one player on an outer court, or rewatch a match, you need the app. PickleballTV is for the PPA and MLP; the APP Tour streams on its own APPTV YouTube channel and ESPN+.</p>
+<h2>Coming up</h2>
+<div class="tbl"><table><thead><tr><th>Dates</th><th>Event</th><th>Coverage listed</th><th>Source</th></tr></thead><tbody>{wt_next_rows}</tbody></table></div>
+<p>Full pro calendar: <a href="../tournaments.html">upcoming tournaments</a>.</p>
 <h2>Recently completed</h2>
-<p>The <a href="../events/mlp-nations-cup-2026.html">MLP Nations Cup</a> final was Sunday, November 1, 2026 at Brookhaven Country Club in Farmers Branch, Texas. Team USA beat Latin America 3-0. Matches streamed on PickleballTV. <a href="../events/opendoor-pickleball-world-championships.html">PPA Worlds 2026</a> ran November 2–8 at the same club; the pro main draw streamed on PickleballTV, and the Celebrity Pro-Am aired on Tennis Channel and PickleballTV on November 5, 7 to 9 p.m. CT. <a href="../events/usa-pickleball-nationals-2026.html">USA Pickleball Nationals 2026</a> ran October 31–November 8 in San Diego, with every match on VS Sports.</p>
+<p>The PPA's <b>Proton Daytona Beach Open</b> ran November 16–22, 2026, at Pictona at Holly Hill in Holly Hill, Florida, with the round of 16 through Championship Sunday on PickleballTV ({ext(WT_PPA_EV, "PPA event page")}). The <a href="../events/mlp-nations-cup-2026.html">MLP Nations Cup</a> final was Sunday, November 1, 2026 at Brookhaven Country Club in Farmers Branch, Texas. Team USA beat Latin America 3-0. Matches streamed on PickleballTV. <a href="../events/opendoor-pickleball-world-championships.html">PPA Worlds 2026</a> ran November 2–8 at the same club; the pro main draw streamed on PickleballTV, and the Celebrity Pro-Am aired on Tennis Channel and PickleballTV on November 5, 7 to 9 p.m. CT. <a href="../events/usa-pickleball-nationals-2026.html">USA Pickleball Nationals 2026</a> ran October 31–November 8 in San Diego, with every match on VS Sports.</p>
 <h2>Tips</h2>
 <ul>
-<li><b>Check the time zone.</b> The PPA lists Daytona windows in ET. This page also shows CT, one hour earlier. United Pickleball's Worlds pages listed CT.</li>
-<li><b>Look for the official schedule on the day.</b> Order of play and court assignments come out shortly before each day, so a match you want may land on an outer court that only the paid app or a YouTube court carries.</li>
-<li><b>Replays:</b> the PickleballTV app has on-demand replays, and VS Sports recorded every 2026 Nationals match.</li>
+<li><b>Check the time zone.</b> The APP and PPA list windows in ET; this page also shows CT, one hour earlier. MLP Asia lists Kuala Lumpur time, 13 hours ahead of ET and 14 ahead of CT in December.</li>
+<li><b>Look for the official schedule on the day.</b> Order of play and court assignments come out shortly before each day, so a match you want may land on a court that only a YouTube stream or the paid app carries.</li>
+<li><b>Replays:</b> APPTV says every APP stream and replay is free on YouTube, MLP Asia says its matches have replays on demand, and the PickleballTV app has on-demand replays for PPA and MLP.</li>
 </ul>
 <h2>Gear while you watch</h2>
 <p>Seen a paddle you like on the broadcast? Our <a href="../pro-paddles.html">pro paddles page</a> lists what the pros use. Then check the <a href="/discount-codes">pickleball discount codes</a> and today's <a href="../deals.html">paddle deals</a> before you pay full price.</p>
 {wt_faq_html}
-{sources([("PPA Tour: Watch pro pickleball", WT_PPA, f"Daytona windows in ET, PickleballTV and YouTube, no Tennis Channel listed for this event, read {wt_checked}"),
-          ("PPA Tour: TV schedule", WT_PPA_TV, f"Daytona and Veolia Malibu Showcase windows, read {wt_checked}"),
-          ("PPA Tour: Proton Daytona Beach Open", WT_PPA_EV, f"dates, Pictona at Holly Hill address, 1,000-point Open, $1,063,327 payout, first-serve times, read {wt_checked}"),
+{sources([("APP: 2026 APP Tour Championships", WT_APP_EV, f"dates, The Fort, US$125,000 prize money, event program, YouTube/ESPN+/ESPN2 watch windows (ET), read {wt_dec_checked}"),
+          ("APP: 2026 APP Atlantic Cup presented by Discover", WT_APP_AC, f"CBS Dec 5, 4:30–5:30 p.m. ET, format, Friday admission, YouTube link to be confirmed, read {wt_dec_checked}"),
+          ("APP Tour on X: Atlantic Cup, Fri Dec 4, 6–7 pm ET", WT_APP_X, "official post, December 1, 2026"),
+          ("APPTV on YouTube: 2026 APP Atlantic Cup, December 4", WT_AC_YT, f"scheduled stream, 6 p.m. ET, read {wt_dec_checked}"),
+          ("APPTV on YouTube: streams", WT_APP_YT, "official APP streams and replays"),
+          ("APP: Atlantic Cup rosters announced", WT_APP_ROS, f"USA vs. Europe Friday night Dec 4, CBS Saturday Dec 5, rosters, read {wt_dec_checked}"),
+          ("APP: Crowning Moments, Ammar Wazir", WT_APP_WAZ, f"6-0 in title matches, read {wt_dec_checked}"),
+          ("Pickleballer: APP Tour Championships, how to watch", WT_APP_PB, "same APP windows listed in Eastern, November 28, 2026"),
+          ("MLP Asia: MLP Asia Finals bracket revealed", WT_MA_BR, f"semifinals, Super Saturday, format, US$219,000 pool and US$71,175 champion share, 6 p.m. local start, November 29, 2026, read {wt_dec_checked}"),
+          ("MLP Asia: Broadcast", WT_MA_TV, f"PPA x MLP Asia YouTube and regional partners, read {wt_dec_checked}"),
+          ("PPA Tour: TV schedule", WT_PPA_TV, f"Veolia Malibu Showcase PickleballTV and Tennis Channel windows, read {wt_dec_checked}"),
+          ("PPA Tour: Watch pro pickleball", WT_PPA, f"PickleballTV and YouTube, read {wt_checked}"),
+          ("PPA Tour: Proton Daytona Beach Open", WT_PPA_EV, f"dates and venue, read {wt_checked}"),
           ("PickleballTV", WT_PBTV, f"free 24/7 channel, no sign-up, Prime Video, The Roku Channel, Samsung TV Plus and more, read {wt_checked}"),
           ("PickleballTV plans", WT_PLANS, f"$5.99/month or $59.99/year, read {wt_checked}"),
           ("PickleballTV on the App Store", WT_IOS, f"app prices, 30-day trial and features, read {wt_checked}"),
           ("PickleballTV on Google Play", WT_PLAY, f"app prices, 30-day trial and features, read {wt_checked}"),
-          ("PPA Streamed Courts on YouTube", WT_YT_SC, "official outer-court live streams"),
-          ("PPA Tour on YouTube: Daytona draw reveal", "https://www.youtube.com/watch?v=l9Z1wO2dUNs", "official draw reveal show, checked November 17, 2026"),
           ("Pickleball.com: Carvana Masters broadcast schedule", WT_CBS, "CBS window, January 13, 2026"),
           ("Major League Pickleball: Houston Hammers release", WT_MLP, "2026 CBS and FS1 viewership, October 28, 2026"),
           ("Major League Pickleball: Nations Cup match schedule", WT_NC_MLP, "semifinal and final times (CT) and PickleballTV, read October 31, 2026"),
           ("United Pickleball: MLP Nations Cup", WT_NC_UP, "PickleballTV windows for Sunday semifinals and final (CT), read October 31, 2026"),
           ("United Pickleball: Worlds pro play", WT_UP_PRO, "Worlds windows in CT"),
-          ("APP: 2026 APP Tour evolution", WT_APP_CAL, "2026 nationally televised calendar, December 23, 2025"),
-          ("APP: Detroit Open preview", WT_APP_DET, "ESPN+, APPTV on YouTube, ESPN2 and CBS Sports Network, August 19, 2026"),
           ("APP: Championship Sunday from Overland Park", WT_APP_OP, "APPTV, ESPN+ and ESPN2, September 20, 2026"),
           ("USA Pickleball Nationals: Livestream", WT_UN_LIVE, "VS Sports livestream and recordings")])}
 {gift_pages.holiday_note("watch")}
 {more("guides/how-to-watch-pro-pickleball.html")}'''
-    page("guides/how-to-watch-pro-pickleball.html", "How to watch PPA pickleball: Daytona, PickleballTV and streaming (2026)", watch,
-         "How to watch PPA pickleball at the Proton Daytona Beach Open (Nov 16–22, 2026): YouTube, the PickleballTV app and PickleballTV, plus the free PickleballTV channel vs the $5.99 app.",
-         fresh={"checked": WT_CHECKED, "who": WT_WHO, "daytona": WT_DAYTONA, "next": WT_NEXT, "faq": wt_faq, "weekend_bucket": wt_bucket},
+    page("guides/how-to-watch-pro-pickleball.html", "How to watch APP Tour Championships 2026 and MLP Asia Finals", watch,
+         "How to watch the APP Tour Championships (Dec 3–6) on YouTube, ESPN+ and CBS, and the MLP Asia Finals (Dec 11–12) on YouTube, with ET and CT times.",
+         fresh={"checked": WT_CHECKED, "dec_checked": WT_DEC_CHECKED, "who": WT_WHO, "app": WT_APP, "mlpa": WT_MLPA, "next": WT_NEXT, "faq": wt_faq, "weekend_bucket": wt_bucket},
          schema=[wt_faq_ld])
 
     # ----- PPA Worlds 2026 -----
