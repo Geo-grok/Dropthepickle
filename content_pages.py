@@ -562,6 +562,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li>The highest point of the paddle head must <b>clearly</b> not be above the server's wrist joint at contact (7.C.2).</li>
 <li>The ball must <b>clearly</b> be no higher than the server's waist at contact (7.C.3).</li>
 </ul>
+<p>Serve technique, the drop serve and where to aim: <a href="how-to-serve-in-pickleball.html">how to serve in pickleball</a>.</p>
 <h2>Confirmed 2026 changes</h2>
 <p>Each item below is listed in the USA Pickleball 2026 Rulebook Change Document.</p>
 <ul>
@@ -1244,7 +1245,7 @@ def make(page, e, fmt, PP, cur, ph):
 <h3>3. Cross Court Drops</h3>
 <p>Your partner stands at the kitchen line. You stand behind the baseline, cross-court. Hit drop shots to your partner, who returns the ball deep to your baseline. The key rule: don't move forward after your shot. Stay back and keep hitting drops. Aim for 10 to 20 good drops in a row, then switch. In a game, the drop is the soft third shot that buys you time to move up. USA Pickleball's <a href="{DR_USAP3}" target="_blank" rel="noopener">third shot guide</a> suggests going cross-court because that path crosses the lowest part of the net. Full technique, drop vs drive and more drills: <a href="third-shot-drop.html">third shot drop guide</a>.</p>
 <h3>4. Serving From a Basket</h3>
-<p>Take a basket of balls and serve from one side until it's empty, focusing on consistency and placement. Collect the balls and repeat from the other side. This is the one you can do alone. Need a refresher on where a legal serve has to land? See the <a href="pickleball-rules-for-beginners.html">rules for beginners</a>.</p>
+<p>Take a basket of balls and serve from one side until it's empty, focusing on consistency and placement. Collect the balls and repeat from the other side. This is the one you can do alone. Need a refresher on where a legal serve has to land? See the <a href="pickleball-rules-for-beginners.html">rules for beginners</a>, or our guide on <a href="how-to-serve-in-pickleball.html">how to serve in pickleball</a> for technique and where to aim.</p>
 <h2>Five 2-person drills from PlayPickleball</h2>
 <h3>5. Dink Dink Bang</h3>
 <p>Both players at the kitchen line. Hit three dinks, then the fourth shot is a speed-up and the fifth is a reset, then go back to dinking. The pattern is "dink, dink, dink, bang, reset," and PlayPickleball says it covers almost every kitchen-line shot. For the soft block after the bang, see <a href="pickleball-reset.html">how to hit a reset</a>.</p>
@@ -2280,7 +2281,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li><b>Court:</b> pickleball is 20 x 44 ft for singles and doubles; a doubles tennis court is 78 x 36 ft.</li>
 <li><b>Net:</b> pickleball is 34 in at the center, tennis 36 in.</li>
 <li><b>Gear:</b> a solid paddle and a perforated ball vs a strung racket and a felt ball.</li>
-<li><b>Serve:</b> underhand, one try in pickleball; tennis gives you a second serve.</li>
+<li><b>Serve:</b> underhand, one try in pickleball; tennis gives you a second serve. More: <a href="how-to-serve-in-pickleball.html">how to serve in pickleball</a>.</li>
 <li><b>Scoring:</b> games to 11, win by 2 (serving side scores) vs 15-30-40 games and six-game sets.</li>
 <li><b>Rules tennis doesn't have:</b> the two-bounce rule and the 7-ft kitchen.</li>
 </ul>
