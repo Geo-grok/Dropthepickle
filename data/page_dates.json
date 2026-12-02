@@ -20,8 +20,8 @@
   "v": 3
  },
  "best-16mm-paddles.html": {
-  "hash": "305b8b6c5b003244884d43468199c8ab221024c4133a946ba2abe0bb97b97aa2",
-  "updated": "2026-11-26",
+  "hash": "39ba1a1da3e8f9514f5b49c13dc692c6aaca3929d73b38e9670630ab930c78b5",
+  "updated": "2026-12-02",
   "v": 3
  },
  "best-crbn-paddles.html": {
@@ -30,8 +30,8 @@
   "v": 3
  },
  "best-elongated-paddles.html": {
-  "hash": "2a944456895612b30a99bca62b682f982445e4d199429b9f8d331e1ff208c52c",
-  "updated": "2026-11-26",
+  "hash": "2ca756689bc4a84e33676279a405e5edb709dcf0f59c29a673b7ee9bba7a182b",
+  "updated": "2026-12-02",
   "v": 3
  },
  "best-engage-paddles.html": {
@@ -40,8 +40,8 @@
   "v": 3
  },
  "best-full-foam-paddles.html": {
-  "hash": "79b668ac0545bb3081c26f27ff0158eb6439798e46c395e727307cf67b66df9b",
-  "updated": "2026-11-29",
+  "hash": "e7878f3d8a9aff5064f483ff85234f2db122704d370b9a6055eba38671d1b41e",
+  "updated": "2026-12-02",
   "v": 3
  },
  "best-gearbox-paddles.html": {
@@ -65,8 +65,8 @@
   "v": 3
  },
  "best-paddles-for-control.html": {
-  "hash": "822c9d2ee62216ad223a90a8c4f80587cc44de0ddb8cdf7c85205d9c9c6d50a4",
-  "updated": "2026-11-21",
+  "hash": "693b62633adea317be0059fa1a315ff7817ceed977af15170e85ccebb2574398",
+  "updated": "2026-12-02",
   "v": 3
  },
  "best-paddles-for-power.html": {
@@ -75,8 +75,8 @@
   "v": 3
  },
  "best-paddles-for-tennis-players.html": {
-  "hash": "ffa7bfb38ac1beb68962143026fdfb8ed22f08f430036d2a4b7f281d181cbd96",
-  "updated": "2026-11-26",
+  "hash": "0b3c6bd72f6a049471038da7371a93665a01f8e79fcab1be82e0f1823ebd2927",
+  "updated": "2026-12-02",
   "v": 3
  },
  "best-paddletek-paddles.html": {
@@ -90,28 +90,13 @@
   "v": 3
  },
  "best-six-zero-paddles.html": {
-  "hash": "6102a3b2722c394e1cb7b20fe5d9311df669b6f6ae2d9dec462043f08b64aa53",
-  "updated": "2026-11-29",
+  "hash": "4f6422a9d45f80f9e2f5974e72837cd5c621e02ddaaed3a85d45a4f68cdbefb0",
+  "updated": "2026-12-02",
   "v": 3
  },
  "buzz.html": {
-  "hash": "5d904c10ba5c25db307aa317e25b52a7b7661713a8a526fb3de36bf30b3851f0",
-  "updated": "2026-11-30",
-  "v": 3
- },
- "buzz/2026-11-16-app-arizona-open-41st-seed-alvi-regalado-wins.html": {
-  "hash": "0c1177c14f061097a2daab30f1f87888c24addb1cbdd2fcfdc4537f0e2f26614",
-  "updated": "2026-11-17",
-  "v": 3
- },
- "buzz/2026-11-16-picklr-bankruptcy-debtors-move-reject-five-more-closed.html": {
-  "hash": "db9de95b9f022f1570f99c388d8549fa5820dea2706d865b7cd740561ab21fb5",
-  "updated": "2026-11-17",
-  "v": 3
- },
- "buzz/2026-11-16-ppa-daytona-beach-open-starts-today-pictona-bright.html": {
-  "hash": "b6c8ddede9d49fe3529537f286167b04adc1ae007a279a71ce08bf2bd6543db7",
-  "updated": "2026-11-19",
+  "hash": "5865c89ba6eec964772c5681b3af27ca9dc71183f9d824ce6f10a418bb9c77f3",
+  "updated": "2026-12-02",
   "v": 3
  },
  "buzz/2026-11-17-brisbane-2032-organizers-say-pickleball-wont-be-considered.html": {
@@ -459,6 +444,31 @@
   "updated": "2026-11-30",
   "v": 3
  },
+ "buzz/2026-12-01-asia-watch-bangkok-opens-three-new-public-pickleball.html": {
+  "hash": "2c48b38a66985639fa28a55a430d5c7b696caa2fa8d3e2e7b2679e9c8840e163",
+  "updated": "2026-12-02",
+  "v": 3
+ },
+ "buzz/2026-12-01-gear-five-new-paddles-landed-over-thanksgiving-week.html": {
+  "hash": "959f27c18e04b5b43a467067d05b57578fc1f15fa29eabcbbebe993845941cb5",
+  "updated": "2026-12-02",
+  "v": 3
+ },
+ "buzz/2026-12-01-how-watch-app-tour-championships-atlantic-cup-free.html": {
+  "hash": "eb32229a5eaf1aa2ff01f88a1993784ffaa1335763b57343a5f77e1d96383c2b",
+  "updated": "2026-12-02",
+  "v": 3
+ },
+ "buzz/2026-12-01-mlp-asia-confirms-its-finals-bracket-us-219.html": {
+  "hash": "2ac517e48a8b757048c4be8939176e6e287ba3a0ea51159a9777532bb9461be4",
+  "updated": "2026-12-02",
+  "v": 3
+ },
+ "buzz/2026-12-01-watch-listen-ben-johns-tries-michelin-star-indian.html": {
+  "hash": "6e83aab89d1f61a4c5b9c95aa45471bc5d1401171776aebea051387c3e38c64c",
+  "updated": "2026-12-02",
+  "v": 3
+ },
  "community.html": {
   "hash": "c5e0093436989dc224d4ee6455aaef5392e2596fdb531da6f76646902b06a5fd",
   "updated": "2026-10-15",
@@ -480,8 +490,8 @@
   "v": 3
  },
  "deals.html": {
-  "hash": "e8b1b5472bc43041d79f070795e820bca52852599f16e6c381438e9edfc14085",
-  "updated": "2026-11-29",
+  "hash": "a989fdd22834f06883be6a29b16a96bb1ebd403838e87964e5f4339194567640",
+  "updated": "2026-12-02",
   "v": 3
  },
  "deals/black-friday-pickleball-deals-2026.html": {
@@ -495,8 +505,8 @@
   "v": 3
  },
  "discount-codes.html": {
-  "hash": "72626e625180409cc401a737817c26ed968a59087a5e05d54cb525822a9d2eb7",
-  "updated": "2026-11-24",
+  "hash": "7cc56c55182356b57e6549b4d9d4668932b16c27bdf5e71df25a4102017b3d19",
+  "updated": "2026-12-02",
   "v": 3
  },
  "discount-codes/11six24.html": {
@@ -630,8 +640,8 @@
   "v": 3
  },
  "discount-codes/enhance.html": {
-  "hash": "6fb75dc47fa9f97a64b8492a996ff016de8cb5b86add606e423e4d9a6439b1c4",
-  "updated": "2026-10-31",
+  "hash": "cd10bf04dd761497ed458555e35d9ae6d0ab41872a2fa45e46e5e992ebc49bc1",
+  "updated": "2026-12-02",
   "v": 3
  },
  "discount-codes/erne.html": {
@@ -1140,8 +1150,8 @@
   "v": 3
  },
  "guides.html": {
-  "hash": "1a9d714f0001e5dd8b1c94bf1ec70d428928d66a9d40c16d077b05b81a7ec50b",
-  "updated": "2026-11-30",
+  "hash": "26e661c77bac4e59666725179f48f139f073890f73a69c43371b4c0cbef26b1a",
+  "updated": "2026-12-02",
   "v": 3
  },
  "guides/best-paddles-under-100.html": {
@@ -1177,6 +1187,11 @@
  "guides/how-to-read-dupr-ratings.html": {
   "hash": "43d0bb10b4b04d7051a1026b50bfe9a85a558f70e41606cc9164d470f37b3cdb",
   "updated": "2026-11-07",
+  "v": 3
+ },
+ "guides/how-to-serve-in-pickleball.html": {
+  "hash": "b9bd8a592ab9dda9b9f80d36cdd06078f9f9403967c4ecb95ac127eda713c25d",
+  "updated": "2026-12-02",
   "v": 3
  },
  "guides/how-to-watch-pro-pickleball.html": {
@@ -1285,13 +1300,13 @@
   "v": 3
  },
  "index.html": {
-  "hash": "a721a54a39799a9df1cf4d4f75472292936dd52ae349ae7d8067498521e345f1",
-  "updated": "2026-11-30",
+  "hash": "a4936fa182f5ccc4cdd6e83ec5d3a4eb27aeaad3792878894edd313925802bed",
+  "updated": "2026-12-02",
   "v": 3
  },
  "news.html": {
-  "hash": "6ecfbf280893fce66394c315d3e9312398f8f2239dae8b03ca83c283783b3733",
-  "updated": "2026-11-30",
+  "hash": "dccbaf00485ccac7be5f203e283481f4336eb329389688377625985422b83b68",
+  "updated": "2026-12-02",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
@@ -1410,8 +1425,8 @@
   "v": 3
  },
  "paddle-quiz.html": {
-  "hash": "e1a96588ceeeeab9ccb9d4c6eff3498b064a7ee0d561d87a680d3478fd4f3907",
-  "updated": "2026-11-26",
+  "hash": "9305b9e8dda13517adde0c76fbf1c52e3be758490f04b79acb14f103391bd7c4",
+  "updated": "2026-12-02",
   "v": 3
  },
  "paddle-selkirk-labs-project-boomstik.html": {
@@ -1440,23 +1455,23 @@
   "v": 3
  },
  "paddle-six-zero-black-opal-14mm.html": {
-  "hash": "cff0e5b329de2a729ffbbe3d96e3c7f8f227ae8a2610ee8a24fc755d576de384",
-  "updated": "2026-11-29",
+  "hash": "f41fac4209dd34a5baa42348bee6f0b87d47ae504bb0e67629fc2b3be1ef2eda",
+  "updated": "2026-12-02",
   "v": 3
  },
  "paddle-six-zero-coral-16mm.html": {
-  "hash": "67dd255397fc56713f654d593115b7e285a9de99c6196c927dd8abbc9901de55",
-  "updated": "2026-11-17",
+  "hash": "1b688f26d7c3fdfac1b3d3919e5839c41a8d605ef82f2b76e8ebe9bd4267d6d0",
+  "updated": "2026-12-02",
   "v": 3
  },
  "paddle-six-zero-double-black-diamond-control.html": {
-  "hash": "79477d02df3f929dc1ec6b7d4aee14b8f4da84e06cf1c68f3351abf8532cdcfe",
-  "updated": "2026-11-17",
+  "hash": "415347e9657566b6233a564121d3d819101cecc3c9c94cf754cea41ab5a87c31",
+  "updated": "2026-12-02",
   "v": 3
  },
  "paddle-six-zero-ruby.html": {
-  "hash": "9341080ff0ed57de7daa45e74e5bcae7ffe23c5f8ce6beca26141811423a3979",
-  "updated": "2026-11-26",
+  "hash": "ab10c4ede6211dea0742c21c5316e87a7410266974e830d1d266063ca533fe38",
+  "updated": "2026-12-02",
   "v": 3
  },
  "paddle-volair-cmd-el-16mm.html": {
@@ -1515,23 +1530,23 @@
   "v": 3
  },
  "paddles.html": {
-  "hash": "d7f83f81cecb4962795d05daba179933db1a99eb2224e8854817fae75a1d8ac1",
-  "updated": "2026-11-29",
+  "hash": "9db52500eae444e5add4591f6ee3eb2fdec1c1ba6ba421986353207aae082b98",
+  "updated": "2026-12-02",
   "v": 3
  },
  "podcasts.html": {
-  "hash": "3bfde90b2b0e9fe3eb24b8fa81bef0018ca56ce5da1ef45f0c9ea3a05b923379",
-  "updated": "2026-11-28",
+  "hash": "e879ec4d9ecf9c6fb4684689a8a0613a694e268b7dbf88d69401ef5c3618d21b",
+  "updated": "2026-12-02",
   "v": 3
  },
  "price-index.html": {
-  "hash": "e2f0670d226d82e4b08fab34d528917c28e3e788961d0261cedae9a54874f506",
-  "updated": "2026-11-29",
+  "hash": "c94021e56550cf38c9da4d29b628335c85d052ef05559f4ef1d6c2a099ff58a9",
+  "updated": "2026-12-02",
   "v": 3
  },
  "price-tracker.html": {
-  "hash": "bdc1f3a7081c811673444f5f19fdc73a3a939897a1d41ed08eeebd39b0346d04",
-  "updated": "2026-11-25",
+  "hash": "67909ef86f1f35689ea5f6332ab52946ca84b3f294330e9a03c1cb50d2bcf583",
+  "updated": "2026-12-02",
   "v": 3
  },
  "privacy.html": {
@@ -1550,8 +1565,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "32777da50be8d1c5d0ca6e282332ac8d33251b97197660d85ddf9d5b00a10044",
-  "updated": "2026-11-30",
+  "hash": "7ffe645d80b1df4fbfa7600dbf1aa382d62dbe529804fd07b61a0b7976746a21",
+  "updated": "2026-12-02",
   "v": 3
  },
  "science.html": {
@@ -1815,33 +1830,33 @@
   "v": 3
  },
  "vs-six-zero-black-opal-14mm-vs-six-zero-coral-16mm.html": {
-  "hash": "9a994ccbe7e84b216d942f70cd0452d0bef0a855ffc383a6f39cd14aff42e7bc",
-  "updated": "2026-11-29",
+  "hash": "5100bb5e4a8ccd815c470b01632435ef9e225d3adb4c463366dbf19f146f45c1",
+  "updated": "2026-12-02",
   "v": 3
  },
  "vs-six-zero-black-opal-14mm-vs-six-zero-double-black-diamond-control.html": {
-  "hash": "ddbcd45ca72ca097881a21b508c65eabeb3fcf78001374a954012383cc222337",
-  "updated": "2026-11-29",
+  "hash": "cb73e820398d64d772f26820431c8a3b4aaa1185958865a1e916be150e351698",
+  "updated": "2026-12-02",
   "v": 3
  },
  "vs-six-zero-black-opal-14mm-vs-six-zero-ruby.html": {
-  "hash": "c83a178c8439750c73b4c54b73a99cf275e46e30c08610470974b2dfa757842b",
-  "updated": "2026-11-29",
+  "hash": "713ba2ef7c3e6d844de2812d485656d9d8cb263d8cf1f3db7d8c27d2bbc02868",
+  "updated": "2026-12-02",
   "v": 3
  },
  "vs-six-zero-coral-16mm-vs-six-zero-double-black-diamond-control.html": {
-  "hash": "c066195a012bb5589420db1344355e7bb4e0d85960967da874629935780ecc2a",
-  "updated": "2026-11-17",
+  "hash": "d77a8f97ec07146f63303d127afe15f27368694b64498a0c782cf48b64643ebb",
+  "updated": "2026-12-02",
   "v": 3
  },
  "vs-six-zero-coral-16mm-vs-six-zero-ruby.html": {
-  "hash": "3aad6def815718319ca96a2fc9a8594c0368b0aa16a1f7814a79985790580b6b",
-  "updated": "2026-11-26",
+  "hash": "79f9fcce3871ca7973af78a3258e9a6f1fcc2560034b37ce20a5486872e9b98f",
+  "updated": "2026-12-02",
   "v": 3
  },
  "vs-six-zero-double-black-diamond-control-vs-six-zero-ruby.html": {
-  "hash": "742848e6767f71d92849e2b73f92edc6051cf0a2d817bf16dd91b4faf885e05e",
-  "updated": "2026-11-26",
+  "hash": "d9e2b4f8784bd8786fce289c49bf965f37b3e0b2700f8a890b97eb85c72923b0",
+  "updated": "2026-12-02",
   "v": 3
  },
  "vs-volair-cmd-el-16mm-vs-volair-cmd-hyb-16mm-dylan-frazier.html": {

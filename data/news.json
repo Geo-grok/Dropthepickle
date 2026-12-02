@@ -2,6 +2,13 @@
  "items": [
   {
    "source": "Pickleball Union",
+   "title": "Pickleball Faults Explained: What Ends a Rally Under the 2026 Rules",
+   "link": "https://pickleballunion.com/pickleball-faults/",
+   "date": "2026-12-01",
+   "summary": "Pickleball Union story from 2026-12-01, filed under Pickleball 101, Pickleball Rules."
+  },
+  {
+   "source": "Pickleball Union",
    "title": "Why Pickleball Makes Your Lower Back Ache—and What to Change Before You Blame Age",
    "link": "https://pickleballunion.com/pickleball-lower-back-pain/",
    "date": "2026-11-30",
@@ -78,13 +85,6 @@
    "summary": "The Kitchen Pickle story from 2026-11-27, filed under Pickleballers, Pro pickleball."
   },
   {
-   "source": "Pickleball Union",
-   "title": "The Pickleball Player Nobody Wants to Play With—and How Not to Become One",
-   "link": "https://pickleballunion.com/toxic-pickleball-players/",
-   "date": "2026-11-25",
-   "summary": "Pickleball Union story from 2026-11-25, filed under Pickleball 101, Mental Game, Open Play."
-  },
-  {
    "source": "The Kitchen Pickle",
    "title": "Best pickleball gifts for beginners (2026)",
    "link": "https://thekitchenpickle.com/blogs/gear/best-pickleball-gifts-for-beginners-2026/",
@@ -111,6 +111,13 @@
    "link": "https://thekitchenpickle.com/blogs/tips/generating-more-power-forehand-pickleball-instruction/",
    "date": "2026-11-25",
    "summary": "The Kitchen Pickle story from 2026-11-25, filed under Tips, Pickleball instruction."
+  },
+  {
+   "source": "Pickleball England",
+   "title": "Finding Pickleball with Parkinson’s",
+   "link": "https://www.pickleballengland.org/finding-pickleball-with-parkinsons/",
+   "date": "2026-11-25",
+   "summary": "Pickleball England story from 2026-11-25, filed under Adaptive Pickleball, Pickleball for health."
   },
   {
    "source": "The Dink",
@@ -386,13 +393,6 @@
    "summary": "Pickleball England story from 2024-12-13, filed under Clubs, Equipment, Outdoor Courts."
   },
   {
-   "source": "Pickleball England",
-   "title": "Avoiding Knee Replacement Surgery",
-   "link": "https://www.pickleballengland.org/avoiding-knee-replacement-surgery/",
-   "date": "2024-05-27",
-   "summary": "Pickleball England story from 2024-05-27, filed under Equipment, Technology."
-  },
-  {
    "source": "Pickleball Kitchen",
    "title": "Selkirk Labs 001 and 002 pickleball paddle review",
    "link": "https://pickleballkitchen.com/selkirk-labs-001-and-002-pickleball-paddle-review/",
@@ -459,5 +459,5 @@
   "The Pickler – Inside the Den": "ok (8)",
   "Pickleball England": "ok (8)"
  },
- "updated": "2026-11-30T23:58"
+ "updated": "2026-12-02T08:39"
 }

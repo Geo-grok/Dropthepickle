@@ -1,11 +1,43 @@
 {
  "items": [
   {
+   "channel": "Pickleball Effect",
+   "channel_url": "https://www.youtube.com/channel/UC7uQuU1OFg0TFHMarvPoKAg",
+   "title": "Franklin's Whip Disappoints + What Paddles Players Are Actually Using | EP 149",
+   "link": "https://www.youtube.com/watch?v=EMPDaINYTHY",
+   "video_id": "EMPDaINYTHY",
+   "date": "2026-12-02"
+  },
+  {
+   "channel": "Matt's Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
+   "title": "The $110 Spartus Spitfire Is #1 Again | Top 10 Pickleball Paddles, November 2026",
+   "link": "https://www.youtube.com/watch?v=Dr0y2MAx3O4",
+   "video_id": "Dr0y2MAx3O4",
+   "date": "2026-12-01"
+  },
+  {
+   "channel": "Pickleball Pursuit",
+   "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
+   "title": "Is This the End of $250 Paddles? | Vatic V-SOL Tour Review",
+   "link": "https://www.youtube.com/watch?v=IMGVy-JomTU",
+   "video_id": "IMGVy-JomTU",
+   "date": "2026-12-01"
+  },
+  {
    "channel": "John Kew Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
    "title": "Does More Grit Really Mean More Pickleball Spin? | KewCast 132",
    "link": "https://www.youtube.com/watch?v=mYdP79bvbo8",
    "video_id": "mYdP79bvbo8",
+   "date": "2026-11-30"
+  },
+  {
+   "channel": "Zane Navratil Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCAszu64fi9oHIFpexKGGxlw",
+   "title": "Is Tennis BEST for Pickleball?! All Sports RANKED!",
+   "link": "https://www.youtube.com/watch?v=pS1CxDP0GkA",
+   "video_id": "pS1CxDP0GkA",
    "date": "2026-11-30"
   },
   {
@@ -158,14 +190,6 @@
    "title": "Friday’s NEW paddle is insane",
    "link": "https://www.youtube.com/watch?v=NRMlE6Tvow0",
    "video_id": "NRMlE6Tvow0",
-   "date": "2026-11-20"
-  },
-  {
-   "channel": "Matt's Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
-   "title": "Neonic FLX NeoGrit Swift & Frost: Coming for the Spartus Spitfire | Pickleball Paddle Review",
-   "link": "https://www.youtube.com/watch?v=_ICMB8abgUw",
-   "video_id": "_ICMB8abgUw",
    "date": "2026-11-20"
   },
   {
@@ -455,39 +479,47 @@
    "link": "https://www.youtube.com/watch?v=IkvRfgId4ag",
    "video_id": "IkvRfgId4ag",
    "date": "2026-10-30"
+  }
+ ],
+ "all_items": [
+  {
+   "channel": "Pickleball Effect",
+   "channel_url": "https://www.youtube.com/channel/UC7uQuU1OFg0TFHMarvPoKAg",
+   "title": "Franklin's Whip Disappoints + What Paddles Players Are Actually Using | EP 149",
+   "link": "https://www.youtube.com/watch?v=EMPDaINYTHY",
+   "video_id": "EMPDaINYTHY",
+   "date": "2026-12-02"
+  },
+  {
+   "channel": "Matt's Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
+   "title": "The $110 Spartus Spitfire Is #1 Again | Top 10 Pickleball Paddles, November 2026",
+   "link": "https://www.youtube.com/watch?v=Dr0y2MAx3O4",
+   "video_id": "Dr0y2MAx3O4",
+   "date": "2026-12-01"
   },
   {
    "channel": "Pickleball Pursuit",
    "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
-   "title": "Most Overrated Paddle Specs, USAP Ball Rule Change, Sweetspot Feedback",
-   "link": "https://www.youtube.com/watch?v=tClqQTzVFek",
-   "video_id": "tClqQTzVFek",
-   "date": "2026-10-30"
+   "title": "Is This the End of $250 Paddles? | Vatic V-SOL Tour Review",
+   "link": "https://www.youtube.com/watch?v=IMGVy-JomTU",
+   "video_id": "IMGVy-JomTU",
+   "date": "2026-12-01"
   },
-  {
-   "channel": "Pickleball Effect",
-   "channel_url": "https://www.youtube.com/channel/UC7uQuU1OFg0TFHMarvPoKAg",
-   "title": "RPM Jade & Luzz Cannon XPP First Impressions | EP 146",
-   "link": "https://www.youtube.com/watch?v=9Zivh6G2WKM",
-   "video_id": "9Zivh6G2WKM",
-   "date": "2026-10-27"
-  },
-  {
-   "channel": "PickleballPlaybook - Austin Hardy",
-   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
-   "title": "The BEST Pickleball Tips I’ve Learned From 5 Years of Coaching",
-   "link": "https://www.youtube.com/watch?v=aoAVYfoNLZE",
-   "video_id": "aoAVYfoNLZE",
-   "date": "2026-10-23"
-  }
- ],
- "all_items": [
   {
    "channel": "John Kew Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
    "title": "Does More Grit Really Mean More Pickleball Spin? | KewCast 132",
    "link": "https://www.youtube.com/watch?v=mYdP79bvbo8",
    "video_id": "mYdP79bvbo8",
+   "date": "2026-11-30"
+  },
+  {
+   "channel": "Zane Navratil Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCAszu64fi9oHIFpexKGGxlw",
+   "title": "Is Tennis BEST for Pickleball?! All Sports RANKED!",
+   "link": "https://www.youtube.com/watch?v=pS1CxDP0GkA",
+   "video_id": "pS1CxDP0GkA",
    "date": "2026-11-30"
   },
   {
@@ -640,14 +672,6 @@
    "title": "Friday’s NEW paddle is insane",
    "link": "https://www.youtube.com/watch?v=NRMlE6Tvow0",
    "video_id": "NRMlE6Tvow0",
-   "date": "2026-11-20"
-  },
-  {
-   "channel": "Matt's Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
-   "title": "Neonic FLX NeoGrit Swift & Frost: Coming for the Spartus Spitfire | Pickleball Paddle Review",
-   "link": "https://www.youtube.com/watch?v=_ICMB8abgUw",
-   "video_id": "_ICMB8abgUw",
    "date": "2026-11-20"
   },
   {
@@ -1035,14 +1059,6 @@
    "date": "2026-10-27"
   },
   {
-   "channel": "John Kew Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
-   "title": "Volair CMD Review: Built for Dylan Frazier. Right for You?",
-   "link": "https://www.youtube.com/watch?v=KoOb9tTRY2c",
-   "video_id": "KoOb9tTRY2c",
-   "date": "2026-10-23"
-  },
-  {
    "channel": "PickleballPlaybook - Austin Hardy",
    "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
    "title": "The BEST Pickleball Tips I’ve Learned From 5 Years of Coaching",
@@ -1123,14 +1139,6 @@
    "date": "2026-10-15"
   },
   {
-   "channel": "Pickleball Effect",
-   "channel_url": "https://www.youtube.com/channel/UC7uQuU1OFg0TFHMarvPoKAg",
-   "title": "BNB Loco 2 Impressions + New Selkirk S2 Pro Ball Data | EP 144",
-   "link": "https://www.youtube.com/watch?v=RC5St8mo1hg",
-   "video_id": "RC5St8mo1hg",
-   "date": "2026-10-13"
-  },
-  {
    "channel": "Farmer Lanky Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCk4QHrMaOo8a3LQ2fs3xEeQ",
    "title": "The Hardest Hitting Legal Paddle? CPX Hyper+ 16mm Elongated Pickleball Paddle Review",
@@ -1177,14 +1185,6 @@
    "link": "https://www.youtube.com/watch?v=Oh_oorKPThk",
    "video_id": "Oh_oorKPThk",
    "date": "2026-10-08"
-  },
-  {
-   "channel": "Pickleball Pursuit",
-   "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
-   "title": "Why Some Durable Grits Last Longer, Loco 2, Neonic FLX, Luzz Cannon XPP",
-   "link": "https://www.youtube.com/watch?v=4nmsBozxc3Y",
-   "video_id": "4nmsBozxc3Y",
-   "date": "2026-10-07"
   },
   {
    "channel": "PickleballPlaybook - Austin Hardy",
@@ -1237,7 +1237,7 @@
   {
    "channel": "Farmer Lanky Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCk4QHrMaOo8a3LQ2fs3xEeQ",
-   "title": "Don't Buy the Six Zero Boulder Opal Until You Watch This",
+   "title": "Six Zero Boulder Opal 14mm Pickleball Paddle Review: A Top 8 Paddle?",
    "link": "https://www.youtube.com/watch?v=iBKpYrqyx7w",
    "video_id": "iBKpYrqyx7w",
    "date": "2026-09-08"
@@ -1541,9 +1541,9 @@
  ],
  "sources": {
   "Pickleball Studio": "ok (3)",
-  "John Kew Pickleball": "ok (7)",
+  "John Kew Pickleball": "ok (6)",
   "Pickleball Effect": "ok (9)",
-  "Zane Navratil Pickleball": "ok (0)",
+  "Zane Navratil Pickleball": "ok (1)",
   "ThatPickleballGuy": "ok (1)",
   "The Kitchen Pickleball": "ok (0)",
   "Enhance Pickleball": "ok (2)",
@@ -1564,5 +1564,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (11)"
  },
- "updated": "2026-11-30T23:58"
+ "updated": "2026-12-02T08:39"
 }
