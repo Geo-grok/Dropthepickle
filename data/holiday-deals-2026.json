@@ -1,0 +1,310 @@
+{
+ "_note": "Holiday 2026 pickleball deals. Each sale and price was read on the maker's own site on 'checked' (sale wording from the maker's page; prices from the maker's Shopify product JSON <product>.js, in-stock variants only, robots.txt respected). Volair DROPTHEPICKLE stacking with sale prices is not published: never say codes stack. Re-check before changing; drop a sale when the maker removes it.",
+ "checked": "2026-12-07",
+ "sales": [
+  {
+   "brand": "Volair",
+   "sale": "Sale collection",
+   "url": "https://www.volair.com/collections/sale",
+   "home": "https://www.volair.com/collections/sale",
+   "says": "Volair's sale collection shows the Mach 2 Pickleball Paddle at a \"Sale price\" below its \"Regular price.\"",
+   "ends": null,
+   "checked": "2026-12-07",
+   "items": [
+    {
+     "name": "Mach 2 Pickleball Paddle",
+     "price": 69.99,
+     "compare_at": 89.99,
+     "url": "https://www.volair.com/products/mach-2-pickleball-paddle"
+    }
+   ]
+  },
+  {
+   "brand": "Selkirk",
+   "sale": "Early Black Friday Paddle Deals",
+   "url": "https://www.selkirk.com/collections/paddle-deals",
+   "home": "https://www.selkirk.com/pages/black-friday",
+   "says": "Selkirk's paddle deals page is headed \"Early Black Friday Paddle Deals\" and reads \"Our best paddle prices of the year on Boomstik, LUXX, AMPED and more. Shop now while supplies last.\" Its site banner reads \"Holiday returns through Jan 31.\"",
+   "ends": null,
+   "checked": "2026-12-07",
+   "items": [
+    {
+     "name": "Selkirk LABS Project Boomstik®",
+     "price": 250.0,
+     "compare_at": 333.0,
+     "url": "https://www.selkirk.com/products/selkirk-labs-project-boomstik"
+    },
+    {
+     "name": "Selkirk LUXX Control Air with InfiniGrit®",
+     "price": 200.0,
+     "compare_at": 280.0,
+     "url": "https://www.selkirk.com/products/luxx-control-air-with-infinigrit"
+    },
+    {
+     "name": "SLK HALO Power",
+     "price": 70.0,
+     "compare_at": 150.0,
+     "url": "https://www.selkirk.com/products/slk-halo-power-pickleball-paddle"
+    },
+    {
+     "name": "Selkirk AMPED Control - Epic - Pickleball Paddle",
+     "price": 80.0,
+     "compare_at": 160.0,
+     "url": "https://www.selkirk.com/products/amped-control-epic"
+    },
+    {
+     "name": "SLK Atlas - Max - Pickleball Paddle",
+     "price": 60.0,
+     "compare_at": 80.0,
+     "url": "https://www.selkirk.com/products/slk-atlas-max"
+    },
+    {
+     "name": "SLK Latitude - Max - Pickleball Paddle",
+     "price": 50.0,
+     "compare_at": 70.0,
+     "url": "https://www.selkirk.com/products/slk-latitude"
+    }
+   ]
+  },
+  {
+   "brand": "JOOLA",
+   "sale": "Holiday Deals",
+   "url": "https://joola.com/collections/holiday-deals",
+   "home": "https://joola.com/",
+   "says": "JOOLA's menu has a Holiday Deals collection. It lists the Pro V paddles and Hyperion paddles below their compare-at prices.",
+   "ends": null,
+   "checked": "2026-12-07",
+   "items": [
+    {
+     "name": "JOOLA Perseus Pro V Pickleball Paddle",
+     "price": 199.95,
+     "compare_at": 299.95,
+     "url": "https://joola.com/products/joola-perseus-pro-v-pickleball-paddle-1"
+    },
+    {
+     "name": "JOOLA Hyperion Pro V Pickleball Paddle",
+     "price": 199.95,
+     "compare_at": 299.95,
+     "url": "https://joola.com/products/joola-hyperion-pro-v-pickleball-paddle"
+    },
+    {
+     "name": "JOOLA Scorpeus Pro V Pickleball Paddle",
+     "price": 199.95,
+     "compare_at": 299.95,
+     "url": "https://joola.com/products/scorpeus-pro-v-pickleball-paddle"
+    },
+    {
+     "name": "JOOLA Hyperion 3S Dual 16mm Pickleball Paddle",
+     "price": 99.95,
+     "compare_at": 199.95,
+     "url": "https://joola.com/products/joola-hyperion-3s-dual-16mm-pickleball-paddle"
+    },
+    {
+     "name": "JOOLA Hyperion CFS 16mm Pickleball Paddle",
+     "price": 79.95,
+     "compare_at": 159.95,
+     "url": "https://joola.com/products/ben-johns-hyperion-cfs-16mm-pickleball-paddle"
+    },
+    {
+     "name": "JOOLA Hyperion CAS 16mm Pickleball Paddle",
+     "price": 59.95,
+     "compare_at": 119.95,
+     "url": "https://joola.com/products/ben-johns-hyperion-cas-16mm-pickleball-paddle"
+    },
+    {
+     "name": "JOOLA Hyperion Vision Pickleball Paddle",
+     "price": 39.95,
+     "compare_at": 89.95,
+     "url": "https://joola.com/products/hyperion-vision-16mm"
+    }
+   ]
+  },
+  {
+   "brand": "CRBN",
+   "sale": "Holiday Sale",
+   "url": "https://www.crbnpickleball.com/collections/black-friday",
+   "home": "https://www.crbnpickleball.com/",
+   "says": "CRBN's homepage reads \"Holiday Sale: Up to $80 off TruFoam paddles. Paddles from $149.99\" and \"Every TruFoam and X Series shape is on sale.\"",
+   "ends": null,
+   "checked": "2026-12-07",
+   "items": [
+    {
+     "name": "CRBN¹ TruFoam Barrage (Elongated, Long Handle)",
+     "price": 229.99,
+     "compare_at": 279.99,
+     "url": "https://www.crbnpickleball.com/products/tfb1"
+    },
+    {
+     "name": "CRBN¹ TruFoam Genesis (Elongated, Long Handle)",
+     "price": 199.99,
+     "compare_at": 279.99,
+     "url": "https://www.crbnpickleball.com/products/crbn-pickleball-trufoam-genesis-paddle-1"
+    },
+    {
+     "name": "CRBN⁴ TruFoam Genesis (Hybrid, AeroCurve)",
+     "price": 199.99,
+     "compare_at": 279.99,
+     "url": "https://www.crbnpickleball.com/products/crbn-trufoam-genesis-tfg4"
+    },
+    {
+     "name": "CRBN¹ TruFoam Waves (Elongated, Long Handle)",
+     "price": 199.99,
+     "compare_at": 279.99,
+     "url": "https://www.crbnpickleball.com/products/crbn-trufoam-waves-tfw1"
+    },
+    {
+     "name": "CRBN¹ X Series",
+     "price": 149.99,
+     "compare_at": 229.99,
+     "url": "https://www.crbnpickleball.com/products/crbn-1x-power-series-pickleball-paddle"
+    },
+    {
+     "name": "CRBN³ X Series",
+     "price": 149.99,
+     "compare_at": 229.99,
+     "url": "https://www.crbnpickleball.com/products/crbn-3x-power-series-carbon-fiber-pickleball-paddle"
+    }
+   ]
+  },
+  {
+   "brand": "Paddletek",
+   "sale": "Holiday Deals",
+   "url": "https://www.paddletek.com/collections/holiday",
+   "home": "https://www.paddletek.com/",
+   "says": "Paddletek's homepage reads \"Shop our Holiday Deals - up to 50% off!\"",
+   "ends": null,
+   "checked": "2026-12-07",
+   "items": [
+    {
+     "name": "Bantam ESQ-C",
+     "price": 139.99,
+     "compare_at": 199.99,
+     "url": "https://www.paddletek.com/products/bantam-esq-c"
+    },
+    {
+     "name": "Bantam GTO-C",
+     "price": 99.99,
+     "compare_at": 199.99,
+     "url": "https://www.paddletek.com/products/bantam-gto-c"
+    },
+    {
+     "name": "Phoenix Firestorm",
+     "price": 79.99,
+     "compare_at": 99.99,
+     "url": "https://www.paddletek.com/products/phoenix-firestorm"
+    },
+    {
+     "name": "Phoenix Talon",
+     "price": 79.99,
+     "compare_at": 99.99,
+     "url": "https://www.paddletek.com/products/phoenix-talon"
+    }
+   ]
+  },
+  {
+   "brand": "Chorus",
+   "sale": "White Christmas Sale",
+   "url": "https://www.choruspickleball.com/collections/white-christmas-deals",
+   "home": "https://www.choruspickleball.com/",
+   "says": "Chorus says \"No discount code needed: the sale prices are already on everything below, while supplies last. White Christmas sale items are final sale.\"",
+   "ends": null,
+   "checked": "2026-12-07",
+   "items": [
+    {
+     "name": "Coda Harmony Grit Elongated",
+     "price": 179.99,
+     "compare_at": 229.99,
+     "url": "https://www.choruspickleball.com/products/coda-all-foam-power-elongated-e-harmony-grit"
+    },
+    {
+     "name": "Coda Hybrid All-Foam",
+     "price": 89.99,
+     "compare_at": 179.99,
+     "url": "https://www.choruspickleball.com/products/coda-all-foam-power-hybrid"
+    },
+    {
+     "name": "Shapeshifter All-Court 18K Carbon",
+     "price": 84.99,
+     "compare_at": 169.99,
+     "url": "https://www.choruspickleball.com/products/shapeshifter-the-elite-all-court-3d-18k-carbon-fiber-paddle"
+    },
+    {
+     "name": "Supercourt EX - Carbon Fiberglass Command - Elongated",
+     "price": 59.99,
+     "compare_at": 99.99,
+     "url": "https://www.choruspickleball.com/products/supercourt-carbon-fiberglass-control-ex"
+    }
+   ]
+  },
+  {
+   "brand": "Onix",
+   "sale": "BOGO free clearance paddles",
+   "url": "https://www.onixpickleball.com/collections/sale",
+   "home": "https://www.onixpickleball.com/",
+   "says": "Onix's homepage reads \"Save even more this holiday season! Buy one, get one free on all clearance paddles.\" The prices below are Onix's sale-page prices before the free paddle.",
+   "ends": null,
+   "checked": "2026-12-07",
+   "items": [
+    {
+     "name": "Evoke Premier CT-16 Pickleball Paddle",
+     "price": 99.98,
+     "compare_at": 179.99,
+     "url": "https://www.onixpickleball.com/products/evoke-premier-ct16-paddle"
+    },
+    {
+     "name": "Summit Outbreak Pickleball Paddle",
+     "price": 69.98,
+     "compare_at": 129.99,
+     "url": "https://www.onixpickleball.com/products/summit-outbreak"
+    },
+    {
+     "name": "Outbreak Pickleball Paddle",
+     "price": 59.98,
+     "compare_at": 129.99,
+     "url": "https://www.onixpickleball.com/products/outbreak-pickleball-paddle"
+    },
+    {
+     "name": "Summit C1 Pickleball Paddle",
+     "price": 49.98,
+     "compare_at": 109.99,
+     "url": "https://www.onixpickleball.com/products/composite-summit-c1-pickleball-paddle"
+    },
+    {
+     "name": "Vertex Pickleball Paddle",
+     "price": 39.98,
+     "compare_at": 99.99,
+     "url": "https://www.onixpickleball.com/products/composite-vertex-pickleball-paddle"
+    }
+   ]
+  },
+  {
+   "brand": "Enhance",
+   "sale": "Holiday Sale",
+   "url": "https://www.enhancepickleball.com/collections/holiday-sale",
+   "home": "https://www.enhancepickleball.com/",
+   "says": "Enhance's homepage reads \"Holiday Sale Live Now\" and says bundle pricing is separate from paddle codes.",
+   "ends": null,
+   "checked": "2026-12-07",
+   "items": [
+    {
+     "name": "DUO",
+     "price": 159.99,
+     "compare_at": 199.99,
+     "url": "https://www.enhancepickleball.com/products/duo"
+    },
+    {
+     "name": "MPP Turbo",
+     "price": 109.99,
+     "compare_at": 119.99,
+     "url": "https://www.enhancepickleball.com/products/mpp-turbo"
+    },
+    {
+     "name": "EPP Turbo",
+     "price": 109.99,
+     "compare_at": 119.99,
+     "url": "https://www.enhancepickleball.com/products/epp-turbo"
+    }
+   ]
+  }
+ ]
+}

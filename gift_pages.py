@@ -1,4 +1,5 @@
-"""Seasonal shopping pages: guides/pickleball-gift-guide-2026.html and deals/black-friday-pickleball-deals-2026.html.
+"""Seasonal shopping pages: guides/pickleball-gift-guide-2026.html, deals/black-friday-pickleball-deals-2026.html (archive after Nov 30)
+and deals/holiday-pickleball-deals-2026.html (December 2026).
 
 Facts only: every price comes from data/paddles.json + data/price_history.json (maker-page checks, date shown next to it),
 codes from data/discount-codes.json and config.json OWN_CODES. No invented items, prices, sales or dates. Budget tiers
@@ -10,6 +11,7 @@ from paddle_pages import slug, cores, money, price_checked
 
 GIFT_FN = "guides/pickleball-gift-guide-2026.html"
 BF_FN = "deals/black-friday-pickleball-deals-2026.html"
+HOL_FN = "deals/holiday-pickleball-deals-2026.html"  # December 2026 deals page; data/holiday-deals-2026.json
 BF_DAY, CM_DAY = "2026-11-27", "2026-11-30"
 # Brand pages re-checked 2026-11-03 for officially published Black Friday 2026 details. Selkirk now shows an "Early Black Friday"
 # promo (no end date published); Volair and CRBN show none.
@@ -33,13 +35,13 @@ BRAND_SHIP = [("Selkirk", "https://www.selkirk.com/policies/shipping-policy", "S
 # Contextual holiday callout for high-traffic pages (paddle reviews, code pages, Buzz, how-to-watch).
 # Absolute extensionless hrefs (urls.clean_path), so it works at any directory depth. Max two holiday links per box.
 from urls import clean_path
-GIFT_URL, BF_URL = "/" + clean_path(GIFT_FN), "/" + clean_path(BF_FN)
+GIFT_URL, BF_URL, HOL_URL = "/" + clean_path(GIFT_FN), "/" + clean_path(BF_FN), "/" + clean_path(HOL_FN)
 CSS = (".holi{background:#fff;border:2px solid var(--line);border-left:8px solid var(--neon);border-radius:16px;padding:12px 14px;margin:14px 0}"
        ".xnote{display:block;margin-top:.25rem;color:#7a4b00}.holi p{margin:0 0 .4rem;font-size:1.02rem}.holi .holia{display:inline-flex;align-items:center;min-height:44px;padding:.5rem .2rem;margin-right:1rem;font-weight:800;color:var(--navy)}")
 HOLI = {
-    "paddle": ("Buying a paddle as a gift?", [(GIFT_URL, "See our 2026 gift guide by budget →"), (BF_URL, "Tracking Black Friday paddle sales →")]),
-    "codes": ("Waiting for Black Friday paddle sales?", [(BF_URL, "Our hub tracks which paddle brands have announced 2026 sales →")]),
-    "buzz": ("Shopping for a pickleball player?", [(GIFT_URL, "Paddle gifts by budget: 2026 gift guide →"), (BF_URL, "Black Friday paddle deals hub →")]),
+    "paddle": ("Buying a paddle as a gift?", [(GIFT_URL, "See our 2026 gift guide by budget →"), (HOL_URL, "December holiday paddle sales →")]),
+    "codes": ("Shopping December paddle sales?", [(HOL_URL, "Holiday sales brands have published, with dated prices →")]),
+    "buzz": ("Shopping for a pickleball player?", [(GIFT_URL, "Paddle gifts by budget: 2026 gift guide →"), (HOL_URL, "Holiday paddle deals 2026 →")]),
     "watch": ("Got a pickleball fan on your gift list?", [(GIFT_URL, "See our 2026 paddle gift guide by budget →")]),
 }
 def holiday_note(kind):
@@ -142,7 +144,7 @@ def make(page, e, fmt, PP, cur, ph, buy, OWN, item_list, absu):
                 f'<p>Too late to ship? A gift card doesn\'t need to: the CRBN eGift Card is in our <a href="#under-25">under-$25 list</a>.</p>')
     gbody = (f'<h1>Pickleball Gift Guide 2026: Christmas Gifts by Budget</h1>{DISC}'
              f'<p class="meta">Gifts sorted by budget, using only prices we checked on each maker\'s own site. {price_checked(last, fmt, e)} We have not playtested these paddles and this is not a ranking.</p>'
-             f'<p class="meta"><a href="../deals.html"><b>Paddle deals →</b></a> · <a href="../{BF_FN}"><b>Black Friday pickleball deals 2026 →</b></a> · <a href="/discount-codes"><b>Discount codes →</b></a></p>{vcall}'
+             f'<p class="meta"><a href="../deals.html"><b>Paddle deals →</b></a> · <a href="../{HOL_FN}"><b>Holiday pickleball deals 2026 →</b></a> · <a href="/discount-codes"><b>Discount codes →</b></a></p>{vcall}'
              f'<aside class="holi" aria-label="Christmas delivery"><p><b>Ordering for Christmas?</b> USPS recommends sending by {e(USPS_DATES[0][1])} for Ground Advantage or {e(USPS_DATES[2][1])} for Priority Mail to arrive before December 25 in the lower 48 (<a href="{USPS_URL}" target="_blank" rel="noopener">usps.com</a>, checked {fmt(SHIP_CHECKED)}). Brands need 1 to 3 business days to process first, so order earlier.</p>'
              + (f'<p>Volair: our code {e(vol["code"])} takes {e(vol["discount"])} on Volair paddles at checkout. Some paddles may be excluded (see the note next to them).</p>' if vol else "")
              + f'<a class="holia" href="#christmas-shipping">Brand shipping times →</a><a class="holia" href="/deals">All paddle deals →</a></aside>'
@@ -205,7 +207,8 @@ def make(page, e, fmt, PP, cur, ph, buy, OWN, item_list, absu):
     ]
     under100 = t2 + t3
     bbody = (f'<h1>Black Friday Pickleball Paddle Deals 2026</h1>{DISC}'
-             f'<p class="meta">Black Friday is {fmt(BF_DAY)} and Cyber Monday is {fmt(CM_DAY)}. This is our hub for both: current verified prices and codes now, and we\'ll update it as brands announce sales. {price_checked(last, fmt, e)}</p>{vcall}'
+             f'<p class="meta">Black Friday is {fmt(BF_DAY)} and Cyber Monday is {fmt(CM_DAY)}. This is our hub for both: current verified prices and codes now, and we\'ll update it as brands announce sales. {price_checked(last, fmt, e)}</p>'
+             f'<aside class="holi" aria-label="Holiday deals"><p><b>Black Friday and Cyber Monday 2026 are over.</b> For December sales brands have published, with dated prices, see our holiday deals page.</p><a class="holia" href="{HOL_URL}">Pickleball holiday deals 2026 →</a></aside>{vcall}'
              f'{vsec}'
              f'<h2>Has any brand announced its 2026 sale?</h2><p>One so far, as of {fmt(BF_CHECKED)}: Selkirk shows an Early Black Friday promo. We only list a sale once the brand publishes it. Pages we\'re watching:</p><ul>{watch}</ul>'
              f'<h2>Is that deal real? Check before you buy</h2><p>Brands raise and cut prices all year. Before you trust a "Black Friday" price, compare it with our numbers:</p>'
@@ -227,3 +230,76 @@ def make(page, e, fmt, PP, cur, ph, buy, OWN, item_list, absu):
                 "faq": bqa, "watch": BF_WATCH, "checked": BF_CHECKED},
          schema=[{**item_list(blist), "name": "Black Friday pickleball paddle deals 2026"}, faq_ld(bqa)], raw_title=True,
          crumbs=[{"name": "Home", "url": base}, {"name": "Deals", "url": absu("deals.html")}, {"name": "Black Friday Pickleball Paddle Deals 2026", "url": absu(BF_FN)}])
+
+    # ---------------- Holiday deals 2026 (December, takes over from the Black Friday hub) ----------------
+    # Only sales a maker publishes on its own site, read on the date in data/holiday-deals-2026.json. Prices come from
+    # each maker's product JSON (in-stock variants only). No end date is shown unless the maker published one.
+    HD = json.loads((pathlib.Path(__file__).parent / "data/holiday-deals-2026.json").read_text())
+    hchk = HD["checked"]; sales = HD["sales"]
+    def pct(it): return round((it["compare_at"] - it["price"]) / it["compare_at"] * 100) if it.get("compare_at") else 0
+    def usd(a): return f"${a:,.2f}"
+    def nm(s, it): return it["name"] if it["name"].lower().startswith(s["brand"].lower()) else f'{s["brand"]} {it["name"]}'
+    tracked = {p["source_url"].split("?")[0].rstrip("/").rsplit("/", 1)[-1]: p for p in PP}
+    def hrow(s, it):
+        p = tracked.get(it["url"].rsplit("/", 1)[-1]) if it["url"].rsplit("/", 1)[-1] in tracked and tracked[it["url"].rsplit("/", 1)[-1]]["brand"] == s["brand"] else None
+        name = f'<a href="../{slug(p)}"><b>{e(it["name"])}</b></a>' if p else f'<b>{e(it["name"])}</b>'
+        was = f' <s class="meta">{usd(it["compare_at"])}</s><br><span class="meta">{pct(it)}% below the maker\'s compare-at price</span>' if it.get("compare_at") else ""
+        return (f'<tr><td>{name}</td><td><b>{usd(it["price"])}</b>{was}</td>'
+                f'<td><a href="{e(it["url"])}" rel="sponsored nofollow noopener" target="_blank">{e(s["brand"])} store</a></td></tr>')
+    def hsec(s):
+        its = sorted(s["items"], key=lambda it: (-pct(it), it["price"]))
+        end = f' Published end date: {fmt(s["ends"])}' + (f' ({e(s["ends_note"])})' if s.get("ends_note") else "") + "." if s.get("ends") else " No end date published."
+        code = ""
+        if s["brand"] in OWN:
+            oc = OWN[s["brand"]]
+            code = (f'<p>Our own code <b>{e(oc["code"])}</b> takes {e(oc["discount"])} at checkout on volair.com. Volair doesn\'t say whether it combines with sale prices, so check your cart total before you pay. '
+                    f'See the <a href="/discount-codes/volair">Volair promo code</a> page and <a href="../guides/best-volair-paddles.html">best Volair paddles</a>.</p>')
+        elif any(c["brand"] == s["brand"] for c in codes):
+            code = f'<p class="meta">Creator codes for {e(s["brand"])} are on our <a href="/discount-codes/{_slugb(s["brand"])}">{e(s["brand"])} discount codes</a> page. Brands often block codes on sale items, so check the total.</p>'
+        return (f'<h2 id="{_slugb(s["brand"])}">{e(s["brand"])}: {e(s["sale"])}</h2>'
+                f'<p>{e(s["says"])}{end} <a href="{e(s["url"])}" target="_blank" rel="noopener">Source: {e(s["brand"])} sale page</a>, checked {fmt(s["checked"])}.</p>{code}'
+                '<div class="tbl"><table><tr><th>Paddle</th><th>Maker price</th><th>Where to buy</th></tr>' + "".join(hrow(s, it) for it in its) + "</table></div>")
+    allits = [(s, it) for s in sales for it in s["items"]]
+    big = max(allits, key=lambda x: (pct(x[1]), -x[1]["price"])) if allits else None
+    cheap = min(allits, key=lambda x: x[1]["price"]) if allits else None
+    names = [s["brand"] for s in sales]
+    blist_s = ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else "".join(names)
+    vs = next((s for s in sales if s["brand"] == "Volair"), None)
+    sel = next((s for s in sales if s["brand"] == "Selkirk"), None)
+    cho = next((s for s in sales if s["brand"] == "Chorus"), None)
+    onx = next((s for s in sales if s["brand"] == "Onix"), None)
+    hqa = [
+        ("What pickleball holiday deals are on right now?", f"As of {fmt(hchk)}, {len(sales)} paddle brands show a holiday or sale-page promotion on their own sites: {blist_s}. Each section on this page quotes the brand's sale page and lists in-stock paddle prices we read there."),
+    ]
+    if big: hqa.append(("Which holiday paddle deal has the biggest discount?", f"The deepest cut we found is the {nm(*big)} at {usd(big[1]['price'])}, {pct(big[1])}% below the {usd(big[1]['compare_at'])} compare-at price on {big[0]['brand']}'s site (checked {fmt(big[0]['checked'])})."))
+    if cheap: hqa.append(("What is the cheapest paddle on a holiday sale?", f"The {nm(*cheap)} at {usd(cheap[1]['price'])} on {cheap[0]['brand']}'s site (checked {fmt(cheap[0]['checked'])})."))
+    if vs and vol: hqa.append(("Is there a holiday discount code for Volair paddles?", f"Yes. Our code {vol['code']} takes {vol['discount']} at checkout on volair.com. Volair also has a sale collection, but it doesn't say whether the code combines with sale prices, so check your cart total. Volair doesn't tag every paddle (for example the V.1F) as included in its discounts."))
+    if sel: hqa.append(("When does Selkirk's holiday sale end?", f"Selkirk lists one end date: $40 off the SLK ERA Power is extended through {fmt(sel['ends'])}, while supplies last. It doesn't publish an end date for its other deals. Selkirk also lists holiday returns through Jan 31." if sel.get("ends") else "Selkirk doesn't publish an end date for its paddle deals and says to shop while supplies last. Its site banner lists holiday returns through Jan 31."))
+    if cho: hqa.append(("Do I need a code for the Chorus White Christmas sale?", "No. Chorus says the sale prices are already applied, while supplies last, and that White Christmas sale items are final sale."))
+    if onx: hqa.append(("How does the Onix buy one, get one free deal work?", "Onix's homepage says \"Buy one, get one free on all clearance paddles\" this holiday season. It doesn't list more terms on that banner, so check that the free paddle shows in your cart."))
+    hqa += [
+        ("Do discount codes work on holiday sale paddles?", "Sometimes. Most brands allow one code per order and many exclude sale items. Every code we track is on our discount codes page, re-checked daily. Check the total before you pay."),
+        ("What happened to the Black Friday deals page?", "Black Friday (Nov 27) and Cyber Monday (Nov 30) are over. Our Black Friday 2026 page stays up as a record, and this page tracks December holiday sales instead."),
+        ("How do you check these deals?", f"We read each brand's own sale page and its product data on {fmt(hchk)}. We list a sale only when the brand publishes it, only in-stock paddles, and an end date only when the brand gives one. Prices change, so confirm at checkout."),
+    ]
+    holtoc = "".join(f'<li><a href="#{_slugb(s["brand"])}">{e(s["brand"])}</a>: {e(s["sale"])}</li>' for s in sales)
+    hbody = (f'<h1>Pickleball Holiday Deals 2026</h1>{DISC}'
+             f'<p class="meta">December paddle sales that brands have published on their own sites. Sale wording and prices were read on each maker\'s site on {fmt(hchk)}. Prices change, so confirm at checkout.</p>'
+             f'<p class="meta"><a href="/discount-codes"><b>Discount codes →</b></a> · <a href="/deals"><b>Daily paddle deals →</b></a> · <a href="../{GIFT_FN}"><b>Gift guide 2026 →</b></a></p>{vcall}'
+             f'<h2>Holiday sales we confirmed</h2><p>{len(sales)} brands, {len(allits)} in-stock paddles. We only list a sale the brand publishes. Jump to a brand:</p><ul class="ll">{holtoc}</ul>'
+             + "".join(hsec(s) for s in sales) +
+             f'<h2>Is that holiday price a real deal?</h2><p>A compare-at price is the maker\'s own "was" price. To see what a paddle has really sold for, check our <a href="../price-tracker.html">Paddle Price Tracker</a> and <a href="../price-index.html">Price Index</a>, or the lowest price we\'ve recorded on each paddle page. The <a href="/deals">paddle deals page</a> re-checks tracked paddles every day.</p>'
+             f'<h2>Codes you can use now</h2><p>Most brands allow one code per order and may block codes on sale items. Every tracked code is on <a href="/discount-codes">pickleball discount codes</a>.</p>'
+             f'<h2>Shopping for someone else?</h2><p>See our <a href="../{GIFT_FN}">Pickleball Gift Guide 2026</a>, sorted by budget, or the <a href="../guides/best-paddles-under-100.html">best paddles under $100</a>. The <a href="../{BF_FN}">Black Friday 2026 page</a> is now an archive.</p>'
+             f'{faq(hqa, "Holiday deals FAQ")}'
+             f'<h2>Sources</h2><ul class="ll">' + "".join(f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["brand"])}: {e(s["sale"])}</a> (checked {fmt(s["checked"])})</li>' + (f'<li><a href="{e(s["home"])}" target="_blank" rel="noopener">{e(s["brand"])} sale banner</a> (checked {fmt(s["checked"])})</li>' if s.get("home") and s["home"] != s["url"] else "") for s in sales) + '</ul>'
+             f'<p class="meta">More: <a href="../deals.html">All paddle deals</a> · <a href="../guides/best-volair-paddles.html">Best Volair paddles</a> · <a href="../guides/best-paddles-under-100.html">Best paddles under $100</a> · <a href="../disclosure.html">Disclosure</a></p>')
+    hdesc = f"Pickleball holiday deals for December 2026: paddle sales from {', '.join(names[:4])} and more, with maker prices and terms checked {fmt(hchk)}."
+    hl = {"@type": "ItemList", "name": "Pickleball holiday deals 2026", "numberOfItems": len(allits), "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": it["name"], "url": it["url"], "item": {"@type": "Product", "name": it["name"], "brand": {"@type": "Brand", "name": s["brand"]},
+         "offers": {"@type": "Offer", "price": f'{it["price"]:.2f}', "priceCurrency": "USD", "url": it["url"], "availability": "https://schema.org/InStock"}}}
+        for i, (s, it) in enumerate(allits, 1)]}
+    page(HOL_FN, "Pickleball Holiday Deals 2026: December Paddle Sales", hbody, hdesc[:155],
+         fresh={"sales": [(s["brand"], s["sale"], s["says"], s.get("ends"), [(it["name"], it["price"], it.get("compare_at")) for it in s["items"]]) for s in sales], "faq": hqa},
+         schema=[hl, faq_ld(hqa)], raw_title=True,
+         crumbs=[{"name": "Home", "url": base}, {"name": "Deals", "url": absu("deals.html")}, {"name": "Pickleball Holiday Deals 2026", "url": absu(HOL_FN)}])

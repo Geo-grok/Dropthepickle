@@ -55,7 +55,7 @@ def html(plus=False):
     codes = f"<small>{brands} brands</small>" if brands else ""
     track = f"<small>{tracked} paddles</small>" if tracked else ""
     more = ('<a href="/guides/pickleball-gift-guide-2026">🎁 Gift guide</a>'
-            '<a href="/deals/black-friday-pickleball-deals-2026">🖤 Black Friday deals</a>'
+            '<a href="/deals/holiday-pickleball-deals-2026">🎄 Holiday deals</a>'
             '<a href="/#top5">🏆 Top 5 paddles</a>') if plus else ""
     return (f'<nav class="savegear{" sgplus" if plus else ""}" aria-label="Save on pickleball gear"><p>🥒 <span>Save on gear:</span> codes, deals and price drops</p><div class="sgr">'
             f'<a class="hot" href="/discount-codes">🏷️ Discount codes{codes}</a>'
