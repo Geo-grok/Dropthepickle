@@ -398,6 +398,14 @@ TABS = [("buzz.html","Buzz"),("deals.html","Deals"),("/discount-codes","Codes"),
 TAB_ON = {"/discount-codes": ("discount-codes.html",), "guides.html": ("guides.html", "guides/"), "paddles.html": ("paddles.html", "paddle-")}
 # Extra /links buttons added by later features: dicts with cls, icon, title, sub, href and optional "at" (position).
 LINKS_EXTRA = [dict(at=1, cls="", icon="🎯", title="Find your paddle", sub="3-question paddle quiz", href="/paddle-quiz")]
+# Dec 3, 2026: social visitors land on /links, which had codes, deals and the tracker but no button for the price index.
+# The count is the paddles with a current maker price in data/price_history.json (the same records /price-index lists).
+def _price_index_count():
+    try: rows = json.loads((pathlib.Path(__file__).parent / "data" / "price_history.json").read_text()).get("paddles", {})
+    except (OSError, ValueError): return 0
+    return sum(1 for r in rows.values() if isinstance(r.get("current"), (int, float)))
+_PI_N = _price_index_count()
+LINKS_EXTRA.append(dict(cls="", icon="📊", title="Paddle price index", sub=f"Maker prices for {_PI_N} paddles" if _PI_N else "Every maker price we record", href="/price-index"))
 # Central outbound map for /go/<slug>. build() fills it; write_go_map() saves src/go-links.json for the Worker.
 GO = {}
 GO_FILE = pathlib.Path(__file__).parent / "src" / "go-links.json"
