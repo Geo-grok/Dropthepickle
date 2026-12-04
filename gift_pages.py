@@ -20,6 +20,16 @@ BF_WATCH = [("Selkirk", "https://www.selkirk.com/collections/sale", "Selkirk's s
             ("Volair", "https://volair.com/collections/sale", "Volair's sale page shows no Black Friday sale or dates (checked Nov 3, 2026)."),
             ("CRBN", "https://crbnpickleball.com/", "CRBN's homepage shows no 2026 Black Friday sale (checked Nov 3, 2026).")]
 
+# Christmas delivery facts, read 2026-12-04 on each official page. USPS: recommended send-by dates for delivery before Dec 25
+# (contiguous US). Brands: published processing/transit times only; none of these shipping pages listed a Christmas order-by date.
+SHIP_CHECKED = "2026-12-04"
+USPS_URL = "https://www.usps.com/holiday/holiday-shipping-dates.htm"
+USPS_DATES = [("USPS Ground Advantage", "Thursday, Dec. 17"), ("First-Class Mail", "Thursday, Dec. 17"), ("Priority Mail", "Friday, Dec. 18"), ("Priority Mail Express", "Saturday, Dec. 19")]
+BRAND_SHIP = [("Selkirk", "https://www.selkirk.com/policies/shipping-policy", "Ships in 1 to 2 business days, not on weekends or holidays. Selkirk says holiday processing and shipping times aren't guaranteed and will likely be longer. A guaranteed weight range or custom grip adds about 3 business days."),
+              ("Volair", "https://volair.com/pages/shipping", "Allow up to 2 business days to process and ship. 2-day shipping is an option at checkout. Free shipping over $100 in the continental US."),
+              ("JOOLA", "https://joola.com/pages/delivery", "1 to 3 business days to process. Standard delivery is 5 to 8 business days after shipment. Free standard shipping over $100 in the continental US."),
+              ("CRBN", "https://crbnpickleball.com/policies/shipping-policy", "Processed in about 1 to 3 business days. Economy shipping (free in the US) arrives 2 to 5 business days after shipment, expedited 2 to 4.")]
+
 # Contextual holiday callout for high-traffic pages (paddle reviews, code pages, Buzz, how-to-watch).
 # Absolute extensionless hrefs (urls.clean_path), so it works at any directory depth. Max two holiday links per box.
 from urls import clean_path
@@ -113,30 +123,40 @@ def make(page, e, fmt, PP, cur, ph, buy, OWN, item_list, absu):
         ("How much should I spend on a pickleball paddle gift?", f"The paddles we track run {money(usd[0], cur(usd[0]))} to {money(usd[-1], cur(usd[-1]))} at the maker's site. {len(t2) + len(t3)} of them are $100 or less." if usd else "See our paddle database for current prices."),
         ("Are these prices current?", f"Each price was read on the maker's own product page on the date shown next to it (latest check {fmt(last)}). Prices change, so confirm at checkout."),
         ("Is there a discount code I can use?", (f"Yes for Volair: our code {vol['code']} takes {vol['discount']} at checkout on volair.com. " if vol else "") + "Other brands' codes are on our discount codes page, re-checked daily."),
-        ("Should I wait for Black Friday?", f"Black Friday is November 27, 2026 and Cyber Monday is November 30. Our Black Friday hub tracks current prices so you can tell if a sale price is really lower."),
-        ("Are there Black Friday 2026 pickleball deals yet?", f"Selkirk's sale page shows the banner \"{SELKIRK_BANNER}\" (checked {fmt(SELKIRK_BANNER_CHECKED)}), with no dates given. We found no other published 2026 Black Friday terms from brands in this guide. Our Black Friday deals page and paddle deals page list current dated prices."),
-        ("Does the Volair code work on Black Friday sale paddles?", (f"Our code {vol['code']} takes {vol['discount']} on Volair paddles at checkout. Volair doesn't tag every paddle as included in its discounts (for example the V.1F), so check the total before you pay." if vol else "Check each brand's checkout total before you pay.")),
+        ("What are good Christmas gifts for pickleball players?", f"Under $25: overgrips, edge guard tape, paddle covers, balls, a towel or a gift card ({len(G25)} items in our list). $25 to $100: {len(t2) + len(t3)} paddles we track. Over $100: {len(t4)} paddles, lowest price first. Every price is from the maker's own store with the date we checked it."),
+        ("When should I order pickleball gifts to arrive by Christmas?", f"USPS recommends sending by {USPS_DATES[0][1]} ({USPS_DATES[0][0]}) or {USPS_DATES[2][1]} ({USPS_DATES[2][0]}) for delivery before December 25 in the lower 48 states. Brands need time to process an order first: Selkirk 1 to 2 business days, Volair up to 2, JOOLA and CRBN 1 to 3. None of those four shipping pages listed a Christmas order-by date when we checked ({fmt(SHIP_CHECKED)}), so order a few business days before the USPS dates."),
+        ("What is a good last-minute pickleball gift?", "A gift card doesn't need to ship. Our under-$25 list includes the CRBN Pickleball eGift Card, priced on CRBN's own store."),
+        ("Are there holiday pickleball sales right now?", "Some brands have published December sales. Our paddle deals page shows price drops from our daily checks."),
+        ("Does the Volair code work on sale paddles?", (f"Our code {vol['code']} takes {vol['discount']} on Volair paddles at checkout. Volair doesn't tag every paddle as included in its discounts (for example the V.1F), so check the total before you pay." if vol else "Check each brand's checkout total before you pay.")),
     ]
     def faq(qa, h="Gift guide FAQ"): return f"<h2>{e(h)}</h2>" + "".join(f'<details class="faq"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in qa)
     def faq_ld(qa): return {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
     listed = t1 + t2 + t3 + t4
-    gbody = (f'<h1>Pickleball Gift Guide 2026</h1>{DISC}'
+    ship_rows = "".join(f'<tr><td><b>{e(b)}</b></td><td>{e(t)} <a href="{u}" target="_blank" rel="noopener">Shipping policy</a></td></tr>' for b, u, t in BRAND_SHIP)
+    usps_rows = "".join(f'<tr><td>{e(m)}</td><td><b>{e(d)}</b></td></tr>' for m, d in USPS_DATES)
+    ship_sec = (f'<h2 id="christmas-shipping">Christmas shipping: when to order</h2>'
+                f'<p>USPS recommended send-by dates for delivery before December 25 in the contiguous US (<a href="{USPS_URL}" target="_blank" rel="noopener">USPS 2026 holiday shipping deadlines</a>, checked {fmt(SHIP_CHECKED)}). Alaska, Hawaii and US territories have earlier dates on the USPS page. These are the dates for sending, so a brand still needs its processing time first.</p>'
+                f'<div class="tbl"><table><tr><th>USPS service</th><th>Send by</th></tr>{usps_rows}</table></div>'
+                f'<p>What each brand publishes about shipping (checked {fmt(SHIP_CHECKED)}). None of these pages listed a Christmas order-by date, and brands may use USPS, UPS or FedEx.</p>'
+                f'<div class="tbl"><table><tr><th>Brand</th><th>Processing and delivery</th></tr>{ship_rows}</table></div>'
+                f'<p>Too late to ship? A gift card doesn\'t need to: the CRBN eGift Card is in our <a href="#under-25">under-$25 list</a>.</p>')
+    gbody = (f'<h1>Pickleball Gift Guide 2026: Christmas Gifts by Budget</h1>{DISC}'
              f'<p class="meta">Gifts sorted by budget, using only prices we checked on each maker\'s own site. {price_checked(last, fmt, e)} We have not playtested these paddles and this is not a ranking.</p>'
              f'<p class="meta"><a href="../deals.html"><b>Paddle deals →</b></a> · <a href="../{BF_FN}"><b>Black Friday pickleball deals 2026 →</b></a> · <a href="/discount-codes"><b>Discount codes →</b></a></p>{vcall}'
-             f'<aside class="holi" aria-label="Black Friday week"><p><b>Black Friday week:</b> Black Friday is {fmt(BF_DAY)} and Cyber Monday is {fmt(CM_DAY)}.</p>'
-             f'<p>Selkirk\'s sale page banner reads "{e(SELKIRK_BANNER)}" (<a href="{SELKIRK_BANNER_URL}" target="_blank" rel="noopener">selkirk.com/collections/sale</a>, checked {fmt(SELKIRK_BANNER_CHECKED)}). It lists no dates. No other brand in this guide had published 2026 Black Friday terms at our check.</p>'
+             f'<aside class="holi" aria-label="Christmas delivery"><p><b>Ordering for Christmas?</b> USPS recommends sending by {e(USPS_DATES[0][1])} for Ground Advantage or {e(USPS_DATES[2][1])} for Priority Mail to arrive before December 25 in the lower 48 (<a href="{USPS_URL}" target="_blank" rel="noopener">usps.com</a>, checked {fmt(SHIP_CHECKED)}). Brands need 1 to 3 business days to process first, so order earlier.</p>'
              + (f'<p>Volair: our code {e(vol["code"])} takes {e(vol["discount"])} on Volair paddles at checkout. Some paddles may be excluded (see the note next to them).</p>' if vol else "")
-             + f'<a class="holia" href="/{clean_path(BF_FN)}">Black Friday pickleball deals 2026 →</a><a class="holia" href="/deals">All paddle deals →</a></aside>'
-             f'<h2>Under $25</h2>{s1}'
+             + f'<a class="holia" href="#christmas-shipping">Brand shipping times →</a><a class="holia" href="/deals">All paddle deals →</a></aside>'
+             f'<h2 id="under-25">Under $25</h2>{s1}'
              f'<h2>$25 to $75</h2>{table(t2, "../") if t2 else "<p>No items in our price data in this range right now.</p>"}'
              f'<h2>$75 to $100</h2>{thin3}{table(t3, "../") if t3 else "<p>No items in our price data in this range right now.</p>"}'
              f'<h2>$100 and up</h2><p class="meta">{len(t4)} paddles, lowest price first.' + (f' Six Zero ({len(aud)} paddles) prices in AUD only, so they are on the <a href="../price-index.html">price index</a> instead.' if aud else "") + f'</p>{table(t4, "../")}'
              f'<h2>Beginner gifts</h2><p>Our beginner rule: $200 or less, plus a 16mm core option or a wider or hybrid face. These are the {len(beg)} lowest-priced paddles that pass it. New players will also like <a href="pickleball-rules-for-beginners.html">rules for beginners</a> and <a href="how-to-choose-a-paddle.html">how to choose a paddle</a>.</p>{table(beg, "../")}'
              f'<h2>Paddle picks by player</h2><p>Know how they play? These spec-filter lists narrow it down.</p><ul class="ll">{pick_lis}</ul>'
              f'<h2>Save with codes</h2><p>One code per order at most stores, so check the total at checkout. See every code on our <a href="/discount-codes">pickleball discount codes</a> page, re-checked daily. For the brands in this guide:</p><ul>{code_lis}</ul>'
+             f'{ship_sec}'
              f'{faq(gqa)}'
-             f'<p class="meta">More: <a href="../deals.html">Deals</a> · <a href="../price-tracker.html">Price tracker</a> · <a href="../price-index.html">Price index</a> · <a href="../paddle-quiz.html">Paddle quiz</a> · <a href="../disclosure.html">Disclosure</a></p>')
-    gdesc = f"Pickleball gifts 2026 by budget: stocking stuffers under $25, paddles from {money(lo, cur(lo))} up, Black Friday week deals, dated prices and verified codes."
+             f'<p class="meta">More: <a href="../deals.html">Deals</a> · <a href="/discount-codes">Discount codes</a> · <a href="../price-tracker.html">Price tracker</a> · <a href="../price-index.html">Price index</a> · <a href="../paddle-quiz.html">Paddle quiz</a> · <a href="../disclosure.html">Disclosure</a></p>')
+    gdesc = f"Christmas pickleball gifts 2026 by budget: stocking stuffers under $25, paddles from {money(lo, cur(lo))} up, Dec 25 ship-by dates and verified codes."
     def item_list(ps, _il=item_list):  # gift-guide list also carries the under-$25 accessories
         d = _il(ps)
         if ps is listed:
@@ -146,8 +166,8 @@ def make(page, e, fmt, PP, cur, ph, buy, OWN, item_list, absu):
             for i, x in enumerate(els, 1): x["position"] = i
             d = {**d, "numberOfItems": len(els), "itemListElement": els}
         return d
-    page(GIFT_FN, "Pickleball Gift Guide 2026: Gifts by Budget", gbody, gdesc[:155],
-         fresh={"items": [(p["brand"], p["model"], cur(p)) for p in listed + beg], "faq": gqa},  # no daily "checked" stamp
+    page(GIFT_FN, "Christmas Pickleball Gifts 2026: Gift Guide by Budget", gbody, gdesc[:155],
+         fresh={"items": [(p["brand"], p["model"], cur(p)) for p in listed + beg], "faq": gqa, "ship": SHIP_CHECKED},  # no daily "checked" stamp
          schema=[{**item_list(listed), "name": "Pickleball Gift Guide 2026"}, faq_ld(gqa)], raw_title=True)
 
     # ---------------- Black Friday hub ----------------
