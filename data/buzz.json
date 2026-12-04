@@ -1,11 +1,504 @@
 {
- "updated": "2026-12-02T06:00-06:00",
- "date": "2026-12-02",
- "source_file": "dtp-newsroom/buzz-2026-12-02.json",
+ "updated": "2026-12-04T06:00-06:00",
+ "date": "2026-12-04",
+ "source_file": "dtp-newsroom/buzz-2026-12-04.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Worlds 2026 & PPA Daytona",
  "seo_desc": "PPA Worlds 2026 records, PPA Daytona Beach Open, MLP Asia and MLP Australia, DUPR's rating change, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "APP Tour Championships: unbeaten finalist Ammar Wazir meets 15th seed Bakó Bálint Gergő for the men's singles title, Stewart and Turkovic meet in a fifth final, and the Atlantic Cup is tonight",
+   "summary": "The singles finals at The Fort in Fort Lauderdale are set for Championship Sunday, Dec. 6. Ammar Wazir, the fifth seed and 6-0 in APP title matches, beat ninth seed Eduardo Irizarry 11-9, 10-12, 11-6 in Thursday's semifinal; Irizarry had knocked out top seed Ronan Camron 11-5, 9-11, 11-8 in the quarterfinals, World Pickleball Magazine reported. Wazir's opponent is Bakó Bálint Gergő of Hungary (surname Bakó), seeded 15th, who beat second seed Dusty Boyer, seventh seed Naveen Beasley and third seed Tristan Dussault (13-11, 9-11, 11-9) on the way. In the women's draw, top seed Katerina Stewart beat Maria Ford 11-9, 8-11, 12-10 in the quarterfinals and Seone Mendez 11-5, 11-6 in the semis; second seed Domenika Turkovic beat Bobbi Oshiro 12-10, 12-10. It is their fifth APP final this season, with Stewart leading 3-1, per WPM. Simone Jardim, who shares the APP women's pro gold record (33) with Megan Fudge, lost to Amanda Hendry in the second round of singles; both still have doubles and mixed. Friday's mixed doubles (48 teams) starts at 8 a.m. ET and streams on the APP's YouTube channel from 10 a.m. to 4 p.m. ET; the Atlantic Cup, Team USA (Camron, Christine Maddox, Jack Munro, Oshiro, Aidan Schenk, Stewart) vs. Team Europe (Glauka Carvajal-Lane, Ben Cawston, Ignasi de Rueda, Jay Devilliers, Fudge, Turkovic), streams free on YouTube from 6 to 8 p.m. ET, with CBS airing an hour Saturday at 4:30 p.m. ET, per WPM and the APP's preview. In the seniors' events, third seeds Nathalie Bagby and Dan Granot won the AARP Masters (60+) mixed 11-5, 11-3 over Scott Moore and Diane Wainio.",
+   "status": "confirmed",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Ammar Wazir has never lost an APP final. On Sunday he plays a 15-seed",
+     "url": "https://worldpickleballmagazine.com/app-tour-championships-2026-wazir-bako-stewart-turkovic-atlantic-cup/"
+    },
+    {
+     "label": "APP: All Eyes on The Fort (2026 Tour Championships preview)",
+     "url": "https://www.theapp.global/news/2026-tour-champs-preview"
+    },
+    {
+     "label": "APP: 2026 APP Tour Championships",
+     "url": "https://theapp.global/tour-schedule/2026-app-tour-championships"
+    },
+    {
+     "label": "World Pickleball Magazine: Nathalie Bagby and Dan Granot win the AARP Masters mixed at The Fort",
+     "url": "https://worldpickleballmagazine.com/aarp-masters-mixed-bagby-granot-app-tour-championships/"
+    }
+   ],
+   "embeds": [
+    "https://x.com/OfficialAPPTour/status/2128600703018971380",
+    "https://x.com/OfficialAPPTour/status/2128606431330934954"
+   ],
+   "social_angle": "Wazir is 6-0 in APP finals. The 15th seed just went through the 2, the 7 and the 3. Who wins Sunday?",
+   "tags": [
+    "APP",
+    "APP Tour Championships",
+    "Ammar Wazir",
+    "Katerina Stewart",
+    "Domenika Turkovic",
+    "Atlantic Cup",
+    "Results"
+   ]
+  },
+  {
+   "title": "PPA Tour Canada's Vancouver 125 pro singles start today with Chayton Hauberg the top men's seed; the Junior PPA Finals move to doubles",
+   "summary": "Pro singles at the Vancouver 125 start at noon PT Friday at The Nest at Tsawwassen Mills in Delta, B.C. The 17-man draw is seeded, with Chayton Hauberg No. 1, then Rahil Kassam, Andre Mercado, TJ Rudden and Wil Shaffer, World Pickleball Magazine reported from the draw; West Vancouver's Armaan Jiwa Mawji is the seventh seed. The women's singles lists six spots, four with player names (Francesca Fakidis, Ella Cosma, Arisha Ladhani and Madalina Grigoriu), so it is not yet clear whether Ottawa and Toronto champions Kelly Goodnow or Victoria DiMuzio are in the field, per WPM. In Newport Beach, Calif., the Junior PPA Finals play boys' and girls' doubles Friday from 11:30 a.m. PT after Thursday's singles; the PPA's event page showed no scores yet, and every gold-medal match is Sunday on the Junior PPA YouTube channel.",
+   "status": "confirmed",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: The Vancouver 125 singles start at noon, and the draws finally have names",
+     "url": "https://worldpickleballmagazine.com/ppa-canada-vancouver-125-singles-start-names-2026/"
+    },
+    {
+     "label": "PPA Tour Canada: Vancouver 125",
+     "url": "https://ppatourcanada.ca/tournament/2026/vancouver-125/"
+    },
+    {
+     "label": "PPA Tour: Junior PPA Finals 2026",
+     "url": "https://www.ppatour.com/events/2026/junior-ppa-finals/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "PPA Canada's last stop of 2026: does a Canadian-based player finally win a title in Delta?",
+   "tags": [
+    "PPA",
+    "PPA Tour Canada",
+    "Vancouver 125",
+    "Junior PPA",
+    "Draws"
+   ]
+  },
+  {
+   "title": "Hayden Patriquin calls the MLP Finals loss the toughest of his career and the Central Park site \"the worst venue\"",
+   "summary": "Guest-hosting The Dink's PicklePod, St. Louis Shock star Hayden Patriquin said the team's loss to the New Jersey 5s in the 2026 MLP Finals (Aug. 28-30, CityPickle at Wollman Rink in Central Park) was the biggest disappointment of his pickleball career. \"It was awful,\" he said. \"I was trying not to tear up,\" The Dink reported Dec. 2. The Shock lost back-to-back DreamBreakers as New Jersey won its first MLP title, giving Anna Leigh Waters the one major trophy she had been missing. Patriquin called the site \"the worst venue you can ever play at\" and said \"the courts were terrible,\" preferring an indoor arena like MLP's Orlando setup, and said he wants the Shock to keep Gabe Tardio. MLP has said the Central Park finals drew more than 10,000 fans over three days and a record 773,000 average viewers on CBS; Pickleballer noted the league's news page carries no response to his venue comments.",
+   "status": "confirmed",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "label": "The Dink: Tears, Trash Talk and Unfinished Business: Hayden Patriquin Reflects on MLP Finals",
+     "url": "https://www.thedinkpickleball.com/hayden-patriquin-reflects-on-mlp-finals/"
+    },
+    {
+     "label": "Pickleballer: Patriquin calls MLP Finals loss his worst, and its venue \"the worst\"",
+     "url": "https://pickleballer.world/stories/patriquin-mlp-finals-loss-worst-venue-tardio/"
+    },
+    {
+     "label": "MLP: Major League Pickleball Finals on CBS set all-time league viewership record",
+     "url": "https://majorleaguepickleball.co/news/major-league-pickleball-finals-on-cbs-set-all-time-league-viewership-record/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Patriquin says Central Park was \"the worst venue.\" Outdoor showcase or indoor arena for the MLP Finals?",
+   "tags": [
+    "MLP",
+    "Hayden Patriquin",
+    "St. Louis Shock",
+    "New Jersey 5s",
+    "Podcast"
+   ]
+  },
+  {
+   "title": "Vietnam Masters men's doubles final: a 20-minute cramp stoppage for Richard Livornese Jr., a protest overruled, and a lesson for organizers",
+   "summary": "Richard Livornese Jr. and Jack Munro led Quang Duong and Harsh Mehta two games to one (12-10, 9-11, 11-8) in the Nov. 29 men's doubles final at the D-Joy Vietnam Masters in Ho Chi Minh City when they took a medical time-out for Livornese's cramps and returned about 20 minutes later, Pickleball News Asia reported. Duong and Mehta protested that protocol and the time limit had not been followed; after a long discussion the referees let play continue with no penalty, and Livornese and Munro won the fourth game 11-7 for the title. PNA did not say which rulebook applied, and neither the APP nor D-Joy has published an explanation, Pickleballer noted; under USA Pickleball's rulebook a player gets one medical time-out per match of up to 15 minutes (Rules 21.C.3 and 21.C.6).",
+   "status": "confirmed",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "label": "Pickleball News Asia: Doubles delayed: why 20-minute stoppage at Vietnam Masters final should serve as lesson to tourney organisers",
+     "url": "https://pickleballnewsasia.com/20-minute-stoppage-at-vietnam-masters-final/"
+    },
+    {
+     "label": "Pickleballer: Livornese cramps, a 20-minute stop, and how the Vietnam Masters final was won",
+     "url": "https://pickleballer.world/stories/livornese-cramps-20-minute-stoppage-vietnam-masters-final/"
+    },
+    {
+     "label": "USA Pickleball: 2026 Official Rulebook",
+     "url": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Rules debate: a 20-minute medical stoppage in a final. Right call, or should there be a penalty?",
+   "tags": [
+    "APP",
+    "Vietnam Masters",
+    "Richard Livornese Jr.",
+    "Jack Munro",
+    "Rules"
+   ]
+  },
+  {
+   "title": "Gear: Spalding Japan starts selling pickleball paddles for its 150th year, but its flagship Airtek Shot is not on USA Pickleball's approved list",
+   "summary": "Spalding Japan began selling three paddles and a 12-ball pack of 40-hole outdoor balls on Dec. 3 through its online shop and stores: the fiberglass Legend+ (¥7,590), the carbon Elitemax Pro (¥10,890) and the 19mm Airtek Shot airflow paddle (¥17,490), per its launch release and pickleball page. World Pickleball Magazine checked USA Pickleball's approved paddle list and found the Legend+ and Elitemax Pro (added Dec. 19, 2025) but no Airtek Shot and no 19mm Spalding paddle, and no Spalding paddle on UPA-A's list. That matters because the Japan Pickleball Association has required USA Pickleball approval at its tournaments since October 2024, WPM noted.",
+   "status": "confirmed",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Spalding is 150 and starts selling paddles in Japan on Thursday. Its dearest is not on the approved list",
+     "url": "https://worldpickleballmagazine.com/spalding-japan-pickleball-paddles-airtek-approved-list/"
+    },
+    {
+     "label": "CNET Japan (press release): Spalding Japan pickleball launch",
+     "url": "https://japan.cnet.com/release/31228428/"
+    },
+    {
+     "label": "Spalding Japan: Pickleball",
+     "url": "https://www.spalding.co.jp/view/page/pickleball"
+    },
+    {
+     "label": "USA Pickleball: Approved paddle list",
+     "url": "https://equipment.usapickleball.org/paddle-list/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Buying a new paddle? Check the approved list first. Spalding's flagship isn't on it yet.",
+   "tags": [
+    "Gear",
+    "Paddles",
+    "Spalding",
+    "Japan",
+    "Equipment rules"
+   ]
+  },
+  {
+   "title": "Asia this weekend: Manny Pacquiao's MPPT crowns its first champion in Bacoor, and Vietnam's Viettel Tammi Cup draws 400-plus players as the federation plans a youth center",
+   "summary": "The Maharlika Pilipinas Pickleball Tour, the league founded by Manny Pacquiao, holds its first National Finals Dec. 4-6 at the Bacoor City Strike Gymnasium in Cavite: eight of its 12 franchises in a double-elimination bracket, led by top seed Parañaque Titans (325 points), then the Abra River Paddlers and Rizal Illustrados, Pickleball News Asia reported. In Ho Chi Minh City, the Viettel Tammi Cup Open opened Dec. 3 with more than 400 players at the NSC The Global City complex, and Vietnam Pickleball Federation president Le Van Thanh announced the federation's first youth training center, in Nha Trang, with three regional centers planned for 2027, per Bao Van Hoa. The federation also honored Vietnam's juniors, who won 7 gold, 1 silver and 1 bronze in the U12 and U14 divisions at the 2026 World Junior Pickleball Championships in Dallas.",
+   "status": "confirmed",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "label": "Pickleball News Asia: Eight teams chase inaugural MPPT crown in National Finals showdown",
+     "url": "https://pickleballnewsasia.com/eight-teams-chase-inaugural-mppt-crown-in-national-finals-showdown/"
+    },
+    {
+     "label": "Pickleballer: Parañaque Titans lead eight teams into Pacquiao's MPPT finals",
+     "url": "https://pickleballer.world/stories/mppt-national-finals-paranaque-titans-top-seed-bacoor/"
+    },
+    {
+     "label": "Vietnam.vn (Bao Van Hoa): Over 400 athletes compete in the Viettel Tammi Cup Open",
+     "url": "https://www.vietnam.vn/en/hon-400-vdv-tranh-tai-tai-giai-pickleball-mo-rong-tranh-cup-viettel-tammi"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "From Pacquiao's pro league to Vietnam's junior medal haul: Asia's pickleball scene keeps growing.",
+   "tags": [
+    "Asia",
+    "Philippines",
+    "MPPT",
+    "Vietnam",
+    "Juniors"
+   ]
+  },
+  {
+   "title": "Courts and community: Logan Square gets its first pickleball gym, and Barbados's tourist board hosts the first Barbados Pickleball Open",
+   "summary": "Logan Square Pickleball opened at 3515 W. Armitage Ave. in Chicago at the end of October after a two-year build-out delayed by renovations and inspections, with three courts, hourly rental, open play and leagues, and tournaments coming, Block Club Chicago reported Dec. 3. In the Caribbean, the inaugural Barbados Pickleball Open (Nov. 26-29, Wyndham Grand Barbados), hosted by the UK office of Barbados Tourism Marketing Inc. and aimed at players from the UK and Ireland, drew more than 96 players and 200 entries at US$30 a division, with results going to DUPR, World Pickleball Magazine reported, citing CBC Barbados.",
+   "status": "confirmed",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "label": "Block Club Chicago: Logan Square gets its 1st pickleball gym",
+     "url": "https://blockclubchicago.org/2026/12/03/logan-square-gets-its-1st-pickleball-gym/"
+    },
+    {
+     "label": "World Pickleball Magazine: Barbados's tourist board hosted a pickleball Open",
+     "url": "https://worldpickleballmagazine.com/barbados-pickleball-open-tourist-board-hosts-first-open/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Indoor courts in Logan Square, a pickleball vacation in Barbados. Where's your dream pickleball trip?",
+   "tags": [
+    "Courts",
+    "Chicago",
+    "Barbados",
+    "Travel",
+    "Community"
+   ]
+  },
+  {
+   "title": "Watch and listen: UFC's Sean O'Malley on his pickleball obsession, JW Johnson is the PPA's November Player of the Month, and Pickleball Therapy on the \"fun black hole\"",
+   "summary": "On the Pickleballers podcast (S5 E9, Dec. 3), former UFC bantamweight champion Sean O'Malley talks with Roscoe Bellamy and Jared Paul about the Pickle Dojo, his four-court facility next to his gym in Peoria, Ariz., and why he loves watching Anna Leigh Waters and women's doubles, per the episode notes. The PPA named JW Johnson its November Player of the Month: men's doubles gold with Tama Shimabukuro, mixed silver with Jorja Johnson and the Daytona Beach men's doubles gold with Augie Ge, his 15th career men's doubles title. Tony Roig's Pickleball Therapy Ep. 324 looks at players who drain the fun from rec games.",
+   "status": "confirmed",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "label": "Pickleballers podcast feed: Suga Sean O'Malley: How a UFC star became absolutely obsessed with pickleball (S5 E9)",
+     "url": "https://feeds.redcircle.com/d7af585b-6cc2-4442-a351-6d4d350d98c8"
+    },
+    {
+     "label": "PPA Tour on YouTube: JW Johnson, November Player of the Month",
+     "url": "https://www.youtube.com/shorts/XkIMnlFxV9U"
+    },
+    {
+     "label": "Pickleball Therapy: Ep. 324, The Fun Black Hole",
+     "url": "https://share.transistor.fm/s/6072a062"
+    }
+   ],
+   "embeds": [
+    "https://x.com/PPAtour/status/2128634319283396976"
+   ],
+   "social_angle": "A UFC champ who says he's the best pickleball player in the UFC. Who's the best athlete-turned-picklehead?",
+   "tags": [
+    "Media",
+    "Podcasts",
+    "Sean O'Malley",
+    "JW Johnson",
+    "PPA"
+   ]
+  },
+  {
+   "title": "APP Tour Championships start today: Camron and Stewart top the singles seeds, unbeaten finalist Ammar Wazir is fifth, and two players share the women's gold record",
+   "summary": "The APP's season finale opens Thursday, Dec. 3 at The Fort in Fort Lauderdale with the pro singles (men from 8 a.m. ET, women from 11:30 a.m. ET), and the draws are now up. Ronan Camron, No. 1 in the APP's U.S. men's singles rankings, is the top men's seed; Ammar Wazir, 6-0 in pro singles finals and the highest DUPR singles rating in the draw, is seeded fifth, World Pickleball Magazine reported from the official draw site. Katerina Stewart, who leads all APP pros with 14 medals this season including five women's singles golds, is the No. 1 women's seed, ahead of Domenika Turkovic, Bobbi Oshiro and Seone Mendez. The top ten men's and top five women's seeds have first-round byes; Alvi Regalado, who won Mesa from the 41st and lowest seed, opens against Mariano Golac. The draw site lists 54 men and 27 women in singles, 48 men's doubles teams, 24 women's doubles teams and 48 mixed teams; the doubles draws were not yet seeded Thursday morning. Megan Fudge, tied with Simone Jardim at 33 career APP women's pro golds, is not in singles but plays women's doubles with Kara Wheatley and mixed with Aidan Schenk; Jardim, the other record holder, plays singles (12th seed), women's doubles with Jillian Braverman and mixed with Naveen Beasley, per WPM. Men's doubles has no defending pair: Richard Livornese Jr. is not entered and Jack Munro plays with Camron. The APP lists no broadcast for Thursday; streams start Friday at 10 a.m. ET on the Chex Mix Players Court (YouTube), the Atlantic Cup streams Friday 6-8 p.m. ET on YouTube, and Championship Court is on ESPN+ Saturday 2-6 p.m. and Sunday 10 a.m.-4 p.m. ET, per the APP's preview.",
+   "status": "confirmed",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Ammar Wazir has never lost an APP final. At The Fort, he is seeded fifth",
+     "url": "https://worldpickleballmagazine.com/app-tour-championships-2026-preview-wazir-seeds-fudge-jardim-record/"
+    },
+    {
+     "label": "APP: All Eyes on The Fort (2026 Tour Championships preview)",
+     "url": "https://www.theapp.global/news/2026-tour-champs-preview"
+    },
+    {
+     "label": "APP: 2026 APP Tour Championships",
+     "url": "https://theapp.global/tour-schedule/2026-app-tour-championships"
+    }
+   ],
+   "embeds": [
+    "https://x.com/OfficialAPPTour/status/2128221882155508069"
+   ],
+   "social_angle": "The No. 5 seed has never lost a final. Does the seeding sheet hold up at The Fort, or does Wazir make it 7-0?",
+   "tags": [
+    "APP",
+    "APP Tour Championships",
+    "Fort Lauderdale",
+    "Ammar Wazir",
+    "Megan Fudge",
+    "Draws"
+   ]
+  },
+  {
+   "title": "The APP goes to Africa: the Tanzanite Pickleball Championship in Dar es Salaam is the first APP Africa Tour event, with nearly $20,000 in prize money",
+   "summary": "The APP announced Dec. 2 a partnership with the 2026 Tanzanite Pickleball Championship, which runs Dec. 2-13 at Tanzanite Sports Hub's Sea View venue in Dar es Salaam, Tanzania, with pro Open divisions Dec. 3-6. The event carries a prize pool of nearly $20,000 across all ages and skill levels and is the first event of the APP Africa Tour, with more planned for 2027, the APP said. \"Venturing into Africa is an exciting milestone for the APP,\" said Yui See Lau, the APP's SVP of global expansion. Kazim Bandali, director of Tanzanite Sports Hub, said the venue wants to position Tanzania as a destination for pickleball and padel.",
+   "status": "confirmed",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "APP: Tanzanite Pickleball Championship expands international reach into Africa",
+     "url": "https://www.theapp.global/news/tanzanite-pickleball-championship-2026"
+    },
+    {
+     "label": "APP: 2026 APP Tanzanite Pickleball Championship",
+     "url": "https://www.theapp.global/tour-schedule/2026-app-tanzanite-pickleball-championship"
+    }
+   ],
+   "embeds": [
+    "https://x.com/OfficialAPPTour/status/2128243126909202767"
+   ],
+   "social_angle": "Pro pickleball in Dar es Salaam this week. Where should the APP Africa Tour go next?",
+   "tags": [
+    "APP",
+    "Africa",
+    "Tanzania",
+    "International",
+    "Growth"
+   ]
+  },
+  {
+   "title": "Also starting this week: PPA Canada's Vancouver 125 confirms a C$10,000 pro purse, and the Junior PPA Finals' 18U champions earn a pro main-draw wild card",
+   "summary": "PPA Tour Canada's last event of 2026, the Vancouver 125, runs Dec. 3-6 at The Nest at Tsawwassen Mills in Delta, B.C., with a $10,000 pro prize purse, per the venue's event page; World Pickleball Magazine reports the C$10,000 is paid to the top three in each pro event on a 55/30/15 split. Amateurs play Thursday, pro singles Friday, gender doubles Saturday and mixed Sunday. The events page lists 17 men and six women in singles, 10-11 men's doubles teams, six women's doubles teams and 14 mixed teams; pro main draws are double elimination with no come-around, Pickleballer reported. In Newport Beach, Calif., the Junior PPA Finals open Thursday at TTC Newport Beach for the top eight in each 18U, 16U, 14U and 12U division on ranking points; the PPA's event page says 18U champions earn one wild card into a U.S. PPA Tour pro main draw in the same discipline, Majors excluded. Championship Sunday starts at 9 a.m. PT, with gold-medal matches on the Junior PPA YouTube channel and free spectating, WPM reported.",
+   "status": "confirmed",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Tsawwassen Mills: The Nest Sports, PPA Pickleball Tour",
+     "url": "https://www.tsawwassenmills.com/m/the-nest-sports-ppa-pickleball-tour/"
+    },
+    {
+     "label": "PPA Tour Canada: Vancouver 125",
+     "url": "https://ppatourcanada.ca/tournament/2026/vancouver-125/"
+    },
+    {
+     "label": "Pickleballer: Vancouver 125 sets its pro fields as PPA Tour Canada closes its year",
+     "url": "https://pickleballer.world/stories/vancouver-125-pro-fields-ppa-tour-canada-season-finale/"
+    },
+    {
+     "label": "World Pickleball Magazine: PPA Tour Canada's last two stops produced ten titles and no Canadian-based champion",
+     "url": "https://worldpickleballmagazine.com/ppa-canada-vancouver-125-preview-2026-no-canadian-champion/"
+    },
+    {
+     "label": "PPA Tour: Junior PPA Finals 2026",
+     "url": "https://www.ppatour.com/events/2026/junior-ppa-finals/"
+    },
+    {
+     "label": "World Pickleball Magazine: The 18U Junior PPA title comes with a pro main-draw wild card",
+     "url": "https://worldpickleballmagazine.com/junior-ppa-finals-18u-pro-wild-card/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Win 18U, get a shot at a pro main draw. Who's the next junior to make the jump?",
+   "tags": [
+    "PPA",
+    "PPA Tour Canada",
+    "Vancouver 125",
+    "Junior PPA",
+    "Prize Money",
+    "Schedule"
+   ]
+  },
+  {
+   "title": "The Picklr bankruptcy: the creditors' meeting is held, and the Dec. 1 milestone for franchise-sale papers passes with a court-approved sale due by Dec. 31",
+   "summary": "The 341(a) meeting of creditors in the Chapter 11 case of Picklr, Inc. and Picklr Clubs, Inc. was held on Dec. 2, the court docket shows. Under the final DIP order entered Nov. 13, lender Dynamus Alliance's $4.365 million loan requires an order approving the sale of the franchise agreements by Dec. 31 and plan effectiveness with that sale closed by Jan. 25, 2027; the Dec. 1 deadline for sale papers has passed, according to ElevenFlo's case summary, updated Dec. 2. Next up: a Dec. 8 hearing at 1:30 p.m. CT on the club-lease rejection motions (including Naperville and five Utah and Illinois clubs) and procedures for paying professionals, then the Dec. 21 hearing on the Conroe and Austin, Texas, leases. Proofs of claim are due Dec. 18 for Picklr, Inc. and Dec. 21 for Picklr Clubs, Inc., per the claims agent's calendar.",
+   "status": "confirmed",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "ElevenFlo: Picklr, Inc. bankruptcy (DIP sale milestones; Dec. 2 meeting of creditors held)",
+     "url": "https://elevenflo.com/cases/picklr-inc-20229"
+    },
+    {
+     "label": "BKalerts: Picklr, Inc. docket, Case No. 26-34687",
+     "url": "https://www.bkalerts.com/recent-bankruptcy-cases/texas-northern-bankruptcy-court/3:26-bk-34687/bankruptcy-case-picklr-inc"
+    },
+    {
+     "label": "Omni Agent Solutions: Picklr case calendar",
+     "url": "https://cases.omniagentsolutions.com/calendar?clientId=3812"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Four weeks for The Picklr to get a franchise sale approved. Is your local Picklr still open?",
+   "tags": [
+    "Business",
+    "The Picklr",
+    "Bankruptcy",
+    "Clubs"
+   ]
+  },
+  {
+   "title": "Courts watch: Belfast, Maine looks at moving pickleball out of City Park over noise, Seattle's Ballard Pickleball Club targets mid-December, and Alaska gets its first dedicated club",
+   "summary": "Belfast, Maine is negotiating with Penobscot Community Health Care to build a new pickleball court on PCHC's Schoodic Drive campus, after a stakeholder group formed over the summer to address noise complaints near the four courts in Belfast City Park recommended the site, Mayor Eric Sanders told the City Council on Tuesday, the Bangor Daily News reported; the council has not decided whether the City Park courts stay if a new site opens. In Seattle, Ballard Pickleball Club, five climate-controlled indoor courts in the former Joann Fabrics building at 2217 NW 57th St., expects to open around mid-December, My Ballard reported; the club lists membership at $49 a month or $539 a year plus a $75 initiation fee, and non-member open play at $15 per two-hour session at peak times. In Palmer, Alaska, Palmer Paddlehouse opened in November with three indoor courts, booked through the PlayByPoint app; its owners, Kristen and Nels Sarkkinen, call it Alaska's first facility dedicated to pickleball, Big Cabbage Radio reported.",
+   "status": "confirmed",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Bangor Daily News: Belfast might build new pickleball court to address noise complaints",
+     "url": "https://www.bangordailynews.com/2026/12/02/midcoast/midcoast-government/belfast-maine-pickleball-courts-pchc/"
+    },
+    {
+     "label": "My Ballard: Ballard Pickleball Club to open this month",
+     "url": "https://www.myballard.com/2026/12/01/ballard-pickleball-club-to-open-this-month-in-former-joann-fabric-location/"
+    },
+    {
+     "label": "Ballard Pickleball Club: membership and play fees",
+     "url": "https://ballardpb.club/"
+    },
+    {
+     "label": "Emerald City Wire: Ballard pickleball club eyes December opening",
+     "url": "https://emeraldcitywire.com/articles/ballard-pickleball-club-eyes-december-opening-mx55xsj4"
+    },
+    {
+     "label": "Big Cabbage Radio: The first pickleball facility in Alaska",
+     "url": "https://www.bigcabbageradio.org/page-2-tues-dec-1-2026-the-first-pickleball-facility-in-alaska/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "One town moves its courts away from the neighbors, another city gets a new indoor club. Which would you rather have?",
+   "tags": [
+    "Courts",
+    "Noise",
+    "Maine",
+    "Seattle",
+    "Alaska",
+    "Clubs"
+   ]
+  },
+  {
+   "title": "IPL champions Kolkata Knight Riders launch Knight Play with a 300-player pickleball tournament and more than ₹8 lakh in prizes",
+   "summary": "Kolkata Knight Riders opened Knight Play, the IPL franchise's new year-round community sports platform, with a three-day pickleball tournament at Ballygunge Arena in Kolkata that ran through Nov. 29, Telangana Today reported. KKR players Angkrish Raghuvanshi and Saurabh Dubey opened it; the event drew more than 300 players, from under-14 juniors to 45+ veterans across Beginner, Intermediate Open and Open levels, with a cash prize pool of more than ₹8 lakh and a minimum of three guaranteed games for every entrant. \"Pickleball is only the beginning,\" said Binda Dey, chief marketing officer of Knight Riders Sports.",
+   "status": "confirmed",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Telangana Today: KKR launches Knight Play community sports platform with pickleball tournament in Kolkata",
+     "url": "https://telanganatoday.com/kkr-launches-knight-play-community-sports-platform-with-pickleball-tournament-in-kolkata"
+    },
+    {
+     "label": "UNI India: Angkrish & Saurabh kick off Knight Play",
+     "url": "https://www.uniindia.com/sports/sports-kkr-pickleball-tournament/262006"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "A cricket giant picks pickleball to get its fans playing. Which pro team should do this next?",
+   "tags": [
+    "India",
+    "Asia",
+    "Cricket",
+    "Growth",
+    "Tournaments"
+   ]
+  },
+  {
+   "title": "Gear: Friday's Aura Pro Tour is out at $189, and Pickleball Studio's new episode tests it alongside Honolulu's J6CR M105 and J6M+ 'Jam Paddle'",
+   "summary": "Friday Pickleball's Aura Pro Tour is now on sale on Friday's site at $189 in EPP (softer, more dwell) and MPP cores: a 16mm, Gen 4 elongated paddle (16.5 x 7.5 in., 8.0 oz average) with a silicon-carbide grit face that Friday says lost 2% of its spin after 100 cannon shots, listed UPA-A Pro Certified, with a Rohrabacher Signature Edition. Episode 186 of the Pickleball Studio Podcast (Dec. 2) covers the Aura Pro Tour, Honolulu's J6CR M105 and J6M+, the Gearbox GBX Power V2 and Ronbus Refoam 2, plus grit-durability results for the Vatic Pro V-Sol Tour and Luzz Cannon XPP. Honolulu lists the J6CR M105 ($195) as a pre-order with its third batch shipping Dec. 30 and the J6M+ 'Jam Paddle' ($143) with its second batch shipping Dec. 31. Spin and durability figures are the brands' own claims.",
+   "status": "confirmed",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Friday Pickleball: Aura Pro Tour EPP",
+     "url": "https://fridaypickle.com/products/aura-pro-tour-epp"
+    },
+    {
+     "label": "Friday Pickleball: Aura Pro Tour MPP",
+     "url": "https://fridaypickle.com/products/aura-pro-tour-mpp"
+    },
+    {
+     "label": "Pickleball Studio Podcast: 186. Honolulu M105 & J6M+, Friday Aura Pro Tour & New Grit Results",
+     "url": "https://www.buzzsprout.com/1997851/episodes/20216226"
+    },
+    {
+     "label": "Honolulu Pickleball: J6CR M105 Crystal Blue pre-order",
+     "url": "https://808pickle.com/products/j6cr-m-105-crystal-blue%E2%84%A2-endurance-surface%E2%84%A2-pre-order"
+    },
+    {
+     "label": "Honolulu Pickleball: J6M+ 'Jam Paddle' pre-order",
+     "url": "https://808pickle.com/products/j6m-jam-paddle-crystal-blue%E2%84%A2-endurance-surface%E2%84%A2-pre-order"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Spin that lasts is the new arms race. Would you pay $189 for grit that's claimed to barely wear?",
+   "tags": [
+    "Gear",
+    "Paddles",
+    "Friday",
+    "Honolulu",
+    "Podcast"
+   ]
+  },
+  {
+   "title": "Watch: the PPA's new Before the Paddle series starts with Kate Fahey, who left a product-manager job at American Express for the tour",
+   "summary": "The PPA Tour released the first episode of Before the Paddle, presented by Opendoor, on Dec. 2. It follows Kate Fahey's move from her job as a product manager at American Express, when her paid time off went to pickleball tournaments, to life as a full-time pro after she was drafted, the PPA said. A short cut is on the PPA Tour YouTube channel.",
+   "status": "confirmed",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "PPA Tour on YouTube: Why Kate Fahey left American Express for pro pickleball, Before the Paddle",
+     "url": "https://www.youtube.com/shorts/whElg8eB3O4"
+    }
+   ],
+   "embeds": [
+    "https://x.com/PPAtour/status/2128236772907762072"
+   ],
+   "social_angle": "From PTO tournaments to the pro tour. Would you quit your 9-to-5 to chase pickleball?",
+   "tags": [
+    "Video",
+    "PPA",
+    "Kate Fahey"
+   ]
+  },
   {
    "title": "MLP Australia: the Brisbane Breakers win the 2026 title in a DreamBreaker, 21-13 over Pacific Flame, a week after Flame swept them",
    "summary": "The Brisbane Breakers are the 2026 MLP Australia champions after beating Pacific Flame in the playoff final in Sydney on Sunday, Nov. 29: the four doubles games were split 2-2 and Brisbane won the DreamBreaker 21-13, PIKL Australia reported. Flame's Sahra Dennehy and Bee Massih won the women's doubles 11-3; Harrison Brown and captain Joey Wild saved a match point at 9-10 to take the men's doubles 12-10; Wild and Brittany Yang beat the previously unbeaten mixed pair of Massih and Lucas Pascoe; and Dennehy and Nic Malegeneas won the second mixed 11-2. In the DreamBreaker, Kat Valos went on a 4-0 run against Massih from 6-6 and Brown closed it out, per PIKL. The fourth-seeded Breakers beat Bondi 3-1 in the quarterfinals and the top-seeded Northern Crocs in a 21-14 DreamBreaker in the semifinals. It is Brisbane's second title in four seasons, Forbes reported, and comes a week after Flame beat them 3-0 in the Round 3 final on the Gold Coast; PIKL said Brisbane had not won any of the season's three earlier events.",
@@ -1961,373 +2454,6 @@
     "Kelly Goodnow",
     "Catherine Parenteau",
     "Quarterfinals"
-   ]
-  },
-  {
-   "title": "PPA Daytona round of 32: No. 26 Mota Alhouni knocks out top seed Chris Haworth, Kelly Goodnow beats Genie Bouchard, and No. 41 Maria Ford keeps rolling",
-   "summary": "Wednesday's round of 32 at the Proton Daytona Beach Open, played through rain and wind at Pictona, produced the week's biggest singles upset so far: 26th seed Mota Alhouni beat No. 1 Christopher Haworth 11-4, 11-5, reversing Haworth's 2025 Daytona quarterfinal win over him, per Pickleball.com and the PPA. In women's singles, 14-year-old Kelly Goodnow beat No. 9 seed Genie Bouchard 11-4, 11-3 and plays No. 4 seed and defending champion Catherine Parenteau in today's round of 16. No. 41 Maria Ford, who beat the 13th seed on Tuesday, beat the 15th seed, Helena Jansen, 11-3, 11-9 and now meets No. 1 Brooke Buckner, per the PPA. Anouar Braham reached the round of 16 in all three of his events, clinched in men's doubles with Clayton Powell 11-7, 10-12, 11-3. In women's doubles, 30th seeds Jessica Evanier and Alexa Quintanilla beat the No. 8 seeds, Layne Sleeth and Cailyn Campbell, 11-9, 11-9. John Lucian Goins, chasing a third straight singles title, beat Braden Jacobson 11-6, 11-3. Today's round of 16 brings in the top doubles seeds, including Anna Leigh Waters with Anna Bright and with Ben Johns, with every court on PickleballTV from 12 p.m. ET (11 a.m. CT), per the PPA.",
-   "status": "confirmed",
-   "date": "2026-11-19",
-   "sources": [
-    {
-     "label": "Pickleball.com: Daytona Beach Wednesday recap: Goodnow, Alhouni notch marquee singles wins",
-     "url": "https://pickleball.com/news/daytona-beach-wednesday-recap-goodnow-alhouni-notch-marquee-singles-wins"
-    },
-    {
-     "label": "PPA Tour on X: No. 26 Mota Alhouni stuns No. 1 Christopher Haworth",
-     "url": "https://x.com/PPAtour/status/2123135991569420546"
-    },
-    {
-     "label": "PPA Tour on X: No. 41 Maria Ford beats Helena Jansen, faces Brooke Buckner",
-     "url": "https://x.com/PPAtour/status/2123187309830926758"
-    },
-    {
-     "label": "PPA Tour on X: Anouar Braham into the round of 16 in all three events",
-     "url": "https://x.com/PPAtour/status/2123222434006356090"
-    },
-    {
-     "label": "PPA Tour on X: Evanier/Quintanilla knock out the No. 8 seeds",
-     "url": "https://x.com/PPAtour/status/2123251481612566953"
-    },
-    {
-     "label": "PPA Tour on X: Thursday's order of play",
-     "url": "https://x.com/PPAtour/status/2123257412794601910"
-    },
-    {
-     "label": "PPA Tour: Proton Daytona Beach Open event page",
-     "url": "https://www.ppatour.com/events/2026/proton-daytona-beach-open/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2123135991569420546",
-    "https://x.com/PPAtour/status/2123153672687456558"
-   ],
-   "social_angle": "Upset post: 'No. 26 over No. 1, 11-4, 11-5. Mota Alhouni gets his Daytona revenge on Chris Haworth.' Quote the PPA post; second post on 14-year-old Kelly Goodnow beating Genie Bouchard and drawing defending champ Parenteau today.",
-   "tags": [
-    "PPA",
-    "Daytona Beach Open",
-    "Mota Alhouni",
-    "Kelly Goodnow",
-    "Maria Ford",
-    "Upsets"
-   ]
-  },
-  {
-   "title": "The Picklr bankruptcy: the creditors' meeting is pushed to Dec. 2, and Pickled! plans to take over the closed Naperville club",
-   "summary": "The Nov. 18 meeting of creditors in The Picklr's Chapter 11 case was adjourned; the docket now sets the 341(a) meeting for Wednesday, Dec. 2 at 3 p.m. by telephone, per a Nov. 18 statement on the court docket. Separately, Chicago-area operator Pickled! says it will take over The Picklr's closed Naperville, Ill. space at 740 Route 59 in Fox River Commons, the Daily Herald/Naperville Sun reported. The Picklr Naperville closed Friday, Nov. 13, per the shopping center's property manager. Pickled! co-owner Nathan Patrick Taylor said there is no opening date yet, that the company is working to reconcile former Picklr members' memberships, and that it may add golf simulators. The Naperville lease rejection is among the motions set for the Dec. 8 hearing.",
-   "status": "confirmed",
-   "date": "2026-11-19",
-   "sources": [
-    {
-     "label": "BKalerts: Picklr, Inc. docket (Statement adjourning 341(a) meeting to Dec. 2)",
-     "url": "https://www.bkalerts.com/recent-bankruptcy-cases/texas-northern-bankruptcy-court/3:26-bk-34687/bankruptcy-case-picklr-inc"
-    },
-    {
-     "label": "Daily Herald: New pickleball business plans to take over closed Picklr Naperville location",
-     "url": "https://www.dailyherald.com/2026/11/17/new-pickleball-business-plans-to-take-over-closed-picklr-naperville-location/"
-    },
-    {
-     "label": "Omni Agent Solutions: Picklr case calendar",
-     "url": "https://cases.omniagentsolutions.com/calendar?clientId=3812"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Business post: 'One closed Picklr club already has a taker. Pickled! is moving into the Naperville space, and the bankruptcy creditors' meeting slides to Dec. 2.' Link the Daily Herald story; don't speculate on other clubs.",
-   "tags": [
-    "The Picklr",
-    "Bankruptcy",
-    "Business",
-    "Pickled!",
-    "Naperville"
-   ]
-  },
-  {
-   "title": "USA Pickleball's Collegiate Equipment Program, powered by Selkirk, opens applications Friday, Nov. 20",
-   "summary": "College pickleball clubs can apply for free equipment bundles through USA Pickleball's Collegiate Equipment Program, powered by the Selkirk Growth Program, starting at 12:01 a.m. PT on Friday, Nov. 20 (2:01 a.m. CT), per USA Pickleball. Applicants must be USA Pickleball members in good standing and either current members of a collegiate club or faculty/staff at the school; the club must be listed on USA Pickleball's national collegiate registry. Applications are reviewed on a rolling basis and the window closes once the set number of bundles is awarded, so early applications matter. Equipment must be used by the club, not individual players, and priority goes to clubs with limited equipment, funding or sponsorship.",
-   "status": "confirmed",
-   "date": "2026-11-19",
-   "sources": [
-    {
-     "label": "USA Pickleball: Collegiate Equipment Program",
-     "url": "https://usapickleball.org/collegiate/equipment/"
-    },
-    {
-     "label": "USA Pickleball on X: Applications open Friday, November 20",
-     "url": "https://x.com/USAPickleball/status/2123113696130113964"
-    }
-   ],
-   "embeds": [
-    "https://x.com/USAPickleball/status/2123113696130113964"
-   ],
-   "social_angle": "Service post: 'College clubs: free gear applications open tomorrow (Fri) at 12:01 a.m. PT, first come, first served until the bundles run out.' Link the USA Pickleball page.",
-   "tags": [
-    "USA Pickleball",
-    "College pickleball",
-    "Selkirk",
-    "Grants",
-    "Grow the game"
-   ]
-  },
-  {
-   "title": "MLP Asia goes to Manila Friday: the Helios host the Dragon Warriors and Hong Kong Cannons, both making their debuts",
-   "summary": "MLP Asia's second stop is Friday, Nov. 20 at Tela Park Pickleball Center in Manila, starting at 6 p.m. local time (4 a.m. CT Friday), per the league. The Manila Helios, beaten 4-0 by THE DOTS TOKYO on opening night, play a doubleheader against two teams playing their first MLP Asia matches: the Dragon Warriors, led by world No. 20 Ting Chieh Wei, then the Hong Kong Cannons, with No. 13 Chao Yi Wang and captain Hong Kit 'Jack' Wong. Each match is four games to 11 (women's, men's and two mixed doubles), with a DreamBreaker on a 2-2 split. The Cannons' postponed matches from the Hong Kong stop are now set for Nov. 26 in Kuala Lumpur.",
-   "status": "confirmed",
-   "date": "2026-11-19",
-   "sources": [
-    {
-     "label": "MLP Asia: Preview: Helios head home to face Warriors and Cannons",
-     "url": "https://mlp-asia.com/helios-head-home-to-face-warriors-and-cannons/"
-    },
-    {
-     "label": "MLP Asia: From Tokyo to the title: the road to the MLP Asia Finals",
-     "url": "https://mlp-asia.com/from-tokyo-to-the-title-the-road-to-the-mlp-asia-finals/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Preview post: 'Manila gets its first MLP Asia night Friday, and the Hong Kong Cannons finally play.' Link the MLP Asia preview.",
-   "tags": [
-    "MLP Asia",
-    "Manila Helios",
-    "Hong Kong Cannons",
-    "Dragon Warriors"
-   ]
-  },
-  {
-   "title": "Courts watch: Oxford, Miss. accepts a $7.63 million bid for its 24-court Stone Center complex; Scotts Valley keeps its 8 p.m. closing while it surveys",
-   "summary": "Oxford's Board of Aldermen on Tuesday, Nov. 17 accepted Wagner General Contractors' low bid of $7,632,240, including all four alternates, for the Stone Center pickleball complex: 18 covered courts, six outdoor courts, two parking lots and a raised platform, per the meeting record. The bid came in about $1.4 million under the low end of the architect's $9 million estimate, Oxford News Now reported, and the 420-day schedule points to a January 2028 opening. In Scotts Valley, Calif., the City Council discussed noise and traffic complaints about the Skypark courts on Wednesday, Nov. 18 and took no action. The 8 p.m. nightly closing from the summer pilot stays in place while the city surveys residents and court users through Nov. 30; results go to the Parks and Recreation Commission on Dec. 17, per SFGate/Bay City News and the city.",
-   "status": "confirmed",
-   "date": "2026-11-19",
-   "sources": [
-    {
-     "label": "OpenMississippi: Oxford Board of Aldermen, Nov. 17 meeting record (video and transcript)",
-     "url": "https://oxford.openmississippi.org/meetings/b44459bb-05a5-4b29-871f-abeb6d3c45f3"
-    },
-    {
-     "label": "Oxford News Now: $7.6 million low bid goes to vote",
-     "url": "https://oxfordnewsnow.com/oxford-pickleball-courts-low-bid/"
-    },
-    {
-     "label": "SFGate (Bay City News): Scotts Valley council discusses pickleball courts",
-     "url": "https://www.sfgate.com/news/bayarea/article/scotts-valley-city-council-discusses-pickleball-22539090.php"
-    },
-    {
-     "label": "City of Scotts Valley: Court Hours Pilot Program",
-     "url": "https://www.scottsvalley.gov/803/Court-Hours-Pilot-Program"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Local post: 'Oxford, Miss. locks in 24 courts, 18 of them covered, for $7.6M. Meanwhile Scotts Valley is still deciding how late you can play.' Link both stories.",
-   "tags": [
-    "Courts",
-    "Oxford",
-    "Mississippi",
-    "Scotts Valley",
-    "Noise"
-   ]
-  },
-  {
-   "title": "Pickleballers podcast: Travis Rettenmaier on cheating, Andre Agassi's mentorship and how pickleball saved him",
-   "summary": "The Kitchen's Pickleballers podcast with Jared Paul and Roscoe Bellamy released Season 5, Episode 7 on Thursday, Nov. 19, with former tennis pro Travis Rettenmaier. Per the episode title, the conversation covers the sport's biggest cheaters, Andre Agassi's mentorship and how pickleball saved him. Also new this week: Pickleball Studio's episode 184 compares the Spartus Spitfire, Vatic V-Sol Tour and Neonic FLX paddles and starts a Black Friday deals tracker.",
-   "status": "confirmed",
-   "date": "2026-11-19",
-   "sources": [
-    {
-     "label": "Pickleballers podcast feed (S5 E7)",
-     "url": "https://feeds.redcircle.com/d7af585b-6cc2-4442-a351-6d4d350d98c8"
-    },
-    {
-     "label": "Pickleballers on Spotify for Podcasters",
-     "url": "https://podcasters.spotify.com/pod/show/pickleballers"
-    },
-    {
-     "label": "Pickleball Studio Podcast feed (ep. 184)",
-     "url": "https://rss.buzzsprout.com/1997851.rss"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Media post: 'New Pickleballers: Travis Rettenmaier on the sport's biggest cheaters.' Link the episode; don't repeat claims from it without listening.",
-   "tags": [
-    "Podcasts",
-    "Pickleballers",
-    "Travis Rettenmaier",
-    "Media"
-   ]
-  },
-  {
-   "title": "USA Pickleball and JOOLA end their legal fight and team up, with JOOLA giving $150,000 a year in equipment to USA Pickleball Serves",
-   "summary": "USA Pickleball and JOOLA announced a strategic partnership on Tuesday, Nov. 17, which USA Pickleball says follows the resolution of litigation between the two organizations; no settlement terms were announced. JOOLA becomes an official sponsor of USA Pickleball Serves, the governing body's charitable arm, and will contribute $150,000 in equipment each year for programs serving youth and schools, service members and first responders, adaptive pickleball, and grant programs such as Grow the Game and Play It Forward. The deal also covers USA Pickleball's national events, player development and coach education, per the announcement. Separately, USA Pickleball said it will expand coaching resources through RacketPro Organization (RPO) and work with 150+ Health on programming for older adults.",
-   "status": "confirmed",
-   "date": "2026-11-18",
-   "sources": [
-    {
-     "label": "USA Pickleball: USA Pickleball and JOOLA join forces to grow the game",
-     "url": "https://usapickleball.org/usap-news/partnerships/usa-pickleball-and-joola-join-forces-to-grow-the-game-expanding-access-for-youth-service-members-and-adaptive-players/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Business post: 'USA Pickleball and JOOLA are partners now. The litigation is resolved, and JOOLA puts $150K a year in paddles toward kids, vets and adaptive players.' Link the USA Pickleball release; don't speculate on settlement terms.",
-   "tags": [
-    "USA Pickleball",
-    "JOOLA",
-    "Business",
-    "Grow the game"
-   ]
-  },
-  {
-   "title": "PPA Daytona day one: No. 41 Maria Ford upsets the 13th seed, 19 lower seeds win, and Haworth, Hunter Johnson and Kunimoto start today",
-   "summary": "Nineteen lower-seeded players and teams won on Tuesday's round-of-64 day at the Proton Daytona Beach Open, World Pickleball Magazine counted. In women's singles, 41st seed Maria Ford came back to beat No. 13 Keilly Ulery 6-11, 11-4, 13-11, per the PPA, and in men's singles 36th seed Jonathan Truong beat No. 18 Michael Loyd 4-11, 11-8, 11-6. John Lucian Goins, going for a third straight singles title, beat qualifier Jemere Plummer 11-5, 11-0. Qualifier Matt Burkhardt's week ended: he lost his first singles match to the 15th seed in three games, and he and Mike Radermacher lost to Joel Poland and Eduardo Santini Ayon 14-12, 11-5 in men's doubles, per WPM. In men's doubles, 38th seeds Edgaras Zilys and Nicholas Wade beat the 22nd seeds 6-11, 11-9, 11-9; all four mixed qualifying pairs lost. Today's round of 32 brings in men's singles top seeds Christopher Haworth and Hunter Johnson and women's No. 2 seed Kiora Kunimoto. Anna Leigh Waters is skipping singles this week, the Daytona Beach News-Journal reported; she and the other top doubles seeds (Waters/Anna Bright, Waters/Ben Johns) start Thursday. The PPA's event page lists coverage in the PickleballTV app and on YouTube today, with Humana Championship Court exclusive to the app.",
-   "status": "confirmed",
-   "date": "2026-11-18",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Nineteen lower seeds won at Daytona on Tuesday",
-     "url": "https://worldpickleballmagazine.com/daytona-beach-open-2026-round-of-32-nineteen-upset-winners-top-16-seeds/"
-    },
-    {
-     "label": "PPA Tour on X: No. 41 Maria Ford upsets No. 13 Keilly Ulery",
-     "url": "https://x.com/PPAtour/status/2122805293985706211"
-    },
-    {
-     "label": "Daytona Beach News-Journal: PPA stars back at Pictona for the Daytona Beach Open",
-     "url": "https://www.news-journalonline.com/story/sports/2026/11/17/ppa-tour-anna-leigh-waters-ben-johns-pictona/92807574007/"
-    },
-    {
-     "label": "PPA Tour on X: Wednesday's order of play",
-     "url": "https://x.com/PPAtour/status/2122902712941412528"
-    },
-    {
-     "label": "PPA Tour: Proton Daytona Beach Open event page",
-     "url": "https://www.ppatour.com/events/2026/proton-daytona-beach-open/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2122805293985706211"
-   ],
-   "social_angle": "Upset post: 'No. 41 over No. 13, 13-11 in the third. Maria Ford opens Daytona with the upset of the day.' Quote the PPA post, then tease today's round of 32 (Haworth, Hunter Johnson, Kunimoto).",
-   "tags": [
-    "PPA",
-    "Daytona Beach Open",
-    "Maria Ford",
-    "Upsets",
-    "John Lucian Goins"
-   ],
-   "links": [
-    {
-     "href": "/guides/how-to-watch-pro-pickleball",
-     "label": "How to watch the Proton Daytona Beach Open"
-    }
-   ]
-  },
-  {
-   "title": "MLP Asia moves Hong Kong's postponed match day to Kuala Lumpur on Nov. 26, and the Dragon Warriors' home day moves there too",
-   "summary": "MLP Asia has set a new date for the Hong Kong Cannons matches that were postponed on Nov. 14 over a visa-agency failure: the Cannons now play the Viet Panthers and the Dragon Warriors on Thursday, Nov. 26 at Tomaz Pickleball Club in Kuala Lumpur, Malaysia, per the league's updated schedule. The league says the Dragon Warriors' match day (vs. THE DOTS TOKYO and the Viet Panthers, Friday, Nov. 27) was also moved to Malaysia \"due to operational reasons.\" The regular season continues in Manila on Friday, Nov. 20 and Ho Chi Minh City on Saturday, Nov. 21, and the Malayan Stripes host on Nov. 28; the top four go to the MLP Asia Finals in Kuala Lumpur on Dec. 11-12.",
-   "status": "confirmed",
-   "date": "2026-11-18",
-   "sources": [
-    {
-     "label": "MLP Asia: The road to the MLP Asia Finals (schedule updated Nov. 17)",
-     "url": "https://mlp-asia.com/from-tokyo-to-the-title-the-road-to-the-mlp-asia-finals/"
-    },
-    {
-     "label": "World Pickleball Magazine: Hong Kong's MLP Asia night postponed after visa agency admits altering records",
-     "url": "https://worldpickleballmagazine.com/mlp-asia-hong-kong-cannons-postponed-visa/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Update post: 'Hong Kong's lost MLP Asia night has a new date, but not in Hong Kong: Nov. 26 in Kuala Lumpur.' Link the MLP Asia schedule.",
-   "tags": [
-    "MLP Asia",
-    "Hong Kong Cannons",
-    "Schedule",
-    "Kuala Lumpur"
-   ]
-  },
-  {
-   "title": "Boca Paddle by CityPickle opens today: 19 pickleball and six padel courts, home of MLP's Palm Beach Royals, backed by Ben Johns, Anna Bright and the Johnsons",
-   "summary": "Boca Paddle by CityPickle, a 100,000-square-foot indoor/outdoor club in Boca Raton, Fla., set its grand opening for Wednesday, Nov. 18, per the club's announcement and the South Florida Business Journal. It has 19 pickleball courts (including a stadium court) and six padel courts, 16 of them indoors, and is the official home of Major League Pickleball's Palm Beach Royals. Co-founders include former MLP CEO Brian Levine, and the investor group includes pros Anna Bright, Ben Johns, JW Johnson, Jorja Johnson and Gabriel Tardio, plus Life Time, per the release. It was built in a public-private partnership with the Greater Boca Raton Beach & Parks District; memberships start at $49 a month, and day passes are $35 for Boca Raton residents and $40 for others, per the release.",
-   "status": "confirmed",
-   "date": "2026-11-18",
-   "sources": [
-    {
-     "label": "Boca Paddle by CityPickle: November 18 grand opening announcement (via Fitt Insider)",
-     "url": "https://insider.fitt.co/press-release/boca-paddle-by-citypickle-announces-november-18-grand-opening/"
-    },
-    {
-     "label": "South Florida Business Journal: Boca Paddle by CityPickle to open Nov. 18",
-     "url": "https://www.bizjournals.com/southflorida/news/2026/11/04/boca-paddle-sets-grand-opening.html"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Venue post: 'Florida's biggest indoor/outdoor paddle club opens today in Boca, and Ben Johns, Anna Bright, the Johnsons and Tardio are investors.' Link the announcement.",
-   "tags": [
-    "Clubs",
-    "CityPickle",
-    "Boca Raton",
-    "MLP",
-    "Business"
-   ]
-  },
-  {
-   "title": "Prince Harry plays pickleball with wounded Ukrainian veterans at Invictus Games trials in Lviv",
-   "summary": "Prince Harry played pickleball with wounded Ukrainian veterans in Lviv on Sunday, Nov. 15, during Ukraine's trials for the 2027 Invictus Games, the Associated Press reported. He teamed with a veteran who had lost an arm against two men who had each lost a leg, per the AP, as reported by The Kitchen. Pickleball makes its Invictus debut at the 2027 Games in Birmingham, England, and Ukraine plans to send 60 competitors, its largest team, per The Kitchen. The Invictus Games Foundation gave the All-Ukrainian Pickleball Federation a 30,000-pound grant in July to train injured veterans as pickleball instructors, The Kitchen reported.",
-   "status": "confirmed",
-   "date": "2026-11-18",
-   "sources": [
-    {
-     "label": "The Kitchen: Prince Harry plays pickleball with wounded veterans in Ukraine",
-     "url": "https://thekitchenpickle.com/blogs/news/prince-harry-pickleball-ukraine-veterans-lviv-invictus-games/"
-    },
-    {
-     "label": "AP: Prince Harry salutes wounded Ukrainian veterans on surprise Ukraine visit",
-     "url": "https://apnews.com/article/prince-harry-ukraine-britain-invictus-wounded-veterans-ea4373cfbc0aaad3d1f32895d587013a"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Feel-good post: 'Prince Harry picked up a paddle with wounded Ukrainian veterans in Lviv. Pickleball debuts at the Invictus Games in 2027.' Link The Kitchen; no copied photos.",
-   "tags": [
-    "Invictus Games",
-    "Prince Harry",
-    "Adaptive pickleball",
-    "Ukraine"
-   ]
-  },
-  {
-   "title": "Courts watch: Leesburg, Va. opens its first town-run pickleball courts at Freedom Park",
-   "summary": "Leesburg, Va. opened its first town-run pickleball courts, five first-come, first-served courts with a central pavilion at Freedom Park on Tolbert Lane SE, after a ribbon cutting on Saturday, Nov. 14, Leesburg Daily reported, citing the town. The courts were added to the town's capital improvements program in fiscal 2023 after residents asked the council for them, per the report.",
-   "status": "confirmed",
-   "date": "2026-11-18",
-   "sources": [
-    {
-     "label": "Leesburg Daily: Leesburg opens first town pickleball courts at Freedom Park",
-     "url": "https://leesburgdaily.com/freedom-park-pickleball-courts-open/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Community post: 'New public courts: Leesburg, Va. opens five at Freedom Park, first come, first served.' Link the story.",
-   "tags": [
-    "Courts",
-    "Virginia",
-    "Public courts"
-   ]
-  },
-  {
-   "title": "Zane Navratil signs off from The Dink's PicklePod after years as co-host",
-   "summary": "The Dink's PicklePod released Zane Navratil's final episode as co-host on Tuesday, Nov. 17, per the episode listing. Navratil and Nico talk through the MLP Asia visa mess, MLP's commissioner news and the OWL paddle controversy, and hold a draft for Nico's next co-host. Navratil announced his departure on the Nov. 10 episode.",
-   "status": "confirmed",
-   "date": "2026-11-18",
-   "sources": [
-    {
-     "label": "PicklePod (The Dink) podcast feed: Zane Navratil's last episode of PicklePod",
-     "url": "https://feeds.megaphone.fm/picklepod"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Media note: 'End of an era on PicklePod: Zane Navratil's last episode is out.' Optional; link the show.",
-   "tags": [
-    "Media",
-    "Podcast",
-    "The Dink",
-    "Zane Navratil"
    ]
   }
  ]
