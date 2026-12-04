@@ -217,7 +217,9 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
     ph = lambda p: H.get(f'{p["brand"]} {p["model"]}', {})
     cur = lambda p: ph(p).get("current", p["price"])
     pros = P.get("pros", [])
-    def img(p, cls="", w=600, eager=False, hi=False, sizes=""):
+    VS_SIZES = "(max-width:600px) calc(50vw - 110px), 194px"  # head-to-head photos: painted 44-183px on phones, 194px max (measured)
+    HERO_SIZES = "(max-width:720px) calc(100vw - 100px), (max-width:1240px) 36vw, 440px"  # paddle page hero: painted 214-595px on phones, 256-440px wider (measured)
+    def img(p, cls="", w=600, eager=False, hi=False, sizes="", ws=(300, 450, 600)):
         # w: pixel width asked from the maker's Shopify CDN (sized to the slot, ~2.4x for phones).
         # eager/hi: for above-the-fold images, skip lazy-loading so the main picture paints sooner (LCP).
         # sizes: upper bound of the painted width (card image box height, measured); adds a 300/450/600w srcset so most screens fetch a smaller file than 600w.
@@ -225,7 +227,7 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
         load = ('fetchpriority="high" ' if hi else "") + ("" if eager else 'loading="lazy" decoding="async" ')
         dim = f'width="{w}" height="{w}" ' if w <= 200 else ""  # top-5 thumbs sit in a fixed square box
         cdn = lambda n: e(u + ("&" if "?" in u else "?") + f"width={n}")
-        ss = f'srcset="{cdn(300)} 300w, {cdn(450)} 450w, {cdn(600)} 600w" sizes="{sizes}" ' if u and sizes and w == 600 else ""
+        ss = ('srcset="' + ", ".join(f"{cdn(n)} {n}w" for n in ws) + f'" sizes="{sizes}" ') if u and sizes and w == 600 else ""
         if u: return f'<img {load}{dim}{ss}src="{cdn(w)}" alt="{e(p["brand"])} {e(p["model"])} (image: {e(p["brand"])})">'
         return X.get("PADDLE_SVG", "")
     def credit(p): return f'<span class="credit">Image: {e(p["brand"])}</span>' if ph(p).get("image") else ""
@@ -342,7 +344,7 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
         users = pro_users(p)
         pu = ("<h2>Pros who use it</h2><ul>" + "".join(f'<li><a href="{e(x["profile"])}" target="_blank" rel="noopener">{e(x["name"])}</a> ({e(x["paddle"])}, per PPA profile)</li>' for x in users) + "</ul>") if users else ""
         h = ph(p); was = f'<s>{money(p, h["compare_at"])}</s>' if h.get("sale") else ""
-        hero = f'<section class="phero"><div class="img" style="position:relative">{img(p, eager=True, hi=True)}{credit(p)}</div><div><span class="eyebrow"><i></i>{e(p["brand"])}</span><h1>{e(p["brand"])} {e(p["model"])}</h1><p>{badge(h, p)}</p><div class="price">{money(p, cur(p))}{was}</div><p class="meta">{price_checked(h.get("checked",""), fmt, e, label="Maker price checked")} Lowest we\'ve seen: {money(p, h.get("low", cur(p)))}.</p>{owncall(p)}<div class="ctas"><a class="btn" href="{e(p["buy_url"])}" rel="sponsored nofollow noopener" target="_blank">Check price at {e(p["brand"])} →</a><a class="btn ghost" href="compare.html">Compare</a></div>{saverow(p)}<p class="meta">Where to buy: {buy(p)} · <a href="{e(p["source_url"])}" target="_blank" rel="noopener">Maker spec page</a></p></div></section>'
+        hero = f'<section class="phero"><div class="img" style="position:relative">{img(p, eager=True, hi=True, sizes=HERO_SIZES)}{credit(p)}</div><div><span class="eyebrow"><i></i>{e(p["brand"])}</span><h1>{e(p["brand"])} {e(p["model"])}</h1><p>{badge(h, p)}</p><div class="price">{money(p, cur(p))}{was}</div><p class="meta">{price_checked(h.get("checked",""), fmt, e, label="Maker price checked")} Lowest we\'ve seen: {money(p, h.get("low", cur(p)))}.</p>{owncall(p)}<div class="ctas"><a class="btn" href="{e(p["buy_url"])}" rel="sponsored nofollow noopener" target="_blank">Check price at {e(p["brand"])} →</a><a class="btn ghost" href="compare.html">Compare</a></div>{saverow(p)}<p class="meta">Where to buy: {buy(p)} · <a href="{e(p["source_url"])}" target="_blank" rel="noopener">Maker spec page</a></p></div></section>'
         page(slug(p), f'{p["brand"]} {p["model"]}', f'{hero}{DISC}{SRC}<h2>Maker-listed specs</h2><div class="tbl">{specs(p)}</div><h2>Notes from those specs</h2><p class="meta">The notes below describe the published spec fields. DropThePickle has not playtested this paddle.</p>{pc(p)}{pu}<h2>Reviewer videos</h2>{vlist(p)}{gift_pages.holiday_note("paddle")}{vsrow(p)}<p class="ll1"><a href="compare.html">Compare paddles →</a></p>',
              f'{p["brand"]} {p["model"]} specs, maker price and links to independent reviewer videos. No DropThePickle rating.',
              fresh=fresh_p(p), schema=[product_node(p)], image=ph(p).get("image") or None)
@@ -367,7 +369,7 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
         seo = VS_SEO.get(fn)
         st = seo.get("title") if isinstance(seo, dict) else (seo[0] if seo else None)
         custom_h1 = seo.get("h1") if isinstance(seo, dict) else None
-        vh = f'<section class="pagehead"><span class="eyebrow"><i></i>Head to head</span><h1 style="margin-top:.7rem">{e(custom_h1 or t)}</h1><div class="vshead"><div><a class="vsimg" href="{slug(A)}">{img(A, eager=True)}</a><h3>{e(A["model"])}</h3><div class="price" style="font-size:1.6rem">{money(A, cur(A))}</div></div><div class="vsbadge">VS</div><div><a class="vsimg" href="{slug(B)}">{img(B, eager=True)}</a><h3>{e(B["model"])}</h3><div class="price" style="font-size:1.6rem">{money(B, cur(B))}</div></div></div></section>'
+        vh = f'<section class="pagehead"><span class="eyebrow"><i></i>Head to head</span><h1 style="margin-top:.7rem">{e(custom_h1 or t)}</h1><div class="vshead"><div><a class="vsimg" href="{slug(A)}">{img(A, eager=True, sizes=VS_SIZES, ws=(200, 300, 450, 600))}</a><h3>{e(A["model"])}</h3><div class="price" style="font-size:1.6rem">{money(A, cur(A))}</div></div><div class="vsbadge">VS</div><div><a class="vsimg" href="{slug(B)}">{img(B, eager=True, sizes=VS_SIZES, ws=(200, 300, 450, 600))}</a><h3>{e(B["model"])}</h3><div class="price" style="font-size:1.6rem">{money(B, cur(B))}</div></div></div></section>'
         body = f'{vh}{DISC}{SRC}<p class="meta">The table is maker facts: published specs, the list price, and the latest checked maker price with its check date. Highlighted cells are the lower maker price or more listed core thicknesses. That highlight is not a playtest result and not a performance ranking.</p><h2>Maker facts side by side</h2><div class="tbl vs"><table><tr><th></th><th><a href="{slug(A)}">{e(A["model"])}</a></th><th><a href="{slug(B)}">{e(B["model"])}</a></th></tr>{rows}</table></div><h2>Differences in the published specs</h2><ul>{"".join(f"<li>{e(x)}</li>" for x in diff) or "<li>The published spec fields shown here match.</li>"}</ul>'
         vsum, va, vb = verdict(A, B, cur, ph, money)
         def why(p, rs, other):
