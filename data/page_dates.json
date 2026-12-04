@@ -20,18 +20,18 @@
   "v": 3
  },
  "best-16mm-paddles.html": {
-  "hash": "513ef911f5948ad6558e78acdcc51944690ddd14843cf25dc4db50eec1301f15",
-  "updated": "2026-12-03",
+  "hash": "36c17beaa0e346fac340b0f49c806aa8e00a9b1703e2ed3c21b93dca38cbb38c",
+  "updated": "2026-12-04",
   "v": 3
  },
  "best-crbn-paddles.html": {
-  "hash": "cba0ffa23c689ec1fe757c1fe0409f9ac36c5ae81699a990323a3a5ae80c70f2",
-  "updated": "2026-11-24",
+  "hash": "11644adb4396cc23f062bbdc628ea11d2530643f8f880c7392f07294854e84e3",
+  "updated": "2026-12-04",
   "v": 3
  },
  "best-elongated-paddles.html": {
-  "hash": "42424eb3c1dc0e8c8d4c6ed5cac22f420560b2b5cc72e15f3ce146b4dc7b9962",
-  "updated": "2026-12-03",
+  "hash": "13e1115be6730726f67c5cca2d50c208f6d45991dbbfe4afcaccf417909285b2",
+  "updated": "2026-12-04",
   "v": 3
  },
  "best-engage-paddles.html": {
@@ -40,8 +40,8 @@
   "v": 3
  },
  "best-full-foam-paddles.html": {
-  "hash": "6bf4daf4cb493908dac11e4961b131c4ee05de0c8b554f79cc9a7958644f571d",
-  "updated": "2026-12-03",
+  "hash": "f516d99b09fe8981a28cfd3f04c3e0e5c4fac52f64bb4d55687eebf987bc6cda",
+  "updated": "2026-12-04",
   "v": 3
  },
  "best-gearbox-paddles.html": {
@@ -50,8 +50,8 @@
   "v": 3
  },
  "best-joola-paddles.html": {
-  "hash": "5b29389b384991222500ce9e37e43282d4d0f9a8420101c7bb4df416d5a43e1c",
-  "updated": "2026-11-26",
+  "hash": "bdfa2cc226ddc271368d998b26e64c21410fffe7f619704823cc948b2eda5679",
+  "updated": "2026-12-04",
   "v": 3
  },
  "best-luzz-paddles.html": {
@@ -95,73 +95,8 @@
   "v": 3
  },
  "buzz.html": {
-  "hash": "3bdc1625da778c110ceae7f1359a600c43cb3fee85b473c15fbd3b222c26d7f1",
-  "updated": "2026-12-03",
-  "v": 3
- },
- "buzz/2026-11-18-boca-paddle-citypickle-opens-today-19-pickleball-six.html": {
-  "hash": "5c897f62d5820042bbddd148eb14c02495cc8a51d4a019f1624ab10672a8b948",
-  "updated": "2026-11-18",
-  "v": 3
- },
- "buzz/2026-11-18-courts-watch-leesburg-va-opens-its-first-town.html": {
-  "hash": "c11dbb5696becfdc441a7421510a1f99f194959c45630a729992bfae669241d3",
-  "updated": "2026-11-18",
-  "v": 3
- },
- "buzz/2026-11-18-mlp-asia-moves-hong-kongs-postponed-match-day.html": {
-  "hash": "b8892fc9b8f3aecac2d95322bfb1c537c1d8581b23659eb432ee48cb026a320f",
-  "updated": "2026-11-18",
-  "v": 3
- },
- "buzz/2026-11-18-ppa-daytona-day-one-no-41-maria-ford.html": {
-  "hash": "ebd27182e9b3e1fa1dda1536d3c135845a16b5621899b07877d8411528349d40",
-  "updated": "2026-11-19",
-  "v": 3
- },
- "buzz/2026-11-18-prince-harry-plays-pickleball-wounded-ukrainian-veterans-invictus.html": {
-  "hash": "0ff61f5d550c748b7a2329f7341e8b2cd7182edaeeed09c883350477a08fe7d3",
-  "updated": "2026-11-18",
-  "v": 3
- },
- "buzz/2026-11-18-usa-pickleball-joola-end-their-legal-fight-team.html": {
-  "hash": "9bc70dfcee03719cc65eabcc602ea6dc54c0c4fd2e76bde0c1375cb2399bbe2f",
-  "updated": "2026-11-18",
-  "v": 3
- },
- "buzz/2026-11-18-zane-navratil-signs-off-dinks-picklepod-after-years.html": {
-  "hash": "b1706e0a33146d642adedaf28d7fe8f59d62451529eac39df8becd5e985c2ec0",
-  "updated": "2026-11-18",
-  "v": 3
- },
- "buzz/2026-11-19-courts-watch-oxford-miss-accepts-7-63-million.html": {
-  "hash": "e5ea02b997e99aee14cd32c404d6f00b8a61285d2881e7e4e8f5039e0d093493",
-  "updated": "2026-11-19",
-  "v": 3
- },
- "buzz/2026-11-19-mlp-asia-goes-manila-friday-helios-host-dragon.html": {
-  "hash": "b72a81c2b8c0e2d29d9213006b0f2904d58b2c1c21a5dab37218781ba9f5041c",
-  "updated": "2026-11-19",
-  "v": 3
- },
- "buzz/2026-11-19-pickleballers-podcast-travis-rettenmaier-cheating-andre-agassis-mentorship.html": {
-  "hash": "2eea9c8fa5c5f342ae1183193c7c0eeca502243d40f85f157dca0e8ac5bbc3c5",
-  "updated": "2026-11-19",
-  "v": 3
- },
- "buzz/2026-11-19-picklr-bankruptcy-creditors-meeting-pushed-dec-2-pickled.html": {
-  "hash": "abd1995a6d08dd82c48a9cc6baf4975f4c7cf2f1327bc01a9556ed573221cf11",
-  "updated": "2026-11-19",
-  "v": 3
- },
- "buzz/2026-11-19-ppa-daytona-round-32-no-26-mota-alhouni.html": {
-  "hash": "a72becfd6e58d5caaced54c1d3e88cf0d3c2a9c1b6475c04903894a25df9fdaa",
-  "updated": "2026-11-19",
-  "v": 3
- },
- "buzz/2026-11-19-usa-pickleballs-collegiate-equipment-program-powered-selkirk-opens.html": {
-  "hash": "06aadd8f1f098ab8f87f7d3e2e08183d232014d82cbb84e11cd9259243a9b9e6",
-  "updated": "2026-11-19",
+  "hash": "111a24a14d9e7df6143637f11bfc171294be36cac315b7e612744d2efefc563b",
+  "updated": "2026-12-04",
   "v": 3
  },
  "buzz/2026-11-20-ppa-daytona-round-16-rafael-lenhard-comes-back.html": {
@@ -479,6 +414,86 @@
   "updated": "2026-12-03",
   "v": 3
  },
+ "buzz/2026-12-03-also-starting-this-week-ppa-canadas-vancouver-125.html": {
+  "hash": "1eb9cba03c459e9dd56d6fcd6bda5843cfadd37a43e11a908a9052cd1fb0a46d",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-03-app-goes-africa-tanzanite-pickleball-championship-dar-es.html": {
+  "hash": "42cbca3e5cd1fba1c981112d35f6bfcb7bd00381f34358a9365599ec5a2a1f63",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-03-app-tour-championships-start-today-camron-stewart-top.html": {
+  "hash": "cedc6b5b7c50fa623ba4ade34b54f0076a37ce8855d30d0c6fce5990290f4e19",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-03-courts-watch-belfast-maine-looks-moving-pickleball-out.html": {
+  "hash": "0ef8f916c63ced5e2e015f1084d10debbdf816f75f2b9cdd37dd11f77be30290",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-03-gear-fridays-aura-pro-tour-out-189-pickleball.html": {
+  "hash": "21e1e1afc840595db612384fbc51157f6426c33b6c283736e6706fd85dad7f9e",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-03-ipl-champions-kolkata-knight-riders-launch-knight-play.html": {
+  "hash": "7a7db88e2d703b471e37c23270e65d9b35d0803917542d8b4c56cc8fc45c093d",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-03-picklr-bankruptcy-creditors-meeting-held-dec-1-milestone.html": {
+  "hash": "de23201e3cd452ad29f37b0c22f9bb61dd73d895c4d50a54a7dd23a541a6724f",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-03-watch-ppas-new-before-paddle-series-starts-kate.html": {
+  "hash": "7fde7d34ef75acd4323f0b5b5d544680798746d8357398ab17d27ace1ccb216c",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-04-app-tour-championships-unbeaten-finalist-ammar-wazir-meets.html": {
+  "hash": "e6082b9046e00e1746910e6765ae6a80801c55befe007e3ef159d10c9320d5bd",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-04-asia-this-weekend-manny-pacquiaos-mppt-crowns-its.html": {
+  "hash": "6b6ba033f1e1d994e2a00345bf89077c8b517feb9f1e1e9eefe6b94c785f4fc7",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-04-courts-community-logan-square-gets-its-first-pickleball.html": {
+  "hash": "ba13aa4939418eef4245df85d74523ac363c895a03c545d367c5e3c81312f2da",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-04-gear-spalding-japan-starts-selling-pickleball-paddles-its.html": {
+  "hash": "392ccbb61c4d648550425591a19cbe0a418a42f9e872bcffc244bbe00462ba02",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-04-hayden-patriquin-calls-mlp-finals-loss-toughest-his.html": {
+  "hash": "675098ecae3f2ce1e79d1b4f7f440d18e6c217cca65df33f42a417bbd6e61506",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-04-ppa-tour-canadas-vancouver-125-pro-singles-start.html": {
+  "hash": "88b2a78971f1d1edd150054213510c5ad97207a19d9d62f300b151c21cbb235b",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-04-vietnam-masters-mens-doubles-final-20-minute-cramp.html": {
+  "hash": "4898d74e55113355b0ac31c24f7571ce263e28baa706fb649de06e6d136e1eed",
+  "updated": "2026-12-04",
+  "v": 3
+ },
+ "buzz/2026-12-04-watch-listen-ufcs-sean-omalley-his-pickleball-obsession.html": {
+  "hash": "db74844bd399e59ca1877baf5e2519f67593a942381011de431800e63a56e8d8",
+  "updated": "2026-12-04",
+  "v": 3
+ },
  "community.html": {
   "hash": "c5e0093436989dc224d4ee6455aaef5392e2596fdb531da6f76646902b06a5fd",
   "updated": "2026-10-15",
@@ -500,13 +515,13 @@
   "v": 3
  },
  "deals.html": {
-  "hash": "a989fdd22834f06883be6a29b16a96bb1ebd403838e87964e5f4339194567640",
-  "updated": "2026-12-02",
+  "hash": "b3cef09f052aad2e308c385edbdb3a8bb644dedf39fc0e3e7a43641ba93fc8b5",
+  "updated": "2026-12-04",
   "v": 3
  },
  "deals/black-friday-pickleball-deals-2026.html": {
-  "hash": "f18a136a3ae4e91e441f3c9d4458bb5a3a93c41b914c40acd02bb22d6858fa93",
-  "updated": "2026-11-25",
+  "hash": "dd3bfb86a3801a70966067208cf9c012da563fa28052c70fa03b3647d9ceff51",
+  "updated": "2026-12-04",
   "v": 3
  },
  "disclosure.html": {
@@ -515,8 +530,8 @@
   "v": 3
  },
  "discount-codes.html": {
-  "hash": "7cc56c55182356b57e6549b4d9d4668932b16c27bdf5e71df25a4102017b3d19",
-  "updated": "2026-12-02",
+  "hash": "14d42be3c262114d410490d7cd6a748bafc1e121f934e2f6fc671ee984f327dd",
+  "updated": "2026-12-04",
   "v": 3
  },
  "discount-codes/11six24.html": {
@@ -965,8 +980,8 @@
   "v": 3
  },
  "discount-codes/six-zero.html": {
-  "hash": "4922e373a704408ded5b214dfdc10bcd975109976f9ab3b1a3039a64f7985960",
-  "updated": "2026-10-23",
+  "hash": "a4ea78f69417a84f7266307729ac79898065e98a2ea72bfea09bcf1bdeaec662",
+  "updated": "2026-12-04",
   "v": 3
  },
  "discount-codes/slyce-sport.html": {
@@ -1165,8 +1180,8 @@
   "v": 3
  },
  "guides/best-paddles-under-100.html": {
-  "hash": "92ee2f885bbbe443cc5e0df702a53acc8ea0255907433ba68d1ccaa5632f3da4",
-  "updated": "2026-11-25",
+  "hash": "aa8cae25a7be80fdd53ffd1deb44df891f4abba0d83c5087b25dd6d7819b12ea",
+  "updated": "2026-12-04",
   "v": 3
  },
  "guides/best-volair-paddles.html": {
@@ -1240,8 +1255,8 @@
   "v": 3
  },
  "guides/pickleball-gift-guide-2026.html": {
-  "hash": "45b25708891ef5081b36b8c204acb8904d09ef8001e8f09deb8d0efef4156722",
-  "updated": "2026-11-25",
+  "hash": "3548dd5734cacbbdbfe6a4c3d46c033e5780e897c636061aa5e76333bb98609f",
+  "updated": "2026-12-04",
   "v": 3
  },
  "guides/pickleball-grip-size.html": {
@@ -1295,8 +1310,8 @@
   "v": 3
  },
  "guides/six-zero-paddle-review.html": {
-  "hash": "c6bc68860b2f4fbef8b06eea1dffc4787e393ce356d3f65b3f91fabcb53a3980",
-  "updated": "2026-11-08",
+  "hash": "6ab60470f68ca2c0c755e5808a18991cfe89e8d037167080e3ff21e7713000d0",
+  "updated": "2026-12-04",
   "v": 3
  },
  "guides/tennis-vs-pickleball.html": {
@@ -1310,23 +1325,23 @@
   "v": 3
  },
  "index.html": {
-  "hash": "035a68a1ef7740802060608223f4c410f25e0a892a5033a9f142acfb1c3b0df9",
-  "updated": "2026-12-03",
+  "hash": "00029475d6c1aef6952ce3ab9933a598e4de307e78db8fd362febd0f2c445c4f",
+  "updated": "2026-12-04",
   "v": 3
  },
  "news.html": {
-  "hash": "6d67c87ae7d594322259f72d31d976d6d551f1ec0c3e20f4cedc4d884267c418",
-  "updated": "2026-12-03",
+  "hash": "f27a6114297a3374a5461e9c80fef15b2dfef992a7f4698877eacb9d871d64ee",
+  "updated": "2026-12-04",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
-  "hash": "0e89d7d279c2974ff7d274838532f21b0d96fa2e93b9f760caffa7d49d71a567",
-  "updated": "2026-11-24",
+  "hash": "b8b1dd2b55ba949c863d9fccd502a027c731b05890db22f1540bc6f372f8661d",
+  "updated": "2026-12-04",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-genesis.html": {
-  "hash": "6c959ba699d2f42de5de995de9b0a31d3c8118f4ec8dcb9c4db7331126083117",
-  "updated": "2026-11-24",
+  "hash": "e23829b3d907886ca75e64c60ba58f1bf342a0a67843d34a2dbdb19bcdf442b3",
+  "updated": "2026-12-04",
   "v": 3
  },
  "paddle-crbn-crbn1-x-series.html": {
@@ -1335,8 +1350,8 @@
   "v": 3
  },
  "paddle-crbn-crbn3-trufoam-waves.html": {
-  "hash": "83cbb6a44a1ffd77c7ea939405bf19675793061c6ce3d9d4767c8de469e13632",
-  "updated": "2026-11-24",
+  "hash": "15b8d75d2602b75a2d95f64d05c82ff4d652a627f4eac1a29d35b6cd73bf246d",
+  "updated": "2026-12-04",
   "v": 3
  },
  "paddle-engage-axiom-elongated-durable-grit.html": {
@@ -1390,8 +1405,8 @@
   "v": 3
  },
  "paddle-joola-radius-pro-v.html": {
-  "hash": "e20679b2d29e5ec4b7bad0ab10deb191524bba418c44a8165597d44c06538ea0",
-  "updated": "2026-11-20",
+  "hash": "dbc9b5bcd7eb3591685d1c36d21668186775498617ae5e3782e195781ef21b29",
+  "updated": "2026-12-04",
   "v": 3
  },
  "paddle-joola-scorpeus-pro-v.html": {
@@ -1435,8 +1450,8 @@
   "v": 3
  },
  "paddle-quiz.html": {
-  "hash": "9305b9e8dda13517adde0c76fbf1c52e3be758490f04b79acb14f103391bd7c4",
-  "updated": "2026-12-02",
+  "hash": "60eb1652c4d8d65b11fe25098914c308a78177a75f63155bf4dbbca9913d70b0",
+  "updated": "2026-12-04",
   "v": 3
  },
  "paddle-selkirk-labs-project-boomstik.html": {
@@ -1540,8 +1555,8 @@
   "v": 3
  },
  "paddles.html": {
-  "hash": "432b3986eb59ff06068464c7966fab7b38ae0ccd202ac8976059bc3174189b93",
-  "updated": "2026-12-03",
+  "hash": "df4795b58af2d3c9e638938f84044d2da2ab26bb4718b437dd748f3312ebe725",
+  "updated": "2026-12-04",
   "v": 3
  },
  "podcasts.html": {
@@ -1550,13 +1565,13 @@
   "v": 3
  },
  "price-index.html": {
-  "hash": "58623c3a5de764ef3c264a0092b07b8e2f0c7fa9471c2972386f35c1bae34764",
-  "updated": "2026-12-03",
+  "hash": "102e097391bf8b7b8787d8a4ada90c909aa10a9a83d02d154513cea8a1efd732",
+  "updated": "2026-12-04",
   "v": 3
  },
  "price-tracker.html": {
-  "hash": "67909ef86f1f35689ea5f6332ab52946ca84b3f294330e9a03c1cb50d2bcf583",
-  "updated": "2026-12-02",
+  "hash": "c807acf2ca47b6c070898d9e91c66b120934276aaf51e1a02fd2c3035fcd7534",
+  "updated": "2026-12-04",
   "v": 3
  },
  "privacy.html": {
@@ -1575,8 +1590,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "d61afeb9afc73f4965a88037fcbb39cf34d5160b2c8b917080bfce57d89abaa3",
-  "updated": "2026-12-03",
+  "hash": "c742cd6cafc5d7b2526476043441ceda2ec0775e2aac57027dc2ac436e5dc8cd",
+  "updated": "2026-12-04",
   "v": 3
  },
  "science.html": {
@@ -1595,33 +1610,33 @@
   "v": 3
  },
  "vs-crbn-crbn1-trufoam-barrage-vs-crbn-crbn1-trufoam-genesis.html": {
-  "hash": "13d81ef847817b2f3bbb05bb4165aaa45138a819ae9e73d309edf1c9b58974a1",
-  "updated": "2026-11-24",
+  "hash": "89e78070be5afe36c511998d3afa9fedc4e8b3647e7300e375330db44b256912",
+  "updated": "2026-12-04",
   "v": 3
  },
  "vs-crbn-crbn1-trufoam-barrage-vs-crbn-crbn1-x-series.html": {
-  "hash": "89efa34a0a1a0a8c6ee995c5abf4bc190e049d0e4e360439df4aefb9b15834d5",
-  "updated": "2026-11-24",
+  "hash": "8e4590a4624edfb0df9905631761e452935be4e53d6f63c56fe6cbbce3988b89",
+  "updated": "2026-12-04",
   "v": 3
  },
  "vs-crbn-crbn1-trufoam-genesis-vs-crbn-crbn1-x-series.html": {
-  "hash": "ec6c29d416e8901e12c7639489b1faf0baf65d7b0e49dfaffa8c4b3ccebe3068",
-  "updated": "2026-11-24",
+  "hash": "dd73f8f4a9e96f8626c2e3f30050d096c84e0faff63145c5030a596017ebca7d",
+  "updated": "2026-12-04",
   "v": 3
  },
  "vs-crbn-crbn3-trufoam-waves-vs-crbn-crbn1-trufoam-barrage.html": {
-  "hash": "eda2341a0646e93617675e55709b291348897eb54eb5105ab5b33a5d26754dcf",
-  "updated": "2026-11-24",
+  "hash": "5b383fef0451860bc98deedfbeb332fea208467276ea237420f1b7e70b1b07f5",
+  "updated": "2026-12-04",
   "v": 3
  },
  "vs-crbn-crbn3-trufoam-waves-vs-crbn-crbn1-trufoam-genesis.html": {
-  "hash": "9c19699c8924e13633beb068441cc3fd089d03aee2de18c14e89485108ad05b8",
-  "updated": "2026-11-24",
+  "hash": "fef2a3fc9eaf95bee0ffde4fd84107b25a92f4d675f73fddf1cef51c3ee9c4b9",
+  "updated": "2026-12-04",
   "v": 3
  },
  "vs-crbn-crbn3-trufoam-waves-vs-crbn-crbn1-x-series.html": {
-  "hash": "eed9a2c7d71ca4d84e0cbe4fab884359f348324feb5f78dfcbee54885fb9b88e",
-  "updated": "2026-11-24",
+  "hash": "69c4c4c688fbbd447c832f8248e97991f9bc9ea2a2a5e50ab55db80f70989c2f",
+  "updated": "2026-12-04",
   "v": 3
  },
  "vs-engage-axiom-elongated-durable-grit-vs-engage-pursuit-pro2-elongated-16mm.html": {
@@ -1670,8 +1685,8 @@
   "v": 3
  },
  "vs-joola-hyperion-pro-v-vs-joola-radius-pro-v.html": {
-  "hash": "278d1f7b309c01416f9041b6c79e9dfe45ac906b13074cb5616a4e11b355798e",
-  "updated": "2026-11-20",
+  "hash": "5ddc0c0a0ff7b632bef3854f5021dd7969e6f24571cf501e9e2138067858bff0",
+  "updated": "2026-12-04",
   "v": 3
  },
  "vs-joola-hyperion-pro-v-vs-joola-scorpeus-pro-v.html": {
@@ -1690,8 +1705,8 @@
   "v": 3
  },
  "vs-joola-kosmos-pro-v-vs-joola-radius-pro-v.html": {
-  "hash": "48d05624cbb789f41269c956966695df5ac7d08305dffde90465e92c68823426",
-  "updated": "2026-11-20",
+  "hash": "fe283ce6ed0bff75b026d57fcca09f54016c223f5223436179b0d0deee4a3a17",
+  "updated": "2026-12-04",
   "v": 3
  },
  "vs-joola-kosmos-pro-v-vs-joola-scorpeus-pro-v.html": {
@@ -1705,8 +1720,8 @@
   "v": 3
  },
  "vs-joola-perseus-3s-dual-16mm-vs-joola-radius-pro-v.html": {
-  "hash": "5f23e8cd55ed34735b404aadabc899e353500547a2bc0beaa37b4c222d2620de",
-  "updated": "2026-11-26",
+  "hash": "da4b9b579b424e4a888dbbe6175244ba2bf16df17750f7ee04c43eb76f58d338",
+  "updated": "2026-12-04",
   "v": 3
  },
  "vs-joola-perseus-3s-dual-16mm-vs-joola-scorpeus-pro-v.html": {
@@ -1715,8 +1730,8 @@
   "v": 3
  },
  "vs-joola-perseus-pro-v-vs-joola-radius-pro-v.html": {
-  "hash": "16a40e5555170fa40f2e17b2eb196e1a504eed6fdd76b6e043145d97da59cbf0",
-  "updated": "2026-11-20",
+  "hash": "7e381ec459e8573c50ce55e800ba1d55e1f1031527f43936e1091741b874bba9",
+  "updated": "2026-12-04",
   "v": 3
  },
  "vs-joola-perseus-pro-v-vs-joola-scorpeus-pro-v.html": {
@@ -1730,8 +1745,8 @@
   "v": 3
  },
  "vs-joola-radius-pro-v-vs-joola-scorpeus-pro-v.html": {
-  "hash": "1141dd0f8e041dc3406a06aaae3032d9c85719d590bef265f52084dea52ecb4f",
-  "updated": "2026-11-20",
+  "hash": "ff41284ffb35a564eabdf874eb66a15ae01051ee258b564d5ff2c25f72e1aee7",
+  "updated": "2026-12-04",
   "v": 3
  },
  "vs-luzz-cannon-xpp-m1-vs-luzz-glider-2026-hybrid.html": {

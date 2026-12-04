@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "channel": "Rackets & Runners - Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC-CTKnZZwrGMdVGWW34c22A",
+   "title": "Did Bread & Butter make the PERFECT paddle?! Bread & Butter Loco 2 Review | Rackets & Runners",
+   "link": "https://www.youtube.com/watch?v=-keUu-A9UqU",
+   "video_id": "-keUu-A9UqU",
+   "date": "2026-12-04"
+  },
+  {
+   "channel": "Pickleball Pursuit",
+   "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
+   "title": "Best $99 Paddles, Friday Aura Pro Tour, GBX Power V2, Has Grit Been Solved",
+   "link": "https://www.youtube.com/watch?v=vR62y08BbaU",
+   "video_id": "vR62y08BbaU",
+   "date": "2026-12-03"
+  },
+  {
+   "channel": "Tickle My Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC5Txk5Su1Qv1AUVaXJ5FbzA",
+   "title": "Spartus Spitfire vs Volair CMD vs Gherkin Draco OP: Paddle Battles Ep. 4",
+   "link": "https://www.youtube.com/watch?v=7xq6Quet4Ao",
+   "video_id": "7xq6Quet4Ao",
+   "date": "2026-12-03"
+  },
+  {
    "channel": "Pickleball Studio",
    "channel_url": "https://www.youtube.com/channel/UCge5MvXGyRQPpFnxgRb_pXA",
    "title": "Honolulu M105 & J6M+, Durable Grit Gen 3s & New Grit Results",
@@ -14,6 +38,14 @@
    "title": "Franklin's Whip Disappoints + What Paddles Players Are Actually Using | EP 149",
    "link": "https://www.youtube.com/watch?v=EMPDaINYTHY",
    "video_id": "EMPDaINYTHY",
+   "date": "2026-12-02"
+  },
+  {
+   "channel": "Matt's Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
+   "title": "Anna Leigh Waters’ Franklin WHIP, Friday Aura Pro Tour, Refoam 2, GBX Power V2 and More New Paddles",
+   "link": "https://www.youtube.com/watch?v=jJZKROpZgBA",
+   "video_id": "jJZKROpZgBA",
    "date": "2026-12-02"
   },
   {
@@ -134,14 +166,6 @@
    "title": "Friday Aura Pro Tour Paddle First Impressions: One of My Favorite Paddles Gets a Huge Upgrade",
    "link": "https://www.youtube.com/watch?v=XMu0egGlYxY",
    "video_id": "XMu0egGlYxY",
-   "date": "2026-11-25"
-  },
-  {
-   "channel": "Matthew K Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "Less than $100 Black Friday Picks! | Plus, Wika Paddles, NEW Thrive Fury, Pakle Fuse+ & More!",
-   "link": "https://www.youtube.com/watch?v=Pz-5H60zcWo",
-   "video_id": "Pz-5H60zcWo",
    "date": "2026-11-25"
   },
   {
@@ -433,14 +457,6 @@
    "date": "2026-11-02"
   },
   {
-   "channel": "Pickleball Pursuit",
-   "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
-   "title": "Is The BnB Loco 2 Worth It? | Bread N Butter Loco 2 Review",
-   "link": "https://www.youtube.com/watch?v=yNHLD9lFJQE",
-   "video_id": "yNHLD9lFJQE",
-   "date": "2026-11-02"
-  },
-  {
    "channel": "Pickleball Advocate",
    "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
    "title": "Loco 2 Review: Everything You Need To Know",
@@ -463,25 +479,33 @@
    "link": "https://www.youtube.com/watch?v=H0OB5g8BB_I",
    "video_id": "H0OB5g8BB_I",
    "date": "2026-10-31"
-  },
-  {
-   "channel": "Pickleball Effect",
-   "channel_url": "https://www.youtube.com/channel/UC7uQuU1OFg0TFHMarvPoKAg",
-   "title": "Bread & Butter Loco 2 Review – Same Great Paddle, Now With Durable Grit",
-   "link": "https://www.youtube.com/watch?v=Ikm9MMyRiXk",
-   "video_id": "Ikm9MMyRiXk",
-   "date": "2026-10-30"
-  },
-  {
-   "channel": "Rackets & Runners - Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC-CTKnZZwrGMdVGWW34c22A",
-   "title": "The Quanta Pro is an AMAZING paddle!! Ronbus Quanta Pro Review | Rackets & Runners",
-   "link": "https://www.youtube.com/watch?v=IkvRfgId4ag",
-   "video_id": "IkvRfgId4ag",
-   "date": "2026-10-30"
   }
  ],
  "all_items": [
+  {
+   "channel": "Rackets & Runners - Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC-CTKnZZwrGMdVGWW34c22A",
+   "title": "Did Bread & Butter make the PERFECT paddle?! Bread & Butter Loco 2 Review | Rackets & Runners",
+   "link": "https://www.youtube.com/watch?v=-keUu-A9UqU",
+   "video_id": "-keUu-A9UqU",
+   "date": "2026-12-04"
+  },
+  {
+   "channel": "Pickleball Pursuit",
+   "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
+   "title": "Best $99 Paddles, Friday Aura Pro Tour, GBX Power V2, Has Grit Been Solved",
+   "link": "https://www.youtube.com/watch?v=vR62y08BbaU",
+   "video_id": "vR62y08BbaU",
+   "date": "2026-12-03"
+  },
+  {
+   "channel": "Tickle My Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC5Txk5Su1Qv1AUVaXJ5FbzA",
+   "title": "Spartus Spitfire vs Volair CMD vs Gherkin Draco OP: Paddle Battles Ep. 4",
+   "link": "https://www.youtube.com/watch?v=7xq6Quet4Ao",
+   "video_id": "7xq6Quet4Ao",
+   "date": "2026-12-03"
+  },
   {
    "channel": "Pickleball Studio",
    "channel_url": "https://www.youtube.com/channel/UCge5MvXGyRQPpFnxgRb_pXA",
@@ -496,6 +520,14 @@
    "title": "Franklin's Whip Disappoints + What Paddles Players Are Actually Using | EP 149",
    "link": "https://www.youtube.com/watch?v=EMPDaINYTHY",
    "video_id": "EMPDaINYTHY",
+   "date": "2026-12-02"
+  },
+  {
+   "channel": "Matt's Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
+   "title": "Anna Leigh Waters’ Franklin WHIP, Friday Aura Pro Tour, Refoam 2, GBX Power V2 and More New Paddles",
+   "link": "https://www.youtube.com/watch?v=jJZKROpZgBA",
+   "video_id": "jJZKROpZgBA",
    "date": "2026-12-02"
   },
   {
@@ -616,14 +648,6 @@
    "title": "Friday Aura Pro Tour Paddle First Impressions: One of My Favorite Paddles Gets a Huge Upgrade",
    "link": "https://www.youtube.com/watch?v=XMu0egGlYxY",
    "video_id": "XMu0egGlYxY",
-   "date": "2026-11-25"
-  },
-  {
-   "channel": "Matthew K Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "Less than $100 Black Friday Picks! | Plus, Wika Paddles, NEW Thrive Fury, Pakle Fuse+ & More!",
-   "link": "https://www.youtube.com/watch?v=Pz-5H60zcWo",
-   "video_id": "Pz-5H60zcWo",
    "date": "2026-11-25"
   },
   {
@@ -1075,14 +1099,6 @@
    "date": "2026-10-22"
   },
   {
-   "channel": "Pickleball Pursuit",
-   "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
-   "title": "RPM Jade, BnB Loco 2, What is Paddle Flex",
-   "link": "https://www.youtube.com/watch?v=se5MAWYgDBY",
-   "video_id": "se5MAWYgDBY",
-   "date": "2026-10-22"
-  },
-  {
    "channel": "PickleBaller",
    "channel_url": "https://www.youtube.com/channel/UCvTXVCFzDzF8Po0JvVAtdrg",
    "title": "Luzz Cannon XPP vs Cannon 1 vs Spartus Spitfire vs Pakle Fuse vs Friday Aura Pro Paddle Review",
@@ -1185,14 +1201,6 @@
    "link": "https://www.youtube.com/watch?v=Oh_oorKPThk",
    "video_id": "Oh_oorKPThk",
    "date": "2026-10-08"
-  },
-  {
-   "channel": "PickleballPlaybook - Austin Hardy",
-   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
-   "title": "Gearbox Pressure X Paddle Review | On court drill test",
-   "link": "https://www.youtube.com/watch?v=79ePGZ0A218",
-   "video_id": "79ePGZ0A218",
-   "date": "2026-10-06"
   },
   {
    "channel": "Pickleball Blast",
@@ -1403,14 +1411,6 @@
    "date": "2026-04-30"
   },
   {
-   "channel": "Rackets & Runners - Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC-CTKnZZwrGMdVGWW34c22A",
-   "title": "These are the Top 5 Best Power Paddles in Spring 2026!! | Rackets & Runners",
-   "link": "https://www.youtube.com/watch?v=jpsNAfHNWGQ",
-   "video_id": "jpsNAfHNWGQ",
-   "date": "2026-04-06"
-  },
-  {
    "channel": "The Paddle Plug",
    "channel_url": "https://www.youtube.com/channel/UClgb_PSuuUN9u7ugZEKl1qA",
    "title": "Gherkin Draco: Quick Review on new foam type!",
@@ -1547,16 +1547,16 @@
   "ThatPickleballGuy": "ok (1)",
   "The Kitchen Pickleball": "ok (0)",
   "Enhance Pickleball": "ok (2)",
-  "PickleballPlaybook - Austin Hardy": "ok (7)",
+  "PickleballPlaybook - Austin Hardy": "ok (6)",
   "Pickleball Kitchen": "ok (0)",
   "PickleballCentral": "ok (4)",
   "Pickleball Warehouse": "ok (6)",
-  "Matt's Pickleball": "ok (1)",
+  "Matt's Pickleball": "ok (2)",
   "Rackets & Runners - Pickleball": "ok (14)",
   "Pickleball Pursuit": "ok (8)",
   "All Drive No Drop Pickleball": "ok (8)",
-  "Matthew K Pickleball": "ok (1)",
-  "Tickle My Pickleball": "ok (6)",
+  "Matthew K Pickleball": "ok (0)",
+  "Tickle My Pickleball": "ok (7)",
   "PickleBaller": "ok (8)",
   "Farmer Lanky Pickleball": "ok (11)",
   "Pickleball Playbook Paddles": "ok (10)",
@@ -1564,5 +1564,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (11)"
  },
- "updated": "2026-12-03T13:13"
+ "updated": "2026-12-04T19:40"
 }
