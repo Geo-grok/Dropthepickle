@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "channel": "The Kitchen Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
+   "title": "5 New Pickleball Paddles That Actually Impressed Me",
+   "link": "https://www.youtube.com/watch?v=Xz7TZU3YvKI",
+   "video_id": "Xz7TZU3YvKI",
+   "date": "2026-12-05"
+  },
+  {
+   "channel": "PickleballPlaybook - Austin Hardy",
+   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
+   "title": "Gearbox GBX Power v2 Paddle Review & On Court Drill",
+   "link": "https://www.youtube.com/watch?v=TOd6ZvKTGTI",
+   "video_id": "TOd6ZvKTGTI",
+   "date": "2026-12-05"
+  },
+  {
+   "channel": "John Kew Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
+   "title": "Selkirk Boomstik ST Review: Is It Right for You?",
+   "link": "https://www.youtube.com/watch?v=ecrQPJ9g79A",
+   "video_id": "ecrQPJ9g79A",
+   "date": "2026-12-04"
+  },
+  {
    "channel": "Rackets & Runners - Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC-CTKnZZwrGMdVGWW34c22A",
    "title": "Did Bread & Butter make the PERFECT paddle?! Bread & Butter Loco 2 Review | Rackets & Runners",
@@ -455,33 +479,33 @@
    "link": "https://www.youtube.com/watch?v=g5Bql5EK3B8",
    "video_id": "g5Bql5EK3B8",
    "date": "2026-11-02"
-  },
-  {
-   "channel": "Pickleball Advocate",
-   "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
-   "title": "Loco 2 Review: Everything You Need To Know",
-   "link": "https://www.youtube.com/watch?v=lfbHewCDzsI",
-   "video_id": "lfbHewCDzsI",
-   "date": "2026-11-02"
-  },
-  {
-   "channel": "Pickleball Advocate",
-   "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
-   "title": "I Fit 20 Paddles in This Pickleball Tote?! 🎒 Team Pickleball RePlay Backpack & Tote Review",
-   "link": "https://www.youtube.com/watch?v=3zY98wR_95Y",
-   "video_id": "3zY98wR_95Y",
-   "date": "2026-11-02"
-  },
-  {
-   "channel": "PickleBaller",
-   "channel_url": "https://www.youtube.com/channel/UCvTXVCFzDzF8Po0JvVAtdrg",
-   "title": "CPX Hyper+ vs Honolulu J6CR vs Spartus Spitfire vs Vatic V Sol Tour vs Friday Aura Pro",
-   "link": "https://www.youtube.com/watch?v=H0OB5g8BB_I",
-   "video_id": "H0OB5g8BB_I",
-   "date": "2026-10-31"
   }
  ],
  "all_items": [
+  {
+   "channel": "The Kitchen Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
+   "title": "5 New Pickleball Paddles That Actually Impressed Me",
+   "link": "https://www.youtube.com/watch?v=Xz7TZU3YvKI",
+   "video_id": "Xz7TZU3YvKI",
+   "date": "2026-12-05"
+  },
+  {
+   "channel": "PickleballPlaybook - Austin Hardy",
+   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
+   "title": "Gearbox GBX Power v2 Paddle Review & On Court Drill",
+   "link": "https://www.youtube.com/watch?v=TOd6ZvKTGTI",
+   "video_id": "TOd6ZvKTGTI",
+   "date": "2026-12-05"
+  },
+  {
+   "channel": "John Kew Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
+   "title": "Selkirk Boomstik ST Review: Is It Right for You?",
+   "link": "https://www.youtube.com/watch?v=ecrQPJ9g79A",
+   "video_id": "ecrQPJ9g79A",
+   "date": "2026-12-04"
+  },
   {
    "channel": "Rackets & Runners - Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC-CTKnZZwrGMdVGWW34c22A",
@@ -1541,13 +1565,13 @@
  ],
  "sources": {
   "Pickleball Studio": "ok (3)",
-  "John Kew Pickleball": "ok (5)",
+  "John Kew Pickleball": "ok (6)",
   "Pickleball Effect": "ok (9)",
   "Zane Navratil Pickleball": "ok (1)",
   "ThatPickleballGuy": "ok (1)",
-  "The Kitchen Pickleball": "ok (0)",
+  "The Kitchen Pickleball": "ok (1)",
   "Enhance Pickleball": "ok (2)",
-  "PickleballPlaybook - Austin Hardy": "ok (6)",
+  "PickleballPlaybook - Austin Hardy": "ok (7)",
   "Pickleball Kitchen": "ok (0)",
   "PickleballCentral": "ok (4)",
   "Pickleball Warehouse": "ok (6)",
@@ -1564,5 +1588,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (11)"
  },
- "updated": "2026-12-04T19:40"
+ "updated": "2026-12-05T19:10"
 }
