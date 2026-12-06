@@ -20,8 +20,8 @@
   "v": 3
  },
  "best-16mm-paddles.html": {
-  "hash": "3131fa2802c5bbca851a8364f05cc42432abd6f3c51fea24af678d3132ed2e2a",
-  "updated": "2026-12-05",
+  "hash": "1ea50fff6b95165283dd64fc1d23c3a912f55781db10bbf5f88ae5e680dd7e79",
+  "updated": "2026-12-06",
   "v": 3
  },
  "best-crbn-paddles.html": {
@@ -60,13 +60,13 @@
   "v": 3
  },
  "best-paddles-for-beginners.html": {
-  "hash": "d37d4dae350489a27998462fc01aafc277c07a62f1fe4ca5358f2b7f0ee264e7",
-  "updated": "2026-12-05",
+  "hash": "2b9d0a6979841732936709f4ef5892e65810ac1765b7387a9c8996fa29b10fa3",
+  "updated": "2026-12-06",
   "v": 3
  },
  "best-paddles-for-control.html": {
-  "hash": "74137a63bc53921d233dd4c65e52154e356ac6cb50f9fdff221ae4f2aa1a011a",
-  "updated": "2026-12-05",
+  "hash": "23a13eeaeda65817ca3a0abc5c24ecbf41fc3ac333d0267b43bb55bc6e018147",
+  "updated": "2026-12-06",
   "v": 3
  },
  "best-paddles-for-power.html": {
@@ -1325,8 +1325,8 @@
   "v": 3
  },
  "index.html": {
-  "hash": "1fb453d756046225b053fd99653373f056fae532ca2a50553919e46b8c2dd98e",
-  "updated": "2026-12-05",
+  "hash": "a68b74d07bd7fbf653c3e57736ca4c8d4f26ae1ca351c11cf3eeadbc80af631d",
+  "updated": "2026-12-06",
   "v": 3
  },
  "news.html": {
@@ -1515,23 +1515,23 @@
   "v": 3
  },
  "paddle-volair-ctrl-1-forza.html": {
-  "hash": "d1cd3e79e01b5a984c00a0ca9c8149f3b524b8c720ac25a2156864b0e9e3ecd2",
-  "updated": "2026-12-05",
+  "hash": "1759cf792ed5667b4552a703494a3d5c3668055bbe2844eba205b07d2e991ec4",
+  "updated": "2026-12-06",
   "v": 3
  },
  "paddle-volair-ctrl-2-forza.html": {
-  "hash": "3555b81e29c176f541b2fc74735ca896a89f8eeb867f53a14dffa8c8f0d186d4",
-  "updated": "2026-12-05",
+  "hash": "ad7d23a366e4c6fe518c1e6afc7290e1d13252b9dc7e4768facf5160ea21fde8",
+  "updated": "2026-12-06",
   "v": 3
  },
  "paddle-volair-mach-1-forza.html": {
-  "hash": "e2511a320da6bdccf8bb8ade87fe44c45c99cb3d7ce69caa69b3da3da6e3aa48",
-  "updated": "2026-12-05",
+  "hash": "dca03a5313fe2362ac6c4d2849772b3af94264dc3715587f7fca0cdbaa486aa9",
+  "updated": "2026-12-06",
   "v": 3
  },
  "paddle-volair-mach-2-forza.html": {
-  "hash": "abb488747535279b83a50c30698c9a682c2828a8f77490b151c82a5821e5c523",
-  "updated": "2026-12-05",
+  "hash": "db08661ee8b65b3d98bbade14e8f8d666376867375f90cac6ea2501ff64d2463",
+  "updated": "2026-12-06",
   "v": 3
  },
  "paddle-volair-mach-2.html": {
@@ -1540,13 +1540,13 @@
   "v": 3
  },
  "paddle-volair-pro-1.html": {
-  "hash": "c9df5077471d1cf1835f8fcadb434a1cdce756bc10ee2c85f248edfdf9018a9b",
-  "updated": "2026-12-05",
+  "hash": "dde9472a4af1ff267c25cb2190d93abf512196892b43002cf29dcc0332cc761b",
+  "updated": "2026-12-06",
   "v": 3
  },
  "paddle-volair-pro-2.html": {
-  "hash": "c45cddb98f7f8d3d6c2c9216e5f249be194f30099ba192f1cd467e763a61a46d",
-  "updated": "2026-12-05",
+  "hash": "5f6c0e58f74b7ddcb35d2e2ae409e3485ada240400f20d9c9808ea8fad05a347",
+  "updated": "2026-12-06",
   "v": 3
  },
  "paddle-volair-v-1f-xl-w-16mm.html": {
@@ -1555,8 +1555,8 @@
   "v": 3
  },
  "paddles.html": {
-  "hash": "285f20e4ffc6876c878e5f0a42d970448787864e40d2179cf60298e2afbca4dd",
-  "updated": "2026-12-05",
+  "hash": "ebfc9ed86e4d92fea5e9096618651cc43e9176891bbad94587f38b0e18ef32ff",
+  "updated": "2026-12-06",
   "v": 3
  },
  "podcasts.html": {
@@ -1565,8 +1565,8 @@
   "v": 3
  },
  "price-index.html": {
-  "hash": "949f2ed09aac9b1c0b51dac66dbc1f20a6873af8085fe723912d8236a71b5cb4",
-  "updated": "2026-12-05",
+  "hash": "0e1a000227134c1c3422422e836641aed8c0582bd39af3c6d4dbdd2b93f25ea7",
+  "updated": "2026-12-06",
   "v": 3
  },
  "price-tracker.html": {
@@ -1590,8 +1590,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "b655e584e1c61afbdf80c9bb4aedb5792c855bb721d075c3d436c1174ae51fb8",
-  "updated": "2026-12-05",
+  "hash": "6252b1ebc8f52bd4df3686eed59e1da189a37bd41d15072d95d7bdfa4fd92725",
+  "updated": "2026-12-06",
   "v": 3
  },
  "science.html": {
@@ -1895,23 +1895,23 @@
   "v": 3
  },
  "vs-volair-cmd-el-16mm-vs-volair-ctrl-1-forza.html": {
-  "hash": "022f9e4916a20f4fb26d1c6c77edc0c9abba744023399c3f781cc4320c9cc7cd",
-  "updated": "2026-12-05",
+  "hash": "3e9d13c7fa6cadabd24d607937f879934f331bb681fd2109ccbb6d3e532d1936",
+  "updated": "2026-12-06",
   "v": 3
  },
  "vs-volair-cmd-el-16mm-vs-volair-ctrl-2-forza.html": {
-  "hash": "a5b7a2de549075fe63032c634850e7615bde97547b280f092c00942b4a5fe4c5",
-  "updated": "2026-12-05",
+  "hash": "2bd09a27585b7f0b7c10be7ddf556fd1c4092699da2e24da400da3b1ed689fc5",
+  "updated": "2026-12-06",
   "v": 3
  },
  "vs-volair-cmd-el-16mm-vs-volair-mach-1-forza.html": {
-  "hash": "0930295ddc220d478507d3615bd1673056ff3020d379b00219549606a5787cac",
-  "updated": "2026-12-05",
+  "hash": "1523b75735ce72ad2060367597549fb6478e1e966b73bee33e18e1091a87855c",
+  "updated": "2026-12-06",
   "v": 3
  },
  "vs-volair-cmd-el-16mm-vs-volair-mach-2-forza.html": {
-  "hash": "698b79dd6fbc133ffc0c8a83902c78fe641547f0eee1293590c03776748a5202",
-  "updated": "2026-12-05",
+  "hash": "9277b4feedb369cc630cfae595e631dd72ca74a543838126cca790696f572654",
+  "updated": "2026-12-06",
   "v": 3
  },
  "vs-volair-cmd-el-16mm-vs-volair-mach-2.html": {
@@ -1920,13 +1920,13 @@
   "v": 3
  },
  "vs-volair-cmd-el-16mm-vs-volair-pro-1.html": {
-  "hash": "17edbbe97933be0a34e66e6dc81b0548a37b23e715fd5cbcbf69c4484c431880",
-  "updated": "2026-12-05",
+  "hash": "9aa6913a0d9dcfd2e065171dae0e0186dec7063e467c2d36565c31a4a002f530",
+  "updated": "2026-12-06",
   "v": 3
  },
  "vs-volair-cmd-el-16mm-vs-volair-pro-2.html": {
-  "hash": "95592db4f839060b46abca2ace3b4c778ab346242bd0d52133b86be4040ba460",
-  "updated": "2026-12-05",
+  "hash": "0bacfab3ba4d663e5264d7f235891e8fab6a4acf5d4b3699e25049bccb4d64ce",
+  "updated": "2026-12-06",
   "v": 3
  },
  "vs-volair-cmd-el-16mm-vs-volair-v-1f-xl-w-16mm.html": {
@@ -1940,23 +1940,23 @@
   "v": 3
  },
  "vs-volair-cmd-hyb-16mm-dylan-frazier-vs-volair-ctrl-1-forza.html": {
-  "hash": "155f6d5dbe2dc9027001a7a2f77fe88cb8990b442746eb853c155ba07cf04cbb",
-  "updated": "2026-12-05",
+  "hash": "bb339108fa563a2196a647e1f94f5bb8fcb768d66ef44e8b7dbe3b9675fbfcca",
+  "updated": "2026-12-06",
   "v": 3
  },
  "vs-volair-cmd-hyb-16mm-dylan-frazier-vs-volair-ctrl-2-forza.html": {
-  "hash": "f43044a5abd9d82acb84f39e79536f605b0c4fd88bbae9295c723476cf0ad819",
-  "updated": "2026-12-05",
+  "hash": "5896a60ca2c717587eb5cf8967671e23101cb29a0c3c80d590d0b8804fed901d",
+  "updated": "2026-12-06",
   "v": 3
  },
  "vs-volair-cmd-hyb-16mm-dylan-frazier-vs-volair-mach-1-forza.html": {
-  "hash": "8dc4f0384fab4604e0e8cd1c19c87361a7450872a923de0dfc9d237b7e534663",
-  "updated": "2026-12-05",
+  "hash": "1ef4f34afc5dee70139d43b562bebf18454f1f92b6177cd9f10188162bfbbe39",
+  "updated": "2026-12-06",
   "v": 3
  },
  "vs-volair-cmd-hyb-16mm-dylan-frazier-vs-volair-mach-2-forza.html": {
-  "hash": "b198385350819ed2a4ec045c23ee3e3529a471608312419d657e5a4cfc380ab6",
-  "updated": "2026-12-05",
+  "hash": "dc227de111aab0a93d6a5471f5885ec9a5c1d1b40b192f7200e03b646d4867c3",
+  "updated": "2026-12-06",
   "v": 3
  },
  "vs-volair-cmd-hyb-16mm-dylan-frazier-vs-volair-mach-2.html": {
