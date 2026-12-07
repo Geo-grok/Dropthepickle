@@ -50,6 +50,7 @@ GUIDES = [
     ("guides/pickleball-return-of-serve.html", "Pickleball return of serve"),
     ("guides/how-to-serve-in-pickleball.html", "How to serve in pickleball"),
     ("guides/how-to-lob-in-pickleball.html", "How to lob in pickleball"),
+    ("guides/pickleball-erne.html", "What is an erne in pickleball"),
     ("guides/tennis-vs-pickleball.html", "Tennis vs pickleball"),
     ("guides/pickleball-swing-weight.html", "Pickleball swing weight"),
     ("guides/how-to-watch-pro-pickleball.html", "How to watch pro pickleball"),
@@ -1337,7 +1338,7 @@ def make(page, e, fmt, PP, cur, ph):
 <p>The rulebook defines momentum as the property that keeps a player moving after contacting the ball. The act of volleying produces momentum that ends when the player regains balance and control, or stops moving toward the non-volley zone. Rule 11.A.2: when a volleying player's momentum causes the player to contact anything (including the player's partner) that is in contact with the NVZ, <b>even after the ball becomes dead</b>, it is a fault. Rule 9.B.1 makes the same point: faults normally require a live ball, except for non-volley zone violations involving momentum.</p>
 <p>Practical read: if you volley a winner and then stumble onto the kitchen line, you still lose the rally. Stopping yourself by grabbing a partner who is standing in the kitchen is the same problem.</p>
 <h3>Re-establishing both feet outside before the next volley</h3>
-<p>Rule 11.A.3: after contacting the non-volley zone, when a player volleys a ball before both feet contact the playing surface completely outside the zone, it is a fault. You cannot hop from inside the kitchen and volley in the air without first planting both feet outside. Once both feet are clear, you may volley again from outside the line.</p>
+<p>Rule 11.A.3: after contacting the non-volley zone, when a player volleys a ball before both feet contact the playing surface completely outside the zone, it is a fault. You cannot hop from inside the kitchen and volley in the air without first planting both feet outside. Once both feet are clear, you may volley again from outside the line. The same rule governs the <a href="pickleball-erne.html">erne</a>, the volley hit from beside the kitchen.</p>
 <h2>Serve: kitchen and kitchen line are short</h2>
 <p>Rule 7.E says the served ball must clear the opponent's non-volley zone and land in the correct service court. Rule 7.E.2: a served ball that lands in the non-volley zone is a fault against the server. Rule 8.C and the rules summary add the line call: a serve that contacts the non-volley zone line is "out" — short and a fault. Other balls that touch a line are in. One-page reminder: <a href="pickleball-rules-cheat-sheet-2026.html">pickleball rules cheat sheet 2026</a>.</p>
 <h2>Common kitchen arguments, settled</h2>
@@ -2229,6 +2230,91 @@ def make(page, e, fmt, PP, cur, ph):
          "How to lob in pickleball: when to lob, how to disguise it, where to aim, topspin, the lob return, how to defend a lob, plus drills and FAQs.",
          fresh={"checked": LB_CHECKED, "types": LB_TYPES, "faq": lb_faq},
          schema=[lb_faq_ld])
+
+    # ----- What is an erne in pickleball (Dec 7, 2026) -----
+    # Evergreen shot-and-rules page for the Growth-approved P2 target "what is an erne in pickleball" (PickleTip gap,
+    # Nov 30). Rules quote the 2026 USA Pickleball Official Rulebook (3.A.4.c, 11.A-11.A.3, 13.G, 13.H, 13.I.1).
+    # Technique and history paraphrase PickleballMAX, DUPR and the PPA Tour's Tyler Loong interview, read ER_CHECKED.
+    # Separate from /discount-codes/erne (the ERNE ball-machine brand). No invented stats or quotes.
+    ER_CHECKED = "2026-12-07"
+    er_checked = _dt.date.fromisoformat(ER_CHECKED).strftime("%B %-d, %Y")
+    ER_MAX = "https://www.pickleballmax.com/pickleball-erne-shot/"
+    ER_DUPR = "https://www.dupr.com/post/what-is-an-erne-in-pickleball"
+    ER_PPA = "https://www.ppatour.com/ppa-blog/what-is-an-erne-in-pickleball/"
+    ER_RULES = [
+        ("Volley while touching the kitchen or its line", "Fault", "11.A.1; lines are part of the zone (3.A.4.c)"),
+        ("Volley after stepping in, before both feet land outside", "Fault", "11.A.3"),
+        ("Momentum carries you into the kitchen after the hit", "Fault, even after the ball is dead", "11.A.2"),
+        ("Touch the net or net post while the ball is live", "Fault", "13.G"),
+        ("Touch the opponent's court while the ball is live", "Fault", "13.H"),
+        ("Cross the plane of the net before you hit the ball", "Fault", "13.I.1.a"),
+        ("Cross the plane of the net right after you hit it", "Allowed", "13.I.1"),
+        ("Hit it in the air while jumping over the kitchen corner, never touching the zone", "Allowed", "11.A; the zone is two-dimensional (3.A.4.c)"),
+    ]
+    er_faq = [
+        ("What is an erne in pickleball?",
+         "An erne is a volley hit close to the net from outside the kitchen, usually from beside the sideline, by running around or jumping over the corner of the non-volley zone. PickleballMAX says it usually answers a dink hit straight ahead near the sideline, and lets you hit down on a ball you would otherwise have to hit up."),
+        ("Is the erne legal?",
+         "Yes. The 2026 USA Pickleball rulebook says all volleys must be initiated outside the non-volley zone (Rule 11.A), and the zone is a two-dimensional area bounded by its lines (Rule 3.A.4.c). Standing outside the sideline next to the net, or hitting the ball in the air while jumping over the corner, is legal as long as you never touch the zone or its lines when volleying."),
+        ("Can you run through the kitchen to hit an erne?",
+         "Yes, but you can't volley until both feet have touched the playing surface completely outside the kitchen. Hitting it before that is a fault under Rule 11.A.3."),
+        ("Why is it called an erne?",
+         "It's named after Erne Perry. PickleballMAX says videographer Jeff Shank coined the name at the 2010 USAPA Nationals in Buckeye, Arizona, after watching Perry win rallies with it. Perry didn't invent the shot, which is why it's spelled erne, not ernie."),
+        ("What is the difference between an erne and a bert?",
+         "PPA pro Tyler Loong describes a bert as the same move made on your partner's side of the court, jumping in front of your partner. He says it takes more commitment because you travel farther."),
+        ("How do you defend against an erne?",
+         "PickleballMAX says the best defense is to avoid giving one: when you see an opponent moving for it, dink crosscourt or into the middle of their kitchen, where they can't reach without a fault, or lob."),
+        ("Should beginners try the erne?",
+         "DUPR says it's usually used by players rated 4.0 and above because a mistimed erne leaves you out of position. Tyler Loong told the PPA Tour that 3.0 to 3.5 players should try it and practice it, so long as their partner is ready to cover."),
+    ]
+    er_faq_html, er_faq_ld = faq(er_faq)
+    er_rows = "".join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td><td>{e(c)}</td></tr>' for a, b, c in ER_RULES)
+    erne = f'''<h1>What is an erne in pickleball? Rules, how to hit it and how to stop it</h1>
+<p class="meta">Rules from the <a href="{RULES}" target="_blank" rel="noopener">2026 USA Pickleball Official Rulebook</a>. Technique from <a href="{ER_MAX}" target="_blank" rel="noopener">PickleballMAX</a> (Todd Jungling, certified instructor), <a href="{ER_DUPR}" target="_blank" rel="noopener">DUPR</a> and the <a href="{ER_PPA}" target="_blank" rel="noopener">PPA Tour's interview with Tyler Loong</a>, all read {er_checked}. Looking for the ERNE ball machine instead? See <a href="../discount-codes/erne.html">ERNE discount codes</a>.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>What it is:</b> a volley hit right next to the net from outside the kitchen, usually from beside the sideline.</li>
+<li><b>Why it's legal:</b> volleys must start outside the non-volley zone, and the zone is flat. It doesn't extend outside the sidelines or into the air (Rules 11.A, 3.A.4.c).</li>
+<li><b>Two ways in:</b> jump over the kitchen corner and hit it in the air, or run through the kitchen and plant both feet outside before you hit (PickleballMAX, DUPR).</li>
+<li><b>When:</b> off a dink hit straight ahead near your sideline.</li>
+<li><b>Don't:</b> touch the kitchen line, the net or post, or the other side of the court while the ball is live.</li>
+</ul>
+<h2>Why it's called an erne</h2>
+<p>It's named after Erne Perry. PickleballMAX says videographer Jeff Shank coined the term at the 2010 USAPA National tournament in Buckeye, Arizona, after watching Perry win rallies with it again and again. Perry didn't invent the shot, but he made it popular, and because it's named after a person it's spelled "erne," not "ernie."</p>
+<h2>Why it works</h2>
+<p>A dink near the sideline is usually unattackable: you let it bounce and hit up. PickleballMAX says the erne lets you take that ball near its peak, above the net, and hit down instead. Tyler Loong told the PPA Tour that it cuts off the angle the ball would have had after bouncing and takes time away from your opponent. Even the threat matters: Loong says a known erne player changes what opponents hit, and PickleballMAX adds that the indecision causes unforced errors.</p>
+<h2>The erne rules, line by line</h2>
+<p>All rule numbers are from the 2026 USA Pickleball Official Rulebook. The kitchen's lines count as part of the kitchen (Rule 3.A.4.c).</p>
+<div class="tbl"><table><thead><tr><th>What you do</th><th>Ruling</th><th>Rule</th></tr></thead><tbody>{er_rows}</tbody></table></div>
+<p>More on the zone itself: <a href="pickleball-kitchen-rules.html">pickleball kitchen rules</a>.</p>
+<h2>How to hit an erne</h2>
+<ol>
+<li><b>Set it up with your dinks.</b> PickleballMAX suggests mixing the location and depth of your dinks to the player in front of you, then dinking deep toward their sideline. From there the crosscourt angle is hard, so they tend to dink straight ahead, which is the ball you want. Loong looks for a dink down the line, or one your partner hits crosscourt in front of you.</li>
+<li><b>Move at their contact.</b> Go just as your opponent hits the ball and is looking down at it, not before (PickleballMAX). DUPR says to get to the edge of the kitchen before the ball crosses the net.</li>
+<li><b>Go around, not through, if you can.</b> Jump the corner and hit it in the air without touching the zone, or run through the kitchen and land with both feet outside first (DUPR).</li>
+<li><b>Hit at the peak, hit down.</b> DUPR's tip is to time your lunge or jump to hit the ball at its peak.</li>
+<li><b>Don't touch anything.</b> No net, no net post, no opponent's court while the ball is live. You may cross the plane of the net only after you hit it (Rules 13.G, 13.H, 13.I.1).</li>
+<li><b>Tell your partner.</b> PickleballMAX says your partner has to be ready to cover the spot you just left in case the erne doesn't win the point.</li>
+</ol>
+<h2>How to defend against an erne</h2>
+<ul>
+<li><b>Don't feed it.</b> If you see the player across from you sliding toward the sideline, dink crosscourt or into the middle of their kitchen. They can't reach it without a fault (PickleballMAX).</li>
+<li><b>Lob.</b> PickleballMAX also lists a <a href="how-to-lob-in-pickleball.html">lob</a> over a player who has committed to the sideline.</li>
+<li><b>Watch for patterns.</b> Loong says good players defend ernes well now, which is why an attempt can leave the attacker out of position.</li>
+</ul>
+<h2>Erne drill</h2>
+<p>This is our partner drill built on the tips above, not an official program: one player dinks only straight ahead near the sideline. The other alternates a normal dink with an erne attempt, calling "around" or "through" before moving, and a third player or a phone video checks the feet for kitchen and line contact on every rep. More drills: <a href="pickleball-drills.html">pickleball drills</a> and <a href="how-to-dink.html">how to dink</a>.</p>
+{money_links()}
+{er_faq_html}
+{sources([("USA Pickleball: 2026 Official Rulebook", RULES, f"Rules 3.A.4.c, 11.A-11.A.3, 13.G, 13.H, 13.I.1, read {er_checked}"),
+          ("PickleballMAX: Pickleball erne shot", ER_MAX, f"definition, name history, setup, timing, rules, defense, read {er_checked}"),
+          ("DUPR: What is an erne in pickleball?", ER_DUPR, f"three legal ways to hit it, 4.0+ note, practice tips, read {er_checked}"),
+          ("PPA Tour: What is an erne? (Tyler Loong interview)", ER_PPA, f"erne vs bert, why it works, when to try it, read {er_checked}")])}
+{more("guides/pickleball-erne.html")}'''
+    page("guides/pickleball-erne.html", "What Is an Erne in Pickleball? Rules and How to Hit It", erne,
+         "What an erne is in pickleball, why it's legal under the 2026 rulebook, the kitchen and net rules, how to set it up and hit it, how to defend it, and FAQs.",
+         fresh={"checked": ER_CHECKED, "rules": ER_RULES, "faq": er_faq},
+         schema=[er_faq_ld])
 
     # ----- Tennis vs pickleball (Nov 17, 2026) -----
     # Evergreen comparison for the approved P2 target "tennis vs pickleball" (Pickleheads gap, Nov 16 pass).
