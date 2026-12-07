@@ -1,11 +1,585 @@
 {
- "updated": "2026-12-04T06:00-06:00",
- "date": "2026-12-04",
- "source_file": "dtp-newsroom/buzz-2026-12-04.json",
+ "updated": "2026-12-07T06:00-06:00",
+ "date": "2026-12-07",
+ "source_file": "dtp-newsroom/buzz-2026-12-07.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Worlds 2026 & PPA Daytona",
  "seo_desc": "PPA Worlds 2026 records, PPA Daytona Beach Open, MLP Asia and MLP Australia, DUPR's rating change, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "Megan Fudge breaks the APP women's record with her 34th gold, beating Braverman and Munro 11-2, 11-5 with Aidan Schenk; Stewart and Wazir win the Tour Championships singles",
+   "summary": "Megan Fudge became the winningest women's pro in APP Tour history on Sunday at the APP Tour Championships at The Fort in Fort Lauderdale, the city she lives in. She and Aidan Schenk, the top seeds, beat second seeds Jill Braverman and Jack Munro 11-2, 11-5 in the mixed pro doubles final for her 34th career APP gold, one more than Hall of Famer Simone Jardim's 33, the APP said. By World Pickleball Magazine's count from the APP's results archive, Braverman (nine women's doubles golds) and Munro (seven in mixed) are the two partners Fudge had won most with; the same pair beat Fudge and Schenk 11-6, 11-6 in the Columbus mixed final two months ago. \"It feels surreal,\" Fudge said, per the APP. Stewart and Ronan Camron took mixed bronze over Patrick Kawka and Bobbi Oshiro. Katerina Stewart beat Domenika Turkovic 11-4, 11-8 for the women's singles title, her 11th gold of 2026 (an APP Tour high) and sixth singles title of the year, a day after winning the women's doubles with Oshiro; Oshiro took singles bronze over Seone Mendez. Ammar Wazir beat 15th seed Bakó Bálint Gergő of Hungary 11-9, 5-11, 11-7 for his fourth men's singles title of the season and stayed perfect in APP singles finals at 7-0; Eduardo Irizarry took bronze over Tristan Dussault. In the AARP divisions, Youssef Bouzidi (50+) and Nathalie Bagby (60+) each won two golds. The APP said highlights will air on ESPN2 and CBS Sports Network in the coming weeks, and the tour returns in April 2027 in Seattle.",
+   "status": "confirmed",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "label": "APP: Megan Fudge Wins Historic Hometown Gold at 2026 APP Tour Championships",
+     "url": "https://www.theapp.global/news/2026-tour-championships-recap"
+    },
+    {
+     "label": "World Pickleball Magazine: Fudge broke Jardim's record by beating the partners who built it",
+     "url": "https://worldpickleballmagazine.com/megan-fudge-34th-app-gold-record-tour-championships-2026/"
+    },
+    {
+     "label": "Bad Pickleball: Megan Fudge sets APP gold record; Stewart and Wazir win singles titles",
+     "url": "https://www.badpickleball.com/news/2026-12-06"
+    },
+    {
+     "label": "APP on X: Schenk and Fudge win mixed pro doubles, Fudge's 34th gold",
+     "url": "https://x.com/OfficialAPPTour/status/2129651603871347093"
+    },
+    {
+     "label": "APP on X: Kat Stewart wins women's pro singles gold",
+     "url": "https://x.com/OfficialAPPTour/status/2129659947784843419"
+    },
+    {
+     "label": "APP on X: Ammar Wazir wins men's pro singles gold, 7 for 7 in gold-medal matches",
+     "url": "https://x.com/OfficialAPPTour/status/2129686561209893356"
+    }
+   ],
+   "embeds": [
+    "https://x.com/OfficialAPPTour/status/2129651603871347093",
+    "https://x.com/OfficialAPPTour/status/2129659947784843419"
+   ],
+   "social_angle": "34 APP golds, and the record-breaker came against the two partners she won most with. Where does Fudge rank all-time?",
+   "tags": [
+    "APP",
+    "APP Tour Championships",
+    "Megan Fudge",
+    "Katerina Stewart",
+    "Ammar Wazir",
+    "Results"
+   ]
+  },
+  {
+   "title": "Vancouver 125 mixed: Steve Deakin, who runs PPA Tour Canada, wins its last title of the year with Carlota Trevino",
+   "summary": "Steve Deakin of Pitt Meadows, B.C., and Carlota Trevino of Mexico, the top seeds, won the mixed doubles at PPA Tour Canada's Vancouver 125 in Delta on Sunday, beating sixth seeds Mike Radermacher and Maddy Rasmusen 11-5, 12-10, World Pickleball Magazine reported. It was the last title of the tour's first season and Trevino's second of the week after Saturday's women's doubles. WPM noted that Deakin is also the tour's operator (PPA Canada's February launch release called him \"CEO of Steve Deakin Pickleball and PPA Canada Tour Operator\") and said nothing in the official results suggests the title was anything other than won on court. WPM also corrected its earlier count: Mya Bui of Pickering, Ont., won the Vancouver 250 women's doubles with Jalina Ingram in August, so Deakin's is the second title by a Canadian-listed player out of the season's 20, and the first by a man. Matt Burkhardt's bid for a third title ended in the quarterfinals against his doubles partner Radermacher (11-5, 11-2); Armaan Jiwa Mawji and CC Eleven Sacca took bronze over Will MacKinnon and Arisha Ladhani 11-8, 11-7, Mawji's third bronze of the event.",
+   "status": "confirmed",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: The man who runs PPA Tour Canada won its last title of the year",
+     "url": "https://worldpickleballmagazine.com/steve-deakin-vancouver-125-ppa-tour-canada-season-numbers/"
+    },
+    {
+     "label": "Bad Pickleball: Deakin and Trevino win Vancouver mixed doubles",
+     "url": "https://www.badpickleball.com/news/2026-12-06"
+    },
+    {
+     "label": "PPA Tour Canada: Vancouver 125",
+     "url": "https://ppatourcanada.ca/tournament/2026/vancouver-125/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Two Canadian-listed champions in 20 titles in year one. What would it take for PPA Tour Canada to produce home-grown winners?",
+   "tags": [
+    "PPA Tour Canada",
+    "Vancouver 125",
+    "Results"
+   ]
+  },
+  {
+   "title": "PPA Asia 125 Tokyo Challenger: Rika Fujiwara completes a Tokyo singles double, and South Korea's Eunggwon Kim beats his own doubles partner, Hong Kit Wong; Ben Johns and Anna Bright play doubles Tuesday and Wednesday",
+   "summary": "Japan's Rika Fujiwara won the women's singles at the PPA Asia 125 Infomart PJ Tokyo Challenger at Ariake Tennis Forest Park on Monday, beating Mihae Kwon 11-6, 5-11, 11-6, her second pro singles title in Tokyo this year after July's PPA Asia 500 Sansan Tokyo Open, World Pickleball Magazine reported. South Korea's Eunggwon Kim won the men's singles over his men's doubles partner, Hong Kong's Hong Kit Wong, 11-3, 7-11, 11-6; Nasa Hatakeyama took bronze over Marco Leung. Mixed doubles is Tuesday, Dec. 8, from 9:30 a.m. JST and the gender doubles are Wednesday, with Ben Johns and Anna Bright making their first appearances in Japan: Johns plays the mixed with Bright and the men's doubles with Yuta Funemizu. Per WPM, the Pickleball Japan Federation's prize table pays ¥1,000,000 (about US$6,000) to each doubles-winning team and ¥200,000 (about US$1,300) to each singles champion.",
+   "status": "confirmed",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Fujiwara completes a Tokyo double as Kim beats his doubles partner Wong",
+     "url": "https://worldpickleballmagazine.com/ppa-asia-125-tokyo-challenger-2026-singles-fujiwara-wong-kim/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Ben Johns and Anna Bright in Japan this week. Who wins the Tokyo mixed?",
+   "tags": [
+    "PPA Tour Asia",
+    "Japan",
+    "Ben Johns",
+    "Anna Bright",
+    "Results"
+   ]
+  },
+  {
+   "title": "The Picklr bankruptcy: Tuesday's 1:30 p.m. CT omnibus hearing takes up more closed-club lease rejections, professional-fee procedures and the final utilities order",
+   "summary": "Judge Scott W. Everett's calendar for Tuesday, Dec. 8, lists an omnibus hearing at 1:30 p.m. Central in The Picklr's Subchapter V case (No. 26-34687) in the U.S. Bankruptcy Court in Dallas, held hybrid. On the docket: the debtors' motion to reject the lease with CR Fox River, LLC in Naperville, Ill. (Dkt. 109); a motion setting procedures for interim compensation and expense reimbursement of professionals (Dkt. 121); the omnibus motion to reject certain nonresidential leases and abandon related personal property (Dkt. 122); and the final hearing on the utilities motion (Dkt. 83), whose interim order the judge signed Nov. 25. The court calendar notes it was current as of Dec. 3; outcomes are not yet known.",
+   "status": "confirmed",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "label": "U.S. Bankruptcy Court, N.D. Texas: Judge Everett's hearing calendar, Dec. 8, 2026",
+     "url": "https://www.txnb.uscourts.gov/sites/txnb/files/hearings/December%208%2C%202026_3.pdf"
+    },
+    {
+     "label": "Omni Agent Solutions: Notice of omnibus hearing, Dec. 8 (Picklr case)",
+     "url": "https://casedocs.omniagentsolutions.com/cmsvol2/pub_47622/735ab4bd-97be-423e-b2c9-fae9d042301c_124.pdf"
+    },
+    {
+     "label": "Omni Agent Solutions: Picklr, Inc. case calendar",
+     "url": "https://cases.omniagentsolutions.com/calendar?clientId=3812&sd=12%2F8%2F2026"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Is your local Picklr club on the lease-rejection list? Check the docket before you renew.",
+   "tags": [
+    "Business",
+    "The Picklr",
+    "Bankruptcy",
+    "Clubs"
+   ]
+  },
+  {
+   "title": "Around the world: Vietnam crowns its first National Sports Games pickleball singles champions, and a census counts 348 pickleball venues in Australia",
+   "summary": "Ho Chi Minh City's Huỳnh Thiên Phúc (Phúc Huỳnh) beat Lý Hoàng Nam 11-7, 4-11, 11-8 on Dec. 6 to win the men's singles gold in pickleball's debut as a medal sport at Vietnam's National Sports Games, Thanh Niên reported; Tiền Phong reported Đài Trang won the women's singles, the first pickleball golds in the Games' history (Bad Pickleball gives the women's final as Huỳnh Phương Đài Trang over Hồ Thị Trúc Tâm 1-11, 11-0, 11-3). In Australia, the venue directory CourtMap's independent Australian Pickleball Census counts 348 publicly documented venues across all eight states and territories, led by Queensland (144), New South Wales (70) and Victoria (66), Australasian Leisure Management reported; only 109 publish recurring weekly sessions, 366 slots a week. CourtMap notes Pickleball Australia reports more than 500 venues under a different threshold.",
+   "status": "confirmed",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "label": "Thanh Niên: Phúc Huỳnh beats Hoàng Nam for men's singles gold at the National Sports Games",
+     "url": "https://thanhnien.vn/phuc-huynh-danh-bai-hoang-nam-doat-hcv-don-nam-pickleball-dai-hoi-the-thao-toan-quoc-185261206140221089.htm"
+    },
+    {
+     "label": "Tiền Phong: Phúc Huỳnh, Đài Trang win the first pickleball golds in National Sports Games history",
+     "url": "https://tienphong.vn/phuc-huynh-dai-trang-gianh-hcv-pickleball-dau-tien-trong-lich-su-dai-hoi-the-thao-toan-quoc-post1900604.tpo"
+    },
+    {
+     "label": "Bad Pickleball: Vietnam crowns its first National Sports Games pickleball singles champions",
+     "url": "https://www.badpickleball.com/news/2026-12-06"
+    },
+    {
+     "label": "Australasian Leisure Management: Independent census shows Australia approaching 350 pickleball venues",
+     "url": "https://www.ausleisure.com.au/news/independent-census-shows-australia-approaching-350-pickleball-venues"
+    },
+    {
+     "label": "CourtMap: Australian Pickleball Census",
+     "url": "https://courtmap.com.au/pickleball-census/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Pickleball is now a National Games medal sport in Vietnam. Which country adds it next?",
+   "tags": [
+    "Around the world",
+    "Vietnam",
+    "Australia",
+    "Courts"
+   ]
+  },
+  {
+   "title": "Watch: Championship Sunday from The Fort, Braverman's tweeners and Schenk's 'insane get', from the APP's YouTube channel",
+   "summary": "The APP's YouTube channel posted the full Championship Sunday stream from the APP Tour Championships (Chex Mix Players Court, Dec. 6) and Saturday's Championship Court doubles replay, plus shorts including Jill Braverman's tweeners in the mixed gold-medal match, an \"insane get\" by Aidan Schenk and Bakó Bálint's run to the men's singles final.",
+   "status": "confirmed",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "label": "APPTV on YouTube: Chex Mix Players Court | 2026 APP Tour Championships | Championship Sunday | December 6",
+     "url": "https://www.youtube.com/watch?v=wLFL1uBSrnc"
+    },
+    {
+     "label": "APPTV on YouTube: Championship Court | 2026 APP Tour Championships | Gender Doubles | December 5",
+     "url": "https://www.youtube.com/watch?v=14gdSS4uFCQ"
+    },
+    {
+     "label": "APPTV on YouTube: Jill Braverman TWEENERS in Gold Medal Match",
+     "url": "https://www.youtube.com/shorts/Fb9a9_q19Xc"
+    },
+    {
+     "label": "APPTV on YouTube: INSANE GET by Aidan Schenk",
+     "url": "https://www.youtube.com/shorts/labQ98nLDfc"
+    },
+    {
+     "label": "APPTV on YouTube: Bakó Bálint in the APP Tour Championships",
+     "url": "https://www.youtube.com/shorts/otb625_VQxg"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Shot of the week: Braverman's tweeners or Schenk's get?",
+   "tags": [
+    "Media",
+    "APP",
+    "APP Tour Championships"
+   ]
+  },
+  {
+   "title": "APP Tour Championships doubles golds: Oshiro and Stewart win women's doubles, fourth seeds Kawka and Blanco take men's, and Fudge's record bid comes down to Sunday's mixed final",
+   "summary": "Top seeds Bobbi Oshiro and Katerina Stewart won the women's pro doubles gold at the APP Tour Championships at The Fort in Fort Lauderdale on Saturday, beating third seeds Domenika Turkovic and Shelby Bates 11-5, 11-9, per World Pickleball Magazine and Pickleballer (the APP's own post listed 11-4, 11-9). Pickleballer reported the pair went 4-0 and dropped one game all week. Fourth seeds Patrick Kawka and Randy Blanco won the men's doubles in their first event as a pair, routing top seeds Jack Munro and Ronan Camron 11-3, 11-5 in the semifinals and beating second seeds Jay Devilliers and Tanner Tomassi 11-8, 11-8 in the final; the APP said it was Blanco's first gold. Bronzes: Christine Maddox and Amanda Hendry beat Jill Braverman and Simone Jardim 11-3, 12-10, and the APP announced Zack Marceau and Aidan Schenk as men's bronze medalists over Munro and Camron (Pickleballer says Munro and Camron withdrew). Megan Fudge's bid for a record 34th APP women's pro gold did not come in doubles: Braverman and Jardim, the player whose record of 33 she shares, beat Fudge and Kara Wheatley 11-9, 11-5 in the quarterfinals. Fudge and Schenk now play Braverman and Munro in Sunday's mixed final, alongside the singles finals (Ammar Wazir, 6-0 in APP finals per the APP, vs. 15th seed Bakó Bálint Gergő; Stewart vs. Turkovic). Bronze matches start at 8 a.m. ET free on the APP's YouTube channel; Championship Sunday starts at 10 a.m. ET on ESPN+.",
+   "status": "confirmed",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Jardim stopped Fudge on Saturday. On Sunday, Fudge can still take the record",
+     "url": "https://worldpickleballmagazine.com/fudge-app-record-mixed-final-tour-championships-sunday/"
+    },
+    {
+     "label": "Pickleballer: Team USA sweeps the sprints, beats Europe 49-42; Oshiro/Stewart and Kawka/Blanco win doubles gold",
+     "url": "https://pickleballer.world/stories/team-usa-wins-atlantic-cup-49-42-munro-mvp-oshiro-stewart-kawka-blanco-gold/"
+    },
+    {
+     "label": "APP on X: Oshiro and Stewart win the women's pro doubles title",
+     "url": "https://x.com/OfficialAPPTour/status/2129351699714212323"
+    },
+    {
+     "label": "APP on X: Kawka and Blanco win men's pro doubles gold",
+     "url": "https://x.com/OfficialAPPTour/status/2129362967175057660"
+    },
+    {
+     "label": "APP on X: Marceau and Schenk finish third",
+     "url": "https://x.com/OfficialAPPTour/status/2129383199801274800"
+    },
+    {
+     "label": "APP on X: Championship Sunday at 10 a.m. ET, bronze matches at 8 a.m. ET",
+     "url": "https://x.com/OfficialAPPTour/status/2129399085811613889"
+    }
+   ],
+   "embeds": [
+    "https://x.com/OfficialAPPTour/status/2129351699714212323",
+    "https://x.com/OfficialAPPTour/status/2129362967175057660"
+   ],
+   "social_angle": "Fourth seeds, first event together, gold. Is Kawka and Blanco the APP's new team to beat in 2027?",
+   "tags": [
+    "APP",
+    "APP Tour Championships",
+    "Bobbi Oshiro",
+    "Katerina Stewart",
+    "Megan Fudge",
+    "Results"
+   ]
+  },
+  {
+   "title": "APP postpones its first two 2027 U.S. stops, Boca Raton and Palm Beach Gardens, leaving Seattle in April as the next main-tour event",
+   "summary": "The APP has postponed the Boca Raton Open (scheduled Jan. 21-24) and the Palm Beaches Open in Palm Beach Gardens (Feb. 18-21), the first two U.S. stops of its 2027 season, The Dink's Erik Tice reported. An APP spokesperson confirmed the postponements on Dec. 2 and said the 2027 season will start with \"an optimized schedule which will include 24 US events, rather than the previously announced 12 event schedule.\" Asked whether the 24 are full APP Tour stops or also count APP Next, Pro Invitationals and Moneyball events, the spokesperson said \"More details will be announced in due course.\" No replacement dates have been announced. The next U.S. main-tour stop on the calendar is the Seattle Open, April 1-4, nearly four months after this week's Tour Championships, per The Dink. In August the APP had announced 12 U.S. stops for 2027 and $3 million in pro prize money, double 2026's $1.5 million.",
+   "status": "confirmed",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "label": "The Dink: APP Tour Postpones Its First Two U.S. Stops of 2027",
+     "url": "https://www.thedinkpickleball.com/app-tour-postpones-its-first-two-u-s-stops-of-2027/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "From 12 stops to '24 events' and no tour stop until April. Good news or bad news for APP pros?",
+   "tags": [
+    "APP",
+    "Schedule",
+    "2027",
+    "Business"
+   ]
+  },
+  {
+   "title": "Vancouver 125 doubles: Burkhardt adds the men's title with Radermacher, Trevino and Sacca win the women's, and the mixed is PPA Tour Canada's last chance for a Canadian champion this year",
+   "summary": "Matt Burkhardt won the men's doubles at PPA Tour Canada's Vancouver 125 in Delta, B.C., a day after his singles title: he and Mike Radermacher, the second seeds, beat top seeds Andre Mercado and Will MacKinnon 11-7, 11-6 in the final after dropping the first game in both the quarterfinals and semifinals, World Pickleball Magazine reported. West Vancouver's Armaan Jiwa Mawji, with Maverick Messinger, took his second bronze of the event over the all-Canadian pair of James Kwan and Bradley Saffran. Top seeds Carlota Trevino (Mexico) and CC Eleven Sacca (U.S.) won the women's doubles, beating Ella Cosma and Brianna Kemp 11-3, 11-9. By WPM's count, the tour still has no champion with a Canadian hometown in its first season. Sunday's mixed (13 teams, from 11 a.m. PT) is the last chance: the top two seeds each include a Canadian (Steve Deakin with Trevino; Arisha Ladhani with MacKinnon), and Burkhardt, seeded third with Cosma, can complete a sweep. Correction (Dec. 7): WPM has since said its count missed Mya Bui of Pickering, Ont., who won the Vancouver 250 women's doubles with Jalina Ingram in August.",
+   "status": "confirmed",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Burkhardt can sweep Vancouver. The home title now rests on mixed",
+     "url": "https://worldpickleballmagazine.com/ppa-canada-vancouver-125-burkhardt-sweep-mixed-final-day/"
+    },
+    {
+     "label": "PPA Tour Canada: Vancouver 125",
+     "url": "https://ppatourcanada.ca/tournament/2026/vancouver-125/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Zero Canadian champions in PPA Tour Canada's first season so far. Does the mixed change that today?",
+   "tags": [
+    "PPA Tour Canada",
+    "Vancouver 125",
+    "Matt Burkhardt",
+    "Results"
+   ]
+  },
+  {
+   "title": "Scotts Valley weighs more changes at Skypark courts as the 8 p.m. closing stays in place after the pilot",
+   "summary": "Scotts Valley, Calif., is considering further measures at the Skypark Tennis and Pickleball Courts after years of neighbor complaints about noise, parking and traffic, TPG Online Daily reported. Options outlined in a Nov. 18 report to the City Council include different operating hours, parking and traffic safety rules, access controls and noise mitigation. The three-month pilot that closed the courts at 8 p.m. seven days a week ended Nov. 13, and those hours remain in effect while the city evaluates the results; follow-up surveys of neighbors and court users are due at the Parks and Recreation Commission in December.",
+   "status": "confirmed",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "label": "TPG Online Daily: Scotts Valley Mulls Possible Changes at Skypark Courts",
+     "url": "https://tpgonlinedaily.com/scotts-valley-mulls-possible-changes-at-skypark-courts/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "8 p.m. curfew for courts: fair compromise for neighbors, or too early?",
+   "tags": [
+    "Courts",
+    "Noise",
+    "California",
+    "Local"
+   ]
+  },
+  {
+   "title": "Around the world: India's sports minister opens the first Hornbill Grand Slam in Kohima, and a Maryland student delegation returns to China for 'Pickleball Diplomacy'",
+   "summary": "India's Minister of State for Youth Affairs and Sports, Raksha Nikhil Khadse, attended the inaugural Hornbill Grand Slam Pickleball Championship at The Heritage Pickleball Arena in Kohima, Nagaland, on Dec. 5, the Nagaland Tribune reported. The two-day event, part of the Hornbill Festival, has more than 146 players from six Indian states and Bhutan, with ₹30,000 for the winners of each of seven categories. In China, 39 high school students from Montgomery County Public Schools in Maryland visited Hebi in Henan Province for a pickleball friendship tournament this week, five of them returning from an earlier trip, CGTN reported. \"It is great to be home,\" said Jeffrey Sullivan, who leads the district's Pickleball Diplomacy program and is its director of systemwide athletics.",
+   "status": "confirmed",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "label": "Nagaland Tribune: Union Minister Raksha Khadse graces Hornbill Grand Slam Pickleball Championship 2026",
+     "url": "https://nagalandtribune.in/union-minister-raksha-khadse-graces-hornbill-grand-slam-pickleball-championship-2026/"
+    },
+    {
+     "label": "CGTN: 'It is great to be home': American pickleball players return to China",
+     "url": "https://news.cgtn.com/news/2026-12-06/-It-is-great-to-be-home-American-pickleball-players-return-to-China-1SCS4D4aKis/p.html"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Pickleball as diplomacy: would you travel abroad for a friendship tournament?",
+   "tags": [
+    "Around the world",
+    "India",
+    "China",
+    "Community"
+   ]
+  },
+  {
+   "title": "Watch: Oshiro and Stewart's gold-medal moment and Randy Blanco's first APP title, from the APP's YouTube channel",
+   "summary": "The APP's YouTube channel posted Saturday shorts from The Fort, including Bobbi Oshiro and Katerina Stewart winning women's doubles gold and Randy Blanco celebrating the men's doubles title. Ronan Camron's Tour Championships player blog, which the APP shared, covers his week, including the semifinal loss with Jack Munro.",
+   "status": "confirmed",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "label": "APPTV on YouTube: Bobbi Oshiro & Kat Stewart Win Gold!",
+     "url": "https://www.youtube.com/shorts/7cuAbqs2M_8"
+    },
+    {
+     "label": "APPTV on YouTube: RANDY BLANCO CHIIIILLLLLLLL",
+     "url": "https://www.youtube.com/shorts/GaX6GrKIR_I"
+    },
+    {
+     "label": "APP on X: Read Ronan Camron's blog from the APP Tour Championships",
+     "url": "https://x.com/OfficialAPPTour/status/2129262739587530842"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Best celebration of the week?",
+   "tags": [
+    "Media",
+    "APP",
+    "APP Tour Championships"
+   ]
+  },
+  {
+   "title": "USA win the APP Atlantic Cup 49-42 over Europe after sweeping all six Sprints, Jack Munro is MVP, and the APP Tour Championships mixed final is set: Fudge and Schenk vs. Braverman and Munro",
+   "summary": "Team USA won the 2026 APP Atlantic Cup presented by Discover 49-42 on Friday night at The Fort in Fort Lauderdale, the APP reported. The Americans swept the six eight-minute mixed doubles Sprints (15-9, 15-12, 19-11, 15-14, 16-11, 17-13), which gave them a 6-0 head start in the 24-minute Championship Relay; World Pickleball Magazine noted the Relay itself finished 43-42 to Europe. Jack Munro was named MVP: \"We have good chemistry on and off the court,\" he said. The winning U.S. side was Jill Braverman, Ronan Camron, Christine Maddox, Munro, Aidan Schenk and Kat Stewart, coached by Chad Edwards and Lee Whitwell; the APP's Nov. 19 roster announcement had named Bobbi Oshiro, and its roster page now lists Braverman, with no reason given. Europe were Glauka Carvajal-Lane, Ben Cawston, Ignasi de Rueda, Jay Devilliers, Megan Fudge and Domenika Turkovic, coached by Louis Laville. CBS airs the Cup Saturday from 4:30 to 5:30 p.m. ET. In the Tour Championships mixed doubles, top seeds Fudge and Schenk beat Oshiro and Patrick Kawka 11-7, 11-13, 11-0, and second seeds Braverman and Munro beat Stewart and Camron 11-4, 3-11, 12-10, setting up Sunday's final; Braverman and Munro had beaten Mesa mixed champions Devilliers and Turkovic 11-4, 11-2 in the quarterfinals, per WPM. Saturday is men's doubles (48 teams, from 8 a.m. ET; Munro and Camron top seeds) and women's doubles (24 teams, from 10:30 a.m. ET; Oshiro and Stewart top seeds, with a possible Fudge/Kara Wheatley vs. Braverman/Simone Jardim quarterfinal between the two co-holders of the APP women's gold record, 33). Early rounds stream free on the APP's YouTube channel; both gold-medal matches are on ESPN+ from 2 to 6 p.m. ET.",
+   "status": "confirmed",
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "label": "APP: APP Atlantic Cup presented by Discover returns to Florida (recap)",
+     "url": "https://www.theapp.global/news/2026-atlantic-cup-recap"
+    },
+    {
+     "label": "World Pickleball Magazine: The USA won the Atlantic Cup in the Sprints. The Relay finished 43-42",
+     "url": "https://worldpickleballmagazine.com/atlantic-cup-2026-usa-win-sprints-app-tour-championships-doubles/"
+    },
+    {
+     "label": "APP: Atlantic Cup rosters announced",
+     "url": "https://www.theapp.global/news/2026-atlantic-cup-rosters-announced"
+    },
+    {
+     "label": "APP: 2026 APP Atlantic Cup presented by Discover",
+     "url": "https://theapp.global/tour-schedule/2026-app-atlantic-cup"
+    }
+   ],
+   "embeds": [
+    "https://x.com/OfficialAPPTour/status/2129027796307509415",
+    "https://x.com/OfficialAPPTour/status/2129037711902118394"
+   ],
+   "social_angle": "USA won all six Sprints, Europe won the Relay by a point, and the Cup went 49-42. Fair format, or should the Relay count for more?",
+   "tags": [
+    "APP",
+    "Atlantic Cup",
+    "APP Tour Championships",
+    "Jack Munro",
+    "Megan Fudge",
+    "Results"
+   ]
+  },
+  {
+   "title": "Seniors at The Fort: Nathalie Bagby wins a second AARP gold, Bouzidi and Ptaszek-Kochis repeat their Mesa singles titles",
+   "summary": "Nathalie Bagby added the AARP Masters (60+) women's doubles title with Sophie Amiach to Thursday's mixed gold with Dan Granot, beating top seeds Anna Shirley and Heather Iffert 11-5, 9-11, 11-7 from the third seed, World Pickleball Magazine reported. She is the seventh seed with Patrick Cote in Saturday's AARP Champions (50+) mixed. Top seeds Todd Murphy and Steve Scurfield won the Masters men's doubles when the gold-medal match was recorded as a withdrawal by John Moorin and Martin Reist. In the AARP Champions singles, Youssef Bouzidi beat Blake Arrant 5-11, 11-4, 11-5 and Karin Ptaszek-Kochis beat Eugenia Carolina Lopez Ascarate 7-11, 11-8, 11-1, both top seeds repeating their Mesa wins. Team USA coach Lee Whitwell also played that day, losing her singles semifinal and bronze match, per WPM.",
+   "status": "confirmed",
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Nathalie Bagby has two AARP golds at The Fort. Saturday's mixed could make it three",
+     "url": "https://worldpickleballmagazine.com/aarp-bagby-amiach-doubles-champions-mixed-app-tour-championships/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Two golds in two days at 60+. Who's your favorite senior pro to watch?",
+   "tags": [
+    "APP",
+    "AARP",
+    "Seniors",
+    "APP Tour Championships",
+    "Results"
+   ]
+  },
+  {
+   "title": "Vancouver 125: top seeds Matt Burkhardt and Madalina Grigoriu win the singles, and PPA Tour Canada is still waiting for a Canadian champion",
+   "summary": "Matt Burkhardt of San Francisco won the men's singles at PPA Tour Canada's Vancouver 125 in Delta, B.C., conceding five points in his first three matches before coming back to beat second seed Wil Shaffer 10-12, 11-8, 11-4 in the final; the winner's share of the C$1,000 singles purse is C$550, World Pickleball Magazine reported. West Vancouver's Armaan Jiwa Mawji took bronze over Munroe Durie Pedersen. Jacksonville's Madalina Grigoriu won the women's singles, beating Ella Cosma of Bellevue, Wash., 12-10, 11-3; CC Eleven Sacca took bronze over North Vancouver's Arisha Ladhani. By WPM's count, that makes 12 PPA Tour Canada pro titles and 18 top-step places this season without a winner listing a Canadian home town. Saturday's doubles start at 11 a.m. PT (men: Andre Mercado/Will MacKinnon top seeds, Burkhardt second with Mike Radermacher; women: Carlota Trevino/CC Eleven Sacca top seeds), with mixed on Sunday to close the tour's first season. At the Junior PPA Finals in Newport Beach, mixed doubles is Saturday; the PPA's event page still showed no scores, and all gold-medal matches are Sunday on the Junior PPA YouTube channel. Correction (Dec. 7): WPM has since said its count missed Mya Bui of Pickering, Ont., who won the Vancouver 250 women's doubles with Jalina Ingram in August.",
+   "status": "confirmed",
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: PPA Tour Canada is still waiting for a Canadian champion",
+     "url": "https://worldpickleballmagazine.com/ppa-canada-vancouver-125-burkhardt-grigoriu-singles-doubles-preview/"
+    },
+    {
+     "label": "PPA Tour Canada: Vancouver 125",
+     "url": "https://ppatourcanada.ca/tournament/2026/vancouver-125/"
+    },
+    {
+     "label": "PPA Tour: Junior PPA Finals 2026",
+     "url": "https://www.ppatour.com/events/2026/junior-ppa-finals/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "18 top-step places, zero Canadian winners. Can the home players finally break through in Saturday's doubles?",
+   "tags": [
+    "PPA",
+    "PPA Tour Canada",
+    "Vancouver 125",
+    "Junior PPA",
+    "Results"
+   ]
+  },
+  {
+   "title": "Asia's crowded fortnight: pickleball debuts at Vietnam's National Games, the WPC Hong Kong Open draws 1,757 entries, and the APP's Ho Chi Minh City Open, the VTV Cup and the MLP Asia Finals all land Dec. 10-13",
+   "summary": "Pickleball makes its first appearance at Vietnam's National Games Dec. 5-9 at NSC The Global City in Ho Chi Minh City, World Pickleball Magazine reported. The APP Asia Ho Chi Minh City Open follows Dec. 10-13 at VIAS Pickleball Academy: organizer SEVA (Sports Era Vietnam Asia) expects more than 1,500 players in 51 events with US$50,000 in prize money (US$35,000 pro, US$15,000 amateur), under Vietnam Pickleball Federation oversight and with FPT Play holding broadcast rights; entries close Dec. 5 and draws are due Dec. 6. State broadcaster VTV's VTV Cup runs Dec. 11-13 in Hanoi (700-800 players expected, prizes over 1 billion dong), and the MLP Asia Finals are Dec. 11-12 at Tomaz Pickleball Club in Kuala Lumpur (Hong Kong Cannons vs. THE DOTS TOKYO and Viet Panthers vs. Dragon Warriors on Dec. 11), per WPM, which notes PPA Tour Asia-contracted players are limited to PPA Asia events and so are not in the HCMC or VTV fields. In Hong Kong, the WPC Series Hong Kong Open (Dec. 3-6, Discovery Bay Recreation Club, HK$230,000) has 1,757 entries, seven in ten in the 35+, 50+ and 60+ divisions; two-time defending men's doubles champion Ryan Lam is not on the 19+ Open entry lists, WPM reported. Anna Leigh Waters plays the IAM Experience exhibition at Smart Araneta Coliseum in Manila on Dec. 9.",
+   "status": "confirmed",
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: APP Asia HCMC, VTV Cup, MLP Asia Finals: one weekend",
+     "url": "https://worldpickleballmagazine.com/asia-pickleball-december-weekend-app-hcmc-vtv-cup-mlp-asia/"
+    },
+    {
+     "label": "World Pickleball Magazine: WPC Hong Kong Open 2026: no Ryan Lam, Estareja returns",
+     "url": "https://worldpickleballmagazine.com/wpc-hong-kong-open-2026-ryan-lam-estareja-discovery-bay/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Three big Asian events on one weekend, plus a National Games debut. Is Asia pickleball's next growth market?",
+   "tags": [
+    "Asia",
+    "Vietnam",
+    "APP Asia",
+    "MLP Asia",
+    "WPC",
+    "Hong Kong"
+   ]
+  },
+  {
+   "title": "Tama Shimabukuro, 15, finishes 2026 as PPA Tour Asia's medal leader: nine medals, seven gold, and the only complete 'Follow the Dragon' set",
+   "summary": "Tama Shimabukuro of Honolulu won nine PPA Tour Asia medals in 2026, seven gold and two silver, more than any other pro on the 10-stop circuit, and was the only player to complete the tour's Follow the Dragon medal set, Pickleball News Asia reported Dec. 4. He had no Asian podium at the start of the season and lost two bronze-medal matches before his first medals in Kuala Lumpur in May (mixed gold with Alix Truong, men's doubles silver with Armaan Bhatia). Highlights included the men's singles and men's doubles golds on the same day in Macao, two golds in Tokyo and a men's singles silver to Hunter Johnson at the Hong Kong Slam, the tour's only Asia 1500 event. Len Yang was next with eight medals; Sahra Dennehy, Hien Truong and Chao Yi Wang had seven each. Shimabukuro won Worlds men's doubles with JW Johnson in November and is back in Asia for the Manila exhibition Dec. 9 and the MLP Asia Finals with the Viet Panthers Dec. 11-12, per Pickleballer.",
+   "status": "confirmed",
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "label": "Pickleball News Asia: Tama Shimabukuro, 15, finishes 2026 as PPA Tour Asia's Medal King",
+     "url": "https://pickleballnewsasia.com/tama-shimabukuro-15-finishes-2026-as-ppa-tour-asias-medal-king/"
+    },
+    {
+     "label": "Pickleballer: Shimabukuro, 15, leads PPA Tour Asia's 2026 medal table with nine",
+     "url": "https://pickleballer.world/stories/shimabukuro-15-leads-ppa-tour-asia-2026-medal-table-nine-medals/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Nine medals at 15, then a Worlds title. How high is Tama Shimabukuro's ceiling?",
+   "tags": [
+    "PPA Tour Asia",
+    "Tama Shimabukuro",
+    "Asia",
+    "Juniors"
+   ]
+  },
+  {
+   "title": "Business: Dallas Flash owner Mark Molthan joins the Dundons and Envy in the Houston Empire, a new Call of Duty League team for 2027",
+   "summary": "Mark Molthan, majority owner and managing director of MLP's Dallas Flash, is a partner in the Houston Empire, a Call of Duty League team that starts play in 2027, with Tom Dundon (Carolina Hurricanes, Portland Trail Blazers), Dax Dundon and Envy Esports & Entertainment, according to a Dec. 2 release reported by Pickleballer. Molthan founded the Flash in 2023 with Todd Wagner and Mark Cuban; the Flash won MLP's 2024 Premier Level title. The release does not say whether pickleball will play any part in the venture. Houston also gets an MLP team in 2027, the Houston Hammers.",
+   "status": "confirmed",
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "label": "Pickleballer: Dallas Flash owner joins the Dundons to bring Call of Duty to Houston",
+     "url": "https://pickleballer.world/stories/dallas-flash-owner-molthan-dundons-envy-houston-empire-call-of-duty/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "From pickleball to esports: MLP owners are building multi-sport portfolios. Smart diversification?",
+   "tags": [
+    "Business",
+    "MLP",
+    "Dallas Flash",
+    "Houston"
+   ]
+  },
+  {
+   "title": "Around the world: Vietnam's navy opens a 16-team tournament, Cao Bang gets its own federation, the Philippines gets its highest courts, and pickleball heads to trade shows in Baku and Taipei",
+   "summary": "The Vietnamese navy's Cadre Department opened a 16-team pickleball tournament in Hai Phong on Dec. 1 to mark the Vietnam People's Army's 82nd anniversary (Dec. 22), with a closing ceremony Dec. 10, per the navy's newspaper; World Pickleball Magazine counts it among 15 state, military or ministry pickleball events reported in Vietnam's official media this year. Vietnam's northern Cao Bang province, where the sport arrived in May 2024, now has 31 clubs and its own federation, Pickleball News Asia reported, citing Vietnam.vn. In the Philippines, Montefrio Garden Resort in Digos City, Davao del Sur, opened two outdoor courts more than 4,000 feet above sea level on Nov. 28. Pickleball Azerbaijan ran a try-it stand at Expo Sport Azerbaijan (Nov. 27-28, Baku) that drew a visit from sports minister Farid Gayibov, and Taiwan's TaiSPO 2027 trade show (May 13-15, Taipei Nangang) will add its first Pickleball Zone with the Chinese Taipei Pickleball Association, per PNA.",
+   "status": "confirmed",
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Vietnam's navy, army and ministries are driving pickleball",
+     "url": "https://worldpickleballmagazine.com/vietnam-navy-pickleball-state-military-anniversaries/"
+    },
+    {
+     "label": "Pickleball News Asia: Cao Bang in Vietnam gets own federation",
+     "url": "https://pickleballnewsasia.com/cao-bang-in-vietnam-gets-own-federation/"
+    },
+    {
+     "label": "Pickleball News Asia: Pickleball reaches new heights in Davao del Sur",
+     "url": "https://pickleballnewsasia.com/pickleball-reaches-new-heights-in-davao-del-sur-with-the-philippines-highest-courts/"
+    },
+    {
+     "label": "Pickleball News Asia: Pickleball Azerbaijan makes Expo debut",
+     "url": "https://pickleballnewsasia.com/pickleball-azerbaijan-makes-expo-debut-gets-visit-from-sports-minister/"
+    },
+    {
+     "label": "Pickleball News Asia: TaiSPO 2027 teams up with Chinese Taipei Pickleball Association",
+     "url": "https://pickleballnewsasia.com/taispo-2027-chinese-taipei-pickleball-association-first-ever-pickleball-zone/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Courts 4,000 feet up a mountain. Where's the most scenic place you've ever played?",
+   "tags": [
+    "Asia",
+    "Vietnam",
+    "Philippines",
+    "Courts",
+    "Community"
+   ]
+  },
+  {
+   "title": "Watch and listen: the full Atlantic Cup replay, Munro and Braverman's road to Championship Sunday, and Pickleball Tips: 4.0 to Pro returns",
+   "summary": "The APP's YouTube channel has posted the full 2026 APP Atlantic Cup broadcast from Friday night and a short on Jack Munro and Jill Braverman reaching the mixed final. After a layoff of more than five months, Michael O'Neal and Mircea Morariu's Pickleball Tips: 4.0 to Pro podcast returned with Ep. 70 (Dec. 4) on how to come back to competitive pickleball after an injury or a long break, per the episode notes.",
+   "status": "confirmed",
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "label": "APPTV on YouTube: 2026 APP Atlantic Cup presented by Discover, December 4",
+     "url": "https://www.youtube.com/watch?v=KBL0fMyg5vg"
+    },
+    {
+     "label": "APPTV on YouTube: Jack Munro and Jill Braverman are headed to Championship Sunday",
+     "url": "https://www.youtube.com/shorts/61SVJ2jc1pg"
+    },
+    {
+     "label": "Pickleball Tips: 4.0 to Pro podcast feed: Ep. 70, We're Back! How to Return to Pickleball After a Long Layoff",
+     "url": "https://feeds.megaphone.fm/RTOOP1918311170"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Coming back from a layoff? What's the first thing you work on?",
+   "tags": [
+    "Media",
+    "Podcasts",
+    "APP",
+    "Atlantic Cup"
+   ]
+  },
   {
    "title": "APP Tour Championships: unbeaten finalist Ammar Wazir meets 15th seed Bakó Bálint Gergő for the men's singles title, Stewart and Turkovic meet in a fifth final, and the Atlantic Cup is tonight",
    "summary": "The singles finals at The Fort in Fort Lauderdale are set for Championship Sunday, Dec. 6. Ammar Wazir, the fifth seed and 6-0 in APP title matches, beat ninth seed Eduardo Irizarry 11-9, 10-12, 11-6 in Thursday's semifinal; Irizarry had knocked out top seed Ronan Camron 11-5, 9-11, 11-8 in the quarterfinals, World Pickleball Magazine reported. Wazir's opponent is Bakó Bálint Gergő of Hungary (surname Bakó), seeded 15th, who beat second seed Dusty Boyer, seventh seed Naveen Beasley and third seed Tristan Dussault (13-11, 9-11, 11-9) on the way. In the women's draw, top seed Katerina Stewart beat Maria Ford 11-9, 8-11, 12-10 in the quarterfinals and Seone Mendez 11-5, 11-6 in the semis; second seed Domenika Turkovic beat Bobbi Oshiro 12-10, 12-10. It is their fifth APP final this season, with Stewart leading 3-1, per WPM. Simone Jardim, who shares the APP women's pro gold record (33) with Megan Fudge, lost to Amanda Hendry in the second round of singles; both still have doubles and mixed. Friday's mixed doubles (48 teams) starts at 8 a.m. ET and streams on the APP's YouTube channel from 10 a.m. to 4 p.m. ET; the Atlantic Cup, Team USA (Camron, Christine Maddox, Jack Munro, Oshiro, Aidan Schenk, Stewart) vs. Team Europe (Glauka Carvajal-Lane, Ben Cawston, Ignasi de Rueda, Jay Devilliers, Fudge, Turkovic), streams free on YouTube from 6 to 8 p.m. ET, with CBS airing an hour Saturday at 4:30 p.m. ET, per WPM and the APP's preview. In the seniors' events, third seeds Nathalie Bagby and Dan Granot won the AARP Masters (60+) mixed 11-5, 11-3 over Scott Moore and Diane Wainio.",
@@ -2154,306 +2728,6 @@
     "Collegiate",
     "UVA",
     "APP Selkirk Collegiate Series"
-   ]
-  },
-  {
-   "title": "PPA Daytona semifinals: Castillo routs top seed Buckner, Staksrud and Hunter Johnson set a men's singles final, and Bright, Waters and Alshon each reach two finals",
-   "summary": "Saturday's semifinals at the Proton Daytona Beach Open set all five Championship Sunday finals, per the PPA and Pickleballer. Women's singles: No. 3 Judit Castillo beat top seed Brooke Buckner 11-1, 11-8, per Pickleballer, and No. 2 Kiora Kunimoto ended defending champion Catherine Parenteau's run 11-7, 11-8. Men's singles: No. 3 Federico Staksrud beat No. 8 Zane Ford 11-8, 13-11, and No. 2 Hunter Johnson beat No. 4 John Lucian Goins 11-7, 11-7, which the PPA says was Goins' first singles loss in over a month. Mixed doubles: No. 1 Ben Johns/Anna Leigh Waters beat No. 3 Jorja Johnson/JW Johnson 11-3, 11-5, and No. 2 Anna Bright/Christian Alshon beat No. 4 Eric Oncins/Tyra Hurricane Black 11-4, 11-1. Men's doubles: No. 1 Andrei Daescu/Alshon beat No. 5 Riley Newman/Noe Khlif 12-10, 11-9, and No. 2 Augustus Ge/JW Johnson ended No. 13 Will Howells/AJ Koller's run 11-7, 11-5. Women's doubles: No. 1 Bright/Waters beat No. 6 Mari Humberg/Milan Rane 11-4, 11-1, and No. 2 Black/Jorja Johnson beat No. 3 Rachel Rohrabacher/Parris Todd 11-5, 11-3. Sunday's finals are on the Humana Championship Court on PickleballTV, per the PPA's schedule (ET times; later starts approximate): mixed (Johns/Waters vs. Bright/Alshon) at 12 p.m. ET (11 a.m. CT), women's singles (Kunimoto vs. Castillo) at 1 p.m. ET, women's doubles (Bright/Waters vs. Black/Jorja Johnson) at 1:55 p.m. ET, men's singles (Hunter Johnson vs. Staksrud) at 2:55 p.m. ET and men's doubles (Alshon/Daescu vs. JW Johnson/Ge) at 3:50 p.m. ET.",
-   "status": "confirmed",
-   "date": "2026-11-22",
-   "sources": [
-    {
-     "label": "PPA Tour on X: Kunimoto d. Parenteau 11-7, 11-8",
-     "url": "https://x.com/PPAtour/status/2124237098001518720"
-    },
-    {
-     "label": "PPA Tour on X: Staksrud d. Ford 11-8, 13-11",
-     "url": "https://x.com/PPAtour/status/2124237114745238000"
-    },
-    {
-     "label": "PPA Tour on X: Hunter Johnson d. Goins 11-7, 11-7",
-     "url": "https://x.com/PPAtour/status/2124256432799228071"
-    },
-    {
-     "label": "PPA Tour on X: Johns/Waters d. Jorja Johnson/JW Johnson 11-3, 11-5",
-     "url": "https://x.com/PPAtour/status/2124268638978859148"
-    },
-    {
-     "label": "PPA Tour on X: Bright/Alshon d. Oncins/Black 11-4, 11-1",
-     "url": "https://x.com/PPAtour/status/2124280550424707530"
-    },
-    {
-     "label": "PPA Tour on X: Ge/JW Johnson d. Howells/Koller 11-7, 11-5",
-     "url": "https://x.com/PPAtour/status/2124289093563510848"
-    },
-    {
-     "label": "PPA Tour on X: Bright/Waters d. Humberg/Rane 11-4, 11-1",
-     "url": "https://x.com/PPAtour/status/2124296377719021689"
-    },
-    {
-     "label": "PPA Tour on X: Daescu/Alshon d. Newman/Khlif 12-10, 11-9",
-     "url": "https://x.com/PPAtour/status/2124337577251795212"
-    },
-    {
-     "label": "PPA Tour on X: Black/Jorja Johnson d. Rohrabacher/Todd 11-5, 11-3",
-     "url": "https://x.com/PPAtour/status/2124337751059517565"
-    },
-    {
-     "label": "PPA Tour on X: Championship Sunday schedule",
-     "url": "https://x.com/PPAtour/status/2124342566430630276"
-    },
-    {
-     "label": "Pickleballer: Castillo routs Buckner; Staksrud, Hunter Johnson reach Daytona final",
-     "url": "https://pickleballer.world/stories/castillo-stuns-buckner-staksrud-hunter-johnson-daytona-final/"
-    },
-    {
-     "label": "PickLM: Proton Daytona Beach Open 2026 live results",
-     "url": "https://picklm.com/news/ppa-daytona-beach-open-2026/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2124308608665956862",
-    "https://x.com/PPAtour/status/2124308984949588208"
-   ],
-   "social_angle": "Championship Sunday cheat sheet: five finals, start times in CT, and the hook that Bright, Waters and Alshon each play two finals. Quote the PPA's 'Zane Ford goes crazy' clip.",
-   "tags": [
-    "PPA",
-    "Daytona Beach Open",
-    "Judit Castillo",
-    "Kiora Kunimoto",
-    "Federico Staksrud",
-    "Hunter Johnson",
-    "Semifinals"
-   ]
-  },
-  {
-   "title": "MLP Asia in Ho Chi Minh City: Tama Shimabukuro leads the Viet Panthers to a DreamBreaker win over the Malayan Stripes and a 4-0 sweep of previously unbeaten DOTS Tokyo",
-   "summary": "The Viet Panthers won both of their home debut matches on Saturday, Nov. 21, at AP Sports Club 2 in Ho Chi Minh City, per Pickleball News Asia. They beat the Malayan Stripes 3-2 after a 2-2 split, winning the DreamBreaker 21-12, then swept THE DOTS TOKYO 4-0, the league leaders' first loss of the season. Tama Shimabukuro won every game he played, including the men's doubles with Quan Do (11-4) and with Hien Truong (11-3), and both mixed doubles 1 games with Kaitlyn Christian. The Panthers now top the MLP Asia table with 5 points from two matches, level on points with THE DOTS TOKYO (5 from three), per Pickleball News Asia's tracker. The Malayan Stripes have lost both of their matches in DreamBreakers and have 2 points. The postponed Hong Kong match day is now scheduled for Thursday, Nov. 26 in Kuala Lumpur.",
-   "status": "confirmed",
-   "date": "2026-11-22",
-   "sources": [
-    {
-     "label": "Pickleball News Asia: Shimabukuro powers Viet Panthers to the top of the MLP Asia table",
-     "url": "https://pickleballnewsasia.com/shimabukuro-powers-viet-panthers-to-the-top-of-the-mlp-asia-table/"
-    },
-    {
-     "label": "Pickleball News Asia: MLP Asia tracker (results and standings)",
-     "url": "https://pickleballnewsasia.com/mlp-asia-tracker-results-standings-whats-next/"
-    },
-    {
-     "label": "World Pickleball Magazine: Viet Panthers top the table as Shimabukuro wins every game",
-     "url": "https://worldpickleballmagazine.com/mlp-asia-viet-panthers-shimabukuro-ho-chi-minh-city-results/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "'Defend the den': the Viet Panthers go 2-0 at home and hand DOTS Tokyo their first loss. Post the updated MLP Asia table.",
-   "tags": [
-    "MLP Asia",
-    "Viet Panthers",
-    "Tama Shimabukuro",
-    "THE DOTS TOKYO",
-    "Malayan Stripes"
-   ]
-  },
-  {
-   "title": "PPA Daytona quarterfinals: Staksrud, Hunter Johnson, Goins and Ford make the men's singles final four, the women's top four seeds all advance, and Humberg/Rane upset Sewing/Parenteau",
-   "summary": "Friday's quarterfinals at the Proton Daytona Beach Open set the final four in all five pro divisions, per the PPA and PickLM's live results. Men's singles: No. 3 Federico Staksrud beat No. 12 JW Johnson 11-5, 11-6, No. 2 Hunter Johnson ended No. 10 Rafael Lenhard's run 11-9, 11-2, No. 4 John Lucian Goins beat No. 11 Eric Oncins 13-11, 11-5, and No. 8 Zane Ford beat No. 14 Cason Campbell in three games. Semifinals: Staksrud vs. Ford and Hunter Johnson vs. Goins. Women's singles: No. 1 Brooke Buckner beat No. 8 Jalina Ingram 11-5, 11-5, No. 2 Kiora Kunimoto beat No. 11 Sofia Sewing 11-2, 11-6, No. 3 Judit Castillo beat No. 5 Isabella Dunlap 11-3, 11-6 and No. 4 Catherine Parenteau beat No. 10 Milan Rane 11-7, 12-10. Semifinals: Buckner vs. Castillo and Kunimoto vs. Parenteau. Mixed doubles: Ben Johns/Anna Leigh Waters beat Rachel Rohrabacher/Staksrud 11-1, 11-8 and meet Jorja Johnson/JW Johnson; Anna Bright/Christian Alshon meet Tyra Hurricane Black/Oncins. Men's doubles: top seeds Andrei Daescu/Alshon beat Hunter Johnson/Roscoe Bellamy 11-6, 7-11, 11-9 and play Riley Newman/Noe Khlif, and No. 13 Will Howells/AJ Koller kept their run going against No. 11 Clayton Powell/Anouar Braham (11-8, 11-8) to face No. 2 Augustus Ge/JW Johnson. Women's doubles: No. 6 Mari Humberg/Rane edged No. 4 Sewing/Parenteau 5-11, 11-8, 11-9 to face top seeds Bright/Waters, and No. 2 Black/Jorja Johnson play No. 3 Rohrabacher/Parris Todd. Semifinal Saturday is on PickleballTV from 12 p.m. ET (11 a.m. CT), with doubles from 5:30 p.m. ET (4:30 p.m. CT), per the PPA. Finals are Sunday, Nov. 22.",
-   "status": "confirmed",
-   "date": "2026-11-21",
-   "sources": [
-    {
-     "label": "PPA Tour on X: Daytona singles semifinals set",
-     "url": "https://x.com/PPAtour/status/2123901575290597687"
-    },
-    {
-     "label": "PPA Tour on X: Staksrud d. JW Johnson 11-5, 11-6",
-     "url": "https://x.com/PPAtour/status/2123842832477704671"
-    },
-    {
-     "label": "PPA Tour on X: Hunter Johnson d. Rafael Lenhard 11-9, 11-2",
-     "url": "https://x.com/PPAtour/status/2123842702592610463"
-    },
-    {
-     "label": "PPA Tour on X: Kunimoto d. Sewing 11-2, 11-6",
-     "url": "https://x.com/PPAtour/status/2123847686617022899"
-    },
-    {
-     "label": "PPA Tour on X: Mixed doubles semifinals set",
-     "url": "https://x.com/PPAtour/status/2123931407248507191"
-    },
-    {
-     "label": "PPA Tour on X: Men's and women's doubles semifinals",
-     "url": "https://x.com/PPAtour/status/2123992288665776509"
-    },
-    {
-     "label": "PPA Tour on X: Semifinal Saturday order of play",
-     "url": "https://x.com/PPAtour/status/2123978981808521417"
-    },
-    {
-     "label": "PickLM: Proton Daytona Beach Open 2026 live results",
-     "url": "https://picklm.com/news/ppa-daytona-beach-open-2026/"
-    },
-    {
-     "label": "Pickleballer: Staksrud, Hunter Johnson and Goins reach Daytona semifinals",
-     "url": "https://pickleballer.world/stories/staksrud-hunter-johnson-goins-reach-daytona-semifinals/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2123842832477704671",
-    "https://x.com/PPAtour/status/2123971757623439773"
-   ],
-   "social_angle": "Semifinal Saturday preview card: four singles matchups (Staksrud-Ford, H. Johnson-Goins, Buckner-Castillo, Kunimoto-Parenteau), 11 a.m. CT on PickleballTV. Quote the PPA's Daescu/Alshon 'fight!' clip from their three-game quarterfinal.",
-   "tags": [
-    "PPA",
-    "Daytona Beach Open",
-    "Federico Staksrud",
-    "Hunter Johnson",
-    "Kiora Kunimoto",
-    "Semifinals"
-   ]
-  },
-  {
-   "title": "MLP Asia in Manila: the Dragon Warriors and Hong Kong Cannons both beat the Manila Helios 3-1 in their debuts, and the hosts are still without points",
-   "summary": "The Dragon Warriors and Hong Kong Cannons opened their MLP Asia seasons on Friday, Nov. 20, with 3-1 wins over the Manila Helios at Tela Park Pickleball Center in Manila, per Pickleball News Asia. Against the Warriors, Helios captain Kim Saraza and Muhammad Aiman won the men's doubles 11-9 after trailing 5-8, but Ting Chieh Wei and captain Lingwei Kong won the women's doubles 11-0 and the Warriors took both mixed games. The Cannons won the first three games (11-0, 11-2, 11-6), with Armaan Bhatia and captain Jack Wong Hong-kit taking the men's doubles, before Saraza and Macy Ybañez won the second mixed 11-8. Because MLP Asia gives three points for any regulation win, Manila has two game wins and no points after three of its four regular-season matches, per Pickleball News Asia and World Pickleball Magazine. THE DOTS TOKYO lead with 5 points; the Warriors and Cannons have 3 each. The Viet Panthers make their debut at home in Ho Chi Minh City today (Nov. 21) against the Malayan Stripes and THE DOTS TOKYO.",
-   "status": "confirmed",
-   "date": "2026-11-21",
-   "sources": [
-    {
-     "label": "Pickleball News Asia: Dragon Warriors, Hong Kong Cannons win MLP Asia debuts in Manila",
-     "url": "https://pickleballnewsasia.com/dragon-warriors-hong-kong-cannons-win-mlp-asia-debuts/"
-    },
-    {
-     "label": "World Pickleball Magazine: MLP Asia Manila results, Viet Panthers v Stripes and DOTS",
-     "url": "https://worldpickleballmagazine.com/mlp-asia-manila-results-viet-panthers-ho-chi-minh-city-preview/"
-    },
-    {
-     "label": "MLP Asia",
-     "url": "https://mlp-asia.com/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Explainer post: 'Won two games, got zero points.' How MLP Asia's 3-points-for-any-regulation-win scoring left the Manila Helios empty-handed at home.",
-   "tags": [
-    "MLP Asia",
-    "Manila Helios",
-    "Dragon Warriors",
-    "Hong Kong Cannons",
-    "Jack Wong"
-   ]
-  },
-  {
-   "title": "APP names the Atlantic Cup rosters: Camron, Munro, Stewart and Oshiro lead Team USA, and Fudge, Devilliers and Turkovic headline Team Europe for Dec. 4",
-   "summary": "The APP announced the rosters on Nov. 19 for the 2026 APP Atlantic Cup presented by Discover, Team USA vs. Team Europe on Friday night, Dec. 4, at The Fort in Fort Lauderdale. Team USA: Ronan Camron, Christine Maddox, Jack Munro, Bobbi Oshiro, Aidan Schenk and Kat Stewart, coached by Chad Edwards and Lee Whitwell. Team Europe: Glauka Carvajal-Lane (Spain), Ben Cawston (England), Ignasi de Rueda (Spain), Jay Devilliers (France), Megan Fudge (England), the APP Tour's all-time career medals leader with 96, and Domenika Turkovic (Croatia), coached by Louis Laville. CBS will air the event nationally from 4:30 to 5:30 p.m. ET on Saturday, Dec. 5, per the APP. It runs alongside the APP Tour Championships at The Fort, Dec. 3-6.",
-   "status": "confirmed",
-   "date": "2026-11-21",
-   "sources": [
-    {
-     "label": "APP: Atlantic Cup rosters announced",
-     "url": "https://www.theapp.global/news/2026-atlantic-cup-rosters-announced"
-    },
-    {
-     "label": "Pickleballer: APP names Team Europe's six for the Atlantic Cup",
-     "url": "https://pickleballer.world/stories/team-europe-atlantic-cup-roster-four-countries/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Roster graphic: Team USA vs. Team Europe, six players each, Dec. 4 at The Fort. Ask followers to pick a winner.",
-   "tags": [
-    "APP",
-    "Atlantic Cup",
-    "Team USA",
-    "Team Europe",
-    "Megan Fudge",
-    "Ronan Camron"
-   ]
-  },
-  {
-   "title": "Purdue adds 18 fenced pickleball courts, including three championship courts, at its new Pickett-Chaney complex",
-   "summary": "Purdue University built 18 individually fenced pickleball courts, three of them championship-sized, in under six months at the new Pickett-Chaney Pickleball & Tennis Complex next to its Gold Fields in West Lafayette, Ind., per a Nov. 20 USA Pickleball story. The complex was built from March to August 2026 as the first phase of Purdue Recreation & Wellness's master plan, opened to students this fall and has already hosted several tournaments, according to the story.",
-   "status": "confirmed",
-   "date": "2026-11-21",
-   "sources": [
-    {
-     "label": "USA Pickleball: Purdue adds 18 pickleball courts to its campus",
-     "url": "https://usapickleball.org/pickleball-stories/purdue-adds-18-pickleball-courts-to-its-campus-to-match-growing-demand-for-the-sport/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "College pickleball is building: 18 courts in under six months at Purdue. Ask followers whether their campus has courts.",
-   "tags": [
-    "USA Pickleball",
-    "Purdue",
-    "College pickleball",
-    "Courts"
-   ]
-  },
-  {
-   "title": "PPA Daytona round of 16: Rafael Lenhard comes back from 0-11, Parenteau ends Kelly Goodnow's run, Buckner stops Maria Ford, and four double-digit seeds reach the men's singles quarterfinals",
-   "summary": "Thursday's round of 16 at the Proton Daytona Beach Open set up four men's singles quarterfinals with double-digit seeds in them, per the PPA. No. 10 Rafael Lenhard lost the first game 0-11 to No. 5 Christian Alshon, then won 13-11, 11-6. No. 12 JW Johnson came back from 4-11 down a game to beat No. 7 Noe Khlif in three, and No. 11 Eric Oncins beat No. 6 Roscoe Bellamy 12-10, 11-6. No. 14 Cason Campbell ended No. 26 Mota Alhouni's run, per PickLM's live results. Men's quarterfinals: No. 8 Zane Ford vs. No. 14 Campbell, No. 3 Federico Staksrud vs. No. 12 JW Johnson, No. 2 Hunter Johnson vs. No. 10 Lenhard and No. 4 John Lucian Goins vs. No. 11 Oncins. In women's singles, 14-year-old Kelly Goodnow took the first game 11-9 from defending champion Catherine Parenteau before Parenteau won 11-1, 11-1, and No. 1 Brooke Buckner beat No. 41 Maria Ford after losing the first game, per the PPA and PickLM. No. 11 Sofia Sewing beat No. 7 Cailyn Campbell 11-5, 11-2. Women's quarterfinals: No. 1 Buckner vs. No. 8 Jalina Ingram, No. 3 Judit Castillo vs. No. 5 Isabella Dunlap, No. 2 Kiora Kunimoto vs. No. 11 Sewing and No. 4 Parenteau vs. No. 10 Milan Rane. All doubles quarterfinals are also set, including No. 13 Will Howells/AJ Koller (who beat No. 4 Pablo Tellez/Staksrud) against No. 11 Clayton Powell/Anouar Braham, and Ben Johns/Anna Leigh Waters against Rachel Rohrabacher/Staksrud in mixed, per the PPA and PickLM. Quarterfinals are today on PickleballTV from 12 p.m. ET (11 a.m. CT). Separately, a Pickleball.com staff column on Nov. 19 argued that Genie Bouchard's losses to 13-year-old Natalia Simson and 14-year-old Goodnow raise questions about her commitment to the sport (opinion).",
-   "status": "confirmed",
-   "date": "2026-11-20",
-   "sources": [
-    {
-     "label": "PPA Tour on X: Men's singles quarterfinals set, four double-digit seeds",
-     "url": "https://x.com/PPAtour/status/2123516233161089480"
-    },
-    {
-     "label": "PPA Tour on X: Women's singles quarterfinals set",
-     "url": "https://x.com/PPAtour/status/2123529063687995574"
-    },
-    {
-     "label": "PPA Tour on X: Rafael Lenhard rallies from 0-11 past Christian Alshon",
-     "url": "https://x.com/PPAtour/status/2123501904797843579"
-    },
-    {
-     "label": "PPA Tour on X: Parenteau storms back past Kelly Goodnow 9-11, 11-1, 11-1",
-     "url": "https://x.com/PPAtour/status/2123513035813793815"
-    },
-    {
-     "label": "PPA Tour on X: JW Johnson rallies past Noe Khlif",
-     "url": "https://x.com/PPAtour/status/2123540404985278551"
-    },
-    {
-     "label": "PPA Tour on X: Eric Oncins beats Roscoe Bellamy",
-     "url": "https://x.com/PPAtour/status/2123540682753110460"
-    },
-    {
-     "label": "PPA Tour on X: Sofia Sewing upsets Cailyn Campbell",
-     "url": "https://x.com/PPAtour/status/2123540403903226000"
-    },
-    {
-     "label": "PPA Tour on X: Doubles quarterfinals set",
-     "url": "https://x.com/PPAtour/status/2123607922269737413"
-    },
-    {
-     "label": "PPA Tour on X: Mixed doubles quarterfinals set",
-     "url": "https://x.com/PPAtour/status/2123571350514041317"
-    },
-    {
-     "label": "PPA Tour on X: Friday order of play (quarterfinals)",
-     "url": "https://x.com/PPAtour/status/2123622969817587978"
-    },
-    {
-     "label": "PickLM: Proton Daytona Beach Open 2026 live results",
-     "url": "https://picklm.com/news/ppa-daytona-beach-open-2026/"
-    },
-    {
-     "label": "Pickleball.com: Wimbledon finalist keeps losing to teenagers in professional pickleball (column)",
-     "url": "https://pickleball.com/news/wimbledon-finalist-keeps-losing-to-teenagers-in-professional-pickleball"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2123501904797843579",
-    "https://x.com/PPAtour/status/2123513035813793815"
-   ],
-   "social_angle": "Comeback post: 'Down 0-11. Won 13-11, 11-6.' Quote the PPA's Rafael Lenhard post; second post on Parenteau answering 14-year-old Kelly Goodnow 11-1, 11-1 after dropping game one.",
-   "tags": [
-    "PPA",
-    "Daytona Beach Open",
-    "Rafael Lenhard",
-    "Kelly Goodnow",
-    "Catherine Parenteau",
-    "Quarterfinals"
    ]
   }
  ]
