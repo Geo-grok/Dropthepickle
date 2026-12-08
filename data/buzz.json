@@ -1,11 +1,242 @@
 {
- "updated": "2026-12-07T06:00-06:00",
- "date": "2026-12-07",
- "source_file": "dtp-newsroom/buzz-2026-12-07.json",
+ "updated": "2026-12-08T06:00-06:00",
+ "date": "2026-12-08",
+ "source_file": "dtp-newsroom/buzz-2026-12-08.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Worlds 2026 & PPA Daytona",
  "seo_desc": "PPA Worlds 2026 records, PPA Daytona Beach Open, MLP Asia and MLP Australia, DUPR's rating change, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "PPA Asia 125 Tokyo: Ben Johns and Anna Bright win the mixed without dropping a game in their first event in Japan; Johns plays men's doubles with Yuta Funemizu Wednesday",
+   "summary": "Top seeds Ben Johns and Anna Bright won the mixed doubles at the PPA Asia 125 Infomart PJ Tokyo Challenger at Ariake Coliseum on Tuesday, Dec. 8 (Tokyo time), beating four pairs in straight games and conceding 26 points in eight games, World Pickleball Magazine reported. They beat Roman Estareja and Miyu Hazawa 11-7, 11-0, Kei Sawaki and Nasa Hatakeyama 11-4, 11-1, and Hong Kong's Hong Yi Wong and Hong Kit Wong 11-1, 11-1, then 31st seeds Nok Yiu Tang of Hong Kong and Eunggwon Kim of South Korea 11-9, 11-3 in the final. Kim had won Monday's men's singles. On Wednesday, Johns partners Yuta Funemizu, who in May became the first Japanese player to win a PPA Tour title, in the men's doubles; Kim and Wong are entered together. Per WPM, the Pickleball Japan Federation pays ¥1,000,000 (about US$6,000) to each winning doubles team, admission is free and TV Tokyo Sports is streaming. WPM also cites Pickleballer reporting that Tama Shimabukuro and Anna Leigh Waters play an exhibition in Manila on Dec. 9.",
+   "status": "confirmed",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Johns and Bright win Tokyo's mixed without dropping a game",
+     "url": "https://worldpickleballmagazine.com/ppa-asia-125-tokyo-challenger-ben-johns-anna-bright-yuta-funemizu/"
+    },
+    {
+     "label": "Bad Pickleball: Bright and Johns open Tokyo mixed doubles with a win",
+     "url": "https://www.badpickleball.com/news/2026-12-07"
+    },
+    {
+     "label": "Pickleball Japan Federation: PPA Asia 125 event page",
+     "url": "https://japanpickleball.org/en/ppa-asia-125"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Johns and Bright gave up 26 points in eight games. Can Johns and Funemizu win Tokyo's men's doubles for the home crowd?",
+   "tags": [
+    "PPA Tour Asia",
+    "Japan",
+    "Ben Johns",
+    "Anna Bright",
+    "Results"
+   ]
+  },
+  {
+   "title": "Vietnam National Games: Trương Vinh Hiển and Sophia Huỳnh Trần Ngọc Nhi win the first mixed doubles gold; men's and women's doubles finish Wednesday",
+   "summary": "Trương Vinh Hiển and Sophia Huỳnh Trần Ngọc Nhi of the People's Public Security (CAND) delegation came back to beat Lý Hoàng Nam and Trần Phương Anh 7-11, 11-7, 11-7 in the mixed doubles final at Vietnam's 10th National Sports Games on Dec. 7, Znews reported (via Bad Pickleball); it was Nam's second silver of the Games after the singles. Per World Pickleball Magazine, every pickleball title so far has gone to a player who came from tennis. The last two events, men's and women's doubles, are Wednesday at NSC The Global City in Ho Chi Minh City: Hiển and Đỗ Minh Quân, the first Vietnamese pair to win a PPA Tour Asia men's doubles title, are in the opposite semifinal from singles champion Phúc Huỳnh, and singles champion Đài Trang plays the women's doubles with Ngọc Nhi.",
+   "status": "confirmed",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "label": "Znews: Lý Hoàng Nam finishes second again at the National Sports Games",
+     "url": "https://znews.vn/ly-hoang-nam-lien-tiep-ve-nhi-o-dai-hoi-the-thao-toan-quoc-post1701725.html"
+    },
+    {
+     "label": "Bad Pickleball: Trương Vinh Hiển and Sophia Huỳnh Trần take Vietnam National Games mixed gold",
+     "url": "https://www.badpickleball.com/news/2026-12-07"
+    },
+    {
+     "label": "World Pickleball Magazine: Vietnam's first pickleball champions were made in tennis",
+     "url": "https://worldpickleballmagazine.com/vietnam-national-games-pickleball-first-champions-tennis/"
+    },
+    {
+     "label": "World Pickleball Magazine: Hiển chases a second National Games gold",
+     "url": "https://worldpickleballmagazine.com/vietnam-national-games-pickleball-mens-doubles-truong-vinh-hien-do-minh-quan/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Every Vietnam National Games pickleball champion so far came from tennis. Is tennis the fastest road to the top?",
+   "tags": [
+    "Around the world",
+    "Vietnam",
+    "Results"
+   ]
+  },
+  {
+   "title": "DUPR becomes the official rating system of Rally, so club-to-club and in-house team league matches count toward DUPR from January",
+   "summary": "DUPR announced (Dec. 4 release, posted Dec. 7) that it is now the official pickleball rating system of Rally, a league management platform for team racquet sports. Players in Rally-run pickleball leagues can link their DUPR accounts so results from club-to-club and in-house team matches count toward their DUPR rating, and organizers can use ratings to set divisions, balance teams and place new players. Each league decides when to connect; Bad Pickleball reports integration starts in January 2027. Per DUPR, Rally's pickleball business grew to more than 50 of the largest U.S. leagues and 20,000 players in 2026, with more than 10,000 matches, and Rally acquired Pickleballscores and its parent Tenniscores in July.",
+   "status": "confirmed",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "label": "DUPR: DUPR and Rally partner to bring official ratings to team-based pickleball leagues",
+     "url": "https://www.dupr.com/post/rally-names-dupr-official-pickleball-rating-system-for-club-and-in-house-team-leagues"
+    },
+    {
+     "label": "Bad Pickleball: Rally picks DUPR for club and in-house team leagues",
+     "url": "https://www.badpickleball.com/news/2026-12-07"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Your league night could soon move your DUPR. Good news or more pressure on rec play?",
+   "tags": [
+    "DUPR",
+    "Ratings",
+    "Leagues",
+    "Business"
+   ]
+  },
+  {
+   "title": "Gear: JOOLA's Power FX Freeze colorway drops today, the Franklin Whip launches Wednesday, Thrive Fury 2 pre-orders open Thursday, and Luzz takes pre-orders for the Inferno2 M3 and a Tama Shimabukuro edition",
+   "summary": "The Kitchen's December release roundup lists JOOLA's Power FX in a new blue-and-white Freeze colorway on Dec. 8; the Franklin Whip, the EPP-foam paddle Anna Leigh Waters has used on the PPA Tour for months, on Dec. 9; Thrive Fury 2, a Gen 3 update Thrive says has a longer-lasting core, with pre-orders from Dec. 10 and launch in early January; Pickleball Apes' Zen S+ Pro and Zen Y Pro in mid-December; and possibly RPM's high-twistweight Diesel this month. Luzz's own listings price the Inferno2 M3 from $239 and the Tama Shimabukuro Signature Edition at $259; The Kitchen says the limited first batch ships Dec. 14. Bad Pickleball notes Luzz's performance claims await independent testing. The Kitchen's article carries affiliate codes.",
+   "status": "confirmed",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "label": "The Kitchen: 5 upcoming pickleball paddle releases we're excited about (December 2026)",
+     "url": "https://thekitchenpickle.com/blogs/gear/5-upcoming-pickleball-paddle-releases-were-excited-about-december-2026/"
+    },
+    {
+     "label": "Luzz: Inferno2 M3",
+     "url": "https://luzzpickleball.com/products/luzz-inferno2-m3"
+    },
+    {
+     "label": "Luzz: Tama Shimabukuro Inferno2 M3",
+     "url": "https://luzzpickleball.com/collections/new-arrivals/products/luzz-tama-shimabukuro-inferno2-m3"
+    },
+    {
+     "label": "Bad Pickleball: Luzz opens Inferno2 M3 and Tama Shimabukuro signature preorders",
+     "url": "https://www.badpickleball.com/news/2026-12-07"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Whip, Fury 2 or Inferno2: which December paddle are you buying?",
+   "tags": [
+    "Gear",
+    "Paddles",
+    "Franklin",
+    "JOOLA",
+    "Luzz",
+    "Thrive"
+   ]
+  },
+  {
+   "title": "PPA Tour Europe pros need UPA-A-certified paddles from Jan. 1, and UPA-A's president says USA Pickleball's stamp-before-testing rule is a 'reviewer loophole'",
+   "summary": "From Jan. 1, 2027, paddles used in PPA Tour Europe professional draws must be certified by UPA-A, the testing body set up by the United Pickleball Association (the company behind the PPA Tour and MLP); USA Pickleball-approved paddles remain eligible at all levels through Dec. 31, and amateur play is unchanged, per UPA-A's Sept. 8 announcement cited by World Pickleball Magazine. On Tuesday, UPA-A president Jason Aspes posted on X that USA Pickleball's system has a \"reviewer loophole\" because its approval mark must be on a paddle before testing. WPM notes Aspes runs the rival certifier and named no brand or paddle, and that the order of events he describes matches USA Pickleball's documents, though what it proves is less clear.",
+   "status": "confirmed",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: In 24 days Europe's pros must change paddle stamps",
+     "url": "https://worldpickleballmagazine.com/ppa-europe-upa-a-paddle-certification-usap-stamp-loophole/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Two paddle stamps, one sport. Should pros need both USAP and UPA-A?",
+   "tags": [
+    "Gear",
+    "Paddles",
+    "UPA-A",
+    "USA Pickleball",
+    "PPA Tour Europe"
+   ]
+  },
+  {
+   "title": "Around the world: India's IPA earns full Global Pickleball Federation membership, Indian players take both APP Africa pro singles titles, and Indian players win three WPC Hong Kong Open titles",
+   "summary": "The Indian Pickleball Association, recognized by India's sports ministry as the national federation, said on Instagram on Dec. 7 that it has full member status in the Global Pickleball Federation under Section 2.2.3 of the 2026 GPF bylaws, Times Now reported; it joined the GPF in November 2024. At the APP's first Africa event, the Tanzanite Pickleball Championship in Dar es Salaam, India's Agnimitra Bhattacharya won the pro women's singles and Purvansh Patel won the pro men's singles and, with Husayn Dewji, the pro men's doubles, Times Now reported. At the WPC Series Hong Kong Open at Discovery Bay (Dec. 3-6, 1,100+ players), Now Sports reported 19+ 5.0+ Open titles for Sonu Kumar Vishwakarma (men's singles), Mayur Patil and Yuvraj Ruia (men's doubles), Ruia and Mihika Yadav (mixed), Jas Almaguer and Malaysia's Neem Shamsuddin (women's doubles) and Hong Kong's Rachel Lam Ying Suet (women's singles).",
+   "status": "confirmed",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "label": "Times Now: Indian Pickleball Association earns full membership of Global Pickleball Federation",
+     "url": "https://www.timesnownews.com/sports/pickleball/indian-pickleball-association-earns-full-membership-of-global-pickleball-federation-article-156633974"
+    },
+    {
+     "label": "Times Now: Agnimitra Bhattacharya, Purvansh Patel sweep pro singles titles at APP Africa",
+     "url": "https://www.timesnownews.com/sports/pickleball/agnimitra-bhattacharya-purvansh-patel-sweep-pro-singles-titles-at-app-africa-article-156635069"
+    },
+    {
+     "label": "APP: Tanzanite Pickleball Championship expands international reach into Africa",
+     "url": "https://www.theapp.global/news/tanzanite-pickleball-championship-2026"
+    },
+    {
+     "label": "Now Sports: WPC Hong Kong (Chinese)",
+     "url": "https://sports-pp.now.com/home/other/details?id=39876567371"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "India just swept the APP Africa singles and three WPC Hong Kong titles. Is India the next pickleball power?",
+   "tags": [
+    "Around the world",
+    "India",
+    "APP",
+    "WPC",
+    "Results"
+   ]
+  },
+  {
+   "title": "Courts: Oxford, Mississippi breaks ground on a $7.63 million, 24-court Stone Park pickleball center",
+   "summary": "Oxford's city board approved a $7.63 million construction contract on Dec. 1 for a pickleball complex at Stone Park with 24 courts, 18 of them under a pavilion, The Daily Mississippian reported; WTVA reported the city scheduled groundbreaking for Dec. 7. Completion is expected in January 2028, per Bad Pickleball's summary of local reports.",
+   "status": "confirmed",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "label": "The Daily Mississippian: Oxford moves forward with $7.6 million pickleball center",
+     "url": "https://thedmonline.com/oxford-moves-forward-with-7-6-million-pickleball-center/"
+    },
+    {
+     "label": "WTVA: City plans $7.5 million pickleball park",
+     "url": "https://www.wtva.com/2026/12/04/city-plans-75-million-pickleball-park/"
+    },
+    {
+     "label": "Bad Pickleball: Oxford, Mississippi schedules groundbreaking for 24-court pickleball center",
+     "url": "https://www.badpickleball.com/news/2026-12-07"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "24 courts, 18 covered. What would your town build with $7.6 million?",
+   "tags": [
+    "Courts",
+    "Community"
+   ]
+  },
+  {
+   "title": "Watch: the APP Tour Championships women's doubles final, Oshiro/Stewart vs. Bates/Turkovic, in full, plus Fudge's record moment",
+   "summary": "The APP's YouTube channel posted the full women's pro doubles final from the APP Tour Championships, Bobbi Oshiro and Katerina Stewart against Lauren Bates and Domenika Turkovic, along with shorts of Megan Fudge's record-setting 34th APP gold and Fudge and Aidan Schenk turning defense into offense.",
+   "status": "confirmed",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "label": "APPTV on YouTube: Oshiro/Stewart vs. Bates/Turkovic | APP Women's Pro Doubles Final | APP Tour Championships",
+     "url": "https://www.youtube.com/watch?v=RtkerNnrwWs"
+    },
+    {
+     "label": "APPTV on YouTube: Megan Fudge is Officially the most Decorated Female Pro on the APP Tour",
+     "url": "https://www.youtube.com/shorts/soFs_M14Amw"
+    },
+    {
+     "label": "APPTV on YouTube: Megan Fudge and Aidan Schenk Go Defense to Offense",
+     "url": "https://www.youtube.com/shorts/GMQnT0AEaJ8"
+    },
+    {
+     "label": "APP on X: History was made at the 2026 APP Tour Championships (recap)",
+     "url": "https://x.com/OfficialAPPTour/status/2130093271078900138"
+    }
+   ],
+   "embeds": [
+    "https://x.com/OfficialAPPTour/status/2130093271078900138"
+   ],
+   "social_angle": "Rewatch the women's doubles final. Who was the player of the week at The Fort?",
+   "tags": [
+    "Media",
+    "APP",
+    "APP Tour Championships"
+   ]
+  },
   {
    "title": "Megan Fudge breaks the APP women's record with her 34th gold, beating Braverman and Munro 11-2, 11-5 with Aidan Schenk; Stewart and Wazir win the Tour Championships singles",
    "summary": "Megan Fudge became the winningest women's pro in APP Tour history on Sunday at the APP Tour Championships at The Fort in Fort Lauderdale, the city she lives in. She and Aidan Schenk, the top seeds, beat second seeds Jill Braverman and Jack Munro 11-2, 11-5 in the mixed pro doubles final for her 34th career APP gold, one more than Hall of Famer Simone Jardim's 33, the APP said. By World Pickleball Magazine's count from the APP's results archive, Braverman (nine women's doubles golds) and Munro (seven in mixed) are the two partners Fudge had won most with; the same pair beat Fudge and Schenk 11-6, 11-6 in the Columbus mixed final two months ago. \"It feels surreal,\" Fudge said, per the APP. Stewart and Ronan Camron took mixed bronze over Patrick Kawka and Bobbi Oshiro. Katerina Stewart beat Domenika Turkovic 11-4, 11-8 for the women's singles title, her 11th gold of 2026 (an APP Tour high) and sixth singles title of the year, a day after winning the women's doubles with Oshiro; Oshiro took singles bronze over Seone Mendez. Ammar Wazir beat 15th seed Bakó Bálint Gergő of Hungary 11-9, 5-11, 11-7 for his fourth men's singles title of the season and stayed perfect in APP singles finals at 7-0; Eduardo Irizarry took bronze over Tristan Dussault. In the AARP divisions, Youssef Bouzidi (50+) and Nathalie Bagby (60+) each won two golds. The APP said highlights will air on ESPN2 and CBS Sports Network in the coming weeks, and the tour returns in April 2027 in Seattle.",
@@ -2645,89 +2876,6 @@
     "Argentina",
     "Uruguay",
     "International"
-   ]
-  },
-  {
-   "title": "PPA Daytona champions: Waters wins two, Hunter Johnson beats Staksrud, Castillo takes women's singles, and Ge/JW Johnson stop the top seeds",
-   "summary": "Championship Sunday at the Proton Daytona Beach Open (Nov. 22, Pictona at Holly Hill) ended with all five finals in straight games, per the official brackets as reported by Pickleballer and The Dink. Mixed doubles: No. 1 Ben Johns/Anna Leigh Waters beat No. 2 Anna Bright/Christian Alshon 11-4, 11-8. Women's singles: No. 3 Judit Castillo beat No. 2 Kiora Kunimoto 12-10, 11-2, a day after routing top seed Brooke Buckner. Women's doubles: No. 1 Bright/Waters beat No. 2 Tyra Black/Jorja Johnson 11-2, 11-4; the PPA says the pair went undefeated in women's doubles in 2026. Men's singles: No. 2 Hunter Johnson beat No. 3 Federico Staksrud 11-8, 11-7, which the PPA calls his 13th title. Men's doubles: No. 2 Augie Ge/JW Johnson beat No. 1 Andrei Daescu/Alshon 11-8, 11-3 to win Daytona for the second year in a row, per pickleball.com, leaving Alshon with two silver medals. The Dink notes it was the PPA's last 1,000-level event of 2026 and the first all-straight-games Championship Sunday since the PPA Finals on May 10.",
-   "status": "confirmed",
-   "date": "2026-11-23",
-   "sources": [
-    {
-     "label": "Pickleballer: Waters wins two at Daytona; Hunter Johnson and Castillo take singles",
-     "url": "https://pickleballer.world/stories/waters-wins-two-hunter-johnson-castillo-ge-jw-johnson-daytona-titles/"
-    },
-    {
-     "label": "The Dink: PPA Daytona Beach Open recap",
-     "url": "https://www.thedinkpickleball.com/ppa-daytona-beach-open-recap-castillo-breaks-through-waters-doubles-up-and-championship-sunday-delivers-five-sweeps/"
-    },
-    {
-     "label": "pickleball.com: Ge and JW Johnson deliver Daytona's biggest surprise with back-to-back titles",
-     "url": "https://pickleball.com/news/augie-ge-and-jw-johnson-deliver-daytonas-biggest-surprise-with-back-to-back-titles"
-    },
-    {
-     "label": "PPA Tour on X: Judit Castillo is a women's singles champion once again",
-     "url": "https://x.com/PPAtour/status/2124580926705520654"
-    },
-    {
-     "label": "PPA Tour on X: Lucky title #13 for Hunter Johnson",
-     "url": "https://x.com/PPAtour/status/2124619830171238556"
-    },
-    {
-     "label": "PPA Tour on X: Undefeated in women's doubles for 2026",
-     "url": "https://x.com/PPAtour/status/2124620607417630750"
-    },
-    {
-     "label": "PPA Tour on X: Men's doubles champs",
-     "url": "https://x.com/PPAtour/status/2124637514728362122"
-    },
-    {
-     "label": "PPA Tour event page: Proton Daytona Beach Open 2026",
-     "url": "https://www.ppatour.com/events/2026/proton-daytona-beach-open/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2124619830171238556",
-    "https://x.com/PPAtour/status/2124564379064795354"
-   ],
-   "social_angle": "Five finals, zero third games. Lead with Ge/JW Johnson upsetting the top seeds and the PPA's 74-shot rally clip.",
-   "tags": [
-    "PPA",
-    "Daytona Beach Open",
-    "Anna Leigh Waters",
-    "Hunter Johnson",
-    "Judit Castillo",
-    "Augie Ge",
-    "JW Johnson",
-    "Finals"
-   ]
-  },
-  {
-   "title": "College pickleball: UVA wins the APP Selkirk Collegiate Washington, D.C. qualifier and an automatic bid to the Las Vegas championships",
-   "summary": "The University of Virginia won the APP Selkirk U.S. Collegiate Series Washington, D.C. qualifier, held Nov. 21-22 at Down the Line Sports Center in Annandale, Va., per the APP's official YouTube channel. It was the second of eight regional qualifiers this season. The top four teams at each regional earn automatic bids to the 48-team APP Selkirk U.S. Collegiate Championships, March 12-14, 2027, at The Flying Pickle in Las Vegas, per PickLM and the APP event page. The APP streams every match and replay free on YouTube.",
-   "status": "confirmed",
-   "date": "2026-11-23",
-   "sources": [
-    {
-     "label": "APP Tour on YouTube: UVA wins the APP Selkirk Collegiate Washington D.C. qualifier",
-     "url": "https://www.youtube.com/shorts/4Au9UzTwfyc"
-    },
-    {
-     "label": "APP event page: 2026-27 APP Selkirk U.S. Collegiate Series - Washington DC",
-     "url": "https://www.theapp.global/tour-schedule/2026-27-app-selkirk-us-collegiate-series-washington"
-    },
-    {
-     "label": "PickLM: College pickleball's road to Las Vegas runs through Virginia",
-     "url": "https://picklm.com/news/college-pickleball-dc-regional-2026/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Wahoowa: UVA punches its ticket to Vegas. Ask followers which college team they're backing.",
-   "tags": [
-    "APP",
-    "Collegiate",
-    "UVA",
-    "APP Selkirk Collegiate Series"
    ]
   }
  ]
