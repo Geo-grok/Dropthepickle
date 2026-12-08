@@ -2,6 +2,20 @@
  "items": [
   {
    "source": "The Dink",
+   "title": "Inside USA Pickleball's 'Reviewer Loophole': The Stamp Goes On Before the Test",
+   "link": "https://www.thedinkpickleball.com/usa-pickleball-reviewer-loophole/",
+   "date": "2026-12-08",
+   "summary": "The Dink story from 2026-12-08, filed under Paddle Certification, USA Pickleball, News and Stories."
+  },
+  {
+   "source": "The Kitchen Pickle",
+   "title": "Pickleball instruction: Use this simple process to hit better shots",
+   "link": "https://thekitchenpickle.com/blogs/tips/pickleball-instruction-simple-process-to-hit-better-shots/",
+   "date": "2026-12-08",
+   "summary": "The Kitchen Pickle story from 2026-12-08, filed under Tips, Pickleball instruction."
+  },
+  {
+   "source": "The Dink",
    "title": "When Doubles Pickleball Turns Into Singles (and You Secretly Love It)",
    "link": "https://www.thedinkpickleball.com/when-doubles-pickleball-turns-into-singles-and-you-secretly-love-it/",
    "date": "2026-12-07",
@@ -134,13 +148,6 @@
    "summary": "The Dink story from 2026-12-03, filed under The Pros, Hayden Patriquin, Anna Leigh Waters."
   },
   {
-   "source": "The Dink",
-   "title": "3 Keys to a Consistent Pickleball Serve Using a Bowling Motion",
-   "link": "https://www.thedinkpickleball.com/3-keys-to-a-consistent-pickleball-serve-with-power/",
-   "date": "2026-12-03",
-   "summary": "The Dink story from 2026-12-03, filed under Pickleball 101, pickleball tips, pickleball strategy."
-  },
-  {
    "source": "Pickleball Union",
    "title": "Why Paddle Spin Ratings Don’t Agree",
    "link": "https://pickleballunion.com/paddle-spin-ratings/",
@@ -167,13 +174,6 @@
    "link": "https://thekitchenpickle.com/blogs/tips/what-makes-a-good-pickleball-partnership/",
    "date": "2026-12-02",
    "summary": "The Kitchen Pickle story from 2026-12-02, filed under Tips, Pickleball instruction."
-  },
-  {
-   "source": "The Kitchen Pickle",
-   "title": "Travis Rettenmaier on body bags: ‘I’m f***ing aiming for you’",
-   "link": "https://thekitchenpickle.com/blogs/news/body-bags-pro-pickleball-travis-rettenmaier-pickleballers/",
-   "date": "2026-12-02",
-   "summary": "The Kitchen Pickle story from 2026-12-02, filed under Opinion, Pickleballers, Pro pickleball."
   },
   {
    "source": "Pickleball Effect (site)",
@@ -459,5 +459,5 @@
   "The Pickler – Inside the Den": "ok (8)",
   "Pickleball England": "ok (8)"
  },
- "updated": "2026-12-08T00:25"
+ "updated": "2026-12-08T22:17"
 }

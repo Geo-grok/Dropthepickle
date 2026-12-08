@@ -5646,19 +5646,19 @@
     },
     {
      "date": "2026-12-08",
-     "price": 97.5,
+     "price": 129.99,
      "compare_at": 129.99,
      "available": true
     }
    ],
-   "current": 97.5,
+   "current": 129.99,
    "compare_at": 129.99,
    "available": true,
    "checked": "2026-12-08",
    "status": "ok",
    "previous": 97.5,
    "drop": false,
-   "sale": true,
+   "sale": false,
    "low": 97.5,
    "image": "https://cdn.shopify.com/s/files/1/0802/6445/files/PP2_EL_Gold_8bc8e8cd-ef02-4438-be69-b119e85472cc.png?v=1791214859"
   },
@@ -5944,19 +5944,19 @@
     },
     {
      "date": "2026-12-08",
-     "price": 149.99,
+     "price": 199.99,
      "compare_at": 199.99,
      "available": true
     }
    ],
-   "current": 149.99,
+   "current": 199.99,
    "compare_at": 199.99,
    "available": true,
    "checked": "2026-12-08",
    "status": "ok",
    "previous": 149.99,
    "drop": false,
-   "sale": true,
+   "sale": false,
    "low": 149.99,
    "image": "https://cdn.shopify.com/s/files/1/0802/6445/files/Axiom_Blue_Web_Swatches.jpg?v=1785937562"
   },
