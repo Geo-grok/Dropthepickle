@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "channel": "Zane Navratil Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCAszu64fi9oHIFpexKGGxlw",
+   "title": "2026 Men's Pro Pickleball Tier List",
+   "link": "https://www.youtube.com/watch?v=MhGjz2WoTXQ",
+   "video_id": "MhGjz2WoTXQ",
+   "date": "2026-12-07"
+  },
+  {
+   "channel": "PickleballPlaybook - Austin Hardy",
+   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
+   "title": "Volair CMD Paddle Review HYB vs EL vs WB",
+   "link": "https://www.youtube.com/watch?v=ZiYrXiijZag",
+   "video_id": "ZiYrXiijZag",
+   "date": "2026-12-07"
+  },
+  {
+   "channel": "All Drive No Drop Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
+   "title": "Ronbus Refoam 2, Gearbox GBX Power V2, Franklin Whip and Tacky vs Rough Grit",
+   "link": "https://www.youtube.com/watch?v=KZkP_Q9ai1k",
+   "video_id": "KZkP_Q9ai1k",
+   "date": "2026-12-07"
+  },
+  {
+   "channel": "Matthew K Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
+   "title": "Want a ROBOT Drilling Partner? | TENNIIX AI Pickleball Machine Review",
+   "link": "https://www.youtube.com/watch?v=VBuDCXl790o",
+   "video_id": "VBuDCXl790o",
+   "date": "2026-12-07"
+  },
+  {
    "channel": "The Kitchen Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
    "title": "5 New Pickleball Paddles You Should Be Paying Attention To",
@@ -361,14 +393,6 @@
    "date": "2026-11-15"
   },
   {
-   "channel": "All Drive No Drop Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
-   "title": "Paddle Rankings from Speak Pickleball: Find the Best Pickleball Paddle For You With Ratings",
-   "link": "https://www.youtube.com/watch?v=9SaWWtpO9DU",
-   "video_id": "9SaWWtpO9DU",
-   "date": "2026-11-13"
-  },
-  {
    "channel": "Tickle My Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC5Txk5Su1Qv1AUVaXJ5FbzA",
    "title": "Selkirk Boomstik ST vs Honolulu M105 vs Luzz Cannon XPP: Paddle Battles Ep. 1",
@@ -455,33 +479,41 @@
    "link": "https://www.youtube.com/watch?v=OybwlQ-4C2E",
    "video_id": "OybwlQ-4C2E",
    "date": "2026-11-05"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "channel": "John Kew Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
-   "title": "Selkirk Boomstik ST First Look: Better Spin, But Worth $350?",
-   "link": "https://www.youtube.com/watch?v=XYxtcFotALM",
-   "video_id": "XYxtcFotALM",
-   "date": "2026-11-04"
-  },
-  {
-   "channel": "Pickleball Effect",
-   "channel_url": "https://www.youtube.com/channel/UC7uQuU1OFg0TFHMarvPoKAg",
-   "title": "Selkirk Boomstik ST First Impressions & Final Verdict on Balls | EP 147",
-   "link": "https://www.youtube.com/watch?v=-t8ydgWZMVM",
-   "video_id": "-t8ydgWZMVM",
-   "date": "2026-11-04"
+   "channel": "Zane Navratil Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCAszu64fi9oHIFpexKGGxlw",
+   "title": "2026 Men's Pro Pickleball Tier List",
+   "link": "https://www.youtube.com/watch?v=MhGjz2WoTXQ",
+   "video_id": "MhGjz2WoTXQ",
+   "date": "2026-12-07"
   },
   {
    "channel": "PickleballPlaybook - Austin Hardy",
    "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
-   "title": "Luzz Cannon XPP M1 Paddle Review | Game Analysis",
-   "link": "https://www.youtube.com/watch?v=g5Bql5EK3B8",
-   "video_id": "g5Bql5EK3B8",
-   "date": "2026-11-02"
-  }
- ],
- "all_items": [
+   "title": "Volair CMD Paddle Review HYB vs EL vs WB",
+   "link": "https://www.youtube.com/watch?v=ZiYrXiijZag",
+   "video_id": "ZiYrXiijZag",
+   "date": "2026-12-07"
+  },
+  {
+   "channel": "All Drive No Drop Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
+   "title": "Ronbus Refoam 2, Gearbox GBX Power V2, Franklin Whip and Tacky vs Rough Grit",
+   "link": "https://www.youtube.com/watch?v=KZkP_Q9ai1k",
+   "video_id": "KZkP_Q9ai1k",
+   "date": "2026-12-07"
+  },
+  {
+   "channel": "Matthew K Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
+   "title": "Want a ROBOT Drilling Partner? | TENNIIX AI Pickleball Machine Review",
+   "link": "https://www.youtube.com/watch?v=VBuDCXl790o",
+   "video_id": "VBuDCXl790o",
+   "date": "2026-12-07"
+  },
   {
    "channel": "The Kitchen Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
@@ -915,14 +947,6 @@
    "date": "2026-11-10"
   },
   {
-   "channel": "All Drive No Drop Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
-   "title": "New Selkirk Boomstick ST vs OG, Honolulu M105 vs Honolulu J6M+, and New Paddletek Veyras and Jolts",
-   "link": "https://www.youtube.com/watch?v=mqKtItiGNQw",
-   "video_id": "mqKtItiGNQw",
-   "date": "2026-11-09"
-  },
-  {
    "channel": "Rackets & Runners - Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC-CTKnZZwrGMdVGWW34c22A",
    "title": "These are the BEST Durable Grit Pickleball Paddles that we Carry | Rackets & Runners",
@@ -985,14 +1009,6 @@
    "link": "https://www.youtube.com/watch?v=OybwlQ-4C2E",
    "video_id": "OybwlQ-4C2E",
    "date": "2026-11-05"
-  },
-  {
-   "channel": "John Kew Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
-   "title": "Selkirk Boomstik ST First Look: Better Spin, But Worth $350?",
-   "link": "https://www.youtube.com/watch?v=XYxtcFotALM",
-   "video_id": "XYxtcFotALM",
-   "date": "2026-11-04"
   },
   {
    "channel": "Pickleball Effect",
@@ -1064,14 +1080,6 @@
    "title": "The Quanta Pro is an AMAZING paddle!! Ronbus Quanta Pro Review | Rackets & Runners",
    "link": "https://www.youtube.com/watch?v=IkvRfgId4ag",
    "video_id": "IkvRfgId4ag",
-   "date": "2026-10-30"
-  },
-  {
-   "channel": "Pickleball Pursuit",
-   "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
-   "title": "Most Overrated Paddle Specs, USAP Ball Rule Change, Sweetspot Feedback",
-   "link": "https://www.youtube.com/watch?v=tClqQTzVFek",
-   "video_id": "tClqQTzVFek",
    "date": "2026-10-30"
   },
   {
@@ -1565,21 +1573,21 @@
  ],
  "sources": {
   "Pickleball Studio": "ok (3)",
-  "John Kew Pickleball": "ok (6)",
+  "John Kew Pickleball": "ok (5)",
   "Pickleball Effect": "ok (9)",
-  "Zane Navratil Pickleball": "ok (1)",
+  "Zane Navratil Pickleball": "ok (2)",
   "ThatPickleballGuy": "ok (1)",
   "The Kitchen Pickleball": "ok (1)",
   "Enhance Pickleball": "ok (2)",
-  "PickleballPlaybook - Austin Hardy": "ok (7)",
+  "PickleballPlaybook - Austin Hardy": "ok (8)",
   "Pickleball Kitchen": "ok (0)",
   "PickleballCentral": "ok (4)",
   "Pickleball Warehouse": "ok (6)",
   "Matt's Pickleball": "ok (2)",
   "Rackets & Runners - Pickleball": "ok (14)",
-  "Pickleball Pursuit": "ok (8)",
+  "Pickleball Pursuit": "ok (7)",
   "All Drive No Drop Pickleball": "ok (8)",
-  "Matthew K Pickleball": "ok (0)",
+  "Matthew K Pickleball": "ok (1)",
   "Tickle My Pickleball": "ok (7)",
   "PickleBaller": "ok (8)",
   "Farmer Lanky Pickleball": "ok (11)",
@@ -1588,5 +1596,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (11)"
  },
- "updated": "2026-12-06T19:08"
+ "updated": "2026-12-08T00:25"
 }

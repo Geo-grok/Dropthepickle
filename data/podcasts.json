@@ -181,24 +181,6 @@
    "date": "2026-06-23"
   },
   {
-   "show": "Balls Deep Pickleball Podcast",
-   "title": "#29 - Is Pickleball Becoming the Most UNSPORTSMANLIKE Sport?!",
-   "link": "https://ballsdeeppb.podbean.com/e/29-is-pickleball-becoming-the-most-unsportsmanlike-sport/",
-   "date": "2026-04-22"
-  },
-  {
-   "show": "Balls Deep Pickleball Podcast",
-   "title": "#28 - Pickleball’s HOTTEST Fits Right Now… And a Few That Didn’t Make the Cut",
-   "link": "https://ballsdeeppb.podbean.com/e/28-pickleball-s-hottest-fits-right-now%e2%80%a6-and-a-few-that-didn-t-make-the-cut/",
-   "date": "2026-04-15"
-  },
-  {
-   "show": "Balls Deep Pickleball Podcast",
-   "title": "#27 - PPA Hanoi EXPOSED… What Actually Happened On and Off Court",
-   "link": "https://ballsdeeppb.podbean.com/e/27-ppa-hanoi-exposed%e2%80%a6-what-actually-happened-on-and-off-court/",
-   "date": "2026-04-08"
-  },
-  {
    "show": "Bad Calls - Pickleball Podcast",
    "title": "Are We Ruining Singles Pickleball?",
    "link": "https://podcasts.apple.com/us/podcast/bad-calls-pickleball-podcast/id1656341233",
@@ -361,8 +343,8 @@
   "Pickleballers (Jared Paul & Roscoe Bellamy)": "ok (3)",
   "Cracked Paddles Podcast": "ok (3)",
   "This is Pickleball": "ok (3)",
-  "Balls Deep Pickleball Podcast": "ok (3)",
+  "Balls Deep Pickleball Podcast": "failed: 404 Client Error: Not Found for url: https://feed.podbean.com/ballsdeeppb/feed.xml",
   "The Drop (Anna Bright & Dylan Frazier)": "ok (3)"
  },
- "updated": "2026-12-06T19:08"
+ "updated": "2026-12-08T00:25"
 }

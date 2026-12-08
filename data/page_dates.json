@@ -20,8 +20,8 @@
   "v": 3
  },
  "best-16mm-paddles.html": {
-  "hash": "1ea50fff6b95165283dd64fc1d23c3a912f55781db10bbf5f88ae5e680dd7e79",
-  "updated": "2026-12-06",
+  "hash": "557bfdd1fe08265a8ca774e17fa2ca341cddb7035029be7cb227375776439742",
+  "updated": "2026-12-08",
   "v": 3
  },
  "best-crbn-paddles.html": {
@@ -30,8 +30,8 @@
   "v": 3
  },
  "best-elongated-paddles.html": {
-  "hash": "a0fdcec815d8e645528e8a3394f1dba7ba50280468c094a22c98eb12b9275a68",
-  "updated": "2026-12-05",
+  "hash": "8bdeeaa9eb66e67dd64390cec5b3b6389ac1d381efd7c68f63d2eb6eb9a41b9c",
+  "updated": "2026-12-08",
   "v": 3
  },
  "best-engage-paddles.html": {
@@ -70,13 +70,13 @@
   "v": 3
  },
  "best-paddles-for-power.html": {
-  "hash": "fc69fc7c6e5a0133cf7061284c42fb5436e73205a8836f19dd5575fb45bd40ef",
-  "updated": "2026-11-24",
+  "hash": "ba9d72918eee700b4be5317baa209a59644db0be2ebed1900210818028edad82",
+  "updated": "2026-12-08",
   "v": 3
  },
  "best-paddles-for-tennis-players.html": {
-  "hash": "4d315b310bc83d84e559a74bc3b354443a32c57b8744fc9f9c613b4efc97c0ac",
-  "updated": "2026-12-03",
+  "hash": "1ca860f7c6e1fee1f31a901f3ded053bf19d1827ac5b0b00e787bdb7497c4a6e",
+  "updated": "2026-12-08",
   "v": 3
  },
  "best-paddletek-paddles.html": {
@@ -85,8 +85,8 @@
   "v": 3
  },
  "best-selkirk-paddles.html": {
-  "hash": "01b3be3e9536605f8e2ddf1b8263f686b2731c974adb530805b494e240e0ea12",
-  "updated": "2026-11-24",
+  "hash": "6e3a6b73b19b24f90de7f110449662de27bf6cfab1556eb08a7cfbf617dea154",
+  "updated": "2026-12-08",
   "v": 3
  },
  "best-six-zero-paddles.html": {
@@ -515,13 +515,13 @@
   "v": 3
  },
  "deals.html": {
-  "hash": "d4f930571b2122c7ff29ae2dd159bb055343b8345a7bd6becd7e6643e3c861dc",
-  "updated": "2026-12-05",
+  "hash": "fb92ad63ee9f22d81e2365206d5bdc3bc0d586c65d75d3b843d1de1f32004906",
+  "updated": "2026-12-08",
   "v": 3
  },
  "deals/black-friday-pickleball-deals-2026.html": {
-  "hash": "2ddd5f6cff6326412d2c25a2ff7137a4edf5b8f981631ccf087f5b0d9dfaa19e",
-  "updated": "2026-12-05",
+  "hash": "64970f24dcce70d087c42127381e9865bfc298926377af723808470019c9d79e",
+  "updated": "2026-12-08",
   "v": 3
  },
  "disclosure.html": {
@@ -1175,8 +1175,8 @@
   "v": 3
  },
  "guides.html": {
-  "hash": "26e661c77bac4e59666725179f48f139f073890f73a69c43371b4c0cbef26b1a",
-  "updated": "2026-12-02",
+  "hash": "46585a252b8dbc3a400d593daf7b68289fbfe2769e550707ee76b6e795d81b69",
+  "updated": "2026-12-08",
   "v": 3
  },
  "guides/best-paddles-under-100.html": {
@@ -1220,8 +1220,8 @@
   "v": 3
  },
  "guides/how-to-watch-pro-pickleball.html": {
-  "hash": "be7676964d1184258ccf08446d47224797188c606a588de3ad3b123e494d95fa",
-  "updated": "2026-12-03",
+  "hash": "0c3c115e76e316d80382a9a17f74d7c9adfc5cc262fae298cc2d46479458f81a",
+  "updated": "2026-12-08",
   "v": 3
  },
  "guides/indoor-vs-outdoor-pickleball-balls.html": {
@@ -1254,9 +1254,14 @@
   "updated": "2026-11-05",
   "v": 3
  },
+ "guides/pickleball-erne.html": {
+  "hash": "b91239b76d4b76fcf88581141b7a4c4043419a3b25938b95fe4b1e2738fb27a5",
+  "updated": "2026-12-08",
+  "v": 3
+ },
  "guides/pickleball-gift-guide-2026.html": {
-  "hash": "7f0e89393767bd29098b79e2f29ba99c1351e266aeb1a290fc6f2193536111db",
-  "updated": "2026-12-05",
+  "hash": "30021c214c506262f16d93559fcbd4708bec33a888b1b99b7a0d92ea1f2533e8",
+  "updated": "2026-12-08",
   "v": 3
  },
  "guides/pickleball-grip-size.html": {
@@ -1325,13 +1330,13 @@
   "v": 3
  },
  "index.html": {
-  "hash": "a68b74d07bd7fbf653c3e57736ca4c8d4f26ae1ca351c11cf3eeadbc80af631d",
-  "updated": "2026-12-06",
+  "hash": "c32ac42944a3c68a29195e34579a4a2c928c660402d3a053bc7faf87102bc274",
+  "updated": "2026-12-08",
   "v": 3
  },
  "news.html": {
-  "hash": "925adab4fbf9ba0c6d5b51e83f8054ace2489d5885daf2eb14e6907579f6acfa",
-  "updated": "2026-12-05",
+  "hash": "2e2cda9b5abfcc0e68553d694675aefc8f556a4ec8946f41193eb7f2b5e587f4",
+  "updated": "2026-12-08",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
@@ -1470,8 +1475,8 @@
   "v": 3
  },
  "paddle-selkirk-slk-era-power.html": {
-  "hash": "13c345c3ebacc032c24c58d22aeddb9e1471f4c6aa18dc2e90218c1dc56ec723",
-  "updated": "2026-11-24",
+  "hash": "e30cef72b8c81cd7ef1c302b1de7d54023d9e42927b37ef772cbbfc1a0920e1b",
+  "updated": "2026-12-08",
   "v": 3
  },
  "paddle-selkirk-slk-halo-power.html": {
@@ -1555,18 +1560,18 @@
   "v": 3
  },
  "paddles.html": {
-  "hash": "ebfc9ed86e4d92fea5e9096618651cc43e9176891bbad94587f38b0e18ef32ff",
-  "updated": "2026-12-06",
+  "hash": "611c69ace4e02be0c92f572ddc0fc29fd716612ae45c7a77c6a967ade1836887",
+  "updated": "2026-12-08",
   "v": 3
  },
  "podcasts.html": {
-  "hash": "e8bb1801427e858deefe166ba03d7a0c411e80cac623a1ad4c7df84d3ae61574",
-  "updated": "2026-12-05",
+  "hash": "d88687852b7c0c28c6a9e4540a43d5b2504b6b8b8164af0ec655bce7ef3cc56a",
+  "updated": "2026-12-08",
   "v": 3
  },
  "price-index.html": {
-  "hash": "0e1a000227134c1c3422422e836641aed8c0582bd39af3c6d4dbdd2b93f25ea7",
-  "updated": "2026-12-06",
+  "hash": "d4b1948f61e099c08aa03ed89a9cd4ebe15d4504bbcce8d4e088901da41761fd",
+  "updated": "2026-12-08",
   "v": 3
  },
  "price-tracker.html": {
@@ -1590,8 +1595,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "6252b1ebc8f52bd4df3686eed59e1da189a37bd41d15072d95d7bdfa4fd92725",
-  "updated": "2026-12-06",
+  "hash": "34d259fb7d2d271f98fbaada58eb16933136c8f891bdb0119605ff8604565e22",
+  "updated": "2026-12-08",
   "v": 3
  },
  "science.html": {
@@ -1815,8 +1820,8 @@
   "v": 3
  },
  "vs-selkirk-labs-project-boomstik-vs-selkirk-slk-era-power.html": {
-  "hash": "23f11f27882997b02dfa075f18d0cefdc3a817f4448ceb45aec6759f68b18158",
-  "updated": "2026-11-24",
+  "hash": "640fa2ce7d4f7665e024cf8c3a3aa34a9fafc00ae307f51718270c6c3fff6364",
+  "updated": "2026-12-08",
   "v": 3
  },
  "vs-selkirk-labs-project-boomstik-vs-selkirk-slk-halo-power.html": {
@@ -1830,8 +1835,8 @@
   "v": 3
  },
  "vs-selkirk-luxx-control-air-infinigrit-vs-selkirk-slk-era-power.html": {
-  "hash": "2612064d2b69d8bde8ce32deb8aeffce5bee3867138d0bf97838bb599b9cdae3",
-  "updated": "2026-11-24",
+  "hash": "b911d46b5627e4f208ef8d79a77f4bf38a289ae10fb21f75799a75fab61003b5",
+  "updated": "2026-12-08",
   "v": 3
  },
  "vs-selkirk-luxx-control-air-infinigrit-vs-selkirk-slk-halo-power.html": {
@@ -1840,8 +1845,8 @@
   "v": 3
  },
  "vs-selkirk-omni-vs-selkirk-slk-era-power.html": {
-  "hash": "9086bc3395e306c2a30ec852c935f65423f53500cee359ae2310993d3fd9c640",
-  "updated": "2026-11-24",
+  "hash": "945ff66e7d5230f34872e9cc25cb18132a315b53e46d24659ef21e117db51f2f",
+  "updated": "2026-12-08",
   "v": 3
  },
  "vs-selkirk-omni-vs-selkirk-slk-halo-power.html": {
@@ -1850,8 +1855,8 @@
   "v": 3
  },
  "vs-selkirk-slk-era-power-vs-selkirk-slk-halo-power.html": {
-  "hash": "49d134360672ff840308610f5daadab33f7d7a513ccaac8d39723407a04f30e8",
-  "updated": "2026-11-24",
+  "hash": "7771e65826419f0b73fa82895f8c99ef5f5e1e3bce7c22fd2dd827983bffc103",
+  "updated": "2026-12-08",
   "v": 3
  },
  "vs-six-zero-black-opal-14mm-vs-six-zero-coral-16mm.html": {
