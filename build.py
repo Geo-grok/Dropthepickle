@@ -381,6 +381,19 @@ def _with_fallbacks(css):
     for fam, fb in _FB.items():
         css = re.sub(r'(font(?:-family)?:[^;{}]*?(?<![\w"-])' + re.escape(fam) + r')(?=\s*,)', lambda m: m.group(1) + f',"{fb}"', css)
     return css
+def _h3_twins(css):
+    """Card titles promoted from h3 to <h2 class="h3"> (see promote_h3) must look exactly like before:
+    every rule that targets h3 also targets h2:where(.h3), which has exactly the h3 specificity, so the cascade is unchanged;
+    then h2.h3 switches off the global h2 extras (flex row, neon bar, scroll margin) that no h3 rule sets."""
+    tok = re.compile(r'(?<![\w.#-])h3(?![\w-])')
+    def sel(m):
+        s = m.group(1)
+        if s.lstrip().startswith("@") or not tok.search(s): return m.group(0)
+        parts = s.split(",")
+        return ",".join(parts + [tok.sub("h2:where(.h3)", x) for x in parts if tok.search(x)]) + "{"
+    css = re.sub(r'([^{}]+)\{', sel, css)
+    return css + "\nh2.h3{display:block;gap:normal;scroll-margin-top:0}h2.h3::before{content:none;display:none}\n"
+CSS = _h3_twins(CSS)
 CSS = _with_fallbacks(CSS)
 CSS = FONT_CSS + CSS  # self-hosted @font-face rules (see FONT_DIR above)
 # Content hash for the stylesheet URL (style.css?v=...). The Worker caches versioned style.css for a year,
@@ -660,6 +673,20 @@ def pagehead(body):
 # Brand code pages already near Google page 1 (GSC export 2026-10-27): short query-matching <title> when every code shares one discount.
 CODE_SEO_BRANDS = {"RPM", "Bodhi", "Pickle Poppers"}
 
+def promote_h3(body):
+    """Heading order (a11y): h3 card titles that sit between the page h1 and its first h2 become <h2 class="h3">,
+    so the outline never jumps h1 -> h3. Looks identical (style.css gives h2.h3 the h3 rules). Scripts are left alone."""
+    i = body.find("<h1")
+    if i < 0: return body
+    j = body.find("<h2", i); j = len(body) if j < 0 else j
+    def tag(m):
+        a = m.group(1) or ""
+        if 'class="' in a: return "<h2" + a.replace('class="', 'class="h3 ', 1) + ">"
+        return '<h2 class="h3"' + a + ">"
+    seg = re.split(r"(<script\b.*?</script>)", body[i:j], flags=re.S)
+    seg = [x if x.startswith("<script") else re.sub(r"</h3>", "</h2>", re.sub(r"<h3(\s[^>]*)?>", tag, x)) for x in seg]
+    return body[:i] + "".join(seg) + body[j:]
+
 def page(fn, title, body, desc="", full=False, *, fresh=None, schema=None, crumbs=None, image=None, raw_title=False, noindex=False):
     """noindex=True: the page stays reachable (links keep working) but carries <meta name="robots" content="noindex,follow">
     and is left out of the sitemaps and llms.txt."""
@@ -678,6 +705,7 @@ def page(fn, title, body, desc="", full=False, *, fresh=None, schema=None, crumb
     stamp = f'<p class="meta updated">Updated {fmt(updated)}</p>' if updated else ""
     if not full: body = f"<main>{save_gear.insert(fn, pagehead(body))}{stamp}</main>"
     elif stamp: body = body.replace('<span class="eyebrow"><i></i>Updated daily</span>', f'<span class="eyebrow"><i></i>Updated daily</span>{stamp}', 1)
+    body = promote_h3(body)
     ld = json.dumps(ld_graph(doc_title, desc, url, crumbs or crumbs_for(fn, title, url), updated, schema), ensure_ascii=False).replace("<", "\\u003c")
     cols = "".join(f'<div><h2>{h}</h2>{"".join(f"<a href={chr(34)}{rel(u)}{chr(34)}>{t}</a>" for u, t in ls)}</div>' for h, ls in FOOTCOLS)
     fjs = __import__("paddle_pages").FRESHJS if 'class="pchk"' in body else ""  # browser-side price-freshness check
