@@ -31,6 +31,7 @@ GUIDES = [
     ("guides/pickleball-rules-for-beginners.html", "Pickleball rules for beginners"),
     ("guides/how-to-dink.html", "How to dink"),
     ("guides/paddle-weight-and-core.html", "Paddle weight and core"),
+    ("guides/14mm-vs-16mm-pickleball-paddles.html", "14mm vs 16mm pickleball paddles"),
     ("guides/is-my-paddle-dead.html", "Is my paddle dead? Core crush signs"),
     ("guides/pickleball-rules-cheat-sheet-2026.html", "Pickleball rules cheat sheet 2026"),
     ("guides/how-to-read-dupr-ratings.html", "How to read DUPR ratings"),
@@ -466,7 +467,7 @@ def make(page, e, fmt, PP, cur, ph):
 <h2>Core thickness</h2>
 <p>The core is the layer in the middle of the face. Makers list it in millimetres. Thicker cores are generally described as softer and more control-friendly. Thinner cores are generally described as crisper and poppier. A model can list more than one thickness. The {alink(halo)} lists {e(halo["core"])}. The {alink(perseus)} lists {e(perseus["core"])}. The {alink(luxx)} lists {e(luxx["core"])}, the thickest single number in our file. The {alink(bantam)} lists {e(bantam["core"])}.</p>
 <ul>{"".join(thick_bits)}</ul>
-<p>The <a href="../best-16mm-paddles.html">16mm filter</a> is every paddle whose core field includes 16mm. It is not an ordered list of the softest paddles.</p>
+<p>The <a href="../best-16mm-paddles.html">16mm filter</a> is every paddle whose core field includes 16mm. It is not an ordered list of the softest paddles. Choosing between the two common thicknesses? See <a href="14mm-vs-16mm-pickleball-paddles.html">14mm vs 16mm pickleball paddles</a>.</p>
 <h2>What to do with the numbers</h2>
 <p>If you mishit on the sides, look at a wider shape before you look at a heavier weight. If the ball feels too lively, look at a thicker published core before you add tape. Then open <a href="how-to-choose-a-paddle.html">how to choose a paddle</a> and the <a href="../compare.html">comparison pages</a>, which put two spec sheets side by side. The third number to check is grip circumference: see the <a href="pickleball-grip-size.html">pickleball grip size chart</a>. Two paddles with the same ounces can still swing very differently; see <a href="pickleball-swing-weight.html">pickleball swing weight</a> for what that number means and a chart of maker figures.</p>
 {faq_html}
@@ -2417,6 +2418,114 @@ def make(page, e, fmt, PP, cur, ph):
          "What an erne is in pickleball, why it's legal under the 2026 rulebook, the kitchen and net rules, how to set it up and hit it, how to defend it, and FAQs.",
          fresh={"checked": ER_CHECKED, "rules": ER_RULES, "faq": er_faq},
          schema=[er_faq_ld])
+
+    # ----- 14mm vs 16mm pickleball paddles (Dec 8, 2026) -----
+    # Evergreen comparison for the Growth-approved P2 target "14mm vs 16mm pickleball paddle" (Pickleball Effect gap,
+    # Dec 7 pass). The pair table is built only from data/paddles.json: models whose maker publishes a weight for both
+    # a 14mm and a 16mm version (plus Volair's per-thickness swing weights). Thickness guidance paraphrases Selkirk,
+    # ONIX, Eleven Zero and RPM (maker blogs, attributed as such), read TH_CHECKED. No feel tests, no rankings, no prices.
+    from paddle_pages import _labelled
+    TH_CHECKED = "2026-12-08"
+    th_checked = _dt.date.fromisoformat(TH_CHECKED).strftime("%B %-d, %Y")
+    TH_SLK_POWER = "https://www.selkirk.com/blogs/paddles-and-product-education/the-best-pickleball-paddles-for-power"
+    TH_SLK_CTRL = "https://www.selkirk.com/blogs/paddles-and-product-education/control-or-power-which-pickleball-paddle-is-best-for-you"
+    TH_ONIX = "https://www.onixpickleball.com/blogs/learn-pickleball/14mm-vs-16mm-pickleball-paddles"
+    TH_EZ = "https://elevenzerosports.com/blogs/blog/14mm-vs-16mm-pickleball-paddles-what-players-feel"
+    TH_RPM = "https://rpmpb.com/blogs/rpm-blog/the-core-power-shift-why-rpmpbs-16mm-core-dominates-the-modern-game"
+    th_retrieved = _json.loads((_pl.Path(__file__).resolve().parent / "data" / "paddles.json").read_text()).get("retrieved", "")
+    th_pairs = []
+    for p in sorted(PP, key=lambda p: (p["brand"].lower(), p["model"].lower())):
+        w, sw = _labelled(p.get("weight")), _labelled(p.get("swing_weight"))
+        if "14mm" in w and "16mm" in w:
+            th_pairs.append((p, w["14mm"], w["16mm"], sw.get("14mm"), sw.get("16mm")))
+    th_wdiff = sorted({round(b - a, 2) for _p, a, b, _s, _t in th_pairs})
+    th_swd = sorted({int(t - s) for _p, _a, _b, s, t in th_pairs if s is not None and t is not None})
+    th_sw_n = sum(1 for *_x, s, t in th_pairs if s is not None and t is not None)
+    th_heavier = all(b > a for _p, a, b, _s, _t in th_pairs)
+    th_has = lambda p, mm: any(abs(c - mm) < 0.05 for c in cores(p))
+    th_n14 = sum(1 for p in PP if th_has(p, 14))
+    th_n16 = sum(1 for p in PP if th_has(p, 16))
+    th_both = sorted([p for p in PP if th_has(p, 14) and th_has(p, 16)], key=lambda p: (p["brand"].lower(), p["model"].lower()))
+    def th_oz(x): return f"{x:g} oz"
+    def th_rng(v, unit): return (f"{v[0]:g}{unit}" if len(v) == 1 else f"{v[0]:g}{unit} to {v[-1]:g}{unit}") if v else ""
+    th_rows = "".join(
+        f'<tr><th scope="row">{alink(p)}</th><td>{th_oz(a)}</td><td>{th_oz(b)}</td>'
+        f'<td>{f"{s:g}" if s is not None else "Not published"}</td><td>{f"{t:g}" if t is not None else "Not published"}</td></tr>'
+        for p, a, b, s, t in th_pairs)
+    th_dates = sorted({str(p.get("checked") or th_retrieved) for p, *_r in th_pairs})
+    th_dates_txt = " and ".join(fmt(d) for d in th_dates if d)
+    th_weight_line = (f"In all {len(th_pairs)} pairs, the maker lists the 16mm version as the heavier one, by {th_rng(th_wdiff, ' oz')}."
+                      if th_heavier and th_pairs else f"The weight gap between versions in these {len(th_pairs)} pairs ranges by model.")
+    th_sw_line = (f" The {th_sw_n} pairs that publish swing weight list a higher number on the 16mm version, by {th_rng(th_swd, '')} points."
+                  if th_sw_n and th_swd and th_swd[0] > 0 else "")
+    th_faq = [
+        ("Is a 14mm or 16mm pickleball paddle better?",
+         "Neither is better for everyone. Selkirk describes thinner cores (about 13mm or less) as power cores and thicker cores (about 16mm or more) as control cores, because a thicker core absorbs more of the ball and keeps it on the face longer. For a polymer honeycomb paddle, 14mm usually means more pop and 16mm more touch. Pick the one that fixes the points you lose."),
+        ("Should a beginner get a 14mm or 16mm paddle?",
+         "ONIX says 16mm is often the safer recommendation for new and intermediate players, because the thicker core tends to give a bigger sweet spot, less sting on off-center hits and more control on dinks, drops and resets. The trade-off is that you supply more of your own pace."),
+        ("Does a 16mm paddle weigh more than a 14mm paddle?",
+         (f"Not automatically: ONIX notes that total weight depends on the core and face together. But in our database, every model whose maker publishes a weight for both versions lists the 16mm one as heavier, by {th_rng(th_wdiff, ' oz')}." if th_heavier and th_pairs else
+          "Not automatically: ONIX notes that total weight depends on the core and face together. Check the listed weight for the exact version you buy.")),
+        ("Is a 16mm paddle always softer and less powerful?",
+         "No. That rule of thumb was written for polymer honeycomb cores. Eleven Zero says it flips in EPP foam paddles, where the 16mm is the more powerful version and the 14mm the softer one. RPM says its own thermoformed 16mm Elongated carries a higher USA Pickleball PBCoR rating (.44) than its 14mm Elongated (.43). Check the core material on the spec sheet before you read the thickness."),
+        ("What about 12mm or 13mm paddles?",
+         "Selkirk groups cores of about 13mm or less with power paddles: a stiffer, thinner core gives up some control for pop. Our database has models listed at 13mm (the Selkirk SLK HALO Power, also sold in 16mm) and 12.7mm and 14.3mm (the Paddletek Bantam TKO-C)."),
+        ("Can I switch thickness and keep the same paddle?",
+         f"Often, yes. Many models come in both thicknesses with the same shape and face, which ONIX says is the cleanest way to compare thickness alone. Our database has {len(th_both)} models listed in both 14mm and 16mm."),
+    ]
+    th_faq_html, th_faq_ld = faq(th_faq)
+    th_both_links = ", ".join(alink(p) for p in th_both[:8])
+    halo_p = P("SLK HALO Power")
+    thickness = f'''<h1>14mm vs 16mm pickleball paddles: what changes and which to pick</h1>
+<p class="meta">Thickness guidance from maker education pages by <a href="{TH_SLK_POWER}" target="_blank" rel="noopener">Selkirk</a>, <a href="{TH_ONIX}" target="_blank" rel="noopener">ONIX</a>, <a href="{TH_EZ}" target="_blank" rel="noopener">Eleven Zero</a> and <a href="{TH_RPM}" target="_blank" rel="noopener">RPM</a>, read {th_checked}. Weights and swing weights come from each maker's product page in our database. We don't playtest or rank paddles.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>What the number means:</b> the thickness of the core between the two faces, in millimetres. It isn't the paddle's length, width or weight class (ONIX).</li>
+<li><b>14mm, in a honeycomb core:</b> stiffer and livelier, with more pop on drives, counters and speed-ups.</li>
+<li><b>16mm, in a honeycomb core:</b> absorbs more of the ball, so it plays softer, with more touch on dinks, drops and resets (Selkirk, ONIX).</li>
+<li><b>Foam can flip it:</b> Eleven Zero says that in EPP foam paddles the 16mm is the more powerful version. Read the core material first.</li>
+<li><b>Not sure?</b> ONIX calls 16mm the safer pick for new and intermediate players.</li>
+</ul>
+<h2>Why two millimetres matter</h2>
+<p>Selkirk explains it as dwell time. The longer the ball stays on the face, the more force the paddle absorbs. A thick core has more room to absorb the ball, which adds control but takes away some of the speed it leaves with. A thin core absorbs less, so the ball comes off faster. Selkirk puts the dividing lines at roughly 13mm or less for power paddles and 16mm or more for control paddles. ONIX adds that mishits are felt more on a thinner core, while a thicker core tends to enlarge the sweet spot and cut down the sting of off-center hits.</p>
+<h2>14mm vs 16mm at a glance</h2>
+<p>This is a summary of how these makers describe a polymer honeycomb core. It's not our own test.</p>
+<div class="tbl"><table><thead><tr><th></th><th>14mm</th><th>16mm</th></tr></thead><tbody>
+<tr><th scope="row">Feel</th><td>Firmer, crisper, more feedback</td><td>Softer, more dampened</td></tr>
+<tr><th scope="row">Pop on short swings</th><td>More built-in pop</td><td>You supply more of the pace</td></tr>
+<tr><th scope="row">Soft game</th><td>Resets need softer hands</td><td>Easier dinks, drops and resets</td></tr>
+<tr><th scope="row">Off-center hits</th><td>Felt more</td><td>More forgiving</td></tr>
+<tr><th scope="row">Often suggested for</th><td>Players who win with drives, counters and speed-ups</td><td>Newer players and patient, control-first doubles players</td></tr>
+</tbody></table></div>
+<h2>Check the core material first</h2>
+<p>Most 14mm vs 16mm advice was written for polymer honeycomb cores. Eleven Zero says EPP foam runs the other way: the 16mm version plays plush, stable and more powerful, and the 14mm hits softer, with easier resets and quicker counters. RPM makes a similar case for its own thermoformed paddles, which have a foam-injected perimeter: it says the old thin-means-power rule no longer holds and that its 16mm Elongated has a higher USA Pickleball PBCoR rating (.44) than its 14mm Elongated (.43). These are makers describing their own paddles, so treat them as a reason to read the spec sheet, not as a rule for every foam paddle. More on foam builds: <a href="../best-full-foam-paddles.html">full foam paddles</a> and <a href="is-my-paddle-dead.html">core crush signs</a>.</p>
+<h2>Same paddle, two thicknesses: what makers publish</h2>
+<p>The cleanest comparison is one model sold in both thicknesses, so the shape and face stay the same. These are the models in our database whose maker lists a weight for both the 14mm and the 16mm version, copied from the maker's product page ({th_dates_txt}). Swing weight is shown only where the maker publishes it. We re-checked the JOOLA Perseus Pro V and Volair Pro 1 pages on {th_checked}, and their numbers still match.</p>
+<div class="tbl"><table><thead><tr><th>Paddle</th><th>14mm weight</th><th>16mm weight</th><th>14mm swing weight</th><th>16mm swing weight</th></tr></thead><tbody>{th_rows}</tbody></table></div>
+<p>{th_weight_line}{th_sw_line} That's what these makers publish for these models, not a law: ONIX points out that thicker doesn't automatically mean heavier, because total weight depends on the core and face together. Swing weight is explained in <a href="pickleball-swing-weight.html">pickleball swing weight</a>.</p>
+<h2>What's in our database</h2>
+<p>{th_n14} paddles in our database list a 14mm core option and {th_n16} list a 16mm option. {len(th_both)} are sold in both, including the {th_both_links}. Thinner options exist too: the {alink(halo_p)} lists {e(halo_p["core"])}, and the {alink(bantam)} lists {e(bantam["core"])}. Browse every 16mm option on the <a href="../best-16mm-paddles.html">16mm paddle filter</a>, or see how ounces and millimetres fit together in <a href="paddle-weight-and-core.html">paddle weight and core</a>.</p>
+<h2>How to choose</h2>
+<ol>
+<li><b>Find the core material.</b> Honeycomb or foam changes which way the thickness rule points (Eleven Zero).</li>
+<li><b>Start from the points you lose.</b> Eleven Zero's rule: if you lose points on resets, go to the softer option in your core (16mm in honeycomb, 14mm in EPP foam). If your drives and attacks don't finish the rally, go the other way.</li>
+<li><b>Check the weight of the exact version.</b> The table above shows the 16mm version can be listed heavier even in the same model.</li>
+<li><b>Look at shape next.</b> If you mishit on the sides, a wider face may help more than a thicker core. See <a href="how-to-choose-a-paddle.html">how to choose a paddle</a> and the <a href="../best-elongated-paddles.html">elongated paddle filter</a>.</li>
+<li><b>Feel both if you can.</b> ONIX says holding both versions of the same model is the most reliable test.</li>
+</ol>
+{money_links()}
+{th_faq_html}
+{sources([("Selkirk: The best pickleball paddles for power", TH_SLK_POWER, f"thick vs thin core, ~13mm power / ~16mm control, dwell time, read {th_checked}"),
+          ("Selkirk: Control or power, which paddle is best for you?", TH_SLK_CTRL, f"core thickness for power and control paddles, read {th_checked}"),
+          ("ONIX: 14mm vs 16mm pickleball paddles", TH_ONIX, f"what thickness measures, feel, who each fits, weight myth, read {th_checked}"),
+          ("Eleven Zero: 14mm vs 16mm pickleball paddles, the real difference", TH_EZ, f"honeycomb vs EPP and MPP foam, choosing rule, read {th_checked}"),
+          ("RPM: 16mm vs 14mm core, why the thicker paddle is now more powerful", TH_RPM, f"thermoforming argument and RPM's stated PBCoR figures for its own 14mm and 16mm Elongated, read {th_checked}")])}
+{more("guides/14mm-vs-16mm-pickleball-paddles.html")}'''
+    page("guides/14mm-vs-16mm-pickleball-paddles.html", "14mm vs 16mm Pickleball Paddles: Which Core Thickness to Pick", thickness,
+         "14mm vs 16mm pickleball paddles: how core thickness changes pop, control and feel, why foam cores can flip the rule, maker weights for both versions, and FAQs.",
+         fresh={"checked": TH_CHECKED, "pairs": [(p["brand"], p["model"], a, b, s, t) for p, a, b, s, t in th_pairs],
+                "counts": [th_n14, th_n16, len(th_both)], "faq": th_faq},
+         schema=[th_faq_ld])
 
     # ----- Tennis vs pickleball (Nov 17, 2026) -----
     # Evergreen comparison for the approved P2 target "tennis vs pickleball" (Pickleheads gap, Nov 16 pass).
