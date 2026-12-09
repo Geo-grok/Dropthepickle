@@ -6,7 +6,8 @@ labels never claim more than the data holds. Absolute extensionless hrefs work a
 Buzz story pages (buzz/*), best-X buying guides, head-to-head comparison pages and the pros, podcasts, reviews and science pages get it too.
 Paddle pages get their own brand-specific row (paddle_pages.py), and the codes, deals and tracker pages already link these, so both are skipped.
 The paddle database, pro paddles, compare, guides hub, creator and 404 pages get it too, plus Merch, Marketplace, the price index and the home page (under Top 5),
-and the paddle quiz (under the picks, Nov 30, 2026).
+and the paddle quiz (under the picks, Nov 30, 2026),
+and the holiday deals page (after the per-brand sale list, Dec 9, 2026).
 """
 import json, pathlib, re
 
@@ -26,7 +27,9 @@ CSS = (".savegear{background:var(--navy);border-radius:16px;padding:12px;margin:
        ".savegear.sgplus a{flex-basis:120px}.savegear.sgplus a.hot{flex-basis:100%}"
        ".topwrap .savegear{margin:6px 16px 0}")  # home: line up with the Top 5 cards (16px side margins)
 
-SKIP = {"guides/pickleball-gift-guide-2026.html"}  # already a shopping page full of these links
+SKIP = {"guides/pickleball-gift-guide-2026.html"}
+HOL = "deals/holiday-pickleball-deals-2026.html"
+HOL_AT = '<h2>Is that holiday price a real deal?</h2>'  # first section after the per-brand sale list  # already a shopping page full of these links
 def wants(fn):
     if fn in SKIP: return False
     if fn in ("buzz.html", "news.html", "tournaments.html") or fn.startswith(("guides/", "events/", "articles/")): return True
@@ -43,6 +46,9 @@ def wants(fn):
     if fn in ("shop.html", "community.html", "price-index.html"): return True
     # Nov 30, 2026: the paddle quiz is a social bio link (/links/*), but its only codes/tracker links were small inline intro text.
     if fn == "paddle-quiz.html": return True
+    # Dec 9, 2026: the holiday deals page (December traffic) had only small inline codes/deals links and no price tracker
+    # link above the footer; the row lands right after the brand-by-brand sale list.
+    if fn == HOL: return True
     return fn in ("paddles.html", "pro-paddles.html", "compare.html", "guides.html", "creators.html", "404.html") or fn.startswith("creators/")
 
 # Tournament-traffic pages (Worlds week) also get gift guide, Black Friday hub and Top 5 buttons.
@@ -70,6 +76,8 @@ def insert(fn, body):
     row = html(fn in PLUS)
     if fn == "paddle-quiz.html" and '<p class="disc">' in body:  # keep the 3 questions on top; the row sits right under the picks
         return body.replace('<p class="disc">', row + '<p class="disc">', 1)
+    if fn == HOL and HOL_AT in body:  # keep the sale list on top; the row sits where the list ends
+        return body.replace(HOL_AT, row + HOL_AT, 1)
     if fn in EARLY and body.startswith('<section class="pagehead">'):
         k = body.index('</section>') + len('</section>')
         return body[:k] + row + body[k:]

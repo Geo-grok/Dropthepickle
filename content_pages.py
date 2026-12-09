@@ -2449,8 +2449,8 @@ def make(page, e, fmt, PP, cur, ph):
     def th_oz(x): return f"{x:g} oz"
     def th_rng(v, unit): return (f"{v[0]:g}{unit}" if len(v) == 1 else f"{v[0]:g}{unit} to {v[-1]:g}{unit}") if v else ""
     th_rows = "".join(
-        f'<tr><th scope="row">{alink(p)}</th><td>{th_oz(a)}</td><td>{th_oz(b)}</td>'
-        f'<td>{f"{s:g}" if s is not None else "Not published"}</td><td>{f"{t:g}" if t is not None else "Not published"}</td></tr>'
+        f'<tr><th scope="row">{alink(p)}</th><td data-label="14mm weight">{th_oz(a)}</td><td data-label="16mm weight">{th_oz(b)}</td>'
+        f'<td data-label="14mm swing weight">{f"{s:g}" if s is not None else "Not published"}</td><td data-label="16mm swing weight">{f"{t:g}" if t is not None else "Not published"}</td></tr>'
         for p, a, b, s, t in th_pairs)
     th_dates = sorted({str(p.get("checked") or th_retrieved) for p, *_r in th_pairs})
     th_dates_txt = " and ".join(fmt(d) for d in th_dates if d)
@@ -2501,7 +2501,7 @@ def make(page, e, fmt, PP, cur, ph):
 <p>Most 14mm vs 16mm advice was written for polymer honeycomb cores. Eleven Zero says EPP foam runs the other way: the 16mm version plays plush, stable and more powerful, and the 14mm hits softer, with easier resets and quicker counters. RPM makes a similar case for its own thermoformed paddles, which have a foam-injected perimeter: it says the old thin-means-power rule no longer holds and that its 16mm Elongated has a higher USA Pickleball PBCoR rating (.44) than its 14mm Elongated (.43). These are makers describing their own paddles, so treat them as a reason to read the spec sheet, not as a rule for every foam paddle. More on foam builds: <a href="../best-full-foam-paddles.html">full foam paddles</a> and <a href="is-my-paddle-dead.html">core crush signs</a>.</p>
 <h2>Same paddle, two thicknesses: what makers publish</h2>
 <p>The cleanest comparison is one model sold in both thicknesses, so the shape and face stay the same. These are the models in our database whose maker lists a weight for both the 14mm and the 16mm version, copied from the maker's product page ({th_dates_txt}). Swing weight is shown only where the maker publishes it. We re-checked the JOOLA Perseus Pro V and Volair Pro 1 pages on {th_checked}, and their numbers still match.</p>
-<div class="tbl"><table><thead><tr><th>Paddle</th><th>14mm weight</th><th>16mm weight</th><th>14mm swing weight</th><th>16mm swing weight</th></tr></thead><tbody>{th_rows}</tbody></table></div>
+<div class="tbl stk"><table><thead><tr><th>Paddle</th><th>14mm weight</th><th>16mm weight</th><th>14mm swing weight</th><th>16mm swing weight</th></tr></thead><tbody>{th_rows}</tbody></table></div>
 <p>{th_weight_line}{th_sw_line} That's what these makers publish for these models, not a law: ONIX points out that thicker doesn't automatically mean heavier, because total weight depends on the core and face together. Swing weight is explained in <a href="pickleball-swing-weight.html">pickleball swing weight</a>.</p>
 <h2>What's in our database</h2>
 <p>{th_n14} paddles in our database list a 14mm core option and {th_n16} list a 16mm option. {len(th_both)} are sold in both, including the {th_both_links}. Thinner options exist too: the {alink(halo_p)} lists {e(halo_p["core"])}, and the {alink(bantam)} lists {e(bantam["core"])}. Browse every 16mm option on the <a href="../best-16mm-paddles.html">16mm paddle filter</a>, or see how ounces and millimetres fit together in <a href="paddle-weight-and-core.html">paddle weight and core</a>.</p>

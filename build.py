@@ -289,6 +289,20 @@ CSS += """
 /* <=360px phones: the header row (wordmark + menu + Join free) is ~375px wide; drop the small header mascot so Join free stays on screen. Text keeps its size. */
 @media(max-width:360px){.bar>.logo picture,.bar>.logo img{display:none}.bar>.logo{min-height:44px;align-items:center}.bar{padding-left:6px;padding-right:6px}}
 """
+# Mobile UX (2026-12-09): 4+ column data tables marked .tbl.stk (first: the 14mm vs 16mm same-model table, 5 columns, 462px wide)
+# were cut off on 375px phones, hiding the swing weight columns behind a sideways scroll. On phones each row becomes a small card:
+# the paddle name on top, then one "label: value" line per column (labels from data-label). Header row is kept for screen readers
+# but visually hidden. Text stays 16px; desktop is unchanged.
+CSS += """
+@media(max-width:720px){
+.tbl.stk table,.tbl.stk tbody,.tbl.stk tr{display:block;width:100%}
+.tbl.stk thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tbl.stk tbody tr{padding:.5rem .9rem .6rem;border-bottom:1px solid var(--line)}.tbl.stk tbody tr:last-child{border-bottom:0}
+.tbl.stk tbody th{display:block;padding:0;border:0;font-size:1rem}.tbl.stk tbody th a{min-height:48px}
+.tbl.stk tbody td{display:flex;justify-content:space-between;gap:1rem;padding:.35rem 0;border:0;font-size:1rem}
+.tbl.stk tbody td::before{content:attr(data-label);color:var(--mut);font-weight:600}
+}
+"""
 # Mobile UX pass (2026-11-04): phone-only (<=720px). Event-week strip text was 14-15px and cut off with "..." on 320-390px phones
 # (incl. the Volair code discount at 320px); now 16px and wraps instead. Thumb-size (44px) hit areas for the brand-page Shop link,
 # code chips, breadcrumbs and Buzz "watch" links. Sizes only grow; no copy, price or link changes.
