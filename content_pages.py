@@ -32,6 +32,7 @@ GUIDES = [
     ("guides/how-to-dink.html", "How to dink"),
     ("guides/paddle-weight-and-core.html", "Paddle weight and core"),
     ("guides/14mm-vs-16mm-pickleball-paddles.html", "14mm vs 16mm pickleball paddles"),
+    ("guides/usap-approved-paddles.html", "USA Pickleball approved paddles"),
     ("guides/is-my-paddle-dead.html", "Is my paddle dead? Core crush signs"),
     ("guides/pickleball-rules-cheat-sheet-2026.html", "Pickleball rules cheat sheet 2026"),
     ("guides/how-to-read-dupr-ratings.html", "How to read DUPR ratings"),
@@ -173,7 +174,7 @@ def make(page, e, fmt, PP, cur, ph):
 <h2>4. Check the weight</h2>
 <p>Makers that publish a weight in our files land between {light[0]:.1f} oz ({alink(light[2])}) and {heavy[1]:.1f} oz ({alink(heavy[2])}{", maker price in AUD" if heavy[2]["currency"] != "USD" else ""}). Lighter published weights are easier to swing at the kitchen. Heavier published weights put more mass behind the ball and can feel slower in a fast exchange. Some makers leave weight blank. If it is blank on the paddle page, we do not guess it.</p>
 <h2>5. Read one spec page before you buy</h2>
-<p>Open the <a href="../paddles.html">paddle database</a> or <a href="../compare.html">compare two paddles</a> from the same brand. Each paddle page repeats the maker's core, shape, weight, and latest checked price, and links to the maker's product page. Before you buy, measure your hand with our <a href="pickleball-grip-size.html">grip size guide</a>.</p>
+<p>Open the <a href="../paddles.html">paddle database</a> or <a href="../compare.html">compare two paddles</a> from the same brand. Each paddle page repeats the maker's core, shape, weight, and latest checked price, and links to the maker's product page. Before you buy, measure your hand with our <a href="pickleball-grip-size.html">grip size guide</a>. Playing sanctioned tournaments? Check the model on the official list first: see <a href="usap-approved-paddles.html">USA Pickleball approved paddles</a>.</p>
 {faq_html}
 {more("guides/how-to-choose-a-paddle.html")}'''
     page("guides/how-to-choose-a-paddle.html", "How to choose a pickleball paddle", choose,
@@ -2526,6 +2527,115 @@ def make(page, e, fmt, PP, cur, ph):
          fresh={"checked": TH_CHECKED, "pairs": [(p["brand"], p["model"], a, b, s, t) for p, a, b, s, t in th_pairs],
                 "counts": [th_n14, th_n16, len(th_both)], "faq": th_faq},
          schema=[th_faq_ld])
+
+    # ----- USA Pickleball approved paddles (Dec 9, 2026) -----
+    # Evergreen explainer for the Growth-approved P2 target "usa pickleball approved paddles" (PickleTip gap, Nov 30 pass),
+    # with the Dec 8 PPA/MLP blackout-paddle change as the news hook. Every rule and date below was read on the linked
+    # page on AP_CHECKED. We link the official lists and never say whether any specific paddle is approved.
+    # The USA Pickleball Equipment Standards Manual PDF returned a captcha page on Dec 9, so nothing here cites it.
+    AP_CHECKED = "2026-12-09"
+    ap_checked = _dt.date.fromisoformat(AP_CHECKED).strftime("%B %-d, %Y")
+    AP_USAP_EQ = "https://equipment.usapickleball.org/"
+    AP_USAP_LIST = "https://equipment.usapickleball.org/paddle-list/"
+    AP_UPAA_LIST = "https://upaa.unitedpickleball.com/approved-paddles/"
+    AP_UPAA_DELISTED = "https://upaa.unitedpickleball.com/de-listed-paddles/"
+    AP_UPAA_REPORT = "https://upaa.unitedpickleball.com/report-paddle/"
+    AP_UPAA_FAQ = "https://upaa.unitedpickleball.com/about-us/"
+    AP_UPAA_BLACKOUT = "https://upaa.unitedpickleball.com/update-blackout-paddles/"
+    AP_WPM_BLACKOUT = "https://worldpickleballmagazine.com/ppa-mlp-paddle-broadcast-media-license-blackout-paddles-2027/"
+    AP_WPM_EUROPE = "https://worldpickleballmagazine.com/ppa-europe-upa-a-paddle-certification-usap-stamp-loophole/"
+    AP_WPM_VIETNAM = "https://worldpickleballmagazine.com/vietnam-national-games-pickleball-approved-sticker-forfeit-cand-four-golds/"
+    AP_BAD = "https://www.badpickleball.com/news/2026-12-08"
+    def ap_x(url, label): return f'<a href="{url}" target="_blank" rel="noopener">{label}</a>'
+    ap_faq = [
+        ("Where is the USA Pickleball approved paddle list?",
+         "On USA Pickleball's equipment site, equipment.usapickleball.org, under Approved Paddles. You can search it by brand name, model name, or both, and click a result for that paddle's details. The 2026 USA Pickleball rulebook says the complete list of approved paddles is posted there."),
+        ("Is my paddle approved if it has the USA Pickleball Approved stamp?",
+         "Not on the stamp alone. Rule 18.A of the 2026 rulebook says players must confirm that their paddle is approved and listed on the USA Pickleball Approved Paddle List. Search the list for your exact brand and model, not just the brand, because one brand can have models with different status."),
+        ("What is the difference between USAP approved and UPA-A approved paddles?",
+         "They are two separate certifications with two separate lists. USA Pickleball approval covers USA Pickleball sanctioned play. UPA-A is the testing body of the United Pickleball Association, which runs the PPA Tour and Major League Pickleball, and its certification is what professionals need at those events. UPA-A's FAQ says the two certifications are not the same."),
+        ("Do amateurs need a UPA-A certified paddle at PPA events?",
+         "No. UPA-A's FAQ says UPA-A certification is not required for amateur play, and that USA Pickleball approved paddles, even without UPA-A certification, are still permitted at all UPA-A amateur events."),
+        ("What are blackout paddles?",
+         "On the UPA-A approved list, a Blackout Only marking means the paddle must be used in a blacked-out version at professional PPA and MLP events. World Pickleball Magazine explains that this let a brand without a commercial deal with the tours get a certified paddle into pro play with its branding blacked out."),
+        ("What changes for blackout paddles in 2027?",
+         "UPA-A posted on December 8, 2026 that the PPA Tour and MLP will end the Blackout Paddle Program on January 1, 2027. From then, a paddle in US professional play must be on the UPA-A Approved Paddle List, and its maker must hold a PPA/MLP Broadcast & Media License or be an official PPA or MLP sponsor. Pro play in Asia, Australia, Canada and Europe follows on April 5, 2027. Blackout paddles already on the list or submitted by December 31, 2026 are grandfathered through 2027."),
+        ("What happens if my paddle is not approved at a USA Pickleball tournament?",
+         "Under Rule 18.A of the 2026 rulebook: found before the match, you switch to a compliant paddle with no penalty. Found during the match, a match forfeit is imposed. Found after the match, the result stands."),
+        ("Can I still play with a paddle that is not on the list?",
+         "In recreational play, yes. USA Pickleball's equipment FAQ says decertification only applies to sanctioned tournament play and that players can still use those paddles for recreational play."),
+    ]
+    ap_faq_html, ap_faq_ld = faq(ap_faq)
+    approved = f'''<h1>USA Pickleball approved paddles: how to check the USAP and UPA-A lists</h1>
+<p class="meta">Rules from the 2026 USA Pickleball rulebook, USA Pickleball's equipment site and UPA-A's own pages, plus the December 8, 2026 PPA/MLP blackout-paddle change. All read {ap_checked}. We link the official lists and don't say whether any paddle is approved: check the list yourself.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>Two lists, two jobs.</b> The {ap_x(AP_USAP_LIST, "USA Pickleball (USAP) approved paddle list")} covers USA Pickleball sanctioned play. The {ap_x(AP_UPAA_LIST, "UPA-A certified paddles list")} covers professional play at PPA Tour and Major League Pickleball (MLP) events.</li>
+<li><b>The list counts, not the logo.</b> The 2026 rulebook says players must confirm their paddle is listed on the USA Pickleball Approved Paddle List. Search your exact brand and model.</li>
+<li><b>Amateurs at PPA events:</b> UPA-A says USAP approved paddles are still allowed at all UPA-A amateur events.</li>
+<li><b>Pros from January 1, 2027:</b> the PPA Tour and MLP end the Blackout Paddle Program. A pro paddle must be on the UPA-A list, and its maker needs a PPA/MLP Broadcast &amp; Media License or an official sponsorship (Asia, Australia, Canada and Europe from April 5, 2027).</li>
+<li><b>Rec play:</b> no list applies. USA Pickleball says decertification only affects sanctioned tournament play.</li>
+</ul>
+<h2>USAP approved vs UPA-A certified</h2>
+<p>USA Pickleball is the governing body behind the official rulebook. Its {ap_x(AP_USAP_EQ, "equipment site")} hosts the approved paddle and ball lists and the manufacturer submission process. It says it has tested pickleball equipment since 2010, using Element U.S. Space &amp; Defense as its third-party lab.</p>
+<p>UPA-A is the regulator set up by the United Pickleball Association, the parent company of the PPA Tour and MLP. Its {ap_x(AP_UPAA_FAQ, "FAQ")} says UPA-A certification is not the same as USA Pickleball certification. UPA-A tests performance directly: its lab partner Pickle Pro Labs measures coefficient of restitution, which UPA-A calls Paddle Efficiency Factor (PEF), capped at .385 new and .405 after an accelerated break-in, and spin, capped at 2,100 RPM. A UPA-A certification lasts 24 months from approval.</p>
+<div class="tbl"><table><thead><tr><th></th><th>USA Pickleball (USAP)</th><th>UPA-A</th></tr></thead><tbody>
+<tr><th scope="row">Covers</th><td>USA Pickleball sanctioned play</td><td>Professional divisions at UPA-A events (PPA Tour, PPA Challengers, MLP and more)</td></tr>
+<tr><th scope="row">Official list</th><td>{ap_x(AP_USAP_LIST, "Approved Paddle List")}</td><td>{ap_x(AP_UPAA_LIST, "UPA-A Certified Paddles List")} and {ap_x(AP_UPAA_DELISTED, "De-Listed Paddles")}</td></tr>
+<tr><th scope="row">Mark on the paddle</th><td>"USA Pickleball Approved" seal or text treatment (Rule 3.D.1)</td><td>The "UPA PRO CERTIFIED" stamp, plus brand, model name and model number on the face</td></tr>
+<tr><th scope="row">Amateurs at PPA events</th><td>Allowed if currently on the USAP list</td><td>Also allowed</td></tr>
+</tbody></table></div>
+<p>This is a summary of each body's own published rules, read {ap_checked}. It's not a judgment on which test is better.</p>
+<h2>How to check if your paddle is approved</h2>
+<ol>
+<li><b>Find the exact model.</b> Read the brand, model name and, if printed, the model number on the paddle face. Thickness counts: makers often sell 14mm and 16mm versions of one model (see <a href="14mm-vs-16mm-pickleball-paddles.html">14mm vs 16mm paddles</a>), and UPA-A says paddles with physical differences such as thickness must each be certified.</li>
+<li><b>Search the USAP list.</b> On the {ap_x(AP_USAP_LIST, "Approved Paddle List")}, search by brand and/or model. USA Pickleball suggests typing only the first few letters if a search comes back empty, then clicking the result for details.</li>
+<li><b>For pro events, search the UPA-A list too.</b> UPA-A's FAQ says to search its {ap_x(AP_UPAA_LIST, "Approved Paddle List")} by model and model number, and to check the {ap_x(AP_UPAA_DELISTED, "De-Listed Paddles")} page for models that have been removed. It also has a {ap_x(AP_UPAA_REPORT, "Report Paddle")} form.</li>
+<li><b>Check the paddle itself.</b> Rule 3.D.5 bans holes, cracks or delamination that break the surface, rough texturing and sandpaper-like features. Rule 3.D.6 lists the only alterations allowed, such as edge guard tape, weighted tape and grip changes. UPA-A says to retire a paddle that cracks, crunches when you squeeze the face, or rattles. More on worn paddles: <a href="is-my-paddle-dead.html">core crush signs</a>.</li>
+<li><b>Check again before a big event.</b> Lists change. USA Pickleball's FAQ says paddles can be decertified if they stop meeting the conditions of certification, and a paddle must comply throughout its whole lifecycle.</li>
+</ol>
+<h2>What happens with a non-approved paddle in a tournament</h2>
+<p>Rule 18.A of the {ap_x(RULES, "2026 USA Pickleball rulebook")} puts the check on the player, and the penalty depends on timing:</p>
+<ul>
+<li><b>Before the match:</b> switch to a compliant paddle. No penalty (18.A.1).</li>
+<li><b>During the match:</b> a match forfeit is imposed (18.A.2).</li>
+<li><b>After the match:</b> the result stands (18.A.3).</li>
+</ul>
+<p>Paddles made before the seal or text requirement must still be on the approved list for sanctioned play (Rule 3.D.1).</p>
+<h2>Why the sticker isn't enough: the Vietnam forfeit</h2>
+<p>On December 9, 2026, a paddle check decided a women's doubles semifinal at Vietnam's National Sports Games. {ap_x(AP_WPM_VIETNAM, "World Pickleball Magazine reports")} that every paddle at the event had to pass a check and carry the Games' own APPROVED sticker. Referees found that the sticker on one Hải Phòng paddle had come from another paddle that had passed the check, and ruled the pair beaten 0-11, 0-11. The outlets that covered it disagree on the score when play stopped, so we don't give one. {ap_x(AP_BAD, "Bad Pickleball")} also reports the semifinal was awarded after the inspection found the equipment did not meet the rules.</p>
+<p>The lesson carries over: a mark shows that some paddle passed, not that yours did. UPA-A's FAQ makes the same point. It says it found non-certified paddles sold in Vietnam in April 2026 bearing or implying UPA-A certification, and that only paddles on its list are certified.</p>
+<h2>2027: PPA and MLP end the Blackout Paddle Program</h2>
+<p>On December 8, 2026, UPA-A posted an {ap_x(AP_UPAA_BLACKOUT, "update on blackout paddles")} headed "Per PPA &amp; MLP". On the UPA-A list, a "Blackout Only" marking means the paddle must be used blacked out at pro PPA and MLP events. {ap_x(AP_WPM_BLACKOUT, "World Pickleball Magazine")} explains that this let a brand without a commercial relationship with the tours get a certified paddle into pro play with its branding blacked out.</p>
+<p>From January 1, 2027, the post says, paddles in professional competition in the USA must:</p>
+<ol>
+<li>Meet UPA-A certification requirements and appear on the UPA-A Approved Paddle List.</li>
+<li>Come from a manufacturer that holds a valid PPA/MLP Broadcast &amp; Media License or is an official sponsor of the PPA Tour or MLP.</li>
+</ol>
+<p>It applies to all levels of pro competition, including PPA Tour events, PPA Qualifiers, PPA Challengers and MLP. Pro play in Asia, Australia, Canada and Europe gets the same requirements from April 5, 2027.</p>
+<p><b>Grandfathering:</b> blackout paddles already on the UPA-A list, or submitted for certification by December 31, 2026, can be used in pro play through all of 2027 without a license or sponsorship. New models submitted from January 1, 2027 that aren't covered need the license or sponsorship.</p>
+<p>World Pickleball Magazine counted the UPA-A list on the morning of December 9: 294 paddle entries from 49 brands, with 65 entries from 24 brands marked Blackout Only. That's their snapshot. The list changes, so check it yourself. None of this changes amateur play: UPA-A's FAQ says amateurs at its events can still use USA Pickleball approved paddles on the current list.</p>
+<h2>PPA Europe: UPA-A paddles for pros from January 1</h2>
+<p>UPA-A's FAQ says that through December 31, 2026, any paddle on the USA Pickleball approved list is eligible at every level of PPA Europe, pro included. From January 1, 2027, UPA-A certification is required for all PPA Europe professional play. It also says paddles with the interim "UPA-A" stamp won't be eligible for pro competition at UPA-A events in 2027. {ap_x(AP_WPM_EUROPE, "World Pickleball Magazine")} covers what that means for European pros. Amateurs are not affected.</p>
+<h2>Shopping for a tournament paddle</h2>
+<p>Before you buy, look the exact model up on the list for the events you play. Then compare specs in the <a href="../paddles.html">paddle database</a>, read <a href="how-to-choose-a-paddle.html">how to choose a paddle</a> and <a href="paddle-weight-and-core.html">paddle weight and core</a>, or see what the pros use on <a href="../pro-paddles.html">pro paddles</a>. New to tournaments? Start with the <a href="pickleball-rules-for-beginners.html">rules for beginners</a> and the <a href="pickleball-rules-cheat-sheet-2026.html">2026 rules cheat sheet</a>.</p>
+{money_links()}
+{ap_faq_html}
+{sources([("USA Pickleball: 2026 Official Rulebook", RULES, f"Rule 3.D paddle specifications, 3.D.1 seal, 3.D.5 surface features, 3.D.6 alterations, 18.A non-compliant paddles, read {ap_checked}"),
+          ("USA Pickleball: Approved Paddle List", AP_USAP_LIST, f"official list and search instructions, read {ap_checked}"),
+          ("USA Pickleball: Approved Equipment (equipment FAQ)", AP_USAP_EQ, f"testing since 2010, Element lab, decertification, lifecycle compliance, rec play, read {ap_checked}"),
+          ("UPA-A: Certified Paddles List", AP_UPAA_LIST, f"official list and Blackout Only key, read {ap_checked}"),
+          ("UPA-A: About us and FAQ", AP_UPAA_FAQ, f"USAP vs UPA-A, amateur rule, PEF and spin limits, pro eligibility, PPA Europe, interim stamp, how to check, read {ap_checked}"),
+          ("UPA-A: Update Blackout Paddles (December 8, 2026)", AP_UPAA_BLACKOUT, f"2027 requirements, April 5 date, grandfathering, read {ap_checked}"),
+          ("World Pickleball Magazine: PPA and MLP end blackout paddles (December 9, 2026)", AP_WPM_BLACKOUT, f"what blackout meant, list count, read {ap_checked}"),
+          ("World Pickleball Magazine: PPA Europe UPA-A paddle rule (December 8, 2026)", AP_WPM_EUROPE, f"January 1 PPA Europe change, read {ap_checked}"),
+          ("World Pickleball Magazine: Vietnam National Games sticker forfeit (December 9, 2026)", AP_WPM_VIETNAM, f"moved APPROVED sticker, 0-11, 0-11 ruling, read {ap_checked}"),
+          ("Bad Pickleball: News, December 8, 2026", AP_BAD, f"blackout phase-out summary and the Vietnam paddle ruling, read {ap_checked}")])}
+{more("guides/usap-approved-paddles.html")}'''
+    page("guides/usap-approved-paddles.html", "USA Pickleball Approved Paddles: USAP vs UPA-A Lists", approved,
+         "How to check if your paddle is USA Pickleball (USAP) or UPA-A approved, why the stamp alone isn't proof, and the PPA/MLP blackout paddle change for 2027.",
+         fresh={"checked": AP_CHECKED, "faq": ap_faq},
+         schema=[ap_faq_ld])
 
     # ----- Tennis vs pickleball (Nov 17, 2026) -----
     # Evergreen comparison for the approved P2 target "tennis vs pickleball" (Pickleheads gap, Nov 16 pass).
