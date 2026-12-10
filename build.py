@@ -375,6 +375,28 @@ table,caption,.meta,.note,.disc,.codewarn,.ccard .ccond,.ccard .cmeta,.pcard .br
 .tcard p a{display:inline-flex;align-items:center;min-height:44px}
 }
 """
+# Dec 10 mobile tap targets 44px -> 48px: every phone tap target the earlier passes sized to 44px (header menu + Join free,
+# top tabs, footer links, code-page links and Shop buttons, FAQ questions, link-list rows, table links, See-all links, event
+# links, holiday callout, Volair page, signup, event 'Next up' links) is now at least 48px tall on phones (Android/Material's 48dp guidance).
+# Padding-based hit areas on card titles, breadcrumbs and Buzz watch links grow 12px -> 14px with matching negative margin,
+# so text layout doesn't move. The header row is also made to fit (see Header fit below).
+# Phone widths only (<=720px); desktop, copy, links and the event-week strip are unchanged.
+CSS += """
+@media(max-width:720px){
+footer a:not(.logo),.btn.sm.join,.tabs a,.top5 .go,.seemore,.topwrap .seemore,.cshop,.ccard .cshop,.owncode .cshop,.faq summary,.twitter-tweet>a,
+.codes-best a,.ccard .cmeta a,.cbrand h2 a,.cbrand .meta a,#own-codes .meta a,.disc a,.owncode .owndisc a,.tapl a,ul.ll a,.ll1 a,article p.watch a,
+main table td a,main table th a,.socials .btn.sm,ul.vol li>a[rel~=sponsored],#signup .btn,#signup input[type=email],.tcard p a,main p.watch a,.holi .holia,.vrow h3 a,.vrow .vlinks a{min-height:48px}
+main p.watch a{display:inline-flex;align-items:center}
+.seemore,.topwrap .seemore{min-width:48px}
+.burger{width:48px;height:48px}
+.card h3 a,.top5 .bd h3 a,.card div.meta a,.crumbs a,.buzzcard .watch a,ul.vol b>a{padding:14px 0;margin:-14px 0}
+}
+@media(max-width:360px){.bar>.logo{min-height:48px}}
+/* Header fit: on 361-405px phones (375px and 390-393px iPhones) the header row was ~398px wide, so the neon "Join free"
+   button ran off the right edge ("Join fre" at 375px); on 320-340px phones it ran over by up to 15px. Header wordmark goes 26px -> 22px
+   and the header mascot 52px -> 40px on these widths only, so the whole button shows. Footer logo unchanged. */
+@media(max-width:405px){.bar>.logo img{width:40px;height:40px}.bar>.logo b{font-size:22px}}
+"""
 _FB = {"Inter": "Inter Fallback", "Oswald": "Oswald Fallback", '"Bebas Neue"': "Bebas Neue Fallback", "Anton": "Anton Fallback"}
 def _with_fallbacks(css):
     # insert the metric-matched fallback right after each web font in every font/font-family stack
