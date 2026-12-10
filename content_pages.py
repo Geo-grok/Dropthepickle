@@ -33,6 +33,7 @@ GUIDES = [
     ("guides/paddle-weight-and-core.html", "Paddle weight and core"),
     ("guides/14mm-vs-16mm-pickleball-paddles.html", "14mm vs 16mm pickleball paddles"),
     ("guides/usap-approved-paddles.html", "USA Pickleball approved paddles"),
+    ("guides/franklin-whip-paddle.html", "Franklin WHIP paddle"),
     ("guides/is-my-paddle-dead.html", "Is my paddle dead? Core crush signs"),
     ("guides/pickleball-rules-cheat-sheet-2026.html", "Pickleball rules cheat sheet 2026"),
     ("guides/how-to-read-dupr-ratings.html", "How to read DUPR ratings"),
@@ -2499,7 +2500,7 @@ def make(page, e, fmt, PP, cur, ph):
 <tr><th scope="row">Often suggested for</th><td>Players who win with drives, counters and speed-ups</td><td>Newer players and patient, control-first doubles players</td></tr>
 </tbody></table></div>
 <h2>Check the core material first</h2>
-<p>Most 14mm vs 16mm advice was written for polymer honeycomb cores. Eleven Zero says EPP foam runs the other way: the 16mm version plays plush, stable and more powerful, and the 14mm hits softer, with easier resets and quicker counters. RPM makes a similar case for its own thermoformed paddles, which have a foam-injected perimeter: it says the old thin-means-power rule no longer holds and that its 16mm Elongated has a higher USA Pickleball PBCoR rating (.44) than its 14mm Elongated (.43). These are makers describing their own paddles, so treat them as a reason to read the spec sheet, not as a rule for every foam paddle. More on foam builds: <a href="../best-full-foam-paddles.html">full foam paddles</a> and <a href="is-my-paddle-dead.html">core crush signs</a>.</p>
+<p>Most 14mm vs 16mm advice was written for polymer honeycomb cores. Eleven Zero says EPP foam runs the other way: the 16mm version plays plush, stable and more powerful, and the 14mm hits softer, with easier resets and quicker counters. RPM makes a similar case for its own thermoformed paddles, which have a foam-injected perimeter: it says the old thin-means-power rule no longer holds and that its 16mm Elongated has a higher USA Pickleball PBCoR rating (.44) than its 14mm Elongated (.43). These are makers describing their own paddles, so treat them as a reason to read the spec sheet, not as a rule for every foam paddle. Franklin's new EPP foam <a href="franklin-whip-paddle.html">WHIP paddle</a> is one example sold in both thicknesses. More on foam builds: <a href="../best-full-foam-paddles.html">full foam paddles</a> and <a href="is-my-paddle-dead.html">core crush signs</a>.</p>
 <h2>Same paddle, two thicknesses: what makers publish</h2>
 <p>The cleanest comparison is one model sold in both thicknesses, so the shape and face stay the same. These are the models in our database whose maker lists a weight for both the 14mm and the 16mm version, copied from the maker's product page ({th_dates_txt}). Swing weight is shown only where the maker publishes it. We re-checked the JOOLA Perseus Pro V and Volair Pro 1 pages on {th_checked}, and their numbers still match.</p>
 <div class="tbl stk"><table><thead><tr><th>Paddle</th><th>14mm weight</th><th>16mm weight</th><th>14mm swing weight</th><th>16mm swing weight</th></tr></thead><tbody>{th_rows}</tbody></table></div>
@@ -2636,6 +2637,84 @@ def make(page, e, fmt, PP, cur, ph):
          "How to check if your paddle is USA Pickleball (USAP) or UPA-A approved, why the stamp alone isn't proof, and the PPA/MLP blackout paddle change for 2027.",
          fresh={"checked": AP_CHECKED, "faq": ap_faq},
          schema=[ap_faq_ld])
+
+    # ----- Franklin WHIP paddle (Dec 10, 2026) -----
+    # Growth-approved P1 target "franklin whip paddle" (Nov 30 pass). Launched Dec 9, 2026 (The Dink). Specs, price,
+    # approvals and tech copied from Franklin's own WHIP page; lab numbers and verdicts attributed to Pickleball Effect;
+    # launch history from The Dink. All read FW_CHECKED. Not in data/paddles.json, so no catalog links or price tracking.
+    # No codes are claimed to work on the WHIP; the Franklin code page is linked as-is.
+    FW_CHECKED = "2026-12-10"
+    fw_checked = _dt.date.fromisoformat(FW_CHECKED).strftime("%B %-d, %Y")
+    FW_FRANKLIN = "https://franklinsports.com/whip"
+    FW_DINK = "https://www.thedinkpickleball.com/franklin-whip-paddle-anna-leigh-waters/"
+    FW_PE_H14 = "https://pickleballeffect.com/paddles/franklin-whip-hybrid-14/"
+    FW_PE_E14 = "https://pickleballeffect.com/paddles/franklin-whip-elongated-14/"
+    FW_PE_E16 = "https://pickleballeffect.com/paddles/franklin-whip-elongated-16/"
+    FW_SPECS = [  # (version, size, weight, maker swing weight, maker twist weight) from Franklin's WHIP page
+        ("Hybrid 14mm", '16.4" x 7.5"', "7.6-8.0 oz", "111-112", "5.5"),
+        ("Elongated 14mm", '16.4" x 7.6"', "7.6-8.0 oz", "112-113", "5.6"),
+        ("Elongated 16mm", '16.4" x 7.6"', "7.8-8.1 oz", "117-118", "5.9"),
+    ]
+    FW_LAB = [  # (version, PE URL, static weight, swing weight, twist weight, spin RPM) from Pickleball Effect's test units
+        ("Hybrid 14mm", FW_PE_H14, "7.65 oz", "108", "5.52", "2,231"),
+        ("Elongated 14mm", FW_PE_E14, "7.84 oz", "117", "5.78", "2,218"),
+        ("Elongated 16mm", FW_PE_E16, "8 oz", "118", "6.00", "2,240"),
+    ]
+    fw_spec_rows = "".join(f'<tr><th scope="row">{e(v)}</th><td>{e(s)}</td><td>{e(w)}</td><td>{e(sw)}</td><td>{e(tw)}</td><td>5.7"</td><td>4.1"</td></tr>' for v, s, w, sw, tw in FW_SPECS)
+    fw_lab_rows = "".join(f'<tr><th scope="row"><a href="{u}" target="_blank" rel="noopener">{e(v)}</a></th><td>{e(w)}</td><td>{e(sw)}</td><td>{e(tw)}</td><td>{e(r)}</td></tr>' for v, u, w, sw, tw, r in FW_LAB)
+    fw_faq = [
+        ("Is the Franklin WHIP Anna Leigh Waters' paddle?",
+         "Yes. Franklin says the WHIP Series was built with Anna Leigh Waters and shaped by her testing. The Dink reports it is the blacked-out \"question mark\" paddle she has played since the 2026 MLP Finals in August, and that she plays the Hybrid 14mm."),
+        ("When did the Franklin WHIP come out?",
+         "It went on sale on December 9, 2026, according to The Dink. The same three versions had appeared on the UPA-A approved list in mid-August."),
+        ("How much does the Franklin WHIP cost?",
+         f"Franklin's WHIP page lists $259.99, and The Dink reports all three versions list at that price. When we checked Franklin's page on {fw_checked}, it showed the paddle as sold out."),
+        ("Is the Franklin WHIP USA Pickleball approved?",
+         "Franklin says all three versions (Hybrid 14mm, Elongated 14mm and Elongated 16mm) are approved by USA Pickleball and the United Pickleball Association. Check your exact model on the official list before a sanctioned event."),
+        ("Which Franklin WHIP should I get, 14mm or 16mm?",
+         "The WHIP has an EPP foam core, so the usual rule that 16mm plays softer may not hold. Pickleball Effect called the Elongated 16mm the most playable of the three in its tests, with a more consistent response across the face than the 14mm versions. It found the Hybrid 14mm quick with excellent spin but a small sweet spot."),
+        ("How much does the Franklin WHIP weigh?",
+         "Franklin lists 7.6-8.0 oz for the Hybrid 14mm and Elongated 14mm, and 7.8-8.1 oz for the Elongated 16mm. Pickleball Effect's test units weighed 7.65 oz, 7.84 oz and 8 oz."),
+        ("Is there a Franklin WHIP discount code?",
+         "We list the Franklin codes that creators publish on our Franklin discount code page, but we have not confirmed that any of them work on the WHIP. Check the code's terms at checkout."),
+    ]
+    fw_faq_html, fw_faq_ld = faq(fw_faq)
+    whip = f'''<h1>Franklin WHIP paddle: price, specs and which version to pick</h1>
+<p class="meta">Specs, price and approvals from <a href="{FW_FRANKLIN}" target="_blank" rel="noopener">Franklin's WHIP page</a>. Launch details from <a href="{FW_DINK}" target="_blank" rel="noopener">The Dink</a>. Lab numbers from Pickleball Effect. All read {fw_checked}. We don't playtest or rank paddles.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>What it is:</b> Franklin's new foam-core paddle line, built with Anna Leigh Waters. The Dink reports it is her "question mark" paddle from the 2026 MLP Finals.</li>
+<li><b>On sale:</b> December 9, 2026 (The Dink).</li>
+<li><b>Price:</b> $259.99 on Franklin's page. It showed <b>sold out</b> when we checked on {fw_checked}.</li>
+<li><b>Versions:</b> Hybrid 14mm, Elongated 14mm and Elongated 16mm. The Dink reports Waters plays the Hybrid.</li>
+<li><b>Approved:</b> Franklin says all three are approved by USA Pickleball and the United Pickleball Association.</li>
+</ul>
+<h2>What's inside</h2>
+<p>Franklin describes four parts. <b>WHIPCORE</b> is a Japanese "TRI-BLEND" EPP foam core. <b>WHIPFLEX</b> is the face, which combines T700 carbon fiber with fiberglass layers. <b>WHIPCLOSURE</b> is the edge construction that works with the core. <b>GRITLOCK</b> is a textured surface for spin. Each paddle also has an NFC chip in the butt cap: tap it with a phone to register the paddle, check that it's genuine and activate the warranty. The Dink notes this is a big change from Franklin's C45 line, which uses a polypropylene honeycomb core.</p>
+<h2>Franklin WHIP specs</h2>
+<p>As listed on Franklin's WHIP page, {fw_checked}. Swing and twist weights are Franklin's figures.</p>
+<div class="tbl"><table><thead><tr><th>Version</th><th>Length x width</th><th>Weight</th><th>Swing weight</th><th>Twist weight</th><th>Handle</th><th>Grip</th></tr></thead><tbody>{fw_spec_rows}</tbody></table></div>
+<h2>What Pickleball Effect measured</h2>
+<p>Pickleball Effect (Braydon Unsicker) lab-tests paddles. These are its numbers for its own test units, which can differ from Franklin's ranges. Its Hybrid 14mm, for example, measured a swing weight of 108, below Franklin's listed 111-112.</p>
+<div class="tbl"><table><thead><tr><th>Version</th><th>Static weight</th><th>Swing weight</th><th>Twist weight</th><th>Spin (RPM)</th></tr></thead><tbody>{fw_lab_rows}</tbody></table></div>
+<p>Its verdicts, in short: GRITLOCK held 94% of its texture in abrasion testing on every version. The Hybrid 14mm is quick and light with excellent spin, but its small sweet spot made it hard to control. The Elongated 14mm gets most of its offense from pop rather than drive speed. The Elongated 16mm was "the most playable Whip of the three", with a more consistent response across the face. Pickleball Effect still said most amateur players would find more forgiving options. That's one reviewer's opinion; The Dink also points to John Kew's video review, "I Like One of the 3".</p>
+<h2>14mm or 16mm?</h2>
+<p>The WHIP is an EPP foam paddle, so the honeycomb rule of thumb (16mm plays softer, 14mm has more pop) may not apply. Franklin points players who want more stability and forgiveness to the 16mm, per The Dink, and Pickleball Effect found it the most consistent. Franklin lists it a little heavier (7.8-8.1 oz vs 7.6-8.0 oz) with a higher swing weight (117-118 vs 111-113). Our <a href="14mm-vs-16mm-pickleball-paddles.html">14mm vs 16mm guide</a> explains why foam can flip the usual rule, and <a href="pickleball-swing-weight.html">pickleball swing weight</a> explains those numbers.</p>
+<h2>Hybrid or elongated?</h2>
+<p>Franklin says the Hybrid is slightly wider (7.5" vs 7.6" listed for the Elongated, at the same 16.4" length). Both have the same 5.7" handle and 4.1" grip. See <a href="how-to-choose-a-paddle.html">how to choose a paddle</a> and the <a href="../best-elongated-paddles.html">elongated paddle filter</a> for how shape changes reach and sweet spot.</p>
+<h2>Before you buy</h2>
+<p>At $259.99 this is a premium paddle, and it isn't in our price database yet, so we can't show price drops for it. Check the <a href="../discount-codes/franklin.html">Franklin discount codes</a> we track (we haven't confirmed any work on the WHIP), the wider <a href="../discount-codes.html">pickleball discount codes</a> list, and today's <a href="../deals.html">paddle deals</a> and <a href="../deals/holiday-pickleball-deals-2026.html">holiday paddle deals</a>. If you're switching from a honeycomb paddle, The Dink suggests demoing first. Curious what else the pros play? See <a href="../pro-paddles.html">pro paddles</a>.</p>
+{fw_faq_html}
+{sources([("Franklin Sports: WHIP Series", FW_FRANKLIN, f"price, sold-out status, specs, tech, approvals and NFC, read {fw_checked}"),
+          ("The Dink: Franklin WHIP paddle, 5 things to know (Dec 9, 2026)", FW_DINK, f"launch date, question-mark paddle history, Waters' version, read {fw_checked}"),
+          ("Pickleball Effect: Franklin Whip Hybrid 14 review", FW_PE_H14, f"lab weight, swing and twist weight, spin, verdict, read {fw_checked}"),
+          ("Pickleball Effect: Franklin Whip Elongated 14 review", FW_PE_E14, f"lab weight, swing and twist weight, spin, verdict, read {fw_checked}"),
+          ("Pickleball Effect: Franklin Whip Elongated 16 review", FW_PE_E16, f"lab weight, swing and twist weight, spin, verdict, read {fw_checked}")])}
+{more("guides/franklin-whip-paddle.html")}'''
+    page("guides/franklin-whip-paddle.html", "Franklin WHIP Paddle: Price, Specs, 14mm vs 16mm and Reviews", whip,
+         "Franklin WHIP paddle, Anna Leigh Waters' foam-core paddle: $259.99, Hybrid 14mm and Elongated 14mm/16mm specs, USAP approval, lab test numbers and FAQs.",
+         fresh={"checked": FW_CHECKED, "specs": FW_SPECS, "lab": [x[2:] for x in FW_LAB], "faq": fw_faq},
+         schema=[fw_faq_ld])
 
     # ----- Tennis vs pickleball (Nov 17, 2026) -----
     # Evergreen comparison for the approved P2 target "tennis vs pickleball" (Pickleheads gap, Nov 16 pass).
