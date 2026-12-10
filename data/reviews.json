@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "channel": "All Drive No Drop Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
+   "title": "Best Pickleball Paddles of 2026: Hundreds Tested, Which One Makes it to the Top?",
+   "link": "https://www.youtube.com/watch?v=Xp62ACzezug",
+   "video_id": "Xp62ACzezug",
+   "date": "2026-12-10"
+  },
+  {
+   "channel": "Pickleball Studio",
+   "channel_url": "https://www.youtube.com/channel/UCge5MvXGyRQPpFnxgRb_pXA",
+   "title": "Spartus Spitfire Hybrid, Paddle Prototype Rant & Friday Aura Pro Tour EPP vs MPP",
+   "link": "https://www.youtube.com/watch?v=UUUZ0yzU8DE",
+   "video_id": "UUUZ0yzU8DE",
+   "date": "2026-12-09"
+  },
+  {
+   "channel": "John Kew Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
+   "title": "Franklin WHIP Review: I Like One of the 3",
+   "link": "https://www.youtube.com/watch?v=aVArIs47AHI",
+   "video_id": "aVArIs47AHI",
+   "date": "2026-12-09"
+  },
+  {
+   "channel": "Matt's Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
+   "title": "Who Is Anna Leigh Waters’ Franklin WHIP Actually Built For?",
+   "link": "https://www.youtube.com/watch?v=hqC0-HrAFKI",
+   "video_id": "hqC0-HrAFKI",
+   "date": "2026-12-09"
+  },
+  {
    "channel": "Zane Navratil Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCAszu64fi9oHIFpexKGGxlw",
    "title": "2026 Men's Pro Pickleball Tier List",
@@ -31,6 +63,14 @@
    "link": "https://www.youtube.com/watch?v=VBuDCXl790o",
    "video_id": "VBuDCXl790o",
    "date": "2026-12-07"
+  },
+  {
+   "channel": "Matt's Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
+   "title": "Can You Trust My Pickleball Reviews If I Make Money?",
+   "link": "https://www.youtube.com/watch?v=__NxErV6DGo",
+   "video_id": "__NxErV6DGo",
+   "date": "2026-12-06"
   },
   {
    "channel": "The Kitchen Pickleball",
@@ -97,28 +137,12 @@
    "date": "2026-12-02"
   },
   {
-   "channel": "Matt's Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
-   "title": "Anna Leigh Waters’ Franklin WHIP, Friday Aura Pro Tour, Refoam 2, GBX Power V2 and More New Paddles",
-   "link": "https://www.youtube.com/watch?v=jJZKROpZgBA",
-   "video_id": "jJZKROpZgBA",
-   "date": "2026-12-02"
-  },
-  {
    "channel": "Pickleball Pursuit",
    "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
    "title": "These Paddles Are FANTASTIC | Friday Aura Pro Tour Review",
    "link": "https://www.youtube.com/watch?v=YR-jYhUwIeQ",
    "video_id": "YR-jYhUwIeQ",
    "date": "2026-12-02"
-  },
-  {
-   "channel": "Matt's Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
-   "title": "The $110 Spartus Spitfire Is #1 Again | Top 10 Pickleball Paddles, November 2026",
-   "link": "https://www.youtube.com/watch?v=Dr0y2MAx3O4",
-   "video_id": "Dr0y2MAx3O4",
-   "date": "2026-12-01"
   },
   {
    "channel": "Pickleball Pursuit",
@@ -361,14 +385,6 @@
    "date": "2026-11-17"
   },
   {
-   "channel": "John Kew Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
-   "title": "4 New Paddles | Vatic’s Revised Evergrit + 3 MPP Paddles | KewCast 130",
-   "link": "https://www.youtube.com/watch?v=G5ONK8DbBdQ",
-   "video_id": "G5ONK8DbBdQ",
-   "date": "2026-11-16"
-  },
-  {
    "channel": "All Drive No Drop Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
    "title": "The Best Pickleball Black Friday Deals, Enhance Echos, and Gherkin Draco OPs",
@@ -383,14 +399,6 @@
    "link": "https://www.youtube.com/watch?v=treEKDQIffs",
    "video_id": "treEKDQIffs",
    "date": "2026-11-16"
-  },
-  {
-   "channel": "All Drive No Drop Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
-   "title": "Which is the Best Honolulu from the Crystal Blue Series? J6CR vs J6CR M105 vs J6M+",
-   "link": "https://www.youtube.com/watch?v=pB6PugPPhI8",
-   "video_id": "pB6PugPPhI8",
-   "date": "2026-11-15"
   },
   {
    "channel": "Tickle My Pickleball",
@@ -471,17 +479,41 @@
    "link": "https://www.youtube.com/watch?v=H2ztCs2PFHE",
    "video_id": "H2ztCs2PFHE",
    "date": "2026-11-06"
-  },
-  {
-   "channel": "Pickleball Advocate",
-   "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
-   "title": "LUZZ Cannon XPP vs $100 Budget Paddles: Is It Worth $150? (vs Spitfire, Vatic, Armorgrit) + Unboxing",
-   "link": "https://www.youtube.com/watch?v=OybwlQ-4C2E",
-   "video_id": "OybwlQ-4C2E",
-   "date": "2026-11-05"
   }
  ],
  "all_items": [
+  {
+   "channel": "All Drive No Drop Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
+   "title": "Best Pickleball Paddles of 2026: Hundreds Tested, Which One Makes it to the Top?",
+   "link": "https://www.youtube.com/watch?v=Xp62ACzezug",
+   "video_id": "Xp62ACzezug",
+   "date": "2026-12-10"
+  },
+  {
+   "channel": "Pickleball Studio",
+   "channel_url": "https://www.youtube.com/channel/UCge5MvXGyRQPpFnxgRb_pXA",
+   "title": "Spartus Spitfire Hybrid, Paddle Prototype Rant & Friday Aura Pro Tour EPP vs MPP",
+   "link": "https://www.youtube.com/watch?v=UUUZ0yzU8DE",
+   "video_id": "UUUZ0yzU8DE",
+   "date": "2026-12-09"
+  },
+  {
+   "channel": "John Kew Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
+   "title": "Franklin WHIP Review: I Like One of the 3",
+   "link": "https://www.youtube.com/watch?v=aVArIs47AHI",
+   "video_id": "aVArIs47AHI",
+   "date": "2026-12-09"
+  },
+  {
+   "channel": "Matt's Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
+   "title": "Who Is Anna Leigh Waters’ Franklin WHIP Actually Built For?",
+   "link": "https://www.youtube.com/watch?v=hqC0-HrAFKI",
+   "video_id": "hqC0-HrAFKI",
+   "date": "2026-12-09"
+  },
   {
    "channel": "Zane Navratil Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCAszu64fi9oHIFpexKGGxlw",
@@ -513,6 +545,14 @@
    "link": "https://www.youtube.com/watch?v=VBuDCXl790o",
    "video_id": "VBuDCXl790o",
    "date": "2026-12-07"
+  },
+  {
+   "channel": "Matt's Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
+   "title": "Can You Trust My Pickleball Reviews If I Make Money?",
+   "link": "https://www.youtube.com/watch?v=__NxErV6DGo",
+   "video_id": "__NxErV6DGo",
+   "date": "2026-12-06"
   },
   {
    "channel": "The Kitchen Pickleball",
@@ -579,28 +619,12 @@
    "date": "2026-12-02"
   },
   {
-   "channel": "Matt's Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
-   "title": "Anna Leigh Waters’ Franklin WHIP, Friday Aura Pro Tour, Refoam 2, GBX Power V2 and More New Paddles",
-   "link": "https://www.youtube.com/watch?v=jJZKROpZgBA",
-   "video_id": "jJZKROpZgBA",
-   "date": "2026-12-02"
-  },
-  {
    "channel": "Pickleball Pursuit",
    "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
    "title": "These Paddles Are FANTASTIC | Friday Aura Pro Tour Review",
    "link": "https://www.youtube.com/watch?v=YR-jYhUwIeQ",
    "video_id": "YR-jYhUwIeQ",
    "date": "2026-12-02"
-  },
-  {
-   "channel": "Matt's Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
-   "title": "The $110 Spartus Spitfire Is #1 Again | Top 10 Pickleball Paddles, November 2026",
-   "link": "https://www.youtube.com/watch?v=Dr0y2MAx3O4",
-   "video_id": "Dr0y2MAx3O4",
-   "date": "2026-12-01"
   },
   {
    "channel": "Pickleball Pursuit",
@@ -843,14 +867,6 @@
    "date": "2026-11-17"
   },
   {
-   "channel": "John Kew Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
-   "title": "4 New Paddles | Vatic’s Revised Evergrit + 3 MPP Paddles | KewCast 130",
-   "link": "https://www.youtube.com/watch?v=G5ONK8DbBdQ",
-   "video_id": "G5ONK8DbBdQ",
-   "date": "2026-11-16"
-  },
-  {
    "channel": "All Drive No Drop Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
    "title": "The Best Pickleball Black Friday Deals, Enhance Echos, and Gherkin Draco OPs",
@@ -873,14 +889,6 @@
    "link": "https://www.youtube.com/watch?v=pB6PugPPhI8",
    "video_id": "pB6PugPPhI8",
    "date": "2026-11-15"
-  },
-  {
-   "channel": "All Drive No Drop Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
-   "title": "Paddle Rankings from Speak Pickleball: Find the Best Pickleball Paddle For You With Ratings",
-   "link": "https://www.youtube.com/watch?v=9SaWWtpO9DU",
-   "video_id": "9SaWWtpO9DU",
-   "date": "2026-11-13"
   },
   {
    "channel": "Tickle My Pickleball",
@@ -929,14 +937,6 @@
    "link": "https://www.youtube.com/watch?v=i93BGLoaAmw",
    "video_id": "i93BGLoaAmw",
    "date": "2026-11-11"
-  },
-  {
-   "channel": "All Drive No Drop Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
-   "title": "I Tested the New Selkirk Boomstick ST: Is It Actually Better? First Impressions",
-   "link": "https://www.youtube.com/watch?v=rxXAIJcxEYg",
-   "video_id": "rxXAIJcxEYg",
-   "date": "2026-11-10"
   },
   {
    "channel": "Pickleball Playbook Paddles",
@@ -1024,14 +1024,6 @@
    "title": "Luzz Cannon XPP M1 Paddle Review | Game Analysis",
    "link": "https://www.youtube.com/watch?v=g5Bql5EK3B8",
    "video_id": "g5Bql5EK3B8",
-   "date": "2026-11-02"
-  },
-  {
-   "channel": "Pickleball Pursuit",
-   "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
-   "title": "Is The BnB Loco 2 Worth It? | Bread N Butter Loco 2 Review",
-   "link": "https://www.youtube.com/watch?v=yNHLD9lFJQE",
-   "video_id": "yNHLD9lFJQE",
    "date": "2026-11-02"
   },
   {
@@ -1572,7 +1564,7 @@
   }
  ],
  "sources": {
-  "Pickleball Studio": "ok (3)",
+  "Pickleball Studio": "ok (4)",
   "John Kew Pickleball": "ok (5)",
   "Pickleball Effect": "ok (9)",
   "Zane Navratil Pickleball": "ok (2)",
@@ -1585,8 +1577,8 @@
   "Pickleball Warehouse": "ok (6)",
   "Matt's Pickleball": "ok (2)",
   "Rackets & Runners - Pickleball": "ok (14)",
-  "Pickleball Pursuit": "ok (7)",
-  "All Drive No Drop Pickleball": "ok (8)",
+  "Pickleball Pursuit": "ok (6)",
+  "All Drive No Drop Pickleball": "ok (7)",
   "Matthew K Pickleball": "ok (1)",
   "Tickle My Pickleball": "ok (7)",
   "PickleBaller": "ok (8)",
@@ -1596,5 +1588,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (11)"
  },
- "updated": "2026-12-08T22:17"
+ "updated": "2026-12-10T01:23"
 }

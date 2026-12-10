@@ -56,6 +56,15 @@
   },
   {
    "source": "Carvana PPA Tour",
+   "name": "Texas Open",
+   "link": "https://www.ppatour.com/events/2027/texas-open/",
+   "start": "2027-03-08",
+   "end": "2027-03-14",
+   "location": "The Courts of McKinney Pickleball And Tennis Center, McKinney, TX",
+   "tickets": "https://www.tixr.com/groups/ppa/events/ppa-dallas-218151"
+  },
+  {
+   "source": "Carvana PPA Tour",
    "name": "Greater Zion Cup",
    "link": "https://www.ppatour.com/events/2027/greater-zion-cup-at-black-desert-resort/",
    "start": "2027-03-22",
@@ -101,7 +110,7 @@
   }
  ],
  "sources": {
-  "Carvana PPA Tour": "ok (11)"
+  "Carvana PPA Tour": "ok (12)"
  },
- "updated": "2026-12-08T22:17"
+ "updated": "2026-12-10T01:23"
 }

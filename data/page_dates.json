@@ -20,8 +20,8 @@
   "v": 3
  },
  "best-16mm-paddles.html": {
-  "hash": "8bdee4551bbd4b4fe9bfe810c28d0a7da7ad0062b426bf814e9bf5fc593452d4",
-  "updated": "2026-12-08",
+  "hash": "a6d9ad55b7114591bf15ceb77b5c1d4c2f5ae7b66b01f82c40d3793578a9ae8e",
+  "updated": "2026-12-10",
   "v": 3
  },
  "best-crbn-paddles.html": {
@@ -30,13 +30,13 @@
   "v": 3
  },
  "best-elongated-paddles.html": {
-  "hash": "00f9b9d4f99051f575449b0fea2a6ea17b1bb4458fea204fd41e7816b2f5551c",
-  "updated": "2026-12-08",
+  "hash": "acf82a0e5dcde81fa97a4d5b4437fae5ff26aa84ae5816b575c8e82295b4f22e",
+  "updated": "2026-12-10",
   "v": 3
  },
  "best-engage-paddles.html": {
-  "hash": "e11f9bf8601be6f4fb99e5bcadd3f1f06d02b053f72cd6823dae71e25f600a85",
-  "updated": "2026-12-08",
+  "hash": "6012dbd9ef2b6b338aa3c9c6af21f46b424c1fc27c6ea464a64fcc72079af6d4",
+  "updated": "2026-12-10",
   "v": 3
  },
  "best-full-foam-paddles.html": {
@@ -60,8 +60,8 @@
   "v": 3
  },
  "best-paddles-for-beginners.html": {
-  "hash": "7152c201b3946d2f8140be6e8ecd3fb0d15e08d7a936da4c8b6d21e435ac2d51",
-  "updated": "2026-12-08",
+  "hash": "8925d30b1b8e87d5e47e8f620cbdf5f7abcd839698a3ac70a6334bcd15327cbf",
+  "updated": "2026-12-10",
   "v": 3
  },
  "best-paddles-for-control.html": {
@@ -70,13 +70,13 @@
   "v": 3
  },
  "best-paddles-for-power.html": {
-  "hash": "ba9d72918eee700b4be5317baa209a59644db0be2ebed1900210818028edad82",
-  "updated": "2026-12-08",
+  "hash": "a5848c44aba1e83026c93915d3f950e8b6e9ece031395c8043d1dfe3cd567aad",
+  "updated": "2026-12-10",
   "v": 3
  },
  "best-paddles-for-tennis-players.html": {
-  "hash": "52b2f013e51ee7ea8441cdefbf9129f4be06c34a56a1d2ece1f36f1b0ce62011",
-  "updated": "2026-12-08",
+  "hash": "c7cca9d1b57a0457e198f043a191a9d56d171ba8084812ef7ed92509447a34c3",
+  "updated": "2026-12-10",
   "v": 3
  },
  "best-paddletek-paddles.html": {
@@ -85,8 +85,8 @@
   "v": 3
  },
  "best-selkirk-paddles.html": {
-  "hash": "6e3a6b73b19b24f90de7f110449662de27bf6cfab1556eb08a7cfbf617dea154",
-  "updated": "2026-12-08",
+  "hash": "5f323e30d7afbc9e163eda1d4469810a020a1e3908acad53a3317879469b30e5",
+  "updated": "2026-12-10",
   "v": 3
  },
  "best-six-zero-paddles.html": {
@@ -610,13 +610,13 @@
   "v": 3
  },
  "deals.html": {
-  "hash": "1cecb547a6bf8562fba343c14bc4d3d9126f96481959e533b99bc6b41710631c",
-  "updated": "2026-12-08",
+  "hash": "70bb35e46abcec66de86d56ff15a4d198b5a6908b2844c4e8468e22fed514d51",
+  "updated": "2026-12-10",
   "v": 3
  },
  "deals/black-friday-pickleball-deals-2026.html": {
-  "hash": "6acfaae8e835aa715d5d246970ceebc176d96ffe22ed16f530e009875773ea21",
-  "updated": "2026-12-08",
+  "hash": "746f77bdf34e77b14b9439af4547bff73b18dcf09de1c51621701968df75a800",
+  "updated": "2026-12-10",
   "v": 3
  },
  "deals/holiday-pickleball-deals-2026.html": {
@@ -1264,6 +1264,11 @@
   "updated": "2026-10-15",
   "v": 3
  },
+ "events/texas-open.html": {
+  "hash": "7babb664a42845a11b1f823ca9c48e779a118004400f17a9185d280791dfc969",
+  "updated": "2026-12-10",
+  "v": 3
+ },
  "events/usa-pickleball-nationals-2026.html": {
   "hash": "1d7fbd9c9a6f05767db9a7f0671db615635984371554cd8c87e1c425250545d1",
   "updated": "2026-10-27",
@@ -1285,8 +1290,8 @@
   "v": 3
  },
  "guides/best-paddles-under-100.html": {
-  "hash": "11dec43961de11b8e7ca94d8acb7e1874a035ec8ddbb9a2529e0979e5b705402",
-  "updated": "2026-12-08",
+  "hash": "f8262026662df73e7c208abaa90ab2e6207a9648175e6e836c37619aad92f999",
+  "updated": "2026-12-10",
   "v": 3
  },
  "guides/best-volair-paddles.html": {
@@ -1380,8 +1385,8 @@
   "v": 3
  },
  "guides/pickleball-gift-guide-2026.html": {
-  "hash": "338fcd462bff7dde7179cc4873db1411bc529a790619967d049fe3891a9e1aa4",
-  "updated": "2026-12-08",
+  "hash": "f4e5da47f8d2b8cdcdfdfcbf28acd3fdd6f91acd3278af691587f184e8b0a230",
+  "updated": "2026-12-10",
   "v": 3
  },
  "guides/pickleball-grip-size.html": {
@@ -1450,13 +1455,13 @@
   "v": 3
  },
  "index.html": {
-  "hash": "4f93e9575ca1ad3088d53b0f211abf97f48fb1c26e458101a86525540f692be6",
-  "updated": "2026-12-08",
+  "hash": "5c54c05fc32ec979429d3bfa8fcfe741bbabe9c0993a35600ba381ae3727e7b4",
+  "updated": "2026-12-10",
   "v": 3
  },
  "news.html": {
-  "hash": "fe27f26522a08ac904bd60fbdf159cd0b14ca3d89a6619f22dc78f7f18bab7d7",
-  "updated": "2026-12-08",
+  "hash": "1138ac3922311085291496f7691e15976264d94d985c4a0223a42ffee218f2ef",
+  "updated": "2026-12-10",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
@@ -1480,13 +1485,13 @@
   "v": 3
  },
  "paddle-engage-axiom-elongated-durable-grit.html": {
-  "hash": "afa7ecac3b90c6d31d57a784177519d74782387503ab75741959bc036e971490",
-  "updated": "2026-12-08",
+  "hash": "cd878eae3efae241746e6a743cb36bcc6bb5b0bf852370b7bc5595dd53157cd7",
+  "updated": "2026-12-10",
   "v": 3
  },
  "paddle-engage-pursuit-pro2-elongated-16mm.html": {
-  "hash": "2e775403161a43049b8f792a8d8b19f8a92c7b421684353a55f6b5caaf0ddf80",
-  "updated": "2026-12-08",
+  "hash": "90f7485cc83a5a4489b459e9cc7a2d3f7f5d09a6a48d0f8fc348e8bed412cbb9",
+  "updated": "2026-12-10",
   "v": 3
  },
  "paddle-engage-x2-elongated.html": {
@@ -1575,8 +1580,8 @@
   "v": 3
  },
  "paddle-quiz.html": {
-  "hash": "fa394f8df28975a5a2930f3248c77a04c49dba925f04b757091258d8b52703e7",
-  "updated": "2026-12-05",
+  "hash": "dfe629c09852074afce334af51fe6244ae4a32f6acb89405064084001864b2b7",
+  "updated": "2026-12-10",
   "v": 3
  },
  "paddle-selkirk-labs-project-boomstik.html": {
@@ -1595,13 +1600,13 @@
   "v": 3
  },
  "paddle-selkirk-slk-era-power.html": {
-  "hash": "e30cef72b8c81cd7ef1c302b1de7d54023d9e42927b37ef772cbbfc1a0920e1b",
-  "updated": "2026-12-08",
+  "hash": "92c47105bca1621d2ba50a8cb5df12ed9a214beb24e77017d79f6639f61600a5",
+  "updated": "2026-12-10",
   "v": 3
  },
  "paddle-selkirk-slk-halo-power.html": {
-  "hash": "913597d48d95cb14e60673d8a57983abcecd342024c2fc51de046d56ebc7f6f8",
-  "updated": "2026-11-04",
+  "hash": "cff765f681a8e263266860fa454dad6e1ff4668b0b567cbb1cb6c6508ffd949e",
+  "updated": "2026-12-10",
   "v": 3
  },
  "paddle-six-zero-black-opal-14mm.html": {
@@ -1680,23 +1685,23 @@
   "v": 3
  },
  "paddles.html": {
-  "hash": "a86fabf00c232786fe181da6347a3bfdcc78060b90cc246acaf6e766c07187fa",
-  "updated": "2026-12-08",
+  "hash": "c9743574162a4caaf1aee8299ee4ef5afe0e8920a11fc321826cc24137148125",
+  "updated": "2026-12-10",
   "v": 3
  },
  "podcasts.html": {
-  "hash": "6143b93c0ccd77fbdbefe2f2f44e00c081f11295d58b055063875f32e5a2d0be",
-  "updated": "2026-12-08",
+  "hash": "c6da04527ef1ac53d1d49acb2563de05dcb51de5d424be58195030eb481345e1",
+  "updated": "2026-12-10",
   "v": 3
  },
  "price-index.html": {
-  "hash": "cd607ffc5a0b4bb1cf5d27d238d92918dc0f8f8462b732f6fb0f417430875cc8",
-  "updated": "2026-12-08",
+  "hash": "657134d66fa08e019792abe85009c3db3618728737b63496b0f6debadc8c468a",
+  "updated": "2026-12-10",
   "v": 3
  },
  "price-tracker.html": {
-  "hash": "ef2420dd87e5c91f31cc713391c6fb6852a46891342cf000f8c7e123b9359071",
-  "updated": "2026-12-05",
+  "hash": "5f08680ccbd917d65260f648c8f62d4387ed12c3279526b9f875585218809057",
+  "updated": "2026-12-10",
   "v": 3
  },
  "privacy.html": {
@@ -1715,8 +1720,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "34d259fb7d2d271f98fbaada58eb16933136c8f891bdb0119605ff8604565e22",
-  "updated": "2026-12-08",
+  "hash": "c35a9c9a5cf16aaa65d8b29859d95b72512b3ce9fd3883b04619eda252894f76",
+  "updated": "2026-12-10",
   "v": 3
  },
  "science.html": {
@@ -1730,8 +1735,8 @@
   "v": 3
  },
  "tournaments.html": {
-  "hash": "610370217701b12354b3b8bf968a5d4de70dc734dd71f7b99444df86c27aeb9d",
-  "updated": "2026-12-03",
+  "hash": "10db922350d8ef42c5c6edc03a4faabf3ed3cd4c02c0f2d3c4eccc1e53bec2f6",
+  "updated": "2026-12-10",
   "v": 3
  },
  "vs-crbn-crbn1-trufoam-barrage-vs-crbn-crbn1-trufoam-genesis.html": {
@@ -1765,18 +1770,18 @@
   "v": 3
  },
  "vs-engage-axiom-elongated-durable-grit-vs-engage-pursuit-pro2-elongated-16mm.html": {
-  "hash": "b416593ee540e3367f7c0707ccac62299995efb6f9c9407fc154615d6c89a3ee",
-  "updated": "2026-12-08",
+  "hash": "645e8bb1bd84c3c7065126a2d0eb8130d5338bfaac486a8051dccd5977de57a8",
+  "updated": "2026-12-10",
   "v": 3
  },
  "vs-engage-axiom-elongated-durable-grit-vs-engage-x2-elongated.html": {
-  "hash": "6533bf343ba1c9a1a4d06fdbfd600d615246bc3f1c532541d32e17abf366fbc5",
-  "updated": "2026-12-08",
+  "hash": "1979109241a2d3a885558e6c0369850785cb6ff9323fe51453e26b7cacfd0f3b",
+  "updated": "2026-12-10",
   "v": 3
  },
  "vs-engage-pursuit-pro2-elongated-16mm-vs-engage-x2-elongated.html": {
-  "hash": "9bba1bd4563e94b0817310d3400305bd6b87c071070304986922882d200c8ce3",
-  "updated": "2026-12-08",
+  "hash": "d98450b7fcf382f4731f9a02300320517106a702b2147bbc4ed6514dd477f3aa",
+  "updated": "2026-12-10",
   "v": 3
  },
  "vs-gearbox-gbx-power-elongated-gen-3-vs-gearbox-gx2-power-hybrid.html": {
@@ -1940,13 +1945,13 @@
   "v": 3
  },
  "vs-selkirk-labs-project-boomstik-vs-selkirk-slk-era-power.html": {
-  "hash": "640fa2ce7d4f7665e024cf8c3a3aa34a9fafc00ae307f51718270c6c3fff6364",
-  "updated": "2026-12-08",
+  "hash": "209dd13cb256f3905e6b05ada460ca3d2fe9faec5e2cf2341f02036b9f5b3099",
+  "updated": "2026-12-10",
   "v": 3
  },
  "vs-selkirk-labs-project-boomstik-vs-selkirk-slk-halo-power.html": {
-  "hash": "ca8d2e8611b35b87d48f69925f9ddddb2c987b79be26f340dff84ad31a7e72e1",
-  "updated": "2026-11-09",
+  "hash": "f390a9ea3eeb4c1786c16620915c66b45c71e6f8482bcca4fdf5c33e4116fc44",
+  "updated": "2026-12-10",
   "v": 3
  },
  "vs-selkirk-luxx-control-air-infinigrit-vs-selkirk-omni.html": {
@@ -1955,28 +1960,28 @@
   "v": 3
  },
  "vs-selkirk-luxx-control-air-infinigrit-vs-selkirk-slk-era-power.html": {
-  "hash": "b911d46b5627e4f208ef8d79a77f4bf38a289ae10fb21f75799a75fab61003b5",
-  "updated": "2026-12-08",
+  "hash": "301b1747a245c1775b86f297a4fb9f9416a30b50e91a94126813ea392e1fd1c4",
+  "updated": "2026-12-10",
   "v": 3
  },
  "vs-selkirk-luxx-control-air-infinigrit-vs-selkirk-slk-halo-power.html": {
-  "hash": "be0f697ae5093a401683087b0d950d1f603caba7fa42ae259ff815b3b606953f",
-  "updated": "2026-11-09",
+  "hash": "824d6f7a51aad40d0529206b5d26188a293f99e72204f1d788858b76baa54f17",
+  "updated": "2026-12-10",
   "v": 3
  },
  "vs-selkirk-omni-vs-selkirk-slk-era-power.html": {
-  "hash": "945ff66e7d5230f34872e9cc25cb18132a315b53e46d24659ef21e117db51f2f",
-  "updated": "2026-12-08",
+  "hash": "ba767689db804bef3c3c53a2a3e28cc8c6d66a6a1c69fcbd034f0d616e8d092d",
+  "updated": "2026-12-10",
   "v": 3
  },
  "vs-selkirk-omni-vs-selkirk-slk-halo-power.html": {
-  "hash": "3ce23c020f4504863e5bae9432457d35b30cc665dae0401557af0ae5b53fba23",
-  "updated": "2026-11-09",
+  "hash": "3a8311d9c222f6608c1270730544ce925f63d3379727e92c89d86ee00e808f52",
+  "updated": "2026-12-10",
   "v": 3
  },
  "vs-selkirk-slk-era-power-vs-selkirk-slk-halo-power.html": {
-  "hash": "7771e65826419f0b73fa82895f8c99ef5f5e1e3bce7c22fd2dd827983bffc103",
-  "updated": "2026-12-08",
+  "hash": "b919d36435b9b0f5cb15e57b059345a38c7f013698d542786b7232c52b21051b",
+  "updated": "2026-12-10",
   "v": 3
  },
  "vs-six-zero-black-opal-14mm-vs-six-zero-coral-16mm.html": {
