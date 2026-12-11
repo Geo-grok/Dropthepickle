@@ -236,8 +236,15 @@ if "<h1>Upcoming pro pickleball tournaments</h1>" not in text_of("tournaments.ht
 feed_events = [p for p in pages if p.parent.name == "events" and p.name not in ("opendoor-pickleball-world-championships.html", "mlp-nations-cup-2026.html", "usa-pickleball-nationals-2026.html")]
 if not feed_events or not all("What the official feed lists" in p.read_text() and "does not call the ticket link registration" in p.read_text() and "A ticket link, when the feed has one, is only a ticket link." in p.read_text() for p in feed_events):
     fail("a feed event page is missing the official-feed facts or mislabels tickets as registration")
-if any("Drop the Pickle" in p.read_text() for p in pages):
+def html_without_ld(raw):
+    """Visible copy only. JSON-LD may use alternateName "Drop the Pickle"; the page text may not."""
+    return re.sub(r'<script\b[^>]*\btype=["\']application/ld\+json["\'][^>]*>.*?</script>', "", raw, flags=re.I | re.S)
+
+if any("Drop the Pickle" in html_without_ld(p.read_text()) for p in pages):
     fail("a page still says Drop the Pickle")
+home_org = next(n for n in json.loads(BeautifulSoup(home, "html.parser").find("script", attrs={"type": "application/ld+json"}).string)["@graph"] if n.get("@type") == "Organization")
+if not home_org.get("sameAs") or not home_org.get("alternateName"):
+    fail("homepage Organization JSON-LD is missing sameAs or alternateName")
 for p in pages:
     rel = p.relative_to(DIST).as_posix()
     if rel == "404.html":
