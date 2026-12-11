@@ -624,9 +624,15 @@ def ld_graph(title, desc, url, crumbs, updated, extra):
     if updated: web["dateModified"] = updated
     graph = [
         {"@type": "Organization", "@id": org, "name": C["SITE_NAME"], "url": base + "/", "email": C["CONTACT_EMAIL"],
-         "description": C["TAGLINE"], "logo": {"@type": "ImageObject", "url": base + "/brand/logo-full.png", "width": 2000, "height": 800}},
-        {"@type": "WebSite", "@id": site, "name": C["SITE_NAME"], "url": base + "/", "description": C["TAGLINE"],
-         "publisher": {"@id": org}, "inLanguage": "en"},
+         "alternateName": ["Drop the Pickle", "dropthepickle.com"],
+         "description": "All things pickleball: daily pickleball news, verified paddle discount codes, dated maker price checks and beginner guides. Free for everyone.",
+         "slogan": C["TAGLINE"],
+         "areaServed": {"@type": "Country", "name": "United States"},
+         "knowsAbout": ["Pickleball", "Pickleball paddles", "Pickleball rules", "Pickleball news", "Pickleball discount codes"],
+         "sameAs": ["https://www.youtube.com/@dropthepickle", "https://www.tiktok.com/@dropthepickle", "https://www.instagram.com/dropthepickle/", "https://www.threads.com/@dropthepickle"],
+         "logo": {"@type": "ImageObject", "url": base + "/brand/logo-full.png", "width": 2000, "height": 800}},
+        {"@type": "WebSite", "@id": site, "name": C["SITE_NAME"], "alternateName": "dropthepickle.com", "url": base + "/",
+         "description": C["TAGLINE"], "publisher": {"@id": org}, "inLanguage": "en"},
         web,
         {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": i, "name": c["name"], "item": c["url"]} for i, c in enumerate(crumbs, 1)]},
