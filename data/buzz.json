@@ -1,11 +1,178 @@
 {
- "updated": "2026-12-11T06:00-06:00",
- "date": "2026-12-11",
- "source_file": "dtp-newsroom/buzz-2026-12-11.json",
+ "updated": "2026-12-12T06:00-06:00",
+ "date": "2026-12-12",
+ "source_file": "dtp-newsroom/buzz-2026-12-12.json",
  "note": "Hand-curated; not touched by update.py.",
- "seo_title": "Pickleball Buzz: 2027 Pro Paddle Rules & MLP Asia Finals",
+ "seo_title": "Pickleball Buzz: 2027 Pro Paddle Rules & Pickleball Slam 5",
  "seo_desc": "The PPA/MLP 2027 paddle license rule, Franklin's WHIP paddle and X-44 ball, MLP Asia and MLP Australia, DUPR's Japan and Rally deals, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "MLP Asia Finals: the Viet Panthers beat the Dragon Warriors 3-1 and meet the unbeaten Hong Kong Cannons for the first MLP Asia title, a rematch of their five-match-point DreamBreaker",
+   "summary": "The Viet Panthers beat the Dragon Warriors 3-1 in the second MLP Asia Finals semifinal on Friday, Dec. 11 in Kuala Lumpur, official broadcaster TBS Sports and MLP Asia reported. Anni Xie and Ting Chieh Wei took the women's doubles 13-11 over Kaitlyn Christian and Ho Tam, then Tama Shimabukuro and Hien Truong won the men's doubles 11-3, Christian and Shimabukuro the first mixed 11-8, and Tam and Truong the second mixed 11-8 after trailing 8-6. Shimabukuro has won nine of his 10 games this season, per MLP Asia. The final against the unbeaten Hong Kong Cannons (5-0) was played Saturday, Dec. 12 at 7:30 p.m. local (5:30 a.m. CT) and was still under way when this was written; MLP Asia lists Sophia Nhi Huynh back in the Panthers' lineup. On Nov. 26 the Cannons saved five match points and won that meeting in a DreamBreaker, 21-19.",
+   "status": "confirmed",
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "label": "MLP Asia: Cannons and Panthers set up MLP Asia title showdown",
+     "url": "https://mlp-asia.com/cannons-and-panthers-set-up-mlp-asia-title-showdown/"
+    },
+    {
+     "label": "MLP Asia: Preview, who will be the first MLP Asia champions?",
+     "url": "https://mlp-asia.com/preview-who-will-be-the-first-mlp-asia-champions/"
+    },
+    {
+     "label": "TBS Sports (official broadcaster) on X: Viet Panthers beat Dragon Warriors 3-1",
+     "url": "https://x.com/tbs_sports/status/2131377883914637537"
+    },
+    {
+     "label": "Bad Pickleball: Unbeaten Hong Kong Cannons meet Viet Panthers for the MLP Asia title",
+     "url": "https://www.badpickleball.com/news/2026-12-11"
+    }
+   ],
+   "embeds": [
+    "https://x.com/tbs_sports/status/2131377883914637537"
+   ],
+   "social_angle": "Perfect season or payback? Who did you have in the first MLP Asia final, Hong Kong or the Panthers?",
+   "tags": [
+    "MLP Asia",
+    "Vietnam",
+    "Hong Kong",
+    "Results"
+   ]
+  },
+  {
+   "title": "APP Asia Ho Chi Minh City Open: Ronan Camron and Vietnam's Nguyễn Đắc Tiến reach the men's singles final, Schoeman and Mendez the women's, and Lý Hoàng Nam is out of the men's doubles",
+   "summary": "On Saturday, Dec. 12 at the Novaland APP Asia Ho Chi Minh City Open, Ronan Camron beat Drake Palm 11-2, 11-4 and Vietnam's Nguyễn Đắc Tiến beat India's Purvansh Patel 8-11, 11-9, 11-9 in the men's singles semifinals, the official SportsSync bracket shows; the final is Sunday, Dec. 13 at 10:40 a.m. local. Patel, who beat fellow Indian Aman Patel in the quarterfinals, plays Palm for bronze. In women's singles, Nicola Schoeman beat Aaliya Ebrahim 11-1, 11-3 and Seone Mendez beat Pei-Chuan Kao 11-3, 11-8. In men's doubles, Camron and Etienne Blaszkewycz beat home pair Tống Nhật Minh and Lý Hoàng Nam 8-11, 11-5, 13-11 in the quarterfinals and are into the final; Nam had already withdrawn from singles. Mixed and women's doubles semifinals were still to come at writing.",
+   "status": "confirmed",
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "label": "SportsSync (official bracket): men's singles",
+     "url": "https://www.sportssync.asia/tournament/390/matches/brackets?category=2798"
+    },
+    {
+     "label": "SportsSync (official bracket): women's singles",
+     "url": "https://www.sportssync.asia/tournament/390/matches/brackets?category=2808"
+    },
+    {
+     "label": "SportsSync (official bracket): men's doubles",
+     "url": "https://www.sportssync.asia/tournament/390/matches/brackets?category=2810"
+    },
+    {
+     "label": "Bad Pickleball: Camron, Palm and Nguyễn Đắc Tiến advance at Vietnam's APP Asia Open",
+     "url": "https://www.badpickleball.com/news/2026-12-11"
+    },
+    {
+     "label": "World Pickleball Magazine: Nam withdrew from the HCMC Open singles, and India has four of the last eight",
+     "url": "https://worldpickleballmagazine.com/app-asia-ho-chi-minh-city-open-2026-day-two-nam-withdrawal-quarter-finals/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "An American and a Vietnamese home hope in Sunday's singles final. Who takes Ho Chi Minh City?",
+   "tags": [
+    "APP",
+    "APP Asia",
+    "Vietnam",
+    "Results"
+   ]
+  },
+  {
+   "title": "Tennis and pickleball: Pickleball Slam 5 will crown a team without Andre Agassi for the first time, and Roger Federer laughs off a question about taking up pickleball",
+   "summary": "Andre Agassi, who won all four previous Pickleball Slams, is not in the announced lineup for Slam 5 on March 1, 2027 at Desert Smash in La Quinta, so for the first time the event will produce a champion team without him, World Pickleball Magazine and The Dink noted. James Blake, his partner in April, now plays with Tommy Paul and Anna Bright, and Mardy Fish joins Frances Tiafoe and Parris Todd; the winners pick a charity for a donation instead of the old $1 million prize. Meanwhile, asked in a video posted Dec. 11 whether he would play pickleball now that he's retired, Roger Federer answered: \"No, no. What are you talking about? What! Racket sports, one big family,\" the Daily Express reported.",
+   "status": "confirmed",
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: The Pickleball Slam has dropped its $1 million prize",
+     "url": "https://worldpickleballmagazine.com/pickleball-slam-5-tiafoe-paul-no-prize-money-charity/"
+    },
+    {
+     "label": "The Dink: Frances Tiafoe and Tommy Paul take their rivalry to Pickleball Slam 5",
+     "url": "https://www.thedinkpickleball.com/pickleball-slam-5-tiafoe-paul/"
+    },
+    {
+     "label": "Daily Express: Roger Federer rules out career change as Rafael Nadal enjoys new sport",
+     "url": "https://www.express.co.uk/sport/tennis/2273457/roger-federer-rafael-nadal-golf"
+    },
+    {
+     "label": "EssentiallySports: Federer's response to a pickleball pitch",
+     "url": "https://www.essentiallysports.com/tennis-news-what-is-that-roger-federer-gives-snarky-response-to-career-switch-as-rafael-nadal-embraces-new-sport/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Agassi's out and Federer says no thanks. Which tennis legend do you most want to see on a pickleball court?",
+   "tags": [
+    "Pickleball Slam",
+    "Tennis",
+    "Media"
+   ]
+  },
+  {
+   "title": "Clubs and courts: an Oklahoma City mall turns its old movie theater into 12-court NorthPark Pickleball, Lob Haus signs for seven indoor courts in Jessup, Md., and a Sacramento-area kids' league launches",
+   "summary": "NorthPark Pickleball, with six indoor and six outdoor courts, a pizza restaurant and a self-serve bar, held its grand opening Nov. 3 in the former AMC theater space at The Shoppes at NorthPark in Oklahoma City, which closed in 2019, The Oklahoman reported Dec. 12; tenants say mall foot traffic is picking up. In Maryland, Lob Haus USA signed a 20,000-square-foot lease at 8268 Preston Court in Jessup for a seven-court indoor club targeted for the second quarter of 2027, landlord Kenwood Management announced. And the nonprofit NorCal Youth Pickleball Association said its first league for ages 6 to 12 runs Fridays Feb. 26 to April 16, 2027 at ACE Pickleball Club (Folsom), The Picklr (Rancho Cordova) and Pickleball Kingdom (Roseville), $195 per child.",
+   "status": "confirmed",
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "label": "The Oklahoman: NorthPark mall finding new life as pickleball venue replaces empty theater",
+     "url": "https://www.oklahoman.com/story/business/economy/2026/12/12/northpark-mall-finding-new-life-as-pickleball-venue-new-developments-open/93173792007/"
+    },
+    {
+     "label": "Kenwood Management: Lease with Lob Haus USA in Jessup, MD",
+     "url": "https://www.kenwoodmgt.com/press-room/kenwood-management-company-signs-lease-with-lob-haus-usa-in-jessup-md"
+    },
+    {
+     "label": "NorCal Youth Pickleball Association (press release via GetNews): first league at three Sacramento-area clubs",
+     "url": "https://www.getnews.info/1616978/norcal-youth-pickleball-association-to-launch-its-first-league-at-three-sacramentoarea-clubs.html"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "A mall movie theater turned into pickleball courts. What empty building in your town should get courts next?",
+   "tags": [
+    "Clubs",
+    "Venues",
+    "Youth",
+    "Business"
+   ]
+  },
+  {
+   "title": "Watch: the MLP Asia final on TBS and MLP Asia's channels, APPTV's Ho Chi Minh City Open day-one replay and Megan Fudge's record moment, and PPA's 'Best of 2026' on John Lucian Goins",
+   "summary": "MLP Asia's championship match, the Hong Kong Cannons vs. the Viet Panthers, streamed Saturday, Dec. 12 from Kuala Lumpur after the THE DOTS TOKYO vs. Dragon Warriors bronze match; MLP Asia lists where to watch and TBS Sports carried it live in Japan. APPTV posted the full day-one stream of the Novaland APP Ho Chi Minh City Open (round of 64 and 32) and a short on the moment Megan Fudge made history with her record APP gold. The PPA Tour's #BestOf2026 series continued with John Lucian Goins, whose year was capped by the men's singles title at the Pickleball World Championships. No new episodes from the podcast watchlist since Friday's run.",
+   "status": "confirmed",
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "label": "MLP Asia: How to watch",
+     "url": "https://mlp-asia.com/broadcast/"
+    },
+    {
+     "label": "TBS Sports on X: MLP Asia final night live",
+     "url": "https://x.com/tbs_sports/status/2131584847952990570"
+    },
+    {
+     "label": "APPTV (YouTube): Day 1, Novaland APP Ho Chi Minh City Open, round of 64 and 32",
+     "url": "https://www.youtube.com/watch?v=42SgDfCv0AU"
+    },
+    {
+     "label": "APPTV (YouTube): The moment Megan Fudge made history",
+     "url": "https://www.youtube.com/shorts/OYRHKGEIHug"
+    },
+    {
+     "label": "PPA Tour (YouTube): John Lucian Goins in 2026",
+     "url": "https://www.youtube.com/shorts/M_MOY8CEfwE"
+    }
+   ],
+   "embeds": [
+    "https://x.com/PPAtour/status/2131540379656753615"
+   ],
+   "social_angle": "Goins' 2026 in one clip. Who's your pick for PPA player of the year?",
+   "tags": [
+    "Watch",
+    "MLP Asia",
+    "APP",
+    "PPA Tour"
+   ]
+  },
   {
    "title": "USA Pickleball names Barnes Tennis Center in San Diego its official National Center, and the 2027 National Championships return there Oct. 16-24",
    "summary": "USA Pickleball announced on Dec. 10 a multi-year agreement with Youth Tennis San Diego, the nonprofit that owns and runs Barnes Tennis Center, making Barnes's pickleball facility an official USA Pickleball National Center. Barnes becomes a host venue for USA Pickleball's premier national events, and the 2027 Oceanview USA Pickleball National Championships will be played there Oct. 16-24, 2027, the third straight year in San Diego. Per the release, the deal includes \"the opportunity for investment in facility infrastructure\" plus commercial and sponsorship collaboration; programming and Nationals registration details come later. CEO Mike Nealy said it would \"create greater continuity for our athletes and members.\" World Pickleball Magazine notes the release gives no length or dollar figures and that published court counts differ (Barnes's site lists 27 dedicated pickleball courts; this year's Nationals used 54 competition courts, per WPM).",
@@ -2889,227 +3056,6 @@
     "Participation",
     "Data",
     "Growth"
-   ]
-  },
-  {
-   "title": "MLP Asia in Kuala Lumpur: the Hong Kong Cannons save five match points, beat the Viet Panthers in a DreamBreaker and become the first team into the Finals",
-   "summary": "The Hong Kong Cannons beat the league-leading Viet Panthers 3-2 on Nov. 26 at Tomaz Pickleball Club in Kuala Lumpur, MLP Asia reported. The Panthers led 2-1 (Christian/Huynh won women's doubles 11-6; Shimabukuro/Christian won Mixed 1 11-3 after Bhatia/Wong beat Shimabukuro/Truong 11-9, his first lost game in MLP Asia) and had five match points in Mixed 2, but Tang/Wong won it 13-11. The Panthers then led the DreamBreaker 9-3 before the Cannons won it 21-19, with captain Hong Kit (Jack) Wong closing it out. The Cannons then beat the Dragon Warriors 3-1 to clinch a Finals spot with a match to spare. Standings per MLP Asia: Cannons 8 points, Panthers 6, THE DOTS TOKYO 5, Dragon Warriors 3, Malayan Stripes 2, Manila Helios 0. The Cannons' double-header had been postponed from Nov. 14 because of a visa issue, per Pickleball News Asia. Nights 2-3 are Nov. 27-28; the MLP Asia Finals are Dec. 11-12.",
-   "status": "confirmed",
-   "date": "2026-11-27",
-   "sources": [
-    {
-     "label": "MLP Asia: Cannons survive and blast into MLP Asia Finals",
-     "url": "https://mlp-asia.com/cannons-survive-and-blast-into-mlp-asia-finals/"
-    },
-    {
-     "label": "Pickleball News Asia: Hong Kong Cannons pull off escape of the season vs. Viet Panthers",
-     "url": "https://pickleballnewsasia.com/hong-kong-cannons-pull-off-escape-of-season-vs-viet-panthers/"
-    },
-    {
-     "label": "World Pickleball Magazine: Cannons through, Panthers need a point tonight",
-     "url": "https://worldpickleballmagazine.com/mlp-asia-kuala-lumpur-cannons-finals-panthers-need-a-point/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Five match points saved, a 9-3 DreamBreaker deficit erased: the comeback of the MLP Asia season.",
-   "tags": [
-    "MLP",
-    "MLP Asia",
-    "Kuala Lumpur",
-    "Hong Kong Cannons",
-    "Viet Panthers",
-    "Tama Shimabukuro",
-    "Results"
-   ]
-  },
-  {
-   "title": "Vietnam Masters quarterfinals: Phuc Huynh clinches the D-Joy men's singles No. 1, Aditya Nandal upsets Andre Millet, and Van Reek and Turkovic reach the women's semis",
-   "summary": "Phuc Huynh beat Le Xuan Duc 11-9, 11-4 in Friday's men's singles quarterfinals at the Vietnam Masters in Ho Chi Minh City, and with Drake Palm (lost to Ammar Wazir 12-10, 11-9) and Ronan Camron (lost to Ly Hoang Nam 11-4, 10-12, 11-1) both out, nobody left in the draw can pass him for the season's D-Joy men's singles No. 1, World Pickleball Magazine calculated. India's Aditya Nandal (5.195 singles DUPR as listed) beat Andre Millet (6.107) 11-5, 11-8 to reach the semifinals. In women's singles, Roos Van Reek beat Selina Turlja 11-8, 11-1 and race leader Domenika Turkovic beat Jada Bui, so Van Reek needs Mihika Yadav to beat Turkovic to have a path to No. 1, per WPM. Semifinals: Huynh vs. Wazir, Nandal vs. Nam; Van Reek vs. Trang Huynh, Turkovic vs. Yadav. Pro finals are Nov. 29. Race math is WPM's, from D-Joy's draws.",
-   "status": "confirmed",
-   "date": "2026-11-27",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Nandal reaches semis, Huynh seals No. 1",
-     "url": "https://worldpickleballmagazine.com/vietnam-masters-2026-nandal-semis-huynh-number-one/"
-    },
-    {
-     "label": "APP: 2026 Pickleball D-Joy event listing",
-     "url": "https://www.theapp.global/tour-schedule/2026-pickleball-d-joy4"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "A 5.2 beats a 6.1 in a pro quarterfinal. How much should we trust DUPR at the top level?",
-   "tags": [
-    "APP",
-    "Vietnam Masters",
-    "D-Joy Tour",
-    "Asia",
-    "Results",
-    "DUPR"
-   ]
-  },
-  {
-   "title": "Gear: Anna Leigh Waters' mystery paddle is the Franklin Whip, launching Dec. 9, and Selkirk releases its $178 All Day court shoe",
-   "summary": "Franklin and Anna Leigh Waters revealed on Instagram on Nov. 24 that the question-mark paddle she has been playing is the Whip, launching Dec. 9, Pickleball.com reported; it comes in hybrid and elongated shapes, with patent-pending Whipflex construction, a Gritlock surface and a Japanese Tri-Blend EPP core, per that report. No price has been announced, and Franklin's shop had no product page as of Nov. 26, World Pickleball Magazine noted. The UPA-A certified list (required at PPA and MLP pro events) has carried three versions since Aug. 12: Whip Elongated 14mm (WD14) and 16mm (WD16) and Whip Hybrid 14mm (WH14); there is no Hybrid 16mm. Separately, Selkirk's All Day court shoe, built for comfort over long sessions, is listed at $178 on Selkirk's site.",
-   "status": "confirmed",
-   "date": "2026-11-27",
-   "sources": [
-    {
-     "label": "Pickleball.com: Anna Leigh Waters and Franklin finally announce mystery paddle, The Whip",
-     "url": "https://pickleball.com/gear/anna-leigh-waters-and-franklin-finally-announce-mystery-paddle-the-whip"
-    },
-    {
-     "label": "UPA-A certified paddles list",
-     "url": "https://upaa.unitedpickleball.com/approved-paddles/"
-    },
-    {
-     "label": "World Pickleball Magazine: The Whip is on the approved lists, not in Franklin's shop",
-     "url": "https://worldpickleballmagazine.com/franklin-whip-paddle-waters-approved-list/"
-    },
-    {
-     "label": "Selkirk: All Day men's pickleball shoe",
-     "url": "https://www.selkirk.com/products/selkirk-mens-all-day-pickleball-shoe"
-    },
-    {
-     "label": "The Dink: Selkirk's new All Day pickleball shoe puts comfort first",
-     "url": "https://www.thedinkpickleball.com/selkirks-new-all-day-pickleball-shoe-puts-comfort-first/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "The world No. 1's paddle finally has a name, but no price. Would you buy it on day one?",
-   "tags": [
-    "Gear",
-    "Paddles",
-    "Franklin",
-    "Anna Leigh Waters",
-    "Selkirk",
-    "Shoes"
-   ]
-  },
-  {
-   "title": "Are there really too few courts? An Arlington, Va. survey finds nearly 60% of public pickleball courts went unreserved Nov. 1-14",
-   "summary": "Nancy Sharkey, a former member of Arlington County's Sports Commission, briefed the commission on Nov. 19 on her independent survey: nearly 60% of available county pickleball courts were not reserved on weekday evenings and weekends from Nov. 1 to 14, and on a Nov. 8 drive around the county she found 63% of courts in use by reservation or drop-in play, ARLnow reported Nov. 25. Arlington has 28 outdoor and 18 indoor courts striped for pickleball. In October the Arlington Pickleball Club had asked the commission to back a 'flagship' facility, possibly at Quincy Park. Commissioners urged caution about drawing conclusions from one snapshot. The Sports and Parks and Recreation commissions meet Dec. 8 on the Public Spaces Master Plan update; a final vote is set for early next year.",
-   "status": "confirmed",
-   "date": "2026-11-27",
-   "sources": [
-    {
-     "label": "ARLnow: New pickleball data challenges complaints about number of courts in Arlington",
-     "url": "https://www.arlnow.com/2026/11/25/new-pickleball-data-challenges-complaints-about-number-of-courts-in-arlington/"
-    },
-    {
-     "label": "Pickleballer: Arlington data finds 60% of pickleball courts went unreserved",
-     "url": "https://pickleballer.world/stories/arlington-pickleball-court-data-60-percent-unreserved/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Court shortage, or a peak-hours problem? Ask followers when their courts are actually full.",
-   "tags": [
-    "Courts",
-    "Virginia",
-    "Public Policy",
-    "Data"
-   ]
-  },
-  {
-   "title": "Pickleball Diplomacy: 39 Maryland high school athletes leave today for a 12-day trip to four Chinese cities",
-   "summary": "Montgomery County Public Schools' Sapphire Delegation, 39 student-athletes from 20 high schools plus six adult leaders, travels to China Nov. 27 through Dec. 8, visiting Haikou, Jiujiang, Hebi and Changchun for athletic, educational and cultural exchanges, the district announced via The MoCo Show. It is the fifth delegation since the Pickleball Diplomacy program began in April 2025 and the third MCPS group to visit China; student media members will document the trip. Pickleballer, citing China Daily, called it the largest student group the program has sent to China.",
-   "status": "confirmed",
-   "date": "2026-11-27",
-   "sources": [
-    {
-     "label": "The MoCo Show: 39 MCPS student-athletes to travel to China for international pickleball exchange",
-     "url": "https://mocoshow.com/2026/11/22/39-mcps-student-athletes-from-20-high-schools-to-travel-to-china-for-international-pickleball-exchange/"
-    },
-    {
-     "label": "Pickleballer: 39 Maryland students take Pickleball Diplomacy to four Chinese cities",
-     "url": "https://pickleballer.world/stories/maryland-students-pickleball-diplomacy-china-sapphire-delegation/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "High schoolers as pickleball ambassadors: a feel-good holiday-weekend story.",
-   "tags": [
-    "Pickleball Diplomacy",
-    "China",
-    "Youth",
-    "Maryland"
-   ]
-  },
-  {
-   "title": "Thanksgiving weekend: the PPA and MLP give thanks, Guam hosts its first Pickle & Turkey international tournament, and Tony Roig records a gratitude episode",
-   "summary": "The PPA Tour marked Thanksgiving by thanking the players, fans, staff and partners behind the record 2026 Worlds, and MLP posted its own holiday message on X. In Guam, Avira Sports hosts the inaugural Thanksgiving Pickle & Turkey International Pickleball Tournament Nov. 27-29 in Harmon, with an opening ceremony and challenge court tonight and players confirmed from the Philippines and Saipan; the club now has seven indoor courts, the most on the island, the Guam Daily Post reported. Pickleball Therapy's Ep. 323, 'Pickleball Gratitude,' has Tony Roig setting strategy aside for a gratitude practice.",
-   "status": "confirmed",
-   "date": "2026-11-27",
-   "sources": [
-    {
-     "label": "Guam Daily Post: Registration remains open for Avira Sports Thanksgiving pickleball tournament",
-     "url": "https://www.postguam.com/sports/local/registration-remains-open-for-avira-sports-thanksgiving-pickleball-tournament/article_8bbe4fde-59eb-4650-92d5-596480ad5cec.html"
-    },
-    {
-     "label": "Pickleball Therapy Ep. 323: Pickleball Gratitude",
-     "url": "https://share.transistor.fm/s/86f9179d"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2126044235082187246",
-    "https://x.com/MajorLeaguePB/status/2125980398014382102"
-   ],
-   "social_angle": "What are you thankful for in pickleball this year? Easy holiday engagement post.",
-   "tags": [
-    "Thanksgiving",
-    "Community",
-    "Guam",
-    "Podcasts",
-    "PPA",
-    "MLP"
-   ]
-  },
-  {
-   "title": "Listen and watch: Mari Humberg on the Pickleballers podcast, and Blaine Hovenier takes over the PPA's Pickleball Eats kitchen",
-   "summary": "Pickleballers S5 E8 (Nov. 26) has Mari Humberg with Roscoe Bellamy and Jared Paul, tracing her path from Brazil and college tennis at Louisville to the pro tour, per the episode notes: she scored three points against Anna Leigh Waters at her first PPA event, and she talks practice-group etiquette and when her slice return is worth hitting. The PPA Tour's YouTube channel posted Pickleball Eats Ep. 5 with Blaine Hovenier on Nov. 26.",
-   "status": "confirmed",
-   "date": "2026-11-27",
-   "sources": [
-    {
-     "label": "Pickleballers podcast feed: Mari Humberg, S5 E8",
-     "url": "https://feeds.redcircle.com/d7af585b-6cc2-4442-a351-6d4d350d98c8"
-    },
-    {
-     "label": "PPA Tour on YouTube: Blaine Hovenier takes over the kitchen, Pickleball Eats Ep. 5",
-     "url": "https://www.youtube.com/watch?v=liUzn360S9M"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Three points off Waters in her first pro event, and now partnering her: Humberg's story is a good holiday listen.",
-   "tags": [
-    "Podcasts",
-    "Pickleballers",
-    "Mari Humberg",
-    "PPA",
-    "Media"
-   ]
-  },
-  {
-   "title": "Philippines: the Abra River Paddlers sweep top seed Rizal to win MPPT Invitational Leg 4",
-   "summary": "The Abra River Paddlers beat the top-seeded Rizal Ilustrados 3-0 in the final of Leg 4 of the Maharlika Pilipinas Pickleball Tour (MPPT) Invitational in Bacoor on Nov. 22, winning men's and women's 11-6 and Mixed 1 11-8, Pickleball News Asia reported. Abra, runner-up in the inaugural leg, beat the Batangas Bangers 3-1 and the Tacloban Aces 3-0 on the way.",
-   "status": "confirmed",
-   "date": "2026-11-27",
-   "sources": [
-    {
-     "label": "Pickleball News Asia: Abra River Paddlers win MPPT Invitational Leg 4 crown",
-     "url": "https://pickleballnewsasia.com/abra-river-paddlers-win-mppt-invitational-leg-4-crown/"
-    },
-    {
-     "label": "Pickleballer: Abra River Paddlers sweep Rizal to win MPPT Invitational Leg 4",
-     "url": "https://pickleballer.world/stories/abra-river-paddlers-sweep-rizal-mppt-invitational-leg-4/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Team pickleball keeps spreading across the Philippines.",
-   "tags": [
-    "Philippines",
-    "Asia",
-    "Leagues",
-    "Results"
    ]
   }
  ]
