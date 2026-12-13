@@ -20,8 +20,8 @@
   "v": 3
  },
  "best-16mm-paddles.html": {
-  "hash": "987f88b1285fb8b20a10c195580987a91c7d2dc5a3703101a892364c4da9b4c6",
-  "updated": "2026-12-11",
+  "hash": "80d416fbfbc871fc55ae5bf1c7242a1f18545ccf50edf8f028e79199c2c51bb3",
+  "updated": "2026-12-13",
   "v": 3
  },
  "best-crbn-paddles.html": {
@@ -30,13 +30,13 @@
   "v": 3
  },
  "best-elongated-paddles.html": {
-  "hash": "3df5cb21d24f6277024ee08bfff5ac6a654ad38b10dcbff702c07a03b4cf01b5",
-  "updated": "2026-12-11",
+  "hash": "36208ffc0263eabb89a59c4c85e714859b16e0fa1a420b6aaf1b2b51f4c0f4ff",
+  "updated": "2026-12-13",
   "v": 3
  },
  "best-engage-paddles.html": {
-  "hash": "6012dbd9ef2b6b338aa3c9c6af21f46b424c1fc27c6ea464a64fcc72079af6d4",
-  "updated": "2026-12-10",
+  "hash": "a8a2df2f7ff43a8e8f752467a2a912cbbc47bb42efcf414e9b21237492026f37",
+  "updated": "2026-12-13",
   "v": 3
  },
  "best-full-foam-paddles.html": {
@@ -75,8 +75,8 @@
   "v": 3
  },
  "best-paddles-for-tennis-players.html": {
-  "hash": "2754e8f18e529608fbe1bb457d40dc08ee73069d3c3fee2559e0017c343bb8db",
-  "updated": "2026-12-11",
+  "hash": "3a19053284b3eb89612a53e4671ea20ff63b8b67d728978c064abb08ccd9d165",
+  "updated": "2026-12-13",
   "v": 3
  },
  "best-paddletek-paddles.html": {
@@ -95,48 +95,8 @@
   "v": 3
  },
  "buzz.html": {
-  "hash": "87da48247f231c5b25a7d152aa2258e17ce25874f6a2cac2d331cf09497e00a7",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-11-27-are-there-really-too-few-courts-arlington-va.html": {
-  "hash": "cb23957ba54fc72a49a516da12200c21248781e533124a70eccf242c0466b825",
-  "updated": "2026-11-28",
-  "v": 3
- },
- "buzz/2026-11-27-gear-anna-leigh-waters-mystery-paddle-franklin-whip.html": {
-  "hash": "bb825920c9b54d92aba8bdb70a8f807554e38132beb8add4700d52967b995f1b",
-  "updated": "2026-11-28",
-  "v": 3
- },
- "buzz/2026-11-27-listen-watch-mari-humberg-pickleballers-podcast-blaine-hovenier.html": {
-  "hash": "f86a4cb0061c301f93016757f041fd3a6034a2c09f8dbb313a68dae4435987fd",
-  "updated": "2026-11-28",
-  "v": 3
- },
- "buzz/2026-11-27-mlp-asia-kuala-lumpur-hong-kong-cannons-save.html": {
-  "hash": "12b895fe3bc6864ddd5f0e84cf8b5dba94e7601151cbf6c168fbf2ed444e39aa",
-  "updated": "2026-11-28",
-  "v": 3
- },
- "buzz/2026-11-27-philippines-abra-river-paddlers-sweep-top-seed-rizal.html": {
-  "hash": "7c749cfdecb0342158e056a698937af178a14857818deaaddad146507fbd8636",
-  "updated": "2026-11-28",
-  "v": 3
- },
- "buzz/2026-11-27-pickleball-diplomacy-39-maryland-high-school-athletes-leave.html": {
-  "hash": "263bcafec10dbc88264af8082f20cfe9839a906542118c00895206186ce7da51",
-  "updated": "2026-11-28",
-  "v": 3
- },
- "buzz/2026-11-27-thanksgiving-weekend-ppa-mlp-give-thanks-guam-hosts.html": {
-  "hash": "e07e8f179dfdb06217c773b1e307aabcf1a3fe8795f37b82c6842fd5cbf93c6a",
-  "updated": "2026-11-28",
-  "v": 3
- },
- "buzz/2026-11-27-vietnam-masters-quarterfinals-phuc-huynh-clinches-d-joy.html": {
-  "hash": "0b685fd652834b140ddce795b224a106490210651fe9dc4011cdc52874f9c2a3",
-  "updated": "2026-11-28",
+  "hash": "d328b9ee4b9ac9ec6cfae3e5bc299aacf0c5a96b3aa607225edfda0e09b19327",
+  "updated": "2026-12-13",
   "v": 3
  },
  "buzz/2026-11-28-australia-301-553-people-played-pickleball-2025-26.html": {
@@ -624,6 +584,31 @@
   "updated": "2026-12-12",
   "v": 3
  },
+ "buzz/2026-12-12-app-asia-ho-chi-minh-city-open-ronan.html": {
+  "hash": "638dd64cfe4468e627cdb41d4469439f1a81733cd16fa8f3e8f6b0894ab78290",
+  "updated": "2026-12-13",
+  "v": 3
+ },
+ "buzz/2026-12-12-clubs-courts-oklahoma-city-mall-turns-its-old.html": {
+  "hash": "9c070cfefb532386d177b2ee3ebb3e7c5daf721d1b45dc6ffcae841abbc8e3d9",
+  "updated": "2026-12-13",
+  "v": 3
+ },
+ "buzz/2026-12-12-mlp-asia-finals-viet-panthers-beat-dragon-warriors.html": {
+  "hash": "3b0f2c151d31c1bdc995b91461df6fdcde7ab33838643bdddf2412eb1beb51c0",
+  "updated": "2026-12-13",
+  "v": 3
+ },
+ "buzz/2026-12-12-tennis-pickleball-pickleball-slam-5-will-crown-team.html": {
+  "hash": "efdbf572bb5937fe64d361f97314102a7d64cadb1e54fd419c850c7d38afd345",
+  "updated": "2026-12-13",
+  "v": 3
+ },
+ "buzz/2026-12-12-watch-mlp-asia-final-tbs-mlp-asias-channels.html": {
+  "hash": "9265c926b19c41be3d2695b7fb16998b46b1ac7472b95e5d8afffc2282769c3c",
+  "updated": "2026-12-13",
+  "v": 3
+ },
  "community.html": {
   "hash": "c5e0093436989dc224d4ee6455aaef5392e2596fdb531da6f76646902b06a5fd",
   "updated": "2026-10-15",
@@ -645,13 +630,13 @@
   "v": 3
  },
  "deals.html": {
-  "hash": "70bb35e46abcec66de86d56ff15a4d198b5a6908b2844c4e8468e22fed514d51",
-  "updated": "2026-12-10",
+  "hash": "e669d8627f20c45d0b926fa0a09139ef07ed165c922031de9eb70ebf7a1fcf23",
+  "updated": "2026-12-13",
   "v": 3
  },
  "deals/black-friday-pickleball-deals-2026.html": {
-  "hash": "746f77bdf34e77b14b9439af4547bff73b18dcf09de1c51621701968df75a800",
-  "updated": "2026-12-10",
+  "hash": "a0ffa9c26c92d2ec3ad80e43ab54701541fe11ea52bcd0933b88cac66112bf8f",
+  "updated": "2026-12-13",
   "v": 3
  },
  "deals/holiday-pickleball-deals-2026.html": {
@@ -1325,8 +1310,8 @@
   "v": 3
  },
  "guides/best-paddles-under-100.html": {
-  "hash": "5cb2684534a1dbb0d5a49b0d796ae860302d9548bbcb694e9644ef10aa3717fa",
-  "updated": "2026-12-12",
+  "hash": "a185c739031ea77457373fcaf476b41527b092e7e3e8ddde885f008bf6465260",
+  "updated": "2026-12-13",
   "v": 3
  },
  "guides/best-volair-paddles.html": {
@@ -1420,8 +1405,8 @@
   "v": 3
  },
  "guides/pickleball-gift-guide-2026.html": {
-  "hash": "f4e5da47f8d2b8cdcdfdfcbf28acd3fdd6f91acd3278af691587f184e8b0a230",
-  "updated": "2026-12-10",
+  "hash": "394b1202bf0d7e07579b7e0d65062df9a10230a8d50217edef7fdb762e0ef478",
+  "updated": "2026-12-13",
   "v": 3
  },
  "guides/pickleball-grip-size.html": {
@@ -1490,8 +1475,8 @@
   "v": 3
  },
  "index.html": {
-  "hash": "697fe1c7dc05b51007bb2c772c039027aa578ae20b357285d4cc0cdfd8b70017",
-  "updated": "2026-12-12",
+  "hash": "e3d4acab82ef8e6667763e285302088bebc8a74fc17e57b19e9b9e9bcf04a58d",
+  "updated": "2026-12-13",
   "v": 3
  },
  "news.html": {
@@ -1520,13 +1505,13 @@
   "v": 3
  },
  "paddle-engage-axiom-elongated-durable-grit.html": {
-  "hash": "cd878eae3efae241746e6a743cb36bcc6bb5b0bf852370b7bc5595dd53157cd7",
-  "updated": "2026-12-10",
+  "hash": "54d65db7d20808857787d57268bae3a7b23e7b559e2b8c76f76e40192c20fb43",
+  "updated": "2026-12-13",
   "v": 3
  },
  "paddle-engage-pursuit-pro2-elongated-16mm.html": {
-  "hash": "90f7485cc83a5a4489b459e9cc7a2d3f7f5d09a6a48d0f8fc348e8bed412cbb9",
-  "updated": "2026-12-10",
+  "hash": "735a84d67d4346904a3f895b41a0c2d4299ad89693d71748e59435490268c93c",
+  "updated": "2026-12-13",
   "v": 3
  },
  "paddle-engage-x2-elongated.html": {
@@ -1615,8 +1600,8 @@
   "v": 3
  },
  "paddle-quiz.html": {
-  "hash": "dfe629c09852074afce334af51fe6244ae4a32f6acb89405064084001864b2b7",
-  "updated": "2026-12-10",
+  "hash": "72e7305eba4ea1c255de561dc2759175d39f4222673fdd78bf92f7c698b76de3",
+  "updated": "2026-12-13",
   "v": 3
  },
  "paddle-selkirk-labs-project-boomstik.html": {
@@ -1720,23 +1705,23 @@
   "v": 3
  },
  "paddles.html": {
-  "hash": "3496447853a5b2c925cda9f372456584c78172b6b830e8ef89c4e1caae62aa09",
-  "updated": "2026-12-11",
+  "hash": "f47ba48eec3288cd41b8c27a1c9041d8c0513470fc9dc334622bed6e9be1e2d5",
+  "updated": "2026-12-13",
   "v": 3
  },
  "podcasts.html": {
-  "hash": "f122bbbbada55118b5eaec3445d2a86670bf9fd2ecf949bafeb08d6f91b58c7e",
-  "updated": "2026-12-12",
+  "hash": "b4d0417723a14dbf5b66ad2836fe4f814d162b875fac55010ea475d632120e81",
+  "updated": "2026-12-13",
   "v": 3
  },
  "price-index.html": {
-  "hash": "657134d66fa08e019792abe85009c3db3618728737b63496b0f6debadc8c468a",
-  "updated": "2026-12-10",
+  "hash": "32a8d82abc27908652db493a847eb26fadf8f249f9d9291c7f113283a8c1a803",
+  "updated": "2026-12-13",
   "v": 3
  },
  "price-tracker.html": {
-  "hash": "5f08680ccbd917d65260f648c8f62d4387ed12c3279526b9f875585218809057",
-  "updated": "2026-12-10",
+  "hash": "b14168d7814020b135d11d5ab9106620e37227a46ba0a196c6753d08deb226dd",
+  "updated": "2026-12-13",
   "v": 3
  },
  "privacy.html": {
@@ -1755,8 +1740,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "405ef4fdde291b6d26643cdcbd6e26ebde4af8d42bde6c5f547925bc6824cd84",
-  "updated": "2026-12-12",
+  "hash": "408c1677350a5cfabfd7871c05090ce63c1b68745b658a030b06fb32b2f6284a",
+  "updated": "2026-12-13",
   "v": 3
  },
  "science.html": {
@@ -1805,18 +1790,18 @@
   "v": 3
  },
  "vs-engage-axiom-elongated-durable-grit-vs-engage-pursuit-pro2-elongated-16mm.html": {
-  "hash": "645e8bb1bd84c3c7065126a2d0eb8130d5338bfaac486a8051dccd5977de57a8",
-  "updated": "2026-12-10",
+  "hash": "087a2fdec2aadbe4dfe3c816d0b01b2725eb3eefaa6cc141df034eeb876ce186",
+  "updated": "2026-12-13",
   "v": 3
  },
  "vs-engage-axiom-elongated-durable-grit-vs-engage-x2-elongated.html": {
-  "hash": "1979109241a2d3a885558e6c0369850785cb6ff9323fe51453e26b7cacfd0f3b",
-  "updated": "2026-12-10",
+  "hash": "54ea5bac0e13572efb3c67fd81ebe709a2cd18e737735b9f6cc19e4ff1cc633b",
+  "updated": "2026-12-13",
   "v": 3
  },
  "vs-engage-pursuit-pro2-elongated-16mm-vs-engage-x2-elongated.html": {
-  "hash": "d98450b7fcf382f4731f9a02300320517106a702b2147bbc4ed6514dd477f3aa",
-  "updated": "2026-12-10",
+  "hash": "b71b417b135816dd23be0598280ad49b730f6f75317d61e834e391aaad14a96a",
+  "updated": "2026-12-13",
   "v": 3
  },
  "vs-gearbox-gbx-power-elongated-gen-3-vs-gearbox-gx2-power-hybrid.html": {
