@@ -1,11 +1,193 @@
 {
- "updated": "2026-12-12T06:00-06:00",
- "date": "2026-12-12",
- "source_file": "dtp-newsroom/buzz-2026-12-12.json",
+ "updated": "2026-12-13T06:00-06:00",
+ "date": "2026-12-13",
+ "source_file": "dtp-newsroom/buzz-2026-12-13.json",
  "note": "Hand-curated; not touched by update.py.",
- "seo_title": "Pickleball Buzz: 2027 Pro Paddle Rules & Pickleball Slam 5",
- "seo_desc": "The PPA/MLP 2027 paddle license rule, Franklin's WHIP paddle and X-44 ball, MLP Asia and MLP Australia, DUPR's Japan and Rally deals, and The Picklr bankruptcy, all sourced.",
+ "seo_title": "Pickleball Buzz: Hong Kong Cannons Win MLP Asia",
+ "seo_desc": "The PPA/MLP 2027 paddle license rule, Franklin's WHIP paddle and X-44 ball, Hong Kong's MLP Asia title and MLP Australia, DUPR's Japan and Rally deals, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "Hong Kong Cannons win the first MLP Asia title, beating the Viet Panthers 3-1 to finish the season 6-0, and the Dragon Warriors take bronze",
+   "summary": "The Hong Kong Cannons are the inaugural MLP Asia champions after beating the Viet Panthers 3-1 in the championship match on Saturday, Dec. 12 at Tomaz Pickleball Club in Kuala Lumpur, MLP Asia reported. Chao Yi Wang and Nok Yiu Tang won the women's doubles 11-4, and Armaan Bhatia and captain Hong Kit Wong beat Tama Shimabukuro and Hien Truong 11-5 in men's doubles. Kaitlyn Christian and Shimabukuro, unbeaten together all season, took the first mixed 11-3, before Wang and Wong closed it out 11-4 over Sophia Nhi Huynh and Truong. The Cannons won all six of their matches; Wong went 9-0 in doubles games and 6-0 with Bhatia, per MLP Asia. Unlike their Nov. 26 meeting, which Hong Kong won in a DreamBreaker after saving five match points, no DreamBreaker was needed. Earlier, the Dragon Warriors beat THE DOTS TOKYO 3-1 for third place. MLP Asia says announcements for the region are on the way.",
+   "status": "confirmed",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "label": "MLP Asia: Hong Kong Cannons are the first MLP Asia champions",
+     "url": "https://mlp-asia.com/hong-kong-cannons-are-the-first-mlp-asia-champions/"
+    },
+    {
+     "label": "Pickleball.com: Hong Kong Cannons defeat Viet Panthers for inaugural MLP Asia title",
+     "url": "https://pickleball.com/news/hong-kong-cannons-defeat-viet-panthers-for-inaugural-mlp-asia-title"
+    },
+    {
+     "label": "TBS NEWS DIG (official broadcaster's news site): Hong Kong Cannons are the first champions (Japanese)",
+     "url": "https://newsdig.tbs.co.jp/articles/-/3086011"
+    },
+    {
+     "label": "World Pickleball Magazine: Hong Kong Cannons are MLP Asia's first champions",
+     "url": "https://worldpickleballmagazine.com/mlp-asia-finals-2026-hong-kong-cannons-first-champions-viet-panthers/"
+    },
+    {
+     "label": "Bad Pickleball: Hong Kong wins the first MLP Asia championship",
+     "url": "https://www.badpickleball.com/news/2026-12-12"
+    }
+   ],
+   "embeds": [
+    "https://x.com/tbsnewsdig/status/2131740872907665424"
+   ],
+   "social_angle": "Six matches, six wins, one trophy. Is the Hong Kong Cannons' perfect season the start of a dynasty in Asia?",
+   "tags": [
+    "MLP Asia",
+    "Hong Kong",
+    "Vietnam",
+    "Results"
+   ]
+  },
+  {
+   "title": "APP Asia Ho Chi Minh City Open finals: Vietnam's Nguyễn Đắc Tiến beats Ronan Camron for the men's singles title, Quang Duong and Harsh Mehta win the men's doubles 11-3, 11-1, and Seone Mendez takes the women's singles",
+   "summary": "Home player Nguyễn Đắc Tiến beat top seed Ronan Camron 11-9, 11-9 in the men's singles final of the Novaland APP Asia Ho Chi Minh City Open on Sunday, Dec. 13, the official SportsSync bracket shows. Tuổi Trẻ reports he came back from 3-9 down in the first game and is the first Vietnamese player to win a title on the 2026 APP Asia tour. Quang Duong and Harsh Mehta then beat Camron and Etienne Blaszkewycz 11-3, 11-1 for the men's doubles title, which Tuổi Trẻ says repeats their APP Asia win in Malaysia this year. Seone Mendez beat Nicola Schoeman 11-5, 11-7 in an all-Australian women's singles final, and Megan Fudge and Roos van Reek beat Schoeman and Vivian Glozman 9-11, 11-9, 11-1 in women's doubles. Drake Palm and Aaliya Ebrahim won singles bronze. The mixed final, Camron and Fudge vs. van Reek and Richard Livornese, was set for 7 p.m. local (6 a.m. CT) and had not finished when this was written.",
+   "status": "confirmed",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "label": "SportsSync (official bracket): Pro men's singles",
+     "url": "https://www.sportssync.asia/tournament/390/matches/brackets?category=2798"
+    },
+    {
+     "label": "SportsSync (official bracket): Pro men's doubles",
+     "url": "https://www.sportssync.asia/tournament/390/matches/brackets?category=2810"
+    },
+    {
+     "label": "SportsSync (official bracket): Pro women's singles",
+     "url": "https://www.sportssync.asia/tournament/390/matches/brackets?category=2808"
+    },
+    {
+     "label": "SportsSync (official bracket): Pro women's doubles",
+     "url": "https://www.sportssync.asia/tournament/390/matches/brackets?category=2821"
+    },
+    {
+     "label": "SportsSync (official bracket): Pro mixed doubles",
+     "url": "https://www.sportssync.asia/tournament/390/matches/brackets?category=2828"
+    },
+    {
+     "label": "Tuổi Trẻ: Nguyễn Đắc Tiến wins the APP Tour Ho Chi Minh City Open men's singles (Vietnamese)",
+     "url": "https://tuoitre.vn/nguyen-dac-tien-gay-dia-chan-o-app-tour-ho-chi-minh-city-open-2026-100261213150801714.htm"
+    },
+    {
+     "label": "Tuổi Trẻ: Quang Duong defends his APP Asia men's doubles title (Vietnamese)",
+     "url": "https://tuoitre.vn/quang-duong-bao-ve-thanh-cong-ngoi-vo-dich-app-asia-100261213163109181.htm"
+    },
+    {
+     "label": "World Pickleball Magazine: Camron is in three finals in Ho Chi Minh City",
+     "url": "https://worldpickleballmagazine.com/app-asia-ho-chi-minh-city-open-2026-day-three-semi-finals-camron-schoeman/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "A former tennis player who took up pickleball in 2025 just beat the APP's No. 1 men's singles player at home. Biggest upset of the APP Asia season?",
+   "tags": [
+    "APP",
+    "Vietnam",
+    "Results"
+   ]
+  },
+  {
+   "title": "PPA125 Adelaide wraps up: Harrison Brown, Sahra Dennehy, Danni-Elle Townsend and Joey Wild share all five pro titles, with Townsend and Wild winning the mixed",
+   "summary": "PPA Tour Australia's PPA125 Adelaide at Voyager Playford ended with four players holding all five pro titles, two each, World Pickleball Magazine reported. On Saturday, Dec. 12, singles champions Harrison Brown and Sahra Dennehy added doubles gold: Brown and Joey Wild beat Jose Farias and Jason Taylor 11-6, 11-9, and Dennehy and Danni-Elle Townsend beat Kaitlynn Hart and Tayah Cross 11-6, 11-2, neither pair dropping a game all day. On Sunday, Dec. 13, top seeds Townsend and Wild beat Dennehy and Mitchell Hargreaves 12-10, 9-11, 11-6 in the mixed final, the first games Dennehy and Hargreaves had lost all week. Hart and Hargreaves left with six medals between them and no gold. Hargreaves and Josh Barber took men's doubles bronze, and Bernadette Massih and Talia Saunders women's. WPM says the next PPA125 on PPA Tour Australia's calendar is Melbourne from Feb. 18, 2027.",
+   "status": "confirmed",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Townsend and Wild win the Adelaide mixed, and four players take all five pro titles",
+     "url": "https://worldpickleballmagazine.com/ppa125-adelaide-2026-mixed-doubles-finals-townsend-wild/"
+    },
+    {
+     "label": "World Pickleball Magazine: Brown and Dennehy add the Adelaide doubles titles",
+     "url": "https://worldpickleballmagazine.com/ppa125-adelaide-2026-doubles-finals-brown-dennehy/"
+    },
+    {
+     "label": "Bad Pickleball: Brown and Dennehy add doubles gold at PPA 125 Adelaide",
+     "url": "https://www.badpickleball.com/news/2026-12-12"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Four players, five titles, no triple crown. Who had the best week in Adelaide?",
+   "tags": [
+    "PPA Tour Australia",
+    "Australia",
+    "Results"
+   ]
+  },
+  {
+   "title": "Clubs and courts: Manatee County, Fla. opens a $44 million center with 24 pickleball courts on Dec. 19, and a Richmond, B.C. club gives its food bank $8,500",
+   "summary": "Manatee County will open the Athletics & Aquatics Center at Premier Sports Campus North in Lakewood Ranch, Florida on Saturday, Dec. 19, with a 9 a.m. ribbon cutting and a free open house from 10 a.m. to 4 p.m., the county said. The 44,000-square-foot center has 24 lighted pickleball courts, 14 of them covered with fans, a hitting wall and a 50-meter pool; pickleball drop-in costs $5 for up to two hours. Most courts will be booked by members, but one or two will always be open for drop-in play, Commissioner Bob McCann told the Observer, which puts the cost at over $44 million. In Canada, the Richmond Pickleball Association gave the Richmond Food Bank $8,500 after its winter food drive, $3,300 more than last year, Richmond News reported.",
+   "status": "confirmed",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "label": "Manatee County: Athletics and Aquatics Center at Premier Sports Campus North",
+     "url": "https://www.mymanatee.org/connect/locations/location-details/athletics-and-aquatics-center-at-premier-sports-campus-north---under-construction"
+    },
+    {
+     "label": "Manatee County: Grand opening, Dec. 19",
+     "url": "https://www.mymanatee.org/connect/meetings-and-events/event-detail/2026/12/19/county-calendar/athletics-aquatics-center-at-premier-sports-campus-north-grand-opening-2026-Dec-19"
+    },
+    {
+     "label": "Your Observer: Athletics & Aquatics Center at Premier North opens next week",
+     "url": "https://www.yourobserver.com/news/2026/dec/12/athletics-aquatics-center-premier-north-opens/"
+    },
+    {
+     "label": "The Bradenton Times: Manatee County to celebrate grand opening of new Athletics & Aquatics Center",
+     "url": "https://thebradentontimes.com/stories/manatee-county-to-celebrate-grand-opening-of-new-athletics-aquatics-center,222910"
+    },
+    {
+     "label": "Richmond News: Richmond Food Bank receives $8.5K donation from local pickleball association",
+     "url": "https://www.richmond-news.com/in-the-community/richmond-bc-food-bank-receives-donation-from-local-pickleball-association-13119339"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "24 courts, $5 drop-in and a guaranteed open court or two. Would your town build this?",
+   "tags": [
+    "Courts",
+    "Florida",
+    "Canada",
+    "Community"
+   ]
+  },
+  {
+   "title": "Watch and vote: Pickleball.com Awards voting closes Monday, APP Next Fort Lauderdale crowns winners today, APPTV posts Ho Chi Minh City day two, and PPA's 'Best of 2026' on Rachel Rohrabacher",
+   "summary": "Voting for the 2026 Pickleball.com Awards, 13 categories including player of the year, closes Monday, Dec. 14 at 6 p.m. CT, Pickleball.com says. The APP Tour said men's movement on day two of APP Next Fort Lauderdale set up today's finals, with winners crowned Sunday, Dec. 13. APPTV posted the full day-two stream (round of 16) from Championship Court at the Novaland APP Asia Ho Chi Minh City Open, and the PPA Tour's #BestOf2026 series continued with Rachel Rohrabacher: \"Quick hands at the net and a season worth replaying.\" The PPA's Veolia Malibu Showcase starts Monday, Dec. 14 at Pepperdine. No new episodes from the podcast watchlist and no new MLP YouTube uploads since Saturday's run.",
+   "status": "confirmed",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "label": "Pickleball.com: Voting open for the 2026 Pickleball.com Awards",
+     "url": "https://pickleball.com/culture/voting-open-for-the-2026-pickleball-com-awards"
+    },
+    {
+     "label": "APP Tour on X: Day 2 of APP Next Fort Lauderdale",
+     "url": "https://x.com/OfficialAPPTour/status/2131928639541228013"
+    },
+    {
+     "label": "APPTV (YouTube): Day 2, Novaland APP Ho Chi Minh City Open, round of 16",
+     "url": "https://www.youtube.com/watch?v=kgdpvaRPLZQ"
+    },
+    {
+     "label": "PPA Tour (YouTube): Rachel Rohrabacher in 2026",
+     "url": "https://www.youtube.com/shorts/P8kxqSp97tU"
+    }
+   ],
+   "embeds": [
+    "https://x.com/PPAtour/status/2131902570805309705"
+   ],
+   "social_angle": "Awards voting closes Monday at 6 p.m. CT. Who gets your player of the year vote?",
+   "tags": [
+    "Watch",
+    "APP",
+    "PPA Tour",
+    "Awards"
+   ]
+  },
   {
    "title": "MLP Asia Finals: the Viet Panthers beat the Dragon Warriors 3-1 and meet the unbeaten Hong Kong Cannons for the first MLP Asia title, a rematch of their five-match-point DreamBreaker",
    "summary": "The Viet Panthers beat the Dragon Warriors 3-1 in the second MLP Asia Finals semifinal on Friday, Dec. 11 in Kuala Lumpur, official broadcaster TBS Sports and MLP Asia reported. Anni Xie and Ting Chieh Wei took the women's doubles 13-11 over Kaitlyn Christian and Ho Tam, then Tama Shimabukuro and Hien Truong won the men's doubles 11-3, Christian and Shimabukuro the first mixed 11-8, and Tam and Truong the second mixed 11-8 after trailing 8-6. Shimabukuro has won nine of his 10 games this season, per MLP Asia. The final against the unbeaten Hong Kong Cannons (5-0) was played Saturday, Dec. 12 at 7:30 p.m. local (5:30 a.m. CT) and was still under way when this was written; MLP Asia lists Sophia Nhi Huynh back in the Panthers' lineup. On Nov. 26 the Cannons saved five match points and won that meeting in a DreamBreaker, 21-19.",
@@ -2943,119 +3125,6 @@
     "Growth",
     "Mizuno",
     "Asics"
-   ]
-  },
-  {
-   "title": "MLP Asia in Kuala Lumpur: the Dragon Warriors clinch a Finals spot, and the Viet Panthers sweep them 4-0 to retake first place",
-   "summary": "The Dragon Warriors beat THE DOTS TOKYO 3-1 on Nov. 27 at Tomaz Pickleball Club in Kuala Lumpur to clinch a place in the MLP Asia Finals, which also put the Viet Panthers through, MLP Asia reported. Kong/Wei won women's doubles 11-4, Funemizu/Hatakeyama won men's doubles 11-9 for the DOTS, then Wei/Pham (11-5) and Kong/Goldin (11-8) took both mixed games. The Panthers then swept the Dragon Warriors 4-0 (Christian/Huynh 11-9, Shimabukuro/Truong 11-6, Shimabukuro/Christian 11-7, Huynh/Truong 11-3), their second 4-0 of the season, to finish the regular season first on 9 points. Standings per MLP Asia: Panthers 9 (done), Hong Kong Cannons 8 (one match left), Dragon Warriors 6 (done), THE DOTS TOKYO 5 (done), Malayan Stripes 2 (two left); Manila Helios are out. On the final night, Nov. 28 (6 PM local), the Stripes host the Cannons and then the Helios: any Cannons win makes them regular-season champions, and the Stripes take the last Finals spot only by winning both matches, or one in regulation and losing the other in a DreamBreaker; otherwise THE DOTS TOKYO go through. The Finals are Dec. 11-12.",
-   "status": "confirmed",
-   "date": "2026-11-28",
-   "sources": [
-    {
-     "label": "MLP Asia: Warriors storm the Finals, Panthers pounce to the top",
-     "url": "https://mlp-asia.com/warriors-storm-the-finals-panthers-pounce-to-the-top/"
-    },
-    {
-     "label": "Pickleball News Asia: Dragon Warriors book Finals ticket, Viet Panthers reclaim top spot",
-     "url": "https://pickleballnewsasia.com/dragon-warriors-book-finals-ticket-viet-panthers-reclaim-top-spot/"
-    },
-    {
-     "label": "Pickleballer: Cannons, Dragon Warriors, Viet Panthers clinch MLP Asia Finals",
-     "url": "https://pickleballer.world/stories/cannons-dragon-warriors-viet-panthers-clinch-mlp-asia-finals/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Three teams in, one spot left: Malayan Stripes or THE DOTS TOKYO?",
-   "tags": [
-    "MLP",
-    "MLP Asia",
-    "Kuala Lumpur",
-    "Dragon Warriors",
-    "Viet Panthers",
-    "Tama Shimabukuro",
-    "Results"
-   ]
-  },
-  {
-   "title": "Vietnam Masters semifinals: Domenika Turkovic clinches the D-Joy women's singles No. 1, and the singles finals are Turkovic vs. Van Reek and Phuc Huynh vs. Ly Hoang Nam",
-   "summary": "Domenika Turkovic beat Mihika Yadav 11-4, 11-4 in Saturday's women's singles semifinals at the Vietnam Masters in Ho Chi Minh City, which guarantees her the season's D-Joy women's singles No. 1 before Sunday's final, World Pickleball Magazine calculated: even with the title, Roos Van Reek would finish on 3,500 points, 100 behind Turkovic's guaranteed 3,600. Van Reek beat Trang Huynh 11-5, 1-11, 11-7 and is also in the women's doubles (with Vivian Glozman) and mixed (with Jack Munro) semifinals, the only player still alive in three draws. In men's singles, Ly Hoang Nam beat Aditya Nandal 11-7, 11-4, and Phuc Huynh, already the D-Joy No. 1, beat Ammar Wazir 11-0, 4-11, 13-11. Munro has clinched the men's mixed table, per WPM. Pro finals are Sunday, Nov. 29, from 8 AM local time (7 PM CT Saturday). Ranking math is WPM's, from D-Joy's draws.",
-   "status": "confirmed",
-   "date": "2026-11-28",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Vietnam Masters women's singles, Turkovic No. 1",
-     "url": "https://worldpickleballmagazine.com/vietnam-masters-2026-turkovic-number-one-van-reek-three-draws/"
-    },
-    {
-     "label": "APP: 2026 Pickleball D-Joy event listing",
-     "url": "https://www.theapp.global/tour-schedule/2026-pickleball-d-joy4"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Turkovic has the No. 1 locked; Van Reek is playing for three trophies on one Sunday.",
-   "tags": [
-    "APP",
-    "Vietnam Masters",
-    "D-Joy Tour",
-    "Asia",
-    "Results"
-   ]
-  },
-  {
-   "title": "PPA Canada Toronto 125: Matthew Finnerty and Victoria DiMuzio win the pro singles titles",
-   "summary": "Matthew Finnerty won pro men's singles at the PPA Canada Toronto 125 (Nov. 26-29), ahead of Matt Burkhardt (silver) and Connor Mogle (bronze), and Victoria DiMuzio won pro women's singles ahead of Kelly Goodnow (silver) and Eileen Wang (bronze), according to the official event standings on PickleballTournaments.com. Pro doubles and mixed doubles are scheduled for the weekend.",
-   "status": "confirmed",
-   "date": "2026-11-28",
-   "sources": [
-    {
-     "label": "PickleballTournaments.com: PPA Canada Toronto 125, pro men's singles standings",
-     "url": "https://brackets.pickleballtournaments.com/tournaments/ppa-canada-toronto-125/events/3B65F311-BB37-4BBA-9812-8513E37D0BC0/standings"
-    },
-    {
-     "label": "PickleballTournaments.com: PPA Canada Toronto 125, pro women's singles standings",
-     "url": "https://brackets.pickleballtournaments.com/tournaments/ppa-canada-toronto-125/events/9F53ACA3-6643-4989-9967-D874DF3DEB04/standings"
-    },
-    {
-     "label": "PPA Tour Canada: schedule",
-     "url": "https://ppatourcanada.ca/schedule/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "The PPA's Canadian stop crowns its singles champions over Thanksgiving weekend.",
-   "tags": [
-    "PPA",
-    "PPA Canada",
-    "Toronto",
-    "Singles",
-    "Results"
-   ]
-  },
-  {
-   "title": "Australia: 301,553 people played pickleball in 2025-26, Pickleball Australia estimates from AusPlay data, but that counts anyone who played once",
-   "summary": "Pickleball Australia estimates that 301,553 Australians played pickleball in 2025-26, a figure drawn from AusPlay, the Australian Sports Commission's national participation survey, PIKL Australia and Times Now reported. AusPlay groups pickleball with padel, so Pickleball Australia applied pickleball's roughly 64% share of the combined figure across three years of data, and AusPlay counts anyone who took part at least once in the past 12 months, PIKL Australia explained. Pickleball Australia had 27,974 registered members on June 29, 2026, per PIKL Australia. PIKL's own estimate of about 90,000 regular players is an extrapolation from U.S. industry splits, not an AusPlay figure.",
-   "status": "confirmed",
-   "date": "2026-11-28",
-   "sources": [
-    {
-     "label": "PIKL Australia: 301,553 have tried pickleball in Australia. How many actually play?",
-     "url": "https://www.pikl.com.au/news/301-553-have-tried-pickleball-in-australia-how-many-actually-play"
-    },
-    {
-     "label": "Times Now: Australia embraces pickleball, over 3 lakh participants in 2025-26",
-     "url": "https://www.timesnownews.com/sports/pickleball/australia-embraces-pickleball-latest-data-reveals-over-3-lakh-participants-in-2025-26-article-156575139"
-    },
-    {
-     "label": "Australian Sports Commission: AusPlay results",
-     "url": "https://www.ausport.gov.au/clearinghouse/research/ausplay/results"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "301,553 tried it, 27,974 are members. Which number tells you how big pickleball really is?",
-   "tags": [
-    "Australia",
-    "Participation",
-    "Data",
-    "Growth"
    ]
   }
  ]
