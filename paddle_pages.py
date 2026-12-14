@@ -529,7 +529,9 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
             h = ph(p)
             src = f'<a href="{e(p["source_url"])}" target="_blank" rel="noopener">Maker page</a>' if p.get("source_url") else "not recorded"
             body_rows.append(f'<tr><th scope="row"><a href="{slug(p)}">{e(p["brand"])} {e(p["model"])}</a></th><td>{money(p, cur(p))}</td><td>{e((h.get("checked") or "")[:10])}</td><td>{e(p.get("weight") or "not published")}</td><td>{e(p.get("core") or "not published")}</td><td>{e(p.get("shape") or "not published")}</td><td>{src}</td></tr>')
-        return '<div class="tbl"><table><caption>' + e(caption) + '</caption><thead><tr><th>Paddle</th><th>Latest maker price</th><th>Price checked</th><th>Weight</th><th>Core</th><th>Shape</th><th>Source</th></tr></thead><tbody>' + "".join(body_rows) + '</tbody></table></div>'
+        # Dec 14, 2026: on phones these 7 columns are 620-740px wide in a 338px box; .pin keeps the paddle name column
+        # pinned on the left while the specs scroll sideways, so each row stays readable. Desktop unchanged.
+        return '<div class="tbl pin"><table><caption>' + e(caption) + '</caption><thead><tr><th>Paddle</th><th>Latest maker price</th><th>Price checked</th><th>Weight</th><th>Core</th><th>Shape</th><th>Source</th></tr></thead><tbody>' + "".join(body_rows) + '</tbody></table></div>'
     def lst(title, fn, intro, items, why, *, groups=None, desc=None, extra="", extra_schema=None):
         schema = []
         if groups:

@@ -2663,8 +2663,8 @@ def make(page, e, fmt, PP, cur, ph):
         ("Elongated 14mm", FW_PE_E14, "7.84 oz", "117", "5.78", "2,218"),
         ("Elongated 16mm", FW_PE_E16, "8 oz", "118", "6.00", "2,240"),
     ]
-    fw_spec_rows = "".join(f'<tr><th scope="row">{e(v)}</th><td>{e(s)}</td><td>{e(w)}</td><td>{e(sw)}</td><td>{e(tw)}</td><td>5.7"</td><td>4.1"</td></tr>' for v, s, w, sw, tw in FW_SPECS)
-    fw_lab_rows = "".join(f'<tr><th scope="row"><a href="{u}" target="_blank" rel="noopener">{e(v)}</a></th><td>{e(w)}</td><td>{e(sw)}</td><td>{e(tw)}</td><td>{e(r)}</td></tr>' for v, u, w, sw, tw, r in FW_LAB)
+    fw_spec_rows = "".join(f'<tr><th scope="row">{e(v)}</th><td data-label="Length x width">{e(s)}</td><td data-label="Weight">{e(w)}</td><td data-label="Swing weight">{e(sw)}</td><td data-label="Twist weight">{e(tw)}</td><td data-label="Handle">5.7"</td><td data-label="Grip">4.1"</td></tr>' for v, s, w, sw, tw in FW_SPECS)
+    fw_lab_rows = "".join(f'<tr><th scope="row"><a href="{u}" target="_blank" rel="noopener">{e(v)}</a></th><td data-label="Static weight">{e(w)}</td><td data-label="Swing weight">{e(sw)}</td><td data-label="Twist weight">{e(tw)}</td><td data-label="Spin (RPM)">{e(r)}</td></tr>' for v, u, w, sw, tw, r in FW_LAB)
     fw_faq = [
         ("Is the Franklin WHIP Anna Leigh Waters' paddle?",
          "Yes. Franklin says the WHIP Series was built with Anna Leigh Waters and shaped by her testing. The Dink reports it is the blacked-out \"question mark\" paddle she has played since the 2026 MLP Finals in August, and that she plays the Hybrid 14mm."),
@@ -2696,10 +2696,10 @@ def make(page, e, fmt, PP, cur, ph):
 <p>Franklin describes four parts. <b>WHIPCORE</b> is a Japanese "TRI-BLEND" EPP foam core. <b>WHIPFLEX</b> is the face, which combines T700 carbon fiber with fiberglass layers. <b>WHIPCLOSURE</b> is the edge construction that works with the core. <b>GRITLOCK</b> is a textured surface for spin. Each paddle also has an NFC chip in the butt cap: tap it with a phone to register the paddle, check that it's genuine and activate the warranty. The Dink notes this is a big change from Franklin's C45 line, which uses a polypropylene honeycomb core.</p>
 <h2>Franklin WHIP specs</h2>
 <p>As listed on Franklin's WHIP page, {fw_checked}. Swing and twist weights are Franklin's figures.</p>
-<div class="tbl"><table><thead><tr><th>Version</th><th>Length x width</th><th>Weight</th><th>Swing weight</th><th>Twist weight</th><th>Handle</th><th>Grip</th></tr></thead><tbody>{fw_spec_rows}</tbody></table></div>
+<div class="tbl stk g2"><table><thead><tr><th>Version</th><th>Length x width</th><th>Weight</th><th>Swing weight</th><th>Twist weight</th><th>Handle</th><th>Grip</th></tr></thead><tbody>{fw_spec_rows}</tbody></table></div>
 <h2>What Pickleball Effect measured</h2>
 <p>Pickleball Effect (Braydon Unsicker) lab-tests paddles. These are its numbers for its own test units, which can differ from Franklin's ranges. Its Hybrid 14mm, for example, measured a swing weight of 108, below Franklin's listed 111-112.</p>
-<div class="tbl"><table><thead><tr><th>Version</th><th>Static weight</th><th>Swing weight</th><th>Twist weight</th><th>Spin (RPM)</th></tr></thead><tbody>{fw_lab_rows}</tbody></table></div>
+<div class="tbl stk g2"><table><thead><tr><th>Version</th><th>Static weight</th><th>Swing weight</th><th>Twist weight</th><th>Spin (RPM)</th></tr></thead><tbody>{fw_lab_rows}</tbody></table></div>
 <p>Its verdicts, in short: GRITLOCK held 94% of its texture in abrasion testing on every version. The Hybrid 14mm is quick and light with excellent spin, but its small sweet spot made it hard to control. The Elongated 14mm gets most of its offense from pop rather than drive speed. The Elongated 16mm was "the most playable Whip of the three", with a more consistent response across the face. Pickleball Effect still said most amateur players would find more forgiving options. That's one reviewer's opinion; The Dink also points to John Kew's video review, "I Like One of the 3".</p>
 <h2>14mm or 16mm?</h2>
 <p>The WHIP is an EPP foam paddle, so the honeycomb rule of thumb (16mm plays softer, 14mm has more pop) may not apply. Franklin points players who want more stability and forgiveness to the 16mm, per The Dink, and Pickleball Effect found it the most consistent. Franklin lists it a little heavier (7.8-8.1 oz vs 7.6-8.0 oz) with a higher swing weight (117-118 vs 111-113). Our <a href="14mm-vs-16mm-pickleball-paddles.html">14mm vs 16mm guide</a> explains why foam can flip the usual rule, and <a href="pickleball-swing-weight.html">pickleball swing weight</a> explains those numbers.</p>

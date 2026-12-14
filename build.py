@@ -303,6 +303,21 @@ CSS += """
 .tbl.stk tbody td::before{content:attr(data-label);color:var(--mut);font-weight:600}
 }
 """
+# Mobile UX (2026-12-14), phones only (<=720px):
+# 1) The two Franklin WHIP spec tables (7 and 5 columns, 551px and 410px wide in a 338px box on a 375px phone) stack into
+#    cards like the 14mm guide; .g2 lays each card out as two label/value columns so the cards stay short.
+# 2) The 7-column maker-spec tables on the best-X paddle guides and the compare page (.pin, 620-740px wide) keep the paddle
+#    name column pinned on the left while the specs scroll sideways. Stacking them would push the paddle cards (with the
+#    store links) 2-4x further down, so these keep their table height.
+CSS += """
+@media(max-width:720px){
+.tbl.stk.g2 tbody tr{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}
+.tbl.stk.g2 tbody th{grid-column:1/-1}
+.tbl.stk.g2 tbody td{display:block;padding:.2rem 0;line-height:1.3;overflow-wrap:anywhere}.tbl.stk.g2 tbody td::before{display:block}
+.tbl.pin tbody th,.tbl.pin thead th:first-child{position:sticky;left:0;z-index:1;min-width:9rem;max-width:44vw;box-shadow:1px 0 0 var(--line)}
+.tbl.pin tbody th{background:#fff}
+}
+"""
 # Mobile UX pass (2026-11-04): phone-only (<=720px). Event-week strip text was 14-15px and cut off with "..." on 320-390px phones
 # (incl. the Volair code discount at 320px); now 16px and wraps instead. Thumb-size (44px) hit areas for the brand-page Shop link,
 # code chips, breadcrumbs and Buzz "watch" links. Sizes only grow; no copy, price or link changes.
