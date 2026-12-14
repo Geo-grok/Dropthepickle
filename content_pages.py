@@ -263,8 +263,8 @@ def make(page, e, fmt, PP, cur, ph):
     u100_faq += [
         ("Is there a discount code for paddles under $100?",
          (f"Yes for Volair: our code {_voc['code']} takes {_voc['discount']} at checkout on volair.com. " if _voc else "") + "Some paddles may be excluded from discounts (including some sale models). Every code we track is on our discount codes page."),
-        ("Will these paddles be cheaper on Black Friday 2026?",
-         "We can't say yet. We only report a Black Friday sale once the brand publishes it. Our Black Friday hub tracks which brands have announced 2026 sales, and our price tracker shows if a price really dropped."),
+        ("Are there holiday sales on paddles under $100?",
+         "Maybe, if a brand publishes one. We only list a holiday sale once the brand publishes it. Our holiday deals page tracks the December paddle sales brands have published, and our price tracker shows if a recorded price really dropped. Every price on this page shows the date it was checked."),
     ]
     faq_html, faq_ld = faq(u100_faq)
     # SERP polish (approved P1): at-a-glance criteria, buyer FAQs, internal links.
@@ -291,7 +291,7 @@ def make(page, e, fmt, PP, cur, ph):
 <h2>What we left out</h2>
 <ul>{"".join(f"<li>{e(x)}</li>" for x in excl) or "<li>Nothing else.</li>"}</ul>
 <p>Our database is a short list of major-brand models with specs copied from the maker. It is not a catalog of every budget paddle on the market. See every recorded price on the <a href="../price-index.html">price index</a>. New to buying? Start with <a href="how-to-choose-a-paddle.html">how to choose a paddle</a> or the <a href="../best-paddles-for-beginners.html">best paddles for beginners</a> filter.</p>
-<p class="meta">Shopping now? <a href="/discount-codes"><b>Discount codes →</b></a> · <a href="../discount-codes/volair.html"><b>Volair code →</b></a> · <a href="../deals.html"><b>Paddle deals →</b></a> · <a href="pickleball-gift-guide-2026.html"><b>Gift guide 2026 →</b></a> · <a href="../deals/black-friday-pickleball-deals-2026.html"><b>Black Friday 2026 hub →</b></a> · <a href="../best-paddles-for-beginners.html">Beginners paddles</a> · <a href="pickleball-paddles-under-30.html">Paddles under $30</a></p>
+<p class="meta">Shopping now? <a href="/discount-codes"><b>Discount codes →</b></a> · <a href="../discount-codes/volair.html"><b>Volair code →</b></a> · <a href="../deals.html"><b>Paddle deals →</b></a> · <a href="pickleball-gift-guide-2026.html"><b>Gift guide 2026 →</b></a> · <a href="../deals/holiday-pickleball-deals-2026.html"><b>Holiday deals 2026 →</b></a> · <a href="../best-paddles-for-beginners.html">Beginners paddles</a> · <a href="pickleball-paddles-under-30.html">Paddles under $30</a></p>
 {money_links()}
 {faq_html}
 {sources([(f"{p['brand']} {p['model']} (maker product page)", p["source_url"], f"price checked {fmt(ph(p)['checked'])}") for p in ok_under + ok_near])}
