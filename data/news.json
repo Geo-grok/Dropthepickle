@@ -2,6 +2,20 @@
  "items": [
   {
    "source": "The Dink",
+   "title": "It's Tama Time: Luzz Unveils Tama Shimabukuro's First Signature Paddle",
+   "link": "https://www.thedinkpickleball.com/tama-shimabukuro-luzz-signature-paddle/",
+   "date": "2026-12-14",
+   "summary": "The Dink story from 2026-12-14, filed under Tama Shimabukuro, Paddle Reviews, Luzz Pickleball."
+  },
+  {
+   "source": "Pickleball Union",
+   "title": "A Teammate’s Shot and a Year of Eye Care: What One Case Can and Can’t Tell You",
+   "link": "https://pickleballunion.com/pickleball-eye-injury-case-report/",
+   "date": "2026-12-13",
+   "summary": "Pickleball Union story from 2026-12-13, filed under Pickleball News, Injury Prevention & Recovery."
+  },
+  {
+   "source": "The Dink",
    "title": "Frances Tiafoe and Tommy Paul Take Their Rivalry to Pickleball Slam 5",
    "link": "https://www.thedinkpickleball.com/pickleball-slam-5-tiafoe-paul/",
    "date": "2026-12-11",
@@ -141,13 +155,6 @@
    "summary": "The Kitchen Pickle story from 2026-12-09, filed under Gear, pickleball paddles, Review."
   },
   {
-   "source": "The Dink",
-   "title": "This Backflip Winner Is Better Than Any Pickleball Shot You'll Hit This Week",
-   "link": "https://www.thedinkpickleball.com/pickleball-backflip-winner/",
-   "date": "2026-12-08",
-   "summary": "The Dink story from 2026-12-08, filed under News and Stories, PodPlay, Recreational Play."
-  },
-  {
    "source": "The Kitchen Pickle",
    "title": "Pickleball instruction: Use this simple process to hit better shots",
    "link": "https://thekitchenpickle.com/blogs/tips/pickleball-instruction-simple-process-to-hit-better-shots/",
@@ -181,13 +188,6 @@
    "link": "https://pickleballeffect.com/resources/q4-2026-paddle-benchmark-report/",
    "date": "2026-12-07",
    "summary": "Pickleball Effect (site) story from 2026-12-07, filed under Research & Trends, Resources."
-  },
-  {
-   "source": "Pickleball Union",
-   "title": "Pickleball Has a Low Floor, Not a Low Ceiling",
-   "link": "https://pickleballunion.com/pickleball-skill-ceiling/",
-   "date": "2026-12-05",
-   "summary": "Pickleball Union story from 2026-12-05, filed under Tips & Strategy, Intermediate Play, Pickleball Ratings."
   },
   {
    "source": "Pickleball Effect (site)",
@@ -459,5 +459,5 @@
   "The Pickler – Inside the Den": "ok (8)",
   "Pickleball England": "ok (8)"
  },
- "updated": "2026-12-13T02:40"
+ "updated": "2026-12-14T02:23"
 }
