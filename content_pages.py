@@ -32,6 +32,7 @@ GUIDES = [
     ("guides/how-to-dink.html", "How to dink"),
     ("guides/paddle-weight-and-core.html", "Paddle weight and core"),
     ("guides/14mm-vs-16mm-pickleball-paddles.html", "14mm vs 16mm pickleball paddles"),
+    ("guides/elongated-vs-standard-paddle.html", "Elongated vs standard paddle"),
     ("guides/usap-approved-paddles.html", "USA Pickleball approved paddles"),
     ("guides/franklin-whip-paddle.html", "Franklin WHIP paddle"),
     ("guides/is-my-paddle-dead.html", "Is my paddle dead? Core crush signs"),
@@ -171,7 +172,7 @@ def make(page, e, fmt, PP, cur, ph):
 <h2>1. Set a budget</h2>
 <p>In our database the lowest USD maker price at our latest check is {money(lo, cur(lo))} for the {alink(lo)}, and the highest is {money(hi, cur(hi))} for the {alink(hi)}. Six Zero models are listed in AUD, so they are not in that dollar range. The <a href="../price-index.html">price index</a> tracks every recorded maker price. If you want to stay at $100, use the <a href="best-paddles-under-100.html">under-$100 guide</a>, which only includes paddles whose current maker price is actually at or under $100.</p>
 <h2>2. Pick a shape</h2>
-<p>An elongated face is longer and usually narrower. On our spec pages we describe that as extra reach, with less room on the sides when you miss the middle. A wider face, including shapes makers call Max, Widebody, or Hybrid, gives more side-to-side area. The <a href="../best-elongated-paddles.html">elongated filter</a> lists every paddle whose shape field includes elongated. Two real examples: the {alink(perseus)} is listed as elongated, and the {alink(halo)} is listed as Max or XL.</p>
+<p>An elongated face is longer and usually narrower. On our spec pages we describe that as extra reach, with less room on the sides when you miss the middle. A wider face, including shapes makers call Max, Widebody, or Hybrid, gives more side-to-side area. The <a href="../best-elongated-paddles.html">elongated filter</a> lists every paddle whose shape field includes elongated. For the full trade-off, see <a href="elongated-vs-standard-paddle.html">elongated vs standard paddles</a>. Two real examples: the {alink(perseus)} is listed as elongated, and the {alink(halo)} is listed as Max or XL.</p>
 <h2>3. Pick a core thickness</h2>
 <p>Core thickness is the millimetre number in the core field, such as 13mm, 14mm, 16mm, or 19mm. Thicker cores are generally described as softer. Thinner cores are generally described as crisper. That is a description of the spec, not a test result from us. The <a href="paddle-weight-and-core.html">weight and core guide</a> shows which thicknesses our paddles actually publish, with a link to each example.</p>
 <h2>4. Check the weight</h2>
@@ -2514,7 +2515,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li><b>Find the core material.</b> Honeycomb or foam changes which way the thickness rule points (Eleven Zero).</li>
 <li><b>Start from the points you lose.</b> Eleven Zero's rule: if you lose points on resets, go to the softer option in your core (16mm in honeycomb, 14mm in EPP foam). If your drives and attacks don't finish the rally, go the other way.</li>
 <li><b>Check the weight of the exact version.</b> The table above shows the 16mm version can be listed heavier even in the same model.</li>
-<li><b>Look at shape next.</b> If you mishit on the sides, a wider face may help more than a thicker core. See <a href="how-to-choose-a-paddle.html">how to choose a paddle</a> and the <a href="../best-elongated-paddles.html">elongated paddle filter</a>.</li>
+<li><b>Look at shape next.</b> If you mishit on the sides, a wider face may help more than a thicker core. See <a href="elongated-vs-standard-paddle.html">elongated vs standard paddles</a>, <a href="how-to-choose-a-paddle.html">how to choose a paddle</a> and the <a href="../best-elongated-paddles.html">elongated paddle filter</a>.</li>
 <li><b>Feel both if you can.</b> ONIX says holding both versions of the same model is the most reliable test.</li>
 </ol>
 {money_links()}
@@ -3066,6 +3067,126 @@ def make(page, e, fmt, PP, cur, ph):
          f"What pickleball paddle swing weight means, how it differs from static and twist weight, light vs heavy ranges, and maker-published numbers for {len(SW_ROWS)} paddle versions.",
          fresh={"checked": SW_CHECKED, "rows": SW_ROWS, "faq": sw_faq},
          schema=[sw_faq_ld])
+
+    # ----- Elongated vs standard pickleball paddle (Dec 14, 2026) -----
+    # Evergreen comparison for the Growth-approved P2 target "elongated vs standard pickleball paddle" (Dec 7 pass).
+    # Rule: 2026 USA Pickleball Official Rulebook 3.D.2 (read in the copy Pickleball Canada hosts, EV_CHECKED).
+    # Shape guidance paraphrases Selkirk's shape guide and Paddletek's Aug 25, 2026 post (maker blogs, attributed).
+    # The same-model table reuses SW_ROWS (maker-published swing/twist weights, read SW_CHECKED): models with an
+    # elongated version and a wider version. Shape counts come from data/paddles.json. No feel tests, no rankings, no prices.
+    EV_CHECKED = "2026-12-14"
+    ev_checked = _dt.date.fromisoformat(EV_CHECKED).strftime("%B %-d, %Y")
+    EV_RULES = "https://pickleballcanada.org/wp-content/uploads/2026/11/2026-Official-Rulebook-EN.pdf"
+    EV_SLK = "https://www.selkirk.com/blogs/paddles-and-product-education/the-ultimate-guide-to-pickleball-paddle-shapes-find-your-match"
+    EV_SLK_NEW = "https://www.selkirk.com/blogs/selkirk-university/introducing-selkirks-new-pickleball-paddle-shapes-widebody-and-elongated"
+    EV_PT = "https://www.paddletek.com/blogs/news/paddle-shape-elongated-vs-standard"
+    # (maker, shape name, length in, width in, handle in) as each maker publishes it
+    EV_DIMS = [
+        ("Selkirk", "Epic (standard)", 15.75, 8.0, 5.25),
+        ("Selkirk", "Widebody", 15.95, 8.0, 5.6),
+        ("Selkirk", "Invikta (elongated face)", 16.5, 7.375, 5.25),
+        ("Selkirk", "Elongated", 16.5, 7.45, 5.8),
+    ]
+    ev_dims = "".join(
+        f'<tr><th scope="row">{e(mk)} {e(sh)}</th><td data-label="Length">{l:g}"</td><td data-label="Width">{w:g}"</td>'
+        f'<td data-label="Length + width">{l + w:g}"</td><td data-label="Handle">{h:g}"</td></tr>' for mk, sh, l, w, h in EV_DIMS)
+    def ev_num(s):
+        try:
+            return float(s)
+        except ValueError:
+            return None
+    ev_is_el = lambda v: "elongated" in v.lower() or "invikta" in v.lower()
+    ev_is_wide = lambda v: any(k in v.lower() for k in ("widebody", "epic", "hybrid"))
+    ev_models = []
+    for r in SW_ROWS:
+        if r[0] not in ev_models:
+            ev_models.append(r[0])
+    ev_pairs = []
+    for mdl in ev_models:
+        rows = [r for r in SW_ROWS if r[0] == mdl]
+        els = [r for r in rows if ev_is_el(r[1]) and ev_num(r[4]) is not None]
+        wides = [r for r in rows if ev_is_wide(r[1]) and not ev_is_el(r[1]) and ev_num(r[4]) is not None]
+        for el in els:
+            for wd in wides:
+                ev_pairs.append((mdl, wd, el))
+    ev_pairs.sort(key=lambda t: (P(t[0])["brand"].lower(), t[0].lower(), t[1][1]))
+    ev_tbl = "".join(
+        f'<tr><th scope="row">{alink(P(mdl))}</th><td data-label="Wider version">{e(wd[1])}: {e(wd[2])} / {e(wd[4])}</td>'
+        f'<td data-label="Elongated version">{e(el[1])}: {e(el[2])} / {e(el[4])}</td></tr>' for mdl, wd, el in ev_pairs)
+    ev_sw_up = all(el[3] > wd[3] for _m, wd, el in ev_pairs)
+    ev_tw_dn = all(ev_num(el[4]) < ev_num(wd[4]) for _m, wd, el in ev_pairs)
+    ev_n_models = len({m for m, _w, _l in ev_pairs})
+    ev_pattern = (f"In all {len(ev_pairs)} pairs, the elongated version lists a higher swing weight and a lower twist weight than the wider version of the same paddle."
+                  if ev_sw_up and ev_tw_dn and ev_pairs else "The gap between versions varies by model, so check the exact version you buy.")
+    ev_shape = lambda p: (p.get("shape") or "").lower()
+    ev_n_el = sum(1 for p in PP if "elongat" in ev_shape(p))
+    ev_n_wide = sum(1 for p in PP if any(k in ev_shape(p) for k in ("widebody", "hybrid", "max", "epic", "standard")))
+    ev_n_blank = sum(1 for p in PP if not ev_shape(p))
+    ev_faq = [
+        ("Is an elongated or standard pickleball paddle better?",
+         "Neither is better for everyone. Selkirk and Paddletek both describe it as a trade: an elongated paddle gives more reach, leverage and handle room, and a standard or wider paddle gives a bigger, more forgiving sweet spot and quicker hands at the kitchen. Pick the shape that matches how you win points."),
+        ("Why do elongated paddles have a smaller sweet spot?",
+         "Because of the size limit. USA Pickleball rule 3.D.2 caps a paddle's combined length and width at 24 inches, and its length at 17 inches. A longer paddle has to be narrower, so there is less face on the sides, and Paddletek says the sweet spot also sits higher on the face."),
+        ("What paddle shape is best for beginners?",
+         "Paddletek recommends a standard or hybrid shape for beginners, and Selkirk points beginners and intermediates to its Widebody shape, because a wider face is more forgiving on off-center hits. An elongated paddle asks for cleaner contact."),
+        ("Is an elongated paddle good for doubles?",
+         "It can be. Paddletek says many top doubles players use elongated paddles, especially aggressive players who drive and take balls early. If your game is built on dinks, blocks and fast hands at the net, it suggests a standard or hybrid gives more margin."),
+        ("What size is a standard pickleball paddle?",
+         "Paddletek describes a standard paddle as roughly 16 by 8 inches, an elongated paddle as roughly 16.5 by 7.5 inches, and a hybrid as about 16.25 by 7.75 inches. Exact sizes vary by maker, so check the spec sheet."),
+        ("Does an elongated paddle help a two-handed backhand?",
+         "Usually, yes, because elongated paddles tend to have longer handles. Paddletek says most elongated paddles carry 5.5 to 5.75 inches of handle versus 5 to 5.25 inches on a standard, and Selkirk lists 5.8 inches on its Elongated shape. Some wide shapes, like Selkirk's Widebody at 5.6 inches, have long handles too."),
+    ]
+    ev_faq_html, ev_faq_ld = faq(ev_faq)
+    elong = f'''<h1>Elongated vs standard pickleball paddle: which shape to pick</h1>
+<p class="meta">Shape guidance from maker education pages by <a href="{EV_SLK}" target="_blank" rel="noopener">Selkirk</a> and <a href="{EV_PT}" target="_blank" rel="noopener">Paddletek</a> and the size limit from the 2026 USA Pickleball rulebook, read {ev_checked}. Swing and twist weights come from each maker's product page, read {sw_checked}. We don't playtest or rank paddles.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>Elongated (about 16.5" x 7.5"):</b> more reach, more leverage on drives and serves, and usually a longer handle for a two-handed backhand. The trade is a narrower face with less forgiveness on the sides (Paddletek, Selkirk).</li>
+<li><b>Standard or widebody (about 16" x 8"):</b> the widest face and the biggest, most centered sweet spot, with quicker hands in fast exchanges at the kitchen.</li>
+<li><b>Hybrid (about 16.25" x 7.75"):</b> the middle ground. Paddletek suggests it if you don't yet know which way your game leans.</li>
+<li><b>Why you can't have both:</b> USA Pickleball caps length plus width at 24 inches, so every extra inch of length costs width.</li>
+</ul>
+<h2>The 24-inch rule behind every shape</h2>
+<p>Rule 3.D.2 of the 2026 USA Pickleball Official Rulebook says the combined length and width of a paddle, including any edge guard and butt cap, must not exceed 24 inches, and the length must not exceed 17 inches. There is no limit on thickness. That makes shape a trade-off, as Paddletek puts it: a longer paddle has to be narrower. Here is how Selkirk's published shapes use the 24 inches.</p>
+<div class="tbl stk"><table><thead><tr><th>Shape (maker's name)</th><th>Length</th><th>Width</th><th>Length + width</th><th>Handle</th></tr></thead><tbody>{ev_dims}</tbody></table></div>
+<p>All four sit at or just under the limit. Compared with the Epic, the two elongated shapes add three-quarters of an inch of length and give up a little over half an inch of width. Selkirk says its Invikta gives up some sweet spot for reach, while its newer Elongated shape adds a longer handle for two-handed backhands.</p>
+<h2>What shape changes in how a paddle plays</h2>
+<p>Paddletek explains it as where the mass sits. A wider face puts more mass out at the left and right edges, which raises twist weight, so the face resists turning on off-center hits and plays more forgiving. A longer face moves mass toward the tip, which raises swing weight: the paddle feels heavier in motion, adds leverage on drives and serves, and takes a little more effort to redirect at the net. Selkirk sums up the same split by player type: elongated for attacking, speeding up balls and driving; shorter and wider for drops, resets, counters and placement. If those terms are new, see <a href="pickleball-swing-weight.html">pickleball swing weight</a>.</p>
+<h2>Elongated vs standard at a glance</h2>
+<p>This is a summary of how Paddletek and Selkirk describe each shape. It's not our own test.</p>
+<div class="tbl"><table><thead><tr><th></th><th>Standard / widebody</th><th>Hybrid</th><th>Elongated</th></tr></thead><tbody>
+<tr><th scope="row">Typical size (Paddletek)</th><td>~16" x 8"</td><td>~16.25" x 7.75"</td><td>~16.5" x 7.5"</td></tr>
+<tr><th scope="row">Sweet spot</th><td>Largest, centered</td><td>Mid-sized</td><td>Smallest, higher on the face</td></tr>
+<tr><th scope="row">Reach</th><td>Shortest</td><td>Moderate</td><td>Longest</td></tr>
+<tr><th scope="row">Handle (typical)</th><td>5-5.25"</td><td>5.25-5.5"</td><td>5.5-5.75"</td></tr>
+<tr><th scope="row">Often suggested for</th><td>Beginners, doubles net play, players who want forgiveness</td><td>All-court players, players still finding their style</td><td>Singles, power hitters, tennis converts, two-handed backhands</td></tr>
+</tbody></table></div>
+<h2>Same paddle, two shapes: what makers publish</h2>
+<p>The cleanest comparison is one model sold in two shapes, so the core and face are usually the same. These are the {ev_n_models} models in our <a href="pickleball-swing-weight.html">swing weight chart</a> whose maker publishes swing weight and twist weight for both an elongated version and a wider one, exactly as listed on the maker's product page ({sw_checked}). Each cell shows the maker's shape name, then swing weight / twist weight.</p>
+<div class="tbl stk"><table><thead><tr><th>Paddle</th><th>Wider version (swing / twist)</th><th>Elongated version (swing / twist)</th></tr></thead><tbody>{ev_tbl}</tbody></table></div>
+<p>{ev_pattern} That fits Paddletek's explanation, which gives its own example: its 8.0 oz Honeyfoam ESQ (standard) lists a swing weight of 108 and twist weight of 6.3, and the 8.0 oz Honeyfoam TKO-X (elongated) lists 115 and about 6.0. Makers measure differently, so compare versions within one brand, not across brands.</p>
+<h2>What's in our database</h2>
+<p>{ev_n_el} of the {len(PP)} paddles in our database list an elongated shape, and {ev_n_wide} list a widebody, hybrid, standard or similar wide shape (some models come in both). {ev_n_blank} don't publish a shape name, so we leave them out rather than guess. Browse them on the <a href="../best-elongated-paddles.html">elongated paddle filter</a>, or compare two spec sheets on the <a href="../compare.html">comparison pages</a>.</p>
+<h2>How to choose</h2>
+<ol>
+<li><b>Start from where you win and lose points.</b> If you lose points on mishits, blocks and resets at the kitchen, a wider face gives you more margin. If you want more reach and pace on drives, serves and overheads, look at elongated (Selkirk, Paddletek).</li>
+<li><b>Count your backhand hands.</b> Two-handed backhand players should check handle length first. It's usually longer on elongated paddles, but some widebody shapes have long handles too.</li>
+<li><b>Not sure? Try a hybrid.</b> Paddletek suggests starting there and moving to a standard or elongated shape once your style shows itself.</li>
+<li><b>Check the exact version's numbers.</b> The same model can swing quite differently in each shape, as the table above shows.</li>
+<li><b>Then pick a core.</b> Shape and thickness work together; see <a href="14mm-vs-16mm-pickleball-paddles.html">14mm vs 16mm pickleball paddles</a> and <a href="how-to-choose-a-paddle.html">how to choose a paddle</a>.</li>
+</ol>
+{money_links()}
+{ev_faq_html}
+{sources([("USA Pickleball: 2026 Official Rulebook (copy hosted by Pickleball Canada)", EV_RULES, f"rule 3.D.2 paddle dimensions, read {ev_checked}"),
+          ("Selkirk: The ultimate guide to pickleball paddle shapes", EV_SLK, f"shape by play style, Epic, Widebody, Invikta and Elongated dimensions, read {ev_checked}"),
+          ("Selkirk: Introducing Selkirk's new paddle shapes, Widebody and elongated", EV_SLK_NEW, f"who each new shape is for, read {ev_checked}"),
+          ("Paddletek: Elongated vs. standard paddle, what shape does to your game (Aug 25, 2026)", EV_PT, f"24-inch trade-off, typical sizes and handles, twist and swing weight, Honeyfoam example, read {ev_checked}")])}
+{more("guides/elongated-vs-standard-paddle.html")}'''
+    page("guides/elongated-vs-standard-paddle.html", "Elongated vs Standard Pickleball Paddle: Which Shape to Pick", elong,
+         "Elongated vs standard pickleball paddles: reach vs sweet spot, the 24-inch rule, typical sizes and handles, maker swing and twist weights for both shapes, FAQs.",
+         fresh={"checked": EV_CHECKED, "pairs": [(m, wd[1], wd[2], wd[4], el[1], el[2], el[4]) for m, wd, el in ev_pairs],
+                "counts": [ev_n_el, ev_n_wide, ev_n_blank], "faq": ev_faq},
+         schema=[ev_faq_ld])
 
     # ----- Pickleball eye protection (Nov 24, 2026) -----
     # Evergreen safety guide, Growth-approved P2 "pickleball eye protection" (news hook: BMJ Case Reports angle-recession
