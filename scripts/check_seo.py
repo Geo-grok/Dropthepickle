@@ -112,12 +112,33 @@ if u100.find("<h2>Under $100 (verified)</h2>") > u100.find("<h2>Closest verified
 graph = json.loads(BeautifulSoup(u100, "html.parser").find("script", attrs={"type": "application/ld+json"}).string)
 lists = [n for n in graph["@graph"] if n.get("@type") == "ItemList"]
 names = [n.get("name") for n in lists]
-if names[:1] != ["Under $100 (verified)"]:
-    fail(f"under-$100 primary ItemList name is {names[:1]}")
-primary = lists[0]
-for item in primary["itemListElement"]:
-    price = float(item["item"]["offers"]["price"])
-    if price >= 100: fail(f"under-$100 ItemList includes {item['name']} at {price}")
+# The guide emits no ItemList for a price band that has no verified paddles, and the page
+# then shows its "None right now." / "None." placeholder instead. When the page itself says
+# the under-$100 band is empty, a missing under-$100 ItemList is intentional: warn and skip
+# only the under-$100 ItemList checks. Every other case stays strict.
+no_under_on_page = "<b>None right now.</b> No paddle in our database has a verified current maker price under $100." in u100
+near_start = u100.find("<h2>Near $100: verified prices $100 to $150</h2>")
+near_end = u100.find("<h2>", near_start + 5) if near_start >= 0 else -1
+no_near_on_page = near_start >= 0 and "<p>None.</p>" in u100[near_start:near_end if near_end >= 0 else len(u100)]
+if "Under $100 (verified)" not in names and no_under_on_page:
+    if not lists and no_near_on_page:
+        print("warning: under-$100 page lists no verified paddles under $100 or $100-$150, so it has no ItemList; skipping its ItemList checks")
+    elif not lists:
+        fail("under-$100 page shows $100-$150 paddles but has no ItemList")
+    elif names[:1] != ["Closest verified prices, $100 to $150"]:
+        fail(f"under-$100 ItemList names are {names}")
+    else:
+        print("warning: under-$100 page lists no verified paddles under $100, so it has no under-$100 ItemList; skipping that check")
+else:
+    if names[:1] != ["Under $100 (verified)"]:
+        fail(f"under-$100 primary ItemList name is {names[:1]}")
+    if lists:
+        primary = lists[0]
+        for item in primary["itemListElement"]:
+            price = float(item["item"]["offers"]["price"])
+            if price >= 100: fail(f"under-$100 ItemList includes {item['name']} at {price}")
+    else:
+        fail("under-$100 page has no ItemList")
 if any(n.get("name") == "Closest verified prices, $100 to $150" and any(float(i["item"]["offers"]["price"]) < 100 for i in n["itemListElement"]) for n in lists):
     fail("the $100 to $150 ItemList includes an under-$100 paddle")
 
