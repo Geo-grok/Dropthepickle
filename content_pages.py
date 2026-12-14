@@ -2645,7 +2645,10 @@ def make(page, e, fmt, PP, cur, ph):
     # No codes are claimed to work on the WHIP; the Franklin code page is linked as-is.
     FW_CHECKED = "2026-12-10"
     fw_checked = _dt.date.fromisoformat(FW_CHECKED).strftime("%B %-d, %Y")
+    FW_STOCK_CHECKED = "2026-12-13"
+    fw_stock_checked = _dt.date.fromisoformat(FW_STOCK_CHECKED).strftime("%B %-d, %Y")
     FW_FRANKLIN = "https://franklinsports.com/whip"
+    FW_SHOP = "https://franklinsports.com/whip-paddle"
     FW_DINK = "https://www.thedinkpickleball.com/franklin-whip-paddle-anna-leigh-waters/"
     FW_PE_H14 = "https://pickleballeffect.com/paddles/franklin-whip-hybrid-14/"
     FW_PE_E14 = "https://pickleballeffect.com/paddles/franklin-whip-elongated-14/"
@@ -2668,7 +2671,7 @@ def make(page, e, fmt, PP, cur, ph):
         ("When did the Franklin WHIP come out?",
          "It went on sale on December 9, 2026, according to The Dink. The same three versions had appeared on the UPA-A approved list in mid-August."),
         ("How much does the Franklin WHIP cost?",
-         f"Franklin's WHIP page lists $259.99, and The Dink reports all three versions list at that price. When we checked Franklin's page on {fw_checked}, it showed the paddle as sold out."),
+         f"Franklin's WHIP page lists $259.99, and The Dink reports all three versions list at that price. On {fw_stock_checked} Franklin's product page showed the paddle in stock, starting at $259.99. The series page still showed sold out."),
         ("Is the Franklin WHIP USA Pickleball approved?",
          "Franklin says all three versions (Hybrid 14mm, Elongated 14mm and Elongated 16mm) are approved by USA Pickleball and the United Pickleball Association. Check your exact model on the official list before a sanctioned event."),
         ("Which Franklin WHIP should I get, 14mm or 16mm?",
@@ -2680,12 +2683,12 @@ def make(page, e, fmt, PP, cur, ph):
     ]
     fw_faq_html, fw_faq_ld = faq(fw_faq)
     whip = f'''<h1>Franklin WHIP paddle: price, specs and which version to pick</h1>
-<p class="meta">Specs, price and approvals from <a href="{FW_FRANKLIN}" target="_blank" rel="noopener">Franklin's WHIP page</a>. Launch details from <a href="{FW_DINK}" target="_blank" rel="noopener">The Dink</a>. Lab numbers from Pickleball Effect. All read {fw_checked}. We don't playtest or rank paddles.</p>
+<p class="meta">Specs and approvals from <a href="{FW_FRANKLIN}" target="_blank" rel="noopener">Franklin's WHIP page</a>, read {fw_checked}. Price and stock rechecked {fw_stock_checked}. Launch details from <a href="{FW_DINK}" target="_blank" rel="noopener">The Dink</a>. Lab numbers from Pickleball Effect. We don't playtest or rank paddles.</p>
 <h2>The short answer</h2>
 <ul>
 <li><b>What it is:</b> Franklin's new foam-core paddle line, built with Anna Leigh Waters. The Dink reports it is her "question mark" paddle from the 2026 MLP Finals.</li>
 <li><b>On sale:</b> December 9, 2026 (The Dink).</li>
-<li><b>Price:</b> $259.99 on Franklin's page. It showed <b>sold out</b> when we checked on {fw_checked}.</li>
+<li><b>Price:</b> $259.99. On {fw_stock_checked} Franklin's <a href="{FW_SHOP}" target="_blank" rel="noopener">product page</a> showed it <b>in stock</b>, starting at that price. The <a href="{FW_FRANKLIN}" target="_blank" rel="noopener">series page</a> still showed sold out.</li>
 <li><b>Versions:</b> Hybrid 14mm, Elongated 14mm and Elongated 16mm. The Dink reports Waters plays the Hybrid.</li>
 <li><b>Approved:</b> Franklin says all three are approved by USA Pickleball and the United Pickleball Association.</li>
 </ul>
@@ -2705,7 +2708,8 @@ def make(page, e, fmt, PP, cur, ph):
 <h2>Before you buy</h2>
 <p>At $259.99 this is a premium paddle, and it isn't in our price database yet, so we can't show price drops for it. Check the <a href="../discount-codes/franklin.html">Franklin discount codes</a> we track (we haven't confirmed any work on the WHIP), the wider <a href="../discount-codes.html">pickleball discount codes</a> list, and today's <a href="../deals.html">paddle deals</a> and <a href="../deals/holiday-pickleball-deals-2026.html">holiday paddle deals</a>. If you're switching from a honeycomb paddle, The Dink suggests demoing first. Curious what else the pros play? See <a href="../pro-paddles.html">pro paddles</a>.</p>
 {fw_faq_html}
-{sources([("Franklin Sports: WHIP Series", FW_FRANKLIN, f"price, sold-out status, specs, tech, approvals and NFC, read {fw_checked}"),
+{sources([("Franklin Sports: WHIP Series", FW_FRANKLIN, f"price $259.99, series page still showed sold out, specs, tech, approvals and NFC, read {fw_stock_checked}"),
+          ("Franklin Sports: WHIP product page", FW_SHOP, f"in stock, starting at $259.99, read {fw_stock_checked}"),
           ("The Dink: Franklin WHIP paddle, 5 things to know (Dec 9, 2026)", FW_DINK, f"launch date, question-mark paddle history, Waters' version, read {fw_checked}"),
           ("Pickleball Effect: Franklin Whip Hybrid 14 review", FW_PE_H14, f"lab weight, swing and twist weight, spin, verdict, read {fw_checked}"),
           ("Pickleball Effect: Franklin Whip Elongated 14 review", FW_PE_E14, f"lab weight, swing and twist weight, spin, verdict, read {fw_checked}"),
