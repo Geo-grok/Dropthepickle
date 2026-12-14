@@ -1,11 +1,206 @@
 {
- "updated": "2026-12-13T06:00-06:00",
- "date": "2026-12-13",
- "source_file": "dtp-newsroom/buzz-2026-12-13.json",
+ "updated": "2026-12-14T06:00-06:00",
+ "date": "2026-12-14",
+ "source_file": "dtp-newsroom/buzz-2026-12-14.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Hong Kong Cannons Win MLP Asia",
  "seo_desc": "The PPA/MLP 2027 paddle license rule, Franklin's WHIP paddle and X-44 ball, Hong Kong's MLP Asia title and MLP Australia, DUPR's Japan and Rally deals, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "APP Asia Ho Chi Minh City Open: Roos van Reek and Richard Livornese win the mixed 6-11, 13-11, 11-1 over Ronan Camron and Megan Fudge, so van Reek leaves with two titles and Camron loses all three of his finals",
+   "summary": "The last final of the Novaland APP Asia Ho Chi Minh City Open, the first APP Asia event held in Vietnam, went to Roos van Reek and Richard Livornese, who beat Ronan Camron and Megan Fudge 6-11, 13-11, 11-1 in the mixed doubles on Sunday evening, Dec. 13 local time, the official SportsSync bracket shows. Earlier that evening van Reek and Fudge had won the women's doubles 9-11, 11-9, 11-1, so van Reek takes two titles. Top seed Camron, who World Pickleball Magazine says had won his first 12 matches of the week, lost all three of his finals: men's singles to Nguyễn Đắc Tiến 11-9, 11-9, men's doubles with Etienne Blaszkewycz to Quang Duong and Harsh Mehta 11-3, 11-1, and the mixed. Tiến also took men's doubles bronze with Phạm Hoài Anh, per WPM.",
+   "status": "confirmed",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "label": "SportsSync (official bracket): Pro mixed doubles",
+     "url": "https://www.sportssync.asia/tournament/390/matches/brackets?category=2828"
+    },
+    {
+     "label": "World Pickleball Magazine: Nguyễn Đắc Tiến beats top seed Camron, and Roos van Reek wins two titles in Ho Chi Minh City",
+     "url": "https://worldpickleballmagazine.com/app-asia-ho-chi-minh-city-open-2026-finals-tien-camron-van-reek/"
+    },
+    {
+     "label": "Bad Pickleball: Dương and Mehta win again as van Reek takes two doubles titles",
+     "url": "https://www.badpickleball.com/news/2026-12-13"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Twelve straight wins, then three lost finals in one day. Was it fatigue, or did Ho Chi Minh City just have Ronan Camron figured out?",
+   "tags": [
+    "APP",
+    "APP Asia",
+    "Vietnam",
+    "Results"
+   ]
+  },
+  {
+   "title": "PPA's Veolia Malibu Showcase starts today at Pepperdine: no top-10 player is in the pro draws, and only 12 of the 84 players entered have ever won a PPA title",
+   "summary": "The PPA Tour's last event of 2026, the Veolia Malibu Showcase at Pepperdine University, opens Monday, Dec. 14 with amateur and junior brackets; pro qualifying is Tuesday and the pro main draws run Wednesday, Dec. 16 to the finals on Sunday, Dec. 20 at 10 a.m. local, World Pickleball Magazine reports. Of the 84 players named in the five pro draws, only 12 have a PPA title, and Collin Johns owns 35 of the group's 62. Nobody from the PPA's top 10 is entered; the best-ranked man is CJ Klinger (No. 11) and the best-ranked woman Alix Truong (No. 18), per WPM. Pickleball.com's Jim Kloss picks top seed John Lucian Goins in men's singles, Klinger and Will Howells in men's doubles, and a Kiora Kunimoto vs. Judit Castillo women's singles final. PickleballTV coverage starts Thursday at 3 p.m. ET.",
+   "status": "confirmed",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Malibu Showcase preview, only 12 of the 84 players in the draws have won a PPA title",
+     "url": "https://worldpickleballmagazine.com/ppa-veolia-malibu-showcase-2026-preview-first-time-champions/"
+    },
+    {
+     "label": "Pickleball.com: Veolia Malibu Showcase features wide open draws",
+     "url": "https://pickleball.com/news/veolia-malibu-showcase-features-wide-open-draws"
+    },
+    {
+     "label": "Pickleball.com: Draws released for the Veolia Malibu Showcase",
+     "url": "https://pickleball.com/news/draws-released-for-the-veolia-malibu-showcase"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "No Waters, no Johns brothers at the top, no top-10 players. Who wins their first PPA gold in Malibu this week?",
+   "tags": [
+    "PPA Tour",
+    "Malibu",
+    "Preview"
+   ]
+  },
+  {
+   "title": "Gear and rules: Tama Shimabukuro's first signature paddle, the $259 Luzz Inferno2 M3, ships today, and USA Pickleball and UPA-A now share a 2,100 RPM spin cap but not much else",
+   "summary": "Luzz's Inferno2 M3 Tama Shimabukuro Signature Edition, a 16mm round-shoulder elongated paddle with a new AERO-GREEN silicon carbide face, a 7.93 oz average weight and both USAP and UPA-A approval, starts shipping Monday, Dec. 14 at $259, The Dink reported; Luzz says the first batch is limited. Separately, World Pickleball Magazine notes that since Oct. 1 USA Pickleball has capped a newly certified paddle's spin at 2,100 RPM, the same figure UPA-A uses, but the two bodies differ on testing, how long approval lasts and whether the cap applies over a paddle's whole life. On Dec. 14, UPA-A's list had 297 paddle entries from 49 brands and USA Pickleball's 5,470, WPM counted. From Jan. 1, pros at PPA Europe events need a paddle on UPA-A's list; amateurs do not.",
+   "status": "confirmed",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "label": "The Dink: It's Tama Time, Luzz unveils Tama Shimabukuro's first signature paddle",
+     "url": "https://www.thedinkpickleball.com/tama-shimabukuro-luzz-signature-paddle/"
+    },
+    {
+     "label": "Luzz Pickleball: Tama Shimabukuro Inferno2 M3 (product page)",
+     "url": "https://luzzpickleball.com/products/luzz-tama-shimabukuro-inferno2-m3"
+    },
+    {
+     "label": "World Pickleball Magazine: Pickleball's two paddle rulebooks now share a spin cap. What happens after the lab still differs",
+     "url": "https://worldpickleballmagazine.com/usap-upa-a-paddle-rules-spin-cap-2100-rpm-europe-2027/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Would you pay $259 to play with Tama Shimabukuro's paddle, or does a 2,100 RPM cap make every paddle the same now?",
+   "tags": [
+    "Gear",
+    "Paddles",
+    "Rules",
+    "UPA-A"
+   ]
+  },
+  {
+   "title": "Around the world: Egberto Caldas wins six medals at Brazil's Copa do Brasil, Ignasi de Rueda takes both Madrid Master titles, two former table-tennis players win the VTV Cup's top prize, and India stages two rival nationals Dec. 18-20",
+   "summary": "At the Copa do Brasil in Rio, which ended Sunday, Dec. 13, Egberto Caldas won a medal in all six of his events, including the open pro men's singles (15-6, 15-6 over Artur Garcia) and all three 50+ pro titles, and Sofia Kelbert won the women's singles and, with Deborah Gebara, the women's doubles, World Pickleball Magazine reported. In Spain, Ignasi de Rueda won the Pickle Pro Tour's Madrid Master Final in men's singles and, with Pep Canyadell, men's doubles; Marina Alcaide won women's singles. In Hanoi, former international table-tennis players Nguyễn Đức Tuân and Lê Tiến Đạt won the VTV Cup's pro men's doubles 11-10, 5-11, 11-0 and VND 150 million. And WPM notes India's two federations hold rival national events on Dec. 18-20: the IPA Junior Nationals in Ahmedabad and AIPA's championship in Hyderabad.",
+   "status": "confirmed",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Egberto Caldas wins six medals in six events at the Copa do Brasil",
+     "url": "https://worldpickleballmagazine.com/copa-do-brasil-2026-results-egberto-caldas-kelbert/"
+    },
+    {
+     "label": "World Pickleball Magazine: Ignasi de Rueda wins Spain's triple crown twice over",
+     "url": "https://worldpickleballmagazine.com/madrid-master-final-2026-results-de-rueda-alcaide/"
+    },
+    {
+     "label": "Mundo Deportivo: Pickle Pro Tour completes its 2026 map of champions (Spanish)",
+     "url": "https://www.mundodeportivo.com/otros-deportes/20261213/1004262641/cervezas-victoria-pickle-pro-tour-completa-mapa-campeones-2026.html"
+    },
+    {
+     "label": "World Pickleball Magazine: Two table-tennis veterans take the VTV Cup's 150 million",
+     "url": "https://worldpickleballmagazine.com/vtv-cup-2026-finals-duc-tuan-tien-dat-prize-gap/"
+    },
+    {
+     "label": "Tuổi Trẻ: Nguyễn Đức Tuân at the VTV Cup 2026 (Vietnamese)",
+     "url": "https://tuoitre.vn/nguyen-duc-tuan-out-trinh-giai-pickleball-vtv-cup-2026-1002612132016079.htm"
+    },
+    {
+     "label": "World Pickleball Magazine: India has two national pickleball championships on the same three days",
+     "url": "https://worldpickleballmagazine.com/india-rival-pickleball-national-championships-ipa-aipa-18-20-december/"
+    },
+    {
+     "label": "Bad Pickleball: Dec. 13 daily court report",
+     "url": "https://www.badpickleball.com/news/2026-12-13"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "A 50+ player winning the open singles at a national cup. Would that happen in your region's open draw?",
+   "tags": [
+    "International",
+    "Brazil",
+    "Spain",
+    "Vietnam",
+    "India",
+    "Results"
+   ]
+  },
+  {
+   "title": "Clubs and courts: Columbia, Tenn. opens 12 new pickleball courts at Ridley Sports Complex, and Utah Tech's world collegiate champion Liam Duffin raises money for a covered court in Guatemala",
+   "summary": "The City of Columbia, Tennessee opened 12 new pickleball courts at Ridley Sports Complex, 6148 Trotwood Avenue, with a ribbon cutting on Dec. 7, the city said. The courts are open 6:30 a.m. to 8 p.m. on weekdays (from 5:30 a.m. on Tuesdays and Thursdays) and 8 a.m. to 8 p.m. on weekends, and can accommodate tournaments. In Utah, world collegiate champion Liam Duffin of Utah Tech University is working with the Orange Couch Foundation to raise $25,000 for a covered 50-by-80-foot pickleball court and community pavilion at a school in Patzicía, Guatemala, where he served a Latter-day Saint mission, The Salt Lake Tribune reported Dec. 13. Less than $5,000 had been raised, but construction has started, with completion hoped for by January.",
+   "status": "confirmed",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "label": "City of Columbia, Tenn.: Grand opening of pickleball courts at Ridley Sports Complex",
+     "url": "https://www.columbiatn.gov/m/newsflash/Home/Detail/387"
+    },
+    {
+     "label": "Maury County Source: Columbia opens 12 new pickleball courts at Ridley Sports Complex",
+     "url": "https://maurycountysource.com/columbia-opens-12-new-pickleball-courts-at-ridley-sports-complex/"
+    },
+    {
+     "label": "The Salt Lake Tribune: World champ from Utah brings pickleball to the place he served an LDS mission",
+     "url": "https://www.sltrib.com/religion/2026/12/10/world-champ-utah-brings-pickleball/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Twelve new courts with 5:30 a.m. sunrise hours. What time does your group get on court?",
+   "tags": [
+    "Courts",
+    "Tennessee",
+    "Community",
+    "College"
+   ]
+  },
+  {
+   "title": "Watch and vote: Pickleball.com Awards voting closes tonight at 6 p.m. CT, Emilia Schmidt and Tristan Dussault top APP Next Fort Lauderdale, APPTV posts Ho Chi Minh City day three, and PPA's 'Best of 2026' on CJ Klinger",
+   "summary": "Voting for the 2026 Pickleball.com Awards, 13 categories, closes Monday, Dec. 14 at 6 p.m. CT, Pickleball.com says. The APP Tour said Emilia Schmidt led the way at APP Next Fort Lauderdale, ahead of Averry Chew, Averee Beck, Abigail O'kelly and Brooke Revuelta, and that Tristan Dussault won it, followed by Jae Centonze, Jake Bower, Alec LeMacchio and Ben Slive. APPTV posted the full day-three stream (quarterfinals and semifinals) of the Novaland APP Asia Ho Chi Minh City Open, and the PPA Tour's #BestOf2026 series continued with CJ Klinger, the top-ranked man in this week's Malibu draws: \"Fast hands and big finishes.\" No new episodes from the podcast watchlist and no new MLP YouTube uploads since Sunday's run.",
+   "status": "confirmed",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "label": "Pickleball.com: Voting open for the 2026 Pickleball.com Awards",
+     "url": "https://pickleball.com/culture/voting-open-for-the-2026-pickleball-com-awards"
+    },
+    {
+     "label": "APP Tour on X: Emilia Schmidt led the way at APP Next Fort Lauderdale",
+     "url": "https://x.com/OfficialAPPTour/status/2132275346636501175"
+    },
+    {
+     "label": "APP Tour on X: Tristan Dussault wins APP Next Fort Lauderdale",
+     "url": "https://x.com/OfficialAPPTour/status/2132271346222596462"
+    },
+    {
+     "label": "APPTV (YouTube): Day 3, Novaland APP Ho Chi Minh City Open, quarterfinals and semifinals",
+     "url": "https://www.youtube.com/watch?v=_y7_fVhsLmk"
+    },
+    {
+     "label": "PPA Tour (YouTube): CJ Klinger in 2026",
+     "url": "https://www.youtube.com/shorts/WrXeW7qTPgY"
+    }
+   ],
+   "embeds": [
+    "https://x.com/PPAtour/status/2132265444274765929"
+   ],
+   "social_angle": "Last call: awards voting closes at 6 p.m. CT. Who's your 2026 player of the year?",
+   "tags": [
+    "Watch",
+    "APP",
+    "PPA Tour",
+    "Awards"
+   ]
+  },
   {
    "title": "Hong Kong Cannons win the first MLP Asia title, beating the Viet Panthers 3-1 to finish the season 6-0, and the Dragon Warriors take bronze",
    "summary": "The Hong Kong Cannons are the inaugural MLP Asia champions after beating the Viet Panthers 3-1 in the championship match on Saturday, Dec. 12 at Tomaz Pickleball Club in Kuala Lumpur, MLP Asia reported. Chao Yi Wang and Nok Yiu Tang won the women's doubles 11-4, and Armaan Bhatia and captain Hong Kit Wong beat Tama Shimabukuro and Hien Truong 11-5 in men's doubles. Kaitlyn Christian and Shimabukuro, unbeaten together all season, took the first mixed 11-3, before Wang and Wong closed it out 11-4 over Sophia Nhi Huynh and Truong. The Cannons won all six of their matches; Wong went 9-0 in doubles games and 6-0 with Bhatia, per MLP Asia. Unlike their Nov. 26 meeting, which Hong Kong won in a DreamBreaker after saving five match points, no DreamBreaker was needed. Earlier, the Dragon Warriors beat THE DOTS TOKYO 3-1 for third place. MLP Asia says announcements for the region are on the way.",
@@ -3001,130 +3196,6 @@
     "South Korea",
     "Asia",
     "Growth"
-   ]
-  },
-  {
-   "title": "MLP Asia regular season ends: the Hong Kong Cannons go 4-0 for the top seed, and THE DOTS TOKYO take the last Finals spot on a tiebreaker",
-   "summary": "The Hong Kong Cannons beat the Malayan Stripes 3-1 on Nov. 28 at Tomaz Pickleball Club in Kuala Lumpur to finish MLP Asia's first regular season as the only unbeaten team (4-0, 11 points) and take the top seed into the Finals, MLP Asia reported. Chao Yi Wang/Nok Yiu Tang won women's doubles 11-4, Armaan Bhatia/Hong Kit Wong won men's doubles 11-6, and Wang/Wong won the first mixed 11-0; Xiao Yi Wang-Beckvall/Eunggwon Kim took the second mixed 11-3 for the Stripes. That regulation loss ended the Stripes' Finals hopes, and although they then beat the Manila Helios 3-1 for the first win in their history, they finished level with THE DOTS TOKYO on 5 points, and the DOTS take fourth on the tiebreaker (two match wins to one). Final standings per MLP Asia: Cannons 11, Viet Panthers 9, Dragon Warriors 6, THE DOTS TOKYO 5, Malayan Stripes 5, Manila Helios 0. The Finals return to Tomaz Pickleball Club with the semifinals on Dec. 11 and the bronze-medal match and final on Dec. 12.",
-   "status": "confirmed",
-   "date": "2026-11-29",
-   "sources": [
-    {
-     "label": "MLP Asia: Cannons on top as DOTS grab the final ticket",
-     "url": "https://mlp-asia.com/cannons-on-top-as-dots-grab-the-final-ticket/"
-    },
-    {
-     "label": "Pickleball News Asia: Hong Kong Cannons finish perfect, take top seed into MLP Asia Finals",
-     "url": "https://pickleballnewsasia.com/hong-kong-cannons-finish-perfect-take-top-seed-into-mlp-asia-finals/"
-    },
-    {
-     "label": "World Pickleball Magazine: MLP Asia final table, Cannons top, DOTS take last place",
-     "url": "https://worldpickleballmagazine.com/mlp-asia-final-table-cannons-top-seed-dots-fourth-dreambreakers/"
-    },
-    {
-     "label": "Pickleballer: Cannons finish first, The Dots Tokyo take last MLP Asia Finals spot",
-     "url": "https://pickleballer.world/stories/cannons-finish-first-dots-tokyo-take-last-mlp-asia-finals-spot/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Perfect season for Hong Kong; Tokyo gets in on a tiebreaker without hitting a ball. Who wins the first MLP Asia title on Dec. 12?",
-   "tags": [
-    "MLP",
-    "MLP Asia",
-    "Kuala Lumpur",
-    "Hong Kong Cannons",
-    "THE DOTS TOKYO",
-    "Malayan Stripes",
-    "Results"
-   ]
-  },
-  {
-   "title": "Vietnam Masters: Ly Hoang Nam beats Phuc Huynh 11-2, 11-7 to win the men's singles title",
-   "summary": "Ly Hoang Nam, the former No. 1 Vietnamese tennis player, beat Phuc Huynh 11-2, 11-7 in the men's singles final of the D-Joy Vietnam Masters in Ho Chi Minh City on Nov. 29, Kenh14 reported, citing Phu Nu Moi. Huynh had already clinched the season's D-Joy men's singles No. 1 before the final, per World Pickleball Magazine. In the women's singles final, Domenika Turkovic played Roos Van Reek with the D-Joy women's singles No. 1 already locked for Turkovic; that result, and the doubles and mixed finals, had not been confirmed by a reliable source at publication.",
-   "status": "confirmed",
-   "date": "2026-11-29",
-   "sources": [
-    {
-     "label": "Kenh14 (via Phu Nu Moi): Ly Hoang Nam beats Phuc Huynh to win D-Joy Vietnam Masters 2026",
-     "url": "https://kenh14.vn/ly-hoang-nam-danh-bai-phuc-huynh-vo-dich-d-joy-vietnam-masters-2026-215261129180522262.chn"
-    },
-    {
-     "label": "Phu Nu Moi: Ly Hoang Nam beats Phuc Huynh",
-     "url": "https://phunumoi.net.vn/ly-hoang-nam-danh-bai-phuc-huynh-vo-dich-d-joy-vietnam-masters-2026-d387912.html"
-    },
-    {
-     "label": "World Pickleball Magazine: Vietnam Masters semifinals and D-Joy race",
-     "url": "https://worldpickleballmagazine.com/vietnam-masters-2026-turkovic-number-one-van-reek-three-draws/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "A former tennis No. 1 takes the D-Joy finale's singles crown in straight games.",
-   "tags": [
-    "APP",
-    "Vietnam Masters",
-    "D-Joy Tour",
-    "Asia",
-    "Singles",
-    "Results"
-   ]
-  },
-  {
-   "title": "PPA Canada Toronto 125 doubles: Zane Navratil and John Lucian Goins win men's, and Mari Humberg and Kelly Goodnow win women's",
-   "summary": "Zane Navratil and John Lucian Goins won pro men's doubles at the PPA Canada Toronto 125 on Nov. 28, ahead of Matt Burkhardt/Mike Radermacher (silver) and Garrison Eaby/Xavier Richard (bronze), according to the official event standings on PickleballTournaments.com. Mari Humberg and Kelly Goodnow won pro women's doubles ahead of Alex Walker/Anne-Sophie Courteau (silver) and singles champion Victoria DiMuzio with Maria Klokotzky (bronze). Pro mixed doubles closes the event on Sunday, Nov. 29, at Pickleplex Social Club Downsview in North York, Ont.",
-   "status": "confirmed",
-   "date": "2026-11-29",
-   "sources": [
-    {
-     "label": "PickleballTournaments.com: PPA Canada Toronto 125, pro men's doubles standings",
-     "url": "https://brackets.pickleballtournaments.com/tournaments/ppa-canada-toronto-125/events/943F61E9-C85D-4C37-BAA3-BF8117367411/standings"
-    },
-    {
-     "label": "PickleballTournaments.com: PPA Canada Toronto 125, pro women's doubles standings",
-     "url": "https://brackets.pickleballtournaments.com/tournaments/ppa-canada-toronto-125/events/73F2012F-27A5-4786-84BD-2172600720F8/standings"
-    },
-    {
-     "label": "PPA Tour Canada: schedule",
-     "url": "https://ppatourcanada.ca/schedule/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Navratil and Goins add a Toronto title; Goodnow follows a Daytona run with doubles gold.",
-   "tags": [
-    "PPA",
-    "PPA Canada",
-    "Toronto",
-    "Doubles",
-    "Results"
-   ]
-  },
-  {
-   "title": "Japan: Mizuno and Asics move into a pickleball market estimated at 330,000 players, seven times a year ago",
-   "summary": "Japanese sportswear makers Mizuno and Asics have entered Japan's pickleball market in earnest, Kyodo News reported on Nov. 27, as the number of players rose about sevenfold from a year earlier to an estimated 330,000 this year, according to a survey by Pickleball One. Mizuno released paddles, shoes and dedicated bags in August. Asics opened a court near Tokyo Station in late October for about two months of public play (7 a.m. to 10 p.m.); it sells only shoes for the sport so far but plans paddles, apparel and a permanent court, Kyodo reported.",
-   "status": "confirmed",
-   "date": "2026-11-29",
-   "sources": [
-    {
-     "label": "Kyodo News: Mizuno, Asics tap booming domestic pickleball market",
-     "url": "https://english.kyodonews.net/articles/-/92851"
-    },
-    {
-     "label": "Mizuno: pickleball market entry (news release)",
-     "url": "https://corp.mizuno.com/jp/news-release/2026/20260710"
-    },
-    {
-     "label": "Asics: ASICS PICKLEBALL CONNECT court at Tokyo Building TOKIA (press release)",
-     "url": "https://corp.asics.com/jp/press/article/2026-10-23_asics-pickleball-connect"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "330,000 players and two of Japan's biggest sports brands: is Japan the next pickleball boom?",
-   "tags": [
-    "Japan",
-    "Business",
-    "Gear",
-    "Growth",
-    "Mizuno",
-    "Asics"
    ]
   }
  ]
