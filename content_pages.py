@@ -59,6 +59,7 @@ GUIDES = [
     ("guides/tennis-vs-pickleball.html", "Tennis vs pickleball"),
     ("guides/pickleball-swing-weight.html", "Pickleball swing weight"),
     ("guides/pickleball-eye-protection.html", "Pickleball eye protection"),
+    ("guides/pickleball-in-cold-weather.html", "Pickleball in cold weather"),
     ("guides/how-to-watch-pro-pickleball.html", "How to watch pro pickleball"),
     ("guides/pickleball-gift-guide-2026.html", "Pickleball gift guide 2026"),
 ]
@@ -3158,6 +3159,85 @@ def make(page, e, fmt, PP, cur, ph):
          "Pickleball eye protection explained: USA Pickleball's stance, the ASTM F3164 standard, goggles vs glasses, who's most at risk and what to do if you're hit.",
          fresh={"checked": EP_CHECKED, "faq": ep_faq},
          schema=[ep_faq_ld])
+
+    # ----- Pickleball in cold weather (Dec 15, 2026) -----
+    # Seasonal evergreen for Grok Bot's Dec 15 keyword idea "pickleball winter warm-up". Every claim is attributed to a
+    # source read on CW_CHECKED: Pickleball.com (ball cracking), Mayo Clinic News Network (Q&A, Mar 2, 2023), ACE
+    # (Cedric X. Bryant, Jan 5, 2018), USA Pickleball Health & Safety Hub, National Weather Service wind chill page.
+    # No products, prices, brands, temperatures-to-play rules or test results of our own.
+    CW_CHECKED = "2026-12-15"
+    cw_checked = _dt.date.fromisoformat(CW_CHECKED).strftime("%B %-d, %Y")
+    CW_PBC = "https://pickleball.com/docs/en/article/why-do-pickleball-balls-crack"
+    CW_MAYO = "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-q-and-a-exercise-safety-in-cold-weather/"
+    CW_ACE = "https://www.acefitness.org/resources/pros/expert-articles/6902/keeping-cold-weather-physical-activity-safe/"
+    CW_USAP = "https://usapickleball.org/health-and-safety-hub/"
+    CW_NWS = "https://www.weather.gov/safety/cold-wind-chill-chart"
+    cw_faq = [
+        ("Why do pickleballs crack in cold weather?",
+         "Pickleball.com says the polymer plastic in a pickleball gets more brittle as the temperature drops, and that playing below roughly 50°F (10°C) dramatically increases the risk of cracking. Hard outdoor surfaces and repeated hard hits add to it. Cracks usually start as hairline fractures around the holes."),
+        ("Can you fix a cracked pickleball?",
+         "No. Pickleball.com says there is no practical way to repair one, because the ball's structure is already compromised. Replace it, since a cracked ball bounces and flies inconsistently and can shed small pieces."),
+        ("How long should I warm up for pickleball in the cold?",
+         "Longer than usual. A Mayo Clinic orthopedic surgeon advises doubling your warm-up time in the cold because muscles take longer to acclimate, and the American Council on Exercise suggests a warm-up and a cool-down of at least 10 to 15 minutes each."),
+        ("What should I wear to play pickleball in cold weather?",
+         "Layers you can take off one at a time. Mayo Clinic suggests warm materials such as wool or fleece, no cotton next to the skin because it stays wet and cold, and covering your hands, feet and head. ACE adds a hat and shoes with good traction."),
+        ("How cold is too cold to play pickleball outside?",
+         "There is no official pickleball cutoff. Mayo Clinic says air temperatures below 0°F or extreme wind chills may make outdoor exercise unsafe even with proper clothing, and that frostbite risk rises sharply below 5°F. Wind makes it feel colder: the National Weather Service says the wind chill applies at 50°F and below when the wind is over 3 mph."),
+        ("Is cold-weather pickleball risky for older players?",
+         "It can be. ACE says cold-weather exertion risk rises from middle age on and is highest for adults 65 and older, especially with diabetes, obesity, high blood pressure or heart disease. Talk to your doctor first, and stop and head inside right away if you get chest pain, lightheadedness, shortness of breath or a racing heart."),
+    ]
+    cw_faq_html, cw_faq_ld = faq(cw_faq)
+    cold = f'''<h1>Pickleball in cold weather: balls, layers and a longer warm-up</h1>
+<p class="meta">Based on <a href="{CW_PBC}" target="_blank" rel="noopener">Pickleball.com</a>, the <a href="{CW_MAYO}" target="_blank" rel="noopener">Mayo Clinic News Network</a>, the <a href="{CW_ACE}" target="_blank" rel="noopener">American Council on Exercise</a>, USA Pickleball's <a href="{CW_USAP}" target="_blank" rel="noopener">Health &amp; Safety Hub</a> and the <a href="{CW_NWS}" target="_blank" rel="noopener">National Weather Service</a>. All read {cw_checked}. This is general information, not medical advice.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>Balls:</b> plastic gets brittle in the cold. Below roughly 50°F (10°C), cracking risk goes up sharply (Pickleball.com), so bring spares.</li>
+<li><b>Warm-up:</b> make it about twice as long as usual (Mayo Clinic), at least 10 to 15 minutes (ACE), and do the moving part before you stretch.</li>
+<li><b>Clothes:</b> thin layers you can peel off, wool or fleece, no cotton next to the skin, and cover hands, feet and head.</li>
+<li><b>Water:</b> drink before, during and after. Cold air is dry and dehydration is harder to notice.</li>
+<li><b>Know when to stay in:</b> extreme wind chill, rain, or any chest pain, dizziness or shortness of breath.</li>
+</ul>
+<h2>Why balls crack in winter</h2>
+<p><a href="{CW_PBC}" target="_blank" rel="noopener">Pickleball.com</a> names three main causes of cracking: hard outdoor surfaces like asphalt and concrete, cold temperatures, and the stress of repeated hard hits. Its key cold-weather point: the polymer plastic becomes more brittle as the temperature drops, and playing below roughly 50°F (10°C) "dramatically increases cracking risk, even with otherwise normal play." Lower-quality balls tend to crack faster than premium balls from established makers.</p>
+<p>Cracks almost always start as hairline fractures around the holes, the weakest points of the ball, and then spread. Once a ball cracks, its bounce and flight get inconsistent, and a badly cracked ball can shed small pieces, so take it out of play. There's no real way to repair one. Indoor balls crack less often, mostly because gym floors are smoother, but cold storage can still hurt them. For the difference between the two, see <a href="indoor-vs-outdoor-pickleball-balls.html">indoor vs outdoor pickleball balls</a>.</p>
+<p>What that means on a cold morning: bring more balls than usual, check them between games, and swap any ball the moment you see a crack around a hole.</p>
+<h2>Warm up longer than you think</h2>
+<p>Dr. Kelechi Okoroha, an orthopedic surgeon at Mayo Clinic, writes in a <a href="{CW_MAYO}" target="_blank" rel="noopener">Mayo Clinic Q&amp;A</a> that a proper warm-up is essential in the cold and "warmup time should be doubled," because muscles take longer to acclimate. He says to do the aerobic part of the warm-up before static stretching, start at lower intensity and ramp up slowly, and finish with a cool-down. The <a href="{CW_ACE}" target="_blank" rel="noopener">American Council on Exercise</a> puts a number on it: warm up for at least 10 to 15 minutes, and cool down for at least 10 to 15 minutes at the end. USA Pickleball's <a href="{CW_USAP}" target="_blank" rel="noopener">safety tips</a> follow the same order: warm up first, then stretch, and stretch or take a slow walk after you play.</p>
+<p>A simple court version, built from that advice:</p>
+<ol>
+<li><b>Get warm first.</b> Light jogging or side shuffles along the baseline until you're breathing a bit harder.</li>
+<li><b>Footwork at low speed.</b> A few rounds of your <a href="pickleball-split-step.html">split step</a> and shuffles from the baseline to the kitchen.</li>
+<li><b>Soft hitting.</b> <a href="how-to-dink.html">Dinks</a> cross-court, then <a href="third-shot-drop.html">drops</a> from mid-court, before any drives or overheads.</li>
+<li><b>Then stretch</b>, once you're warm, and build up to full-speed points.</li>
+</ol>
+<p>For more partner and solo drills to use as a warm-up, see <a href="pickleball-drills.html">pickleball drills</a>.</p>
+<h2>What to wear</h2>
+<ul>
+<li><b>Layers.</b> ACE: wear several layers so you can remove them one at a time as you warm up, which helps you avoid overheating, sweating and then getting colder. Put a layer back on between games.</li>
+<li><b>Warm fabrics, no cotton next to the skin.</b> Mayo Clinic suggests wool or fleece and says cotton stays wet and cold.</li>
+<li><b>Hands, feet and head.</b> In the cold, blood pools in your core, which leaves your hands, feet and head at risk of frostbite (Mayo Clinic). Gloves between games, warm socks and a hat help. ACE says to always wear a hat.</li>
+<li><b>Court shoes with good grip.</b> ACE stresses traction in winter, and USA Pickleball says court shoes are a must because running shoes don't support pickleball's side-to-side movement. See <a href="how-to-choose-pickleball-shoes.html">how to choose pickleball shoes</a>.</li>
+<li><b>Eye protection still counts.</b> USA Pickleball highly recommends it for all players. See <a href="pickleball-eye-protection.html">pickleball eye protection</a>.</li>
+</ul>
+<h2>Check the weather, including wind</h2>
+<p>Mayo Clinic says to check the forecast before you go out: air temperatures below 0°F or extreme wind chills may make outdoor exercise unsafe even in proper clothing, frostbite risk rises sharply below 5°F, and you should avoid exercising in the rain because getting wet makes you more vulnerable to cold. Wind matters as much as the thermometer. The <a href="{CW_NWS}" target="_blank" rel="noopener">National Weather Service</a> says wind chill is how cold people actually feel outside, and it applies at 50°F and below when the wind is over 3 mph. Its example: at 0°F with a 15 mph wind, the wind chill is -19°F, and exposed skin can freeze in 30 minutes. A cold, windy day also affects the ball in flight, so expect lobs and drops to drift.</p>
+<h2>Drink water, even if you're not thirsty</h2>
+<p>Mayo Clinic says hydration in the cold is just as important as in warm weather, or more so, because cold air is drier, and the symptoms of dehydration are harder to notice. Drink before, during and after you play. For sessions over an hour, it suggests a drink with electrolytes. USA Pickleball also says to replenish electrolytes and eat appropriate snacks.</p>
+<h2>Players 50 and older, and anyone with a heart condition</h2>
+<p>The <a href="{CW_ACE}" target="_blank" rel="noopener">American Council on Exercise</a> explains that cold makes blood vessels constrict, which raises blood pressure and can reduce blood flow to the heart while exertion raises its demand. It says the risk rises from middle age on and is highest for adults 65 and older, especially with diabetes, obesity, high blood pressure or existing heart disease. Its advice: talk to your doctor, start low and build up slowly, don't play after a large meal or when you're sick with a fever, and head indoors right away if your chest hurts, you feel lightheaded or short of breath, or your heart starts racing. If you think you're having a heart attack, call 911. Mayo Clinic adds that people with Raynaud's disease, lung or heart disease, lupus or exercise-induced asthma should ask their care team about precautions, and that anyone with signs of hypothermia or frostbite should get out of the cold right away.</p>
+<p>New to the game, or getting back into it after a break? Start with <a href="pickleball-rules-for-beginners.html">pickleball rules for beginners</a>.</p>
+{money_links()}
+{cw_faq_html}
+{sources([("Pickleball.com: Why do pickleball balls crack? (last updated Jul 7, 2026)", CW_PBC, f"causes, the roughly 50°F threshold, cracks at the holes, no repair, indoor vs outdoor, read {cw_checked}"),
+          ("Mayo Clinic News Network: Mayo Clinic Q and A: Exercise safety in cold weather (Mar 2, 2023)", CW_MAYO, f"Dr. Kelechi Okoroha: double the warm-up, below 0°F and 5°F, layers, no cotton, extremities, hydration, read {cw_checked}"),
+          ("American Council on Exercise: Keeping cold-weather physical activity safe (Cedric X. Bryant, Jan 5, 2018)", CW_ACE, f"risk by age and condition, layers, hat, traction, 10 to 15 minute warm-up and cool-down, when to stop, read {cw_checked}"),
+          ("USA Pickleball: Health & Safety Hub", CW_USAP, f"warm up then stretch, court shoes, eye protection, hydration and electrolytes, cool down, read {cw_checked}"),
+          ("National Weather Service: Understanding wind chill", CW_NWS, f"definition, 50°F and 3 mph thresholds, 0°F with 15 mph example, read {cw_checked}")])}
+{more("guides/pickleball-in-cold-weather.html")}'''
+    page("guides/pickleball-in-cold-weather.html", "Pickleball in Cold Weather: Balls, Layers and Warm-Up", cold,
+         "How to play pickleball in cold weather: why balls crack below about 50°F, how long to warm up, what to wear, wind chill, and safety tips for players 50+.",
+         fresh={"checked": CW_CHECKED, "faq": cw_faq},
+         schema=[cw_faq_ld])
 
     # ----- How to watch pro pickleball (Oct 29, 2026) -----
     # Every fact below was read on the linked official page on WT_CHECKED. Broadcast windows move; no invented times.
