@@ -1,11 +1,197 @@
 {
- "updated": "2026-12-14T06:00-06:00",
- "date": "2026-12-14",
- "source_file": "dtp-newsroom/buzz-2026-12-14.json",
+ "updated": "2026-12-15T06:00-06:00",
+ "date": "2026-12-15",
+ "source_file": "dtp-newsroom/buzz-2026-12-15.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Hong Kong Cannons Win MLP Asia",
  "seo_desc": "The PPA/MLP 2027 paddle license rule, Franklin's WHIP paddle and X-44 ball, Hong Kong's MLP Asia title and MLP Australia, DUPR's Japan and Rally deals, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "PPA Veolia Malibu Showcase: the pro round of 64 starts today, but 17 of the 20 top-four seeds, including Judit Castillo, Kiora Kunimoto and John Lucian Goins, have byes until Thursday",
+   "summary": "Pro qualifying at the Veolia Malibu Showcase was Monday, Dec. 14, and the pro round of 64 starts today at 9 a.m. local at Pepperdine's Ralphs-Straus Tennis Center, the PPA's order of play shows, followed by the round of 32 Wednesday, round of 16 Thursday, quarterfinals Friday and finals Sunday, Dec. 20. Today's 30 matches are in women's singles (4), men's singles (12) and mixed (14), and 17 of the 20 top-four seeds start Thursday, World Pickleball Magazine counts; Castillo, Kunimoto and Goins have byes in all three of their draws. Monday's qualifying had upsets: Vasyl Yazadzhiev beat third seed Daniel Miron 11-8, 8-11, 11-6, per WPM. The PPA says Dec. 15-16 matches are on the PickleballTV app only, with Championship Sunday at 10 a.m. PT (1 p.m. ET).",
+   "status": "confirmed",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "PPA Tour: Veolia Malibu Showcase event page and order of play",
+     "url": "https://www.ppatour.com/events/2026/veolia-malibu-showcase/"
+    },
+    {
+     "label": "World Pickleball Magazine: Malibu day one, 17 of the 20 top-four seeds do not play until Thursday",
+     "url": "https://worldpickleballmagazine.com/ppa-veolia-malibu-showcase-day-one-top-seeds-qualifiers/"
+    },
+    {
+     "label": "PPA Tour on X: Updated Malibu broadcast schedule",
+     "url": "https://x.com/PPAtour/status/2132533162865475751"
+    },
+    {
+     "label": "PPA Tour on YouTube: Draws are SET for the Veolia Malibu Showcase (Draw Reveal Show)",
+     "url": "https://www.youtube.com/watch?v=EAq4Gq_M5TY"
+    }
+   ],
+   "embeds": [
+    "https://x.com/PPAtour/status/2132533299591680174"
+   ],
+   "social_angle": "The favorites sit until Thursday while qualifiers could play 17 matches in six days. Who would you rather be in Malibu: rested or match-sharp?",
+   "tags": [
+    "PPA",
+    "Malibu",
+    "Draws",
+    "Schedule"
+   ]
+  },
+  {
+   "title": "Pickleball money, two ways: Hyperspace Ventures puts $4 million more into PPA and MLP parent Pickleball Inc., and Agassi Sports Entertainment starts trading on Nasdaq as AASE without raising new money",
+   "summary": "Hyperspace Ventures announced a $4 million follow-on investment in Pickleball Inc., the parent of the PPA Tour, Major League Pickleball and PickleballTV, on Dec. 14, building on $5.3 million it invested earlier; the release's subhead puts its total there at $9.3 million and its total pickleball investment, including the Palm Beach Royals MLP team, at more than $25 million. The same day, Agassi Sports Entertainment, which owns the World Series of Pickleball trademark, moved from the over-the-counter market to the Nasdaq Capital Market as AASE with no public offering and no new shares, Pickleballer reports. Its latest quarterly filing showed no revenue and a $2.74 million third-quarter loss, per Pickleballer. World Pickleball Magazine, citing S&P Global data, says AASE closed its first day at $4.07, 29.8% below Friday's over-the-counter price.",
+   "status": "confirmed",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "Hyperspace Ventures via PR Newswire: Hyperspace Ventures Triples Down on Pickleball with New $4 Million Investment",
+     "url": "https://www.prnewswire.com/news-releases/hyperspace-ventures-triples-down-on-pickleball-with-new-4-million-investment-302966700.html"
+    },
+    {
+     "label": "Pickleballer: Agassi Sports Entertainment moves to Nasdaq, raising no new money",
+     "url": "https://pickleballer.world/stories/agassi-sports-entertainment-moves-to-nasdaq-aase-no-new-money/"
+    },
+    {
+     "label": "World Pickleball Magazine: Two bets on pickleball, one Monday: $4m in private, a Nasdaq ticker in public",
+     "url": "https://worldpickleballmagazine.com/two-bets-on-pickleball-hyperspace-agassi-sports-entertainment/"
+    },
+    {
+     "label": "Bad Pickleball: Dec. 14 court report",
+     "url": "https://www.badpickleball.com/news/2026-12-14"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "One deal is private money into the PPA and MLP; the other is a Nasdaq ticker with no revenue yet. Which one tells you more about where pro pickleball is headed?",
+   "tags": [
+    "Business",
+    "PPA",
+    "MLP",
+    "Agassi"
+   ]
+  },
+  {
+   "title": "PPA world rankings, Dec. 14: Sahra Dennehy gains 116.2 points after her two Adelaide titles, Hong Kit Wong and Ben Johns also climb, and the top-20 order holds",
+   "summary": "Sahra Dennehy's PPA World Pickleball Rankings total rose from 4,103.8 to 4,220 in Monday's Dec. 14 update, after she won the singles and women's doubles at PPA 125 Adelaide, though she stays No. 13 among women, Pickleballer reports. Hong Kong Cannons captain Hong Kit Wong rose from 3,179.6 to 3,212.1 and stays No. 18 among men, and Ben Johns added 25 points after his Tokyo Challenger doubles titles to reach 17,772.5, still No. 1. Anna Leigh Waters leads the women with 22,010 ahead of Anna Bright's 17,662.5, and Gabriel Tardio is No. 2 among men at 13,716.3. The order of both top 20s was unchanged from Dec. 7. Next abroad: the PPA Asia 125 Johor Championships in Malaysia, Dec. 17-20.",
+   "status": "confirmed",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "Pickleballer: Dennehy, Wong and Johns add points in Monday's world rankings",
+     "url": "https://pickleballer.world/stories/world-rankings-dec-14-dennehy-wong-johns-gain-adelaide-tokyo/"
+    },
+    {
+     "label": "PPA Tour: World Pickleball Rankings",
+     "url": "https://www.ppatour.com/rankings/"
+    },
+    {
+     "label": "Bad Pickleball: Dec. 14 court report",
+     "url": "https://www.badpickleball.com/news/2026-12-14"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Two titles in Adelaide and Sahra Dennehy still didn't move a spot. Is the 52-week ranking too slow to reward a hot streak?",
+   "tags": [
+    "PPA",
+    "Rankings"
+   ]
+  },
+  {
+   "title": "Pro talk: Jack Sock says Jannik Sinner would 'never be top three' in pickleball, and James Ignatowich says he could slide into the top 15-20 'right now'",
+   "summary": "Jack Sock, the former ATP No. 8 who now plays the PPA Tour, said on the Dec. 10 Pickleballers podcast that he would \"almost be OK saying Jannik Sinner would never be top three in singles and never be top three in doubles,\" The Kitchen reports, pointing to how hard the PPA ranking system is to break into; he added, \"I'm gonna get crushed for that.\" On The Dink's PicklePod, RPM Pickleball founder James Ignatowich, who has not played a pro event since the UPA ended his contract in December 2025, said he is \"staying ready\" and could rank \"probably 15 to 20\" if he returned tomorrow, comparing himself to Connor Garnett, while conceding Christian Alshon would be \"the favorite right now\" if they met.",
+   "status": "confirmed",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "The Kitchen: Jack Sock says Jannik Sinner would 'never be Top 3' in pickleball",
+     "url": "https://thekitchenpickle.com/blogs/news/jack-sock-jannik-sinner-pickleball-top-three-pro-tennis-pickleballers"
+    },
+    {
+     "label": "The Dink: James Ignatowich Says He's Staying Ready and Could Be a Top-20 Pro Tomorrow",
+     "url": "https://www.thedinkpickleball.com/james-ignatowich-staying-ready/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Sock says even Sinner couldn't crack the top three; Ignatowich says he'd be top 20 tomorrow. Who's right, and who's just talking?",
+   "tags": [
+    "PPA",
+    "Tennis",
+    "Podcast",
+    "Players"
+   ]
+  },
+  {
+   "title": "Courts and clubs: Oxford, Miss. mayor defends the $7.6 million, 24-court Stone Park project, Mahomet, Ill. staff back a $667,000 court contract, and new indoor clubs open in Naperville (Dec. 30) and Charlotte (late January)",
+   "summary": "Oxford, Miss. Mayor Robyn Tannehill on Monday defended the city's roughly $7.6 million Stone Park project, 18 covered and six outdoor courts, funded from 2023 and 2025 bond proceeds plus $800,000 from Baptist Trust Fund money, Tippah News reports; the Oxford Eagle said in November it is expected to open in January 2028. In Mahomet, Ill., staff recommend a $667,000 contract with Stark Excavating for courts at 13 Acres Park, up for a board vote tonight, Dec. 15, with construction July-October 2027, per Mahomet Daily. Life Time Naperville opens Dec. 30, Patch reports, with four indoor and four outdoor courts, per Life Time, and Charlotte's 56,000-square-foot Pickle Pad, with 10 indoor courts, targets late January, per WBAV. In Ontario, the Sault Ste. Marie YMCA's eight-court indoor plan is on hold over costs, SooToday reports.",
+   "status": "confirmed",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "Tippah News: Oxford Mayor Defends $7.6 Million Stone Park Pickleball Project, Details Funding",
+     "url": "https://tippahnews.com/mississippi-news/oxford-mayor-defends-7-6-million-stone-park-pickleball-project-details-funding/"
+    },
+    {
+     "label": "The Oxford Eagle: Aldermen approve $7.6M bid for pickleball facility",
+     "url": "https://oxfordeagle.com/2026/11/23/aldermen-approve-7-6m-bid-for-pickleball-facility/"
+    },
+    {
+     "label": "Mahomet Daily: Mahomet staff recommends Stark for $667,000 pickleball court contract",
+     "url": "https://mahometdaily.com/mahomet-staff-recommends-stark-for-667000-pickleball-court-contract/"
+    },
+    {
+     "label": "Patch: Life Time Naperville To Host Grand Opening Dec. 30",
+     "url": "https://patch.com/illinois/naperville/life-time-naperville-host-grand-opening-dec-30"
+    },
+    {
+     "label": "Life Time Experience Life: Step Inside Life Time Naperville",
+     "url": "https://experiencelife.lifetime.life/article/step-inside-life-time-naperville/"
+    },
+    {
+     "label": "V 101.9 WBAV: Pickle Pad Sets Late January Opening for 56,000-Square-Foot Charlotte Complex",
+     "url": "https://charlottenewsroom.com/2026/12/14/pickle-pad-sets-late-january-opening-for-56000-square-foot-charlotte-complex/"
+    },
+    {
+     "label": "SooToday: YMCA shelves plan for new Sault facility",
+     "url": "https://www.sootoday.com/local-news/ymca-shelves-plan-for-new-sault-facility-13127435"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "$7.6 million for 24 courts in Oxford, $667,000 in Mahomet. What would your town's dream court project cost, and would you vote for it?",
+   "tags": [
+    "Courts",
+    "Clubs",
+    "Local"
+   ]
+  },
+  {
+   "title": "India announces its first National Inter-School Pickleball Championship: under-16 zonal events in four cities in January and All India Finals in Ahmedabad, Feb. 13-14",
+   "summary": "The Indian Pickleball Association and The Sports Gurukul have announced India's first National Inter-School Pickleball Championship, Times Now reports. The first season has under-16 boys' and girls' categories, with school teams of three to four players, and zonal events in Mumbai and Kolkata (Jan. 16-17), Bengaluru (Jan. 23-24) and Delhi (Jan. 30-31), before the All India Finals in Ahmedabad on Feb. 13-14, 2027. Participants get medals and certificates and a national ranking pathway. \"Bringing pickleball under a national school banner legitimizes it for students, parents, and physical education departments, shifting it beyond private clubs,\" IPA president Suryaveer Singh Bhullar said. The news comes days before India's two rival bodies, the IPA and AIPA, hold national events on the same Dec. 18-20 weekend.",
+   "status": "confirmed",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "Times Now: India's First National Inter-School Pickleball Championship to be Held in January-February 2027",
+     "url": "https://www.timesnownews.com/sports/pickleball/indias-first-national-inter-school-pickleball-championship-to-be-held-in-january-february-2027-article-156678271"
+    },
+    {
+     "label": "Times Now: Indian Pickleball Association Announces India's First-Ever National Inter-School Championship",
+     "url": "https://www.timesnownews.com/sports/pickleball/indian-pickleball-association-announces-indias-first-ever-national-inter-school-championship-article-156673244"
+    },
+    {
+     "label": "World Pickleball Magazine: India Has Two National Pickleball Championships on the Same Three Days",
+     "url": "https://worldpickleballmagazine.com/india-rival-pickleball-national-championships-ipa-aipa-18-20-december/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "India is putting pickleball in schools nationwide. Should U.S. school PE programs be next?",
+   "tags": [
+    "India",
+    "Juniors",
+    "International"
+   ]
+  },
   {
    "title": "APP Asia Ho Chi Minh City Open: Roos van Reek and Richard Livornese win the mixed 6-11, 13-11, 11-1 over Ronan Camron and Megan Fudge, so van Reek leaves with two titles and Camron loses all three of his finals",
    "summary": "The last final of the Novaland APP Asia Ho Chi Minh City Open, the first APP Asia event held in Vietnam, went to Roos van Reek and Richard Livornese, who beat Ronan Camron and Megan Fudge 6-11, 13-11, 11-1 in the mixed doubles on Sunday evening, Dec. 13 local time, the official SportsSync bracket shows. Earlier that evening van Reek and Fudge had won the women's doubles 9-11, 11-9, 11-1, so van Reek takes two titles. Top seed Camron, who World Pickleball Magazine says had won his first 12 matches of the week, lost all three of his finals: men's singles to Nguyễn Đắc Tiến 11-9, 11-9, men's doubles with Etienne Blaszkewycz to Quang Duong and Harsh Mehta 11-3, 11-1, and the mixed. Tiến also took men's doubles bronze with Phạm Hoài Anh, per WPM.",
@@ -36,7 +222,7 @@
   },
   {
    "title": "PPA's Veolia Malibu Showcase starts today at Pepperdine: no top-10 player is in the pro draws, and only 12 of the 84 players entered have ever won a PPA title",
-   "summary": "The PPA Tour's last event of 2026, the Veolia Malibu Showcase at Pepperdine University, opens Monday, Dec. 14 with amateur and junior brackets; pro qualifying is Tuesday and the pro main draws run Wednesday, Dec. 16 to the finals on Sunday, Dec. 20 at 10 a.m. local, World Pickleball Magazine reports. Of the 84 players named in the five pro draws, only 12 have a PPA title, and Collin Johns owns 35 of the group's 62. Nobody from the PPA's top 10 is entered; the best-ranked man is CJ Klinger (No. 11) and the best-ranked woman Alix Truong (No. 18), per WPM. Pickleball.com's Jim Kloss picks top seed John Lucian Goins in men's singles, Klinger and Will Howells in men's doubles, and a Kiora Kunimoto vs. Judit Castillo women's singles final. PickleballTV coverage starts Thursday at 3 p.m. ET.",
+   "summary": "The PPA Tour's last event of 2026, the Veolia Malibu Showcase at Pepperdine University, opens Monday, Dec. 14 with amateur and junior brackets; pro qualifying is Tuesday and the pro main draws run Wednesday, Dec. 16 to the finals on Sunday, Dec. 20 at 10 a.m. local, World Pickleball Magazine reports. Of the 84 players named in the five pro draws, only 12 have a PPA title, and Collin Johns owns 35 of the group's 62. Nobody from the PPA's top 10 is entered; the best-ranked man is CJ Klinger (No. 11) and the best-ranked woman Alix Truong (No. 18), per WPM. Pickleball.com's Jim Kloss picks top seed John Lucian Goins in men's singles, Klinger and Will Howells in men's doubles, and a Kiora Kunimoto vs. Judit Castillo women's singles final. PickleballTV coverage starts Thursday at 3 p.m. ET. Correction (Dec. 15): The PPA's order of play has pro qualifying on Monday, Dec. 14, and the pro round of 64 on Tuesday, Dec. 15, not Tuesday and Wednesday as first reported here; finals are still Sunday, Dec. 20.",
    "status": "confirmed",
    "date": "2026-12-14",
    "sources": [
@@ -51,6 +237,10 @@
     {
      "label": "Pickleball.com: Draws released for the Veolia Malibu Showcase",
      "url": "https://pickleball.com/news/draws-released-for-the-veolia-malibu-showcase"
+    },
+    {
+     "label": "PPA Tour: Veolia Malibu Showcase event page and order of play",
+     "url": "https://www.ppatour.com/events/2026/veolia-malibu-showcase/"
     }
    ],
    "embeds": [],
@@ -677,7 +867,7 @@
   },
   {
    "title": "PPA's Veolia Malibu Showcase (Dec. 14-20) could crown first-time winners: John Lucian Goins and Judit Castillo top the singles seeds, and Layne Sleeth holds two No. 1 seeds",
-   "summary": "The PPA Tour's last event of 2026, and its first at Pepperdine University in Malibu, has released its pro draws, with 500 ranking points per division and best-of-three finals. With many top players taking a holiday break, the PPA's storylines piece says Malibu could produce a first-time PPA champion. Men's singles seeds: 1) John Lucian Goins, going for a third singles title this season, 2) Connor Garnett, 3) Grayson Goldin, 4) Luc Pham. Women's singles: 1) Judit Castillo, 2) Kiora Kunimoto (a possible rematch of the Daytona final, which Castillo won), 3) Isabella Dunlap, 4) Liz Truluck. Canada's Layne Sleeth is the top seed in women's doubles with Alix Truong and in mixed with Jaume Martinez Vich, their first event together; Will Howells and CJ Klinger top the men's doubles. Coverage on PickleballTV and the PickleballTV app starts Thursday, Dec. 17 with the round of 16 at 3 p.m. ET, and Tennis Channel carries Thursday-Sunday, per pickleball.com.",
+   "summary": "The PPA Tour's last event of 2026, and its first at Pepperdine University in Malibu, has released its pro draws, with 500 ranking points per division and best-of-three finals. With many top players taking a holiday break, the PPA's storylines piece says Malibu could produce a first-time PPA champion. Men's singles seeds: 1) John Lucian Goins, going for a third singles title this season, 2) Connor Garnett, 3) Grayson Goldin, 4) Luc Pham. Women's singles: 1) Judit Castillo, 2) Kiora Kunimoto (a possible rematch of the Daytona final, which Castillo won), 3) Isabella Dunlap, 4) Liz Truluck. Canada's Layne Sleeth is the top seed in women's doubles with Alix Truong and in mixed with Jaume Martinez Vich, their first event together; Will Howells and CJ Klinger top the men's doubles. Coverage on PickleballTV and the PickleballTV app starts Thursday, Dec. 17 with the round of 16 at 3 p.m. ET, and Tennis Channel carries Thursday-Sunday, per pickleball.com. Update (Dec. 15): The PPA's online bracket and storylines list Castillo as the No. 1 women's singles seed and Kunimoto No. 2, but the draw sheet published through PickleballBrackets has them the other way round, World Pickleball Magazine notes; either way they are in opposite halves and could meet only in Sunday's final.",
    "status": "confirmed",
    "date": "2026-12-11",
    "sources": [
@@ -692,6 +882,10 @@
     {
      "label": "PPA Tour: Veolia Malibu Showcase event page",
      "url": "https://www.ppatour.com/events/2026/veolia-malibu-showcase/"
+    },
+    {
+     "label": "World Pickleball Magazine: Malibu day one (seeding note)",
+     "url": "https://worldpickleballmagazine.com/ppa-veolia-malibu-showcase-day-one-top-seeds-qualifiers/"
     }
    ],
    "embeds": [],
@@ -3046,156 +3240,6 @@
     "Ben Johns",
     "Mari Humberg",
     "Tips"
-   ]
-  },
-  {
-   "title": "Vietnam Masters finals: Domenika Turkovic wins women's singles, Roos Van Reek takes the doubles and mixed titles and tops both D-Joy tables",
-   "summary": "Domenika Turkovic beat Roos Van Reek 11-6, 11-0 in the women's singles final of the D-Joy Vietnam Masters in Ho Chi Minh City on Nov. 29, World Pickleball Magazine reported, finishing the D-Joy season No. 1 in women's singles on 4,000 points. Van Reek then won two finals the same day: the mixed with Jack Munro, 14-12, 11-9, 5-11, 11-4 over Richard Livornese Jr. and Vivian Glozman, and the women's doubles with Glozman, 11-6, 11-5, 11-5 over Turkovic and Shelby Bates, to finish top of both the women's doubles (4,400) and mixed (3,800) tables. Livornese and Munro won the men's doubles 12-10, 9-11, 11-8, 11-7 over Harsh Mehta and Quang Duong, leaving Livornese the D-Joy men's doubles No. 1 on 4,800. In men's singles, champion Ly Hoang Nam finished second in the table (2,000) behind runner-up Phuc Huynh (3,625).",
-   "status": "confirmed",
-   "date": "2026-11-30",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Vietnam Masters finals, Nam wins, Van Reek tops two tables",
-     "url": "https://worldpickleballmagazine.com/vietnam-masters-2026-finals-nam-title-van-reek-two-tables/"
-    },
-    {
-     "label": "World Pickleball Magazine: Vietnam Masters women's singles, Turkovic No. 1",
-     "url": "https://worldpickleballmagazine.com/vietnam-masters-2026-turkovic-number-one-van-reek-three-draws/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Lost the singles final 11-0 in the second game, then won two titles before dinner: Van Reek's Sunday in Saigon.",
-   "tags": [
-    "APP",
-    "Vietnam Masters",
-    "D-Joy Tour",
-    "Asia",
-    "Results"
-   ]
-  },
-  {
-   "title": "PPA Canada Toronto 125 mixed: Eric Oncins and Rachel Rettger win gold, and 14-year-old Kelly Goodnow leaves with one gold and two silvers",
-   "summary": "Eric Oncins and Rachel Rettger won pro mixed doubles at the PPA Canada Toronto 125 on Nov. 29 without losing a match (4-0), according to the official event standings on PickleballTournaments.com, ahead of Zane Navratil/Kelly Goodnow (silver) and Ryan Torresin/Alex Walker (bronze). World singles champion John Lucian Goins and women's singles winner Victoria DiMuzio finished fifth. Goodnow, 14, ends the week with women's doubles gold (with Mari Humberg) and silvers in singles and mixed, and Navratil adds mixed silver to his men's doubles title with Goins, Pickleballer and the official standings show. PPA Tour Canada moves to the Vancouver 125 in Delta, B.C., Dec. 3-6.",
-   "status": "confirmed",
-   "date": "2026-11-30",
-   "sources": [
-    {
-     "label": "PickleballTournaments.com: PPA Canada Toronto 125, pro mixed doubles standings",
-     "url": "https://brackets.pickleballtournaments.com/tournaments/ppa-canada-toronto-125/events/A10DA99F-30CB-444D-BEA8-94C73DAA059E/standings"
-    },
-    {
-     "label": "Pickleballer: Goins and Navratil win Toronto 125 doubles; Goodnow takes gold and silver",
-     "url": "https://pickleballer.world/stories/goins-navratil-win-toronto-125-humberg-goodnow-dimuzio-finnerty/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "A 14-year-old pro's week in Toronto: three finals, one gold, two silvers.",
-   "tags": [
-    "PPA",
-    "PPA Canada",
-    "Toronto",
-    "Mixed Doubles",
-    "Kelly Goodnow",
-    "Results"
-   ]
-  },
-  {
-   "title": "MLP Asia Finals set: the Hong Kong Cannons face THE DOTS TOKYO and the Viet Panthers face the Dragon Warriors in the Dec. 11 semifinals",
-   "summary": "MLP Asia's first semifinals pair the top-seeded Hong Kong Cannons with fourth-seeded THE DOTS TOKYO and the second-seeded Viet Panthers with the third-seeded Dragon Warriors on Dec. 11 in Kuala Lumpur, Vietnam's state broadcaster VOV reported on Nov. 30. The Panthers swept the Dragon Warriors 4-0 in the regular season. The winners meet in the final and the losers play for bronze on Dec. 12; both days start at 6 p.m. local time at Tomaz Pickleball Club, Pickleballer reported, citing Pickleball News Asia.",
-   "status": "confirmed",
-   "date": "2026-11-30",
-   "sources": [
-    {
-     "label": "VOV: Viet Panthers target MLP Asia 2026 final after 4-0 group-stage win",
-     "url": "https://english.vov.vn/en/sports/viet-panthers-target-mlp-asia-2026-final-after-4-0-group-stage-win-post1354384.vov"
-    },
-    {
-     "label": "Pickleballer: Vancouver 125, Junior PPA Finals and the APP finale fill a busy week",
-     "url": "https://pickleballer.world/stories/week-ahead-vancouver-125-junior-ppa-finals-app-tour-championships/"
-    },
-    {
-     "label": "MLP Asia: Cannons on top as DOTS grab the final ticket",
-     "url": "https://mlp-asia.com/cannons-on-top-as-dots-grab-the-final-ticket/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Unbeaten Hong Kong vs. the team that got in on a tiebreaker; a 4-0 rematch for Vietnam. Who wins the first MLP Asia title?",
-   "tags": [
-    "MLP",
-    "MLP Asia",
-    "Kuala Lumpur",
-    "Hong Kong Cannons",
-    "Viet Panthers",
-    "Schedule"
-   ]
-  },
-  {
-   "title": "Three events start Thursday: the APP Tour Championships and Atlantic Cup in Fort Lauderdale, the Junior PPA Finals in Newport Beach and PPA Canada's Vancouver 125",
-   "summary": "The APP closes its season with the Tour Championships at The Fort in Fort Lauderdale, Fla., Dec. 3-6, with the Team USA vs. Team Europe Atlantic Cup there on Friday, Dec. 4, and an hour on CBS on Saturday, Dec. 5, per the APP and Pickleballer. The Junior PPA Finals run Dec. 3-5 at TTC Newport Beach, Calif., per the PPA Tour's event page, and PPA Tour Canada's Vancouver 125 runs Dec. 3-6 at The Nest in Delta, B.C. On Nov. 29 the APP's Arizona Open highlight show aired on CBS Sports Network, the APP Tour posted.",
-   "status": "confirmed",
-   "date": "2026-11-30",
-   "sources": [
-    {
-     "label": "APP: 2026 APP Tour Championships",
-     "url": "https://theapp.global/tour-schedule/2026-app-tour-championships"
-    },
-    {
-     "label": "PPA Tour: Junior PPA Finals 2026",
-     "url": "https://www.ppatour.com/events/2026/junior-ppa-finals/"
-    },
-    {
-     "label": "PPA Tour Canada: Vancouver 125",
-     "url": "https://ppatourcanada.ca/tournament/2026/vancouver-125/"
-    },
-    {
-     "label": "Pickleballer: Vancouver 125, Junior PPA Finals and the APP finale fill a busy week",
-     "url": "https://pickleballer.world/stories/week-ahead-vancouver-125-junior-ppa-finals-app-tour-championships/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/OfficialAPPTour/status/2127205330455048566"
-   ],
-   "social_angle": "Pro, junior and Canadian titles all on the line the same weekend. Which one are you watching?",
-   "tags": [
-    "APP",
-    "PPA",
-    "PPA Canada",
-    "Juniors",
-    "Atlantic Cup",
-    "Schedule"
-   ]
-  },
-  {
-   "title": "Courts watch, Asia: Megaworld's resort arm plans 32 new courts in the Philippines, Bacolod's first mayor's tournament draws 532 players, and Gwacheon, South Korea opens three free courts",
-   "summary": "Global-Estate Resorts (GERI), Megaworld's leisure property arm, signed with Quantum Sports Center to add 32 pickleball courts across five Philippine townships, for about 42 in total, Pickleball News Asia and BusinessWorld reported; Southwoods City in Laguna (8 courts now, 14 planned in total) and Boracay Newcoast (2 now, 10 in total) lead. In Bacolod, the first Mayor Greg Gasataya Pickleball Tournament (Nov. 27-29) drew 532 players for a 1 million peso purse, and the mayor said the city will keep pickleball on its sports calendar, Negros Now Daily reported. Gwacheon, in Gyeonggi Province, converted three little-used badminton courts into pickleball courts that open Nov. 30, free until June 30, 2027, Newspim reported.",
-   "status": "confirmed",
-   "date": "2026-11-30",
-   "sources": [
-    {
-     "label": "Pickleball News Asia: Megaworld's resort arm GERI plans 32 new pickleball courts",
-     "url": "https://pickleballnewsasia.com/megaworlds-resort-arm-geri-plans-32-new-pickleball-courts/"
-    },
-    {
-     "label": "BusinessWorld: Megaworld unit to expand sports facilities across five townships",
-     "url": "https://bworldonline.com/corporate/2026/11/26/797132/megaworld-unit-to-expand-sports-facilities-across-five-townships/"
-    },
-    {
-     "label": "Negros Now Daily: 532 paddlers wrap up inaugural Gasataya pickleball tournament",
-     "url": "https://negrosnowdaily.com/532-paddlers-wrap-up-inaugural-gasataya-pickleball-tournament/"
-    },
-    {
-     "label": "Newspim: Gwacheon opens dedicated pickleball courts Nov. 30 (Korean)",
-     "url": "https://www.newspim.com/news/view/20261130001263"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Developers, mayors and city parks across Asia are all building courts. Is your town keeping up?",
-   "tags": [
-    "Courts",
-    "Philippines",
-    "South Korea",
-    "Asia",
-    "Growth"
    ]
   }
  ]
