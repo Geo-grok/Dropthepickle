@@ -340,14 +340,22 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
         ls = vs_of.get(id(p), [])[:6]
         if not ls: return ""
         return f'<h2>Compare {e(p["model"])} head to head</h2><nav class="saverow" aria-label="Head-to-head comparisons">' + "".join(f'<a href="{fn}">⚔️ vs {e(o["model"] if o["brand"] == p["brand"] else o["brand"] + " " + o["model"])}</a>' for fn, o in ls) + '</nav>'
+    # Dec 15, 2026: each paddle page links to the best-of lists it appears on (brand list, 16mm, elongated, foam...).
+    # Those lists are built further down, so detail pages are written after them; lst() records membership in on_list.
+    detail_pages, on_list = [], {}
+    def onlists(p):
+        ls = on_list.get(id(p), [])
+        if not ls: return ""
+        return (f'<h2>Lists that include the {e(p["model"])}</h2><nav class="saverow" aria-label="Best-of lists with this paddle">'
+                + "".join(f'<a href="{fn}">📋 {e(t)}</a>' for fn, t in ls) + '</nav>')
     for p in PP:
         users = pro_users(p)
         pu = ("<h2>Pros who use it</h2><ul>" + "".join(f'<li><a href="{e(x["profile"])}" target="_blank" rel="noopener">{e(x["name"])}</a> ({e(x["paddle"])}, per PPA profile)</li>' for x in users) + "</ul>") if users else ""
         h = ph(p); was = f'<s>{money(p, h["compare_at"])}</s>' if h.get("sale") else ""
         hero = f'<section class="phero"><div class="img" style="position:relative">{img(p, eager=True, hi=True, sizes=HERO_SIZES)}{credit(p)}</div><div><span class="eyebrow"><i></i>{e(p["brand"])}</span><h1>{e(p["brand"])} {e(p["model"])}</h1><p>{badge(h, p)}</p><div class="price">{money(p, cur(p))}{was}</div><p class="meta">{price_checked(h.get("checked",""), fmt, e, label="Maker price checked")} Lowest we\'ve seen: {money(p, h.get("low", cur(p)))}.</p>{owncall(p)}<div class="ctas"><a class="btn" href="{e(p["buy_url"])}" rel="sponsored nofollow noopener" target="_blank">Check price at {e(p["brand"])} →</a><a class="btn ghost" href="compare.html">Compare</a></div>{saverow(p)}<p class="meta">Where to buy: {buy(p)} · <a href="{e(p["source_url"])}" target="_blank" rel="noopener">Maker spec page</a></p></div></section>'
-        page(slug(p), f'{p["brand"]} {p["model"]}', f'{hero}{DISC}{SRC}<h2>Maker-listed specs</h2><div class="tbl">{specs(p)}</div><h2>Notes from those specs</h2><p class="meta">The notes below describe the published spec fields. DropThePickle has not playtested this paddle.</p>{pc(p)}{pu}<h2>Reviewer videos</h2>{vlist(p)}{gift_pages.holiday_note("paddle")}{vsrow(p)}<p class="ll1"><a href="compare.html">Compare paddles →</a></p>',
+        detail_pages.append(lambda p=p, hero=hero, pu=pu: page(slug(p), f'{p["brand"]} {p["model"]}', f'{hero}{DISC}{SRC}<h2>Maker-listed specs</h2><div class="tbl">{specs(p)}</div>{onlists(p)}<h2>Notes from those specs</h2><p class="meta">The notes below describe the published spec fields. DropThePickle has not playtested this paddle.</p>{pc(p)}{pu}<h2>Reviewer videos</h2>{vlist(p)}{gift_pages.holiday_note("paddle")}{vsrow(p)}<p class="ll1"><a href="compare.html">Compare paddles →</a></p>',
              f'{p["brand"]} {p["model"]} specs, maker price and links to independent reviewer videos. No DropThePickle rating.',
-             fresh=fresh_p(p), schema=[product_node(p)], image=ph(p).get("image") or None)
+             fresh=fresh_p(p), schema=[product_node(p)], image=ph(p).get("image") or None))
     vs_links = []
     for A, B in vs_pairs:
         fn = "vs-" + slug(A)[7:-5] + "-vs-" + slug(B)[7:-5] + ".html"; t = f'{A["brand"]} {A["model"]} vs {B["brand"]} {B["model"]}'
@@ -552,6 +560,7 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
         if not desc:
             desc = f"{title}: spec filter of paddles in our database, using published maker specs and the latest checked maker price. Not a playtest or a scored ranking."
         schema += list(extra_schema or [])
+        for p in ordered: on_list.setdefault(id(p), []).append((fn, title))
         page(fn, title, f'<h1>{e(title)}</h1>{DISC}<p>{intro}</p>{own_codes.volair_link(OWN, "Looking at a Volair paddle?")}{SRC}{mid}{extra}',
              desc, fresh={"desc": desc, "rows": [fresh_p(p) for p in ordered]}, schema=schema or None); list_links.append((fn, title))
     beg = sorted([p for p in usd if cur(p) <= 200 and (cores(p) and max(cores(p)) >= 16 or re.search("hybrid|widebody|max", p["shape"], re.I))], key=cur)[:8]
@@ -661,6 +670,7 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
                       '<a href="vs-selkirk-labs-project-boomstik-vs-selkirk-omni.html">Selkirk Omni vs Boomstik price and specs</a>, or '
                       '<a href="vs-joola-perseus-pro-v-vs-selkirk-labs-project-boomstik.html">Boomstik vs JOOLA Perseus Pro V</a>.')
         lst(f"Best {brand} paddles", f"best-{slugb}-paddles.html", intro, items, listed)
+    for write in detail_pages: write()  # paddle detail pages, now that every best-of list is known
     # hub
     cmp_table = spec_table(sorted(PP, key=lambda p: (p["brand"].lower(), p["model"].lower())), "Every paddle in this database: maker price, check date, and published specs. Not a playtest.")
     page("compare.html", "Pickleball Paddle Comparisons: Head-to-Head", f'<h1>Compare pickleball paddles</h1><p class="meta">Head-to-head pages pair paddles that share a brand, or one elongated paddle from each of two brands. Best-of lists are spec filters. The table below is maker facts: latest checked price, the date of that check, weight, core, shape, and the maker spec page. Notes on a head-to-head page are our reading of those fields. None of these pages is a playtest or a performance ranking.</p><h2>Maker specs side by side</h2>{cmp_table}<h2>Head to head</h2><ul class="ll">{"".join(f"<li><a href={chr(34)}{f}{chr(34)}>{e(t)}</a></li>" for f, t in vs_links)}</ul><h2>Best-of lists</h2><ul class="ll">{"".join(f"<li><a href={chr(34)}{f}{chr(34)}>{e(t)}</a></li>" for f, t in list_links)}</ul><h2>All paddles</h2><ul class="ll">{"".join(f"<li><a href={chr(34)}{slug(p)}{chr(34)}>{e(p[chr(98)+chr(114)+chr(97)+chr(110)+chr(100)])} {e(p[chr(109)+chr(111)+chr(100)+chr(101)+chr(108)])}</a></li>" for p in PP)}</ul>',
