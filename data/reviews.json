@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "channel": "PickleBaller",
+   "channel_url": "https://www.youtube.com/channel/UCvTXVCFzDzF8Po0JvVAtdrg",
+   "title": "Luzz Inferno2 M3 vs J6M+ vs Ronbus Refoam 2 vs Six Zero Coral Pro Flat Top Paddle Review",
+   "link": "https://www.youtube.com/watch?v=sBVY7F-XUOY",
+   "video_id": "sBVY7F-XUOY",
+   "date": "2026-12-15"
+  },
+  {
+   "channel": "Zane Navratil Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCAszu64fi9oHIFpexKGGxlw",
+   "title": "2026 Women's Pro Pickleball Tier List",
+   "link": "https://www.youtube.com/watch?v=qPXkjHs6vZU",
+   "video_id": "qPXkjHs6vZU",
+   "date": "2026-12-14"
+  },
+  {
+   "channel": "PickleballPlaybook - Austin Hardy",
+   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
+   "title": "Ronbus Refoam Pickleball Paddle Review",
+   "link": "https://www.youtube.com/watch?v=edEBS4MCIXA",
+   "video_id": "edEBS4MCIXA",
+   "date": "2026-12-14"
+  },
+  {
+   "channel": "Farmer Lanky Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCk4QHrMaOo8a3LQ2fs3xEeQ",
+   "title": "GRUVN MUVN-16HD Pro Full Foam Pickleball Paddle Review: My Current Main and Favorite Paddle!",
+   "link": "https://www.youtube.com/watch?v=CjHVVbvjjMg",
+   "video_id": "CjHVVbvjjMg",
+   "date": "2026-12-14"
+  },
+  {
+   "channel": "Pickleball Advocate",
+   "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
+   "title": "Best Pickleball Paddles of 2026: My Gen 4 Foam Picks at Every Price",
+   "link": "https://www.youtube.com/watch?v=nlRDz0MPEJc",
+   "video_id": "nlRDz0MPEJc",
+   "date": "2026-12-14"
+  },
+  {
    "channel": "PickleballPlaybook - Austin Hardy",
    "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
    "title": "Luzz Inferno 2 M3 Pickleball Paddle Review",
@@ -241,14 +281,6 @@
    "date": "2026-11-30"
   },
   {
-   "channel": "PickleballPlaybook - Austin Hardy",
-   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
-   "title": "11SIX24 Ultre vs Volair CMD HYB Paddle Review",
-   "link": "https://www.youtube.com/watch?v=NGAkr7I4B9g",
-   "video_id": "NGAkr7I4B9g",
-   "date": "2026-11-30"
-  },
-  {
    "channel": "All Drive No Drop Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
    "title": "Paddle of the Year Talk, Franklin Whip, Friday Aura Pro Tours and Thrive Fury 2 + DUPR Changes",
@@ -447,41 +479,49 @@
    "link": "https://www.youtube.com/watch?v=uxXX3DTIMhY",
    "video_id": "uxXX3DTIMhY",
    "date": "2026-11-11"
+  }
+ ],
+ "all_items": [
+  {
+   "channel": "PickleBaller",
+   "channel_url": "https://www.youtube.com/channel/UCvTXVCFzDzF8Po0JvVAtdrg",
+   "title": "Luzz Inferno2 M3 vs J6M+ vs Ronbus Refoam 2 vs Six Zero Coral Pro Flat Top Paddle Review",
+   "link": "https://www.youtube.com/watch?v=sBVY7F-XUOY",
+   "video_id": "sBVY7F-XUOY",
+   "date": "2026-12-15"
   },
   {
-   "channel": "Pickleball Playbook Paddles",
-   "channel_url": "https://www.youtube.com/channel/UCikz-D2j4_jMVYZrQuPin6A",
-   "title": "Selkirk Boomstik ST Pickleball Paddle Review",
-   "link": "https://www.youtube.com/watch?v=SL2oJ_LWq9c",
-   "video_id": "SL2oJ_LWq9c",
-   "date": "2026-11-11"
+   "channel": "Zane Navratil Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCAszu64fi9oHIFpexKGGxlw",
+   "title": "2026 Women's Pro Pickleball Tier List",
+   "link": "https://www.youtube.com/watch?v=qPXkjHs6vZU",
+   "video_id": "qPXkjHs6vZU",
+   "date": "2026-12-14"
+  },
+  {
+   "channel": "PickleballPlaybook - Austin Hardy",
+   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
+   "title": "Ronbus Refoam Pickleball Paddle Review",
+   "link": "https://www.youtube.com/watch?v=edEBS4MCIXA",
+   "video_id": "edEBS4MCIXA",
+   "date": "2026-12-14"
+  },
+  {
+   "channel": "Farmer Lanky Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCk4QHrMaOo8a3LQ2fs3xEeQ",
+   "title": "GRUVN MUVN-16HD Pro Full Foam Pickleball Paddle Review: My Current Main and Favorite Paddle!",
+   "link": "https://www.youtube.com/watch?v=CjHVVbvjjMg",
+   "video_id": "CjHVVbvjjMg",
+   "date": "2026-12-14"
   },
   {
    "channel": "Pickleball Advocate",
    "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
-   "title": "Selkirk Boomstik ST Review: Worth $350? (vs Original Boomstik)",
-   "link": "https://www.youtube.com/watch?v=i93BGLoaAmw",
-   "video_id": "i93BGLoaAmw",
-   "date": "2026-11-11"
+   "title": "Best Pickleball Paddles of 2026: My Gen 4 Foam Picks at Every Price",
+   "link": "https://www.youtube.com/watch?v=nlRDz0MPEJc",
+   "video_id": "nlRDz0MPEJc",
+   "date": "2026-12-14"
   },
-  {
-   "channel": "Pickleball Playbook Paddles",
-   "channel_url": "https://www.youtube.com/channel/UCikz-D2j4_jMVYZrQuPin6A",
-   "title": "Honolulu J6CR M105 Pickleball Paddle Review",
-   "link": "https://www.youtube.com/watch?v=vCMusHxcS78",
-   "video_id": "vCMusHxcS78",
-   "date": "2026-11-10"
-  },
-  {
-   "channel": "Rackets & Runners - Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC-CTKnZZwrGMdVGWW34c22A",
-   "title": "These are the BEST Durable Grit Pickleball Paddles that we Carry | Rackets & Runners",
-   "link": "https://www.youtube.com/watch?v=3V1EetH4WmQ",
-   "video_id": "3V1EetH4WmQ",
-   "date": "2026-11-08"
-  }
- ],
- "all_items": [
   {
    "channel": "PickleballPlaybook - Austin Hardy",
    "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
@@ -1051,14 +1091,6 @@
    "date": "2026-11-04"
   },
   {
-   "channel": "PickleballPlaybook - Austin Hardy",
-   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
-   "title": "Luzz Cannon XPP M1 Paddle Review | Game Analysis",
-   "link": "https://www.youtube.com/watch?v=g5Bql5EK3B8",
-   "video_id": "g5Bql5EK3B8",
-   "date": "2026-11-02"
-  },
-  {
    "channel": "Pickleball Advocate",
    "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
    "title": "Loco 2 Review: Everything You Need To Know",
@@ -1113,22 +1145,6 @@
    "link": "https://www.youtube.com/watch?v=OQY04l3nMlM",
    "video_id": "OQY04l3nMlM",
    "date": "2026-10-30"
-  },
-  {
-   "channel": "Pickleball Advocate",
-   "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
-   "title": "Hit Testing the Loco 2 and Other New Gritty Paddles! Luzz Cannon XPP M1",
-   "link": "https://www.youtube.com/watch?v=b_rKvx3ebq0",
-   "video_id": "b_rKvx3ebq0",
-   "date": "2026-10-29"
-  },
-  {
-   "channel": "Pickleball Advocate",
-   "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
-   "title": "NEW Paddle Haul: Gearbox Pressure X, Friday Durable Grit, Volair CMD, Enhance MPP AG & More",
-   "link": "https://www.youtube.com/watch?v=0XBaAdRugCo",
-   "video_id": "0XBaAdRugCo",
-   "date": "2026-10-28"
   },
   {
    "channel": "Pickleball Effect",
@@ -1280,14 +1296,6 @@
    "title": "The Best Pickleball Paddles for Tennis Players ft. TennCom | Rackets & Runners",
    "link": "https://www.youtube.com/watch?v=Z8bQcEXaTf4",
    "video_id": "Z8bQcEXaTf4",
-   "date": "2026-09-05"
-  },
-  {
-   "channel": "PickleBaller",
-   "channel_url": "https://www.youtube.com/channel/UCvTXVCFzDzF8Po0JvVAtdrg",
-   "title": "Best Amazon Pickleball Paddles in 2026",
-   "link": "https://www.youtube.com/watch?v=j-GmykZ2gCw",
-   "video_id": "j-GmykZ2gCw",
    "date": "2026-09-05"
   },
   {
@@ -1551,7 +1559,7 @@
   "Pickleball Studio": "ok (4)",
   "John Kew Pickleball": "ok (4)",
   "Pickleball Effect": "ok (8)",
-  "Zane Navratil Pickleball": "ok (2)",
+  "Zane Navratil Pickleball": "ok (3)",
   "ThatPickleballGuy": "ok (1)",
   "The Kitchen Pickleball": "ok (2)",
   "Enhance Pickleball": "ok (2)",
@@ -1566,11 +1574,11 @@
   "Matthew K Pickleball": "ok (0)",
   "Tickle My Pickleball": "ok (8)",
   "PickleBaller": "ok (8)",
-  "Farmer Lanky Pickleball": "ok (11)",
+  "Farmer Lanky Pickleball": "ok (12)",
   "Pickleball Playbook Paddles": "ok (10)",
   "Pickleball Blast": "ok (4)",
   "The Paddle Plug": "ok (11)",
-  "Pickleball Advocate": "ok (10)"
+  "Pickleball Advocate": "ok (9)"
  },
- "updated": "2026-12-14T02:24"
+ "updated": "2026-12-15T08:27"
 }
