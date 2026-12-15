@@ -408,17 +408,24 @@ async function logClick(env, request, slug, ref) {
   }
   // Country-sweep lookback: 10+ distinct countries in the last 30 minutes (any slug/page).
   // Runs even when this click has no country, so a row in the middle of a sweep is still labelled.
+  // INDEXED BY go_clicks_created_at is deliberate: without it SQLite picks the covering index
+  // go_clicks_country_time (country > ?) and scans EVERY non-null-country row in the table on every
+  // click (about 6,100 rows per query on Dec 15 2026, which burned the D1 free-plan daily read cap).
+  // With the created_at index it only reads the last 30 minutes. The un-hinted query is the fallback
+  // for a database where that index is missing (migration 0006 not applied).
   try {
     const since = new Date(now - SWEEP_WINDOW_MIN * 60000).toISOString();
+    const withCountry = (hint) => "SELECT COUNT(*) AS n FROM (SELECT country FROM go_clicks" + hint + " WHERE country IS NOT NULL AND created_at >= ? UNION SELECT ?)";
+    const noCountry = (hint) => "SELECT COUNT(DISTINCT country) AS n FROM go_clicks" + hint + " WHERE country IS NOT NULL AND created_at >= ?";
+    const run = (hint) => country
+      ? env.DB.prepare(withCountry(hint)).bind(since, country).first()
+      : env.DB.prepare(noCountry(hint)).bind(since).first();
     let row;
-    if (country) {
-      row = await env.DB.prepare(
-        "SELECT COUNT(*) AS n FROM (SELECT country FROM go_clicks WHERE country IS NOT NULL AND created_at >= ? UNION SELECT ?)"
-      ).bind(since, country).first();
-    } else {
-      row = await env.DB.prepare(
-        "SELECT COUNT(DISTINCT country) AS n FROM go_clicks WHERE country IS NOT NULL AND created_at >= ?"
-      ).bind(since).first();
+    try {
+      row = await run(" INDEXED BY go_clicks_created_at");
+    } catch (e) {
+      console.error("go_clicks: country_sweep indexed query failed, retrying without the index hint", slug, e && e.message);
+      row = await run("");
     }
     if (row && Number(row.n) >= SWEEP_MIN_COUNTRIES) reasons.push("country_sweep");
   } catch (e) {
@@ -463,7 +470,7 @@ async function logClick(env, request, slug, ref) {
     try {
       const since = new Date(now - SWEEP_WINDOW_MIN * 60000).toISOString();
       await env.DB.prepare(
-        "UPDATE go_clicks SET is_bot = 1, bot_reason = CASE WHEN bot_reason IS NULL OR bot_reason = '' THEN 'country_sweep' WHEN instr(bot_reason, 'country_sweep') > 0 THEN bot_reason ELSE bot_reason || ',country_sweep' END WHERE created_at >= ?"
+        "UPDATE go_clicks SET is_bot = 1, bot_reason = CASE WHEN bot_reason IS NULL OR bot_reason = '' THEN 'country_sweep' WHEN instr(bot_reason, 'country_sweep') > 0 THEN bot_reason ELSE bot_reason || ',country_sweep' END WHERE created_at >= ? AND (bot_reason IS NULL OR instr(bot_reason, 'country_sweep') = 0)"
       ).bind(since).run();
     } catch (e) {
       console.error("go_clicks: country_sweep backflag failed", slug, e && e.message);
