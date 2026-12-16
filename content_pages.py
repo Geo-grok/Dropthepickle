@@ -158,6 +158,10 @@ def make(page, e, fmt, PP, cur, ph):
     # ----- how to choose -----
     lo, hi = priced[0], priced[-1]
     choose_faq = [
+        # Dec 16, 2026 intent pass: approved target "how much should I spend on a pickleball paddle" (targets.md).
+        # Prices come from the same lo/hi maker prices the budget section above already shows.
+        ("How much should I spend on a pickleball paddle?",
+         f"It depends on how often you play, and a higher price does not guarantee a better fit. At our latest check, the USD maker prices in our database ran from {money(lo, cur(lo))} for the {lo['brand']} {lo['model']} to {money(hi, cur(hi))} for the {hi['brand']} {hi['model']}. If you want to stay at $100 or less, our under-$100 guide lists only paddles whose current maker price is actually at or under $100. Then compare shape, core thickness and weight before you buy."),
         ("What should a beginner decide first?",
          "Start with budget, then shape, then core thickness, then weight. Those are the fields the makers publish on the paddles in our database."),
         ("Does DropThePickle rank the best paddle?",
@@ -182,7 +186,7 @@ def make(page, e, fmt, PP, cur, ph):
 {faq_html}
 {more("guides/how-to-choose-a-paddle.html")}'''
     page("guides/how-to-choose-a-paddle.html", "How to choose a pickleball paddle", choose,
-         "How to choose a pickleball paddle from published shape, core, weight, and maker price. Not a scored ranking.",
+         "How to choose a pickleball paddle: how much to spend, then published shape, core, weight and maker price. Not a scored ranking.",
          fresh={"low": [lo["brand"], lo["model"], cur(lo)], "high": [hi["brand"], hi["model"], cur(hi)],
                 "weight": [light[0], heavy[1]], "faq": choose_faq},
          schema=[faq_ld])
