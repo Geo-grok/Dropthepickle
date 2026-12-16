@@ -95,33 +95,8 @@
   "v": 3
  },
  "buzz.html": {
-  "hash": "9e9c3d940fd293f3e0aa9d24046f7d18037a0fd058df2787ccfff4ca28cabaef",
+  "hash": "90f75fff2688dc92534258ffbcc7d5bbef9ee2ca7b8b1ef0b97bbd36993be570",
   "updated": "2026-12-16",
-  "v": 3
- },
- "buzz/2026-12-01-asia-watch-bangkok-opens-three-new-public-pickleball.html": {
-  "hash": "2c48b38a66985639fa28a55a430d5c7b696caa2fa8d3e2e7b2679e9c8840e163",
-  "updated": "2026-12-02",
-  "v": 3
- },
- "buzz/2026-12-01-gear-five-new-paddles-landed-over-thanksgiving-week.html": {
-  "hash": "959f27c18e04b5b43a467067d05b57578fc1f15fa29eabcbbebe993845941cb5",
-  "updated": "2026-12-02",
-  "v": 3
- },
- "buzz/2026-12-01-how-watch-app-tour-championships-atlantic-cup-free.html": {
-  "hash": "eb32229a5eaf1aa2ff01f88a1993784ffaa1335763b57343a5f77e1d96383c2b",
-  "updated": "2026-12-02",
-  "v": 3
- },
- "buzz/2026-12-01-mlp-asia-confirms-its-finals-bracket-us-219.html": {
-  "hash": "2ac517e48a8b757048c4be8939176e6e287ba3a0ea51159a9777532bb9461be4",
-  "updated": "2026-12-02",
-  "v": 3
- },
- "buzz/2026-12-01-watch-listen-ben-johns-tries-michelin-star-indian.html": {
-  "hash": "6e83aab89d1f61a4c5b9c95aa45471bc5d1401171776aebea051387c3e38c64c",
-  "updated": "2026-12-02",
   "v": 3
  },
  "buzz/2026-12-02-app-tour-championships-start-thursday-ammar-wazir-6.html": {
@@ -629,6 +604,36 @@
   "updated": "2026-12-16",
   "v": 3
  },
+ "buzz/2026-12-16-anz-will-present-ao-pickleball-slam-2027-australian.html": {
+  "hash": "94f5813c908d3b62642190aa58935dcae5b23c8387a41480d0b397949baa9ce8",
+  "updated": "2026-12-16",
+  "v": 3
+ },
+ "buzz/2026-12-16-around-world-record-556-entries-indias-ipa-junior.html": {
+  "hash": "eca1916fc474cfbb9737439bb69f10404ad0276d005ac7ed7b88278c1f391804",
+  "updated": "2026-12-16",
+  "v": 3
+ },
+ "buzz/2026-12-16-courts-clubs-life-time-expects-its-1-000th.html": {
+  "hash": "e9408e1669735f054cd4102df52eea69ac6a27b57654ac966b801bc105b08cde",
+  "updated": "2026-12-16",
+  "v": 3
+ },
+ "buzz/2026-12-16-picklrs-franchisor-files-chapter-11-too-picklr-franchise.html": {
+  "hash": "8260f22f2de37c01272ff756fdc69fd3441cf0c530ac6924edddf9c5b44abf61",
+  "updated": "2026-12-16",
+  "v": 3
+ },
+ "buzz/2026-12-16-ppa-veolia-malibu-showcase-round-64-qualifiers-william.html": {
+  "hash": "7896efdf5601120259f9acfc3a6285a46f67db9c4d5e69a30e4b1a92f82d32af",
+  "updated": "2026-12-16",
+  "v": 3
+ },
+ "buzz/2026-12-16-watch-coming-up-mlp-says-its-first-look.html": {
+  "hash": "e5b8e3d123a3704cb4a81071ec63cd7245f846b3c63d14b9359e2d3a40b969d0",
+  "updated": "2026-12-16",
+  "v": 3
+ },
  "community.html": {
   "hash": "c5e0093436989dc224d4ee6455aaef5392e2596fdb531da6f76646902b06a5fd",
   "updated": "2026-10-15",
@@ -670,8 +675,8 @@
   "v": 3
  },
  "discount-codes.html": {
-  "hash": "4d6ddc094f729388a9182ccb310df897e92492062095b1d97dd33749c38a5e7b",
-  "updated": "2026-12-05",
+  "hash": "330f1b5c1538886a244a7e38a07ef7a73b7ba7a6f56b0d21dd9c0ba0426372a3",
+  "updated": "2026-12-16",
   "v": 3
  },
  "discount-codes/11six24.html": {
@@ -865,8 +870,8 @@
   "v": 3
  },
  "discount-codes/gearbox.html": {
-  "hash": "04ec4e6d7bcbfa9ac40aa411092e7d78d6ca0fbc98d2a45333ea2bed7768bafd",
-  "updated": "2026-11-05",
+  "hash": "2dc4fd4271b34275ac66798916ffd3d20d2371d5beca906a6189967c78b0fba4",
+  "updated": "2026-12-16",
   "v": 3
  },
  "discount-codes/gherkin.html": {
@@ -1320,8 +1325,8 @@
   "v": 3
  },
  "guides.html": {
-  "hash": "dde1afc5761f27c72271ed596961b980376b012747ae3c99f56838dac47603db",
-  "updated": "2026-12-14",
+  "hash": "d595cb7da6c3e634d73e8360ae8062d440bebcbce14c96ea9d6fa84649aaf1c1",
+  "updated": "2026-12-16",
   "v": 3
  },
  "guides/14mm-vs-16mm-pickleball-paddles.html": {
@@ -1399,6 +1404,11 @@
   "updated": "2026-10-21",
   "v": 3
  },
+ "guides/mlp-2027-schedule.html": {
+  "hash": "526d21bdfcde4907a5e9f1054874c11e0f70b539109db9e6e3cd8b01887742bc",
+  "updated": "2026-12-16",
+  "v": 3
+ },
  "guides/paddle-weight-and-core.html": {
   "hash": "d6c17e48e21108c63cafa2726c6c8e9c0c19ba025e8c97bfe64d759e12be4e95",
   "updated": "2026-10-16",
@@ -1437,6 +1447,11 @@
  "guides/pickleball-grip-size.html": {
   "hash": "8b225b3501ed94a914944e1101dcdb043a7bdd52557dbb5bf09118a7262910d5",
   "updated": "2026-11-04",
+  "v": 3
+ },
+ "guides/pickleball-in-cold-weather.html": {
+  "hash": "412fda0a03d7ea802501245426aa22ee1452ce5a14ae25f6680da9ce695e5c9f",
+  "updated": "2026-12-16",
   "v": 3
  },
  "guides/pickleball-kitchen-rules.html": {
@@ -1505,12 +1520,12 @@
   "v": 3
  },
  "index.html": {
-  "hash": "8f8dc38f2bffcda4c6e472c5f7ececda1dc33fa379ff9ee404155a5dd7608875",
+  "hash": "60654531b178ef298827c46f9200dc25c3a4b9f831dd8b04666e9b8bf92eaadd",
   "updated": "2026-12-16",
   "v": 3
  },
  "news.html": {
-  "hash": "35cda605baaf17f836e31aadce1c5d45ec400f58dce6d5861201c995644ded22",
+  "hash": "edb320f4311668670e158236f2023ba710892861ce74eff98c3115fdde4b37ad",
   "updated": "2026-12-16",
   "v": 3
  },
@@ -1770,7 +1785,7 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "022b9b3406cfb5564fc2a36307535dea37b042ce098b7b306a5b899edaff00e3",
+  "hash": "1daf48aebba7c5daa82d808281106d16cb032681c5c900620b1710591cf511e9",
   "updated": "2026-12-16",
   "v": 3
  },
