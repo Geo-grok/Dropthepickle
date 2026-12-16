@@ -61,6 +61,7 @@ GUIDES = [
     ("guides/pickleball-eye-protection.html", "Pickleball eye protection"),
     ("guides/pickleball-in-cold-weather.html", "Pickleball in cold weather"),
     ("guides/how-to-watch-pro-pickleball.html", "How to watch pro pickleball"),
+    ("guides/mlp-2027-schedule.html", "MLP 2027 schedule"),
     ("guides/pickleball-gift-guide-2026.html", "Pickleball gift guide 2026"),
 ]
 RULES_CHANGES = "https://usapickleball.org/docs/rules/USAP-Rulebook-Change-Document.pdf"
@@ -3238,6 +3239,107 @@ def make(page, e, fmt, PP, cur, ph):
          "How to play pickleball in cold weather: why balls crack below about 50°F, how long to warm up, what to wear, wind chill, and safety tips for players 50+.",
          fresh={"checked": CW_CHECKED, "faq": cw_faq},
          schema=[cw_faq_ld])
+
+    # ----- MLP 2027 schedule (Dec 16, 2026) -----
+    # Grok Bot Dec 16 keyword "2027 MLP schedule". Every date, venue, host team and ticket date below was read on MLP's
+    # own pages on M27_CHECKED (schedule, Dec 16 announcement, tickets, teams). No ticket prices, broadcast partners,
+    # team schedules or rosters: MLP says those come "in the coming weeks".
+    M27_CHECKED = "2026-12-16"
+    m27_checked = _dt.date.fromisoformat(M27_CHECKED).strftime("%B %-d, %Y")
+    M27_SCHED = "https://majorleaguepickleball.com/events"
+    M27_PR = "https://majorleaguepickleball.com/news/registration-now-open-for-2027-pre-sale"
+    M27_TIX = "https://majorleaguepickleball.com/tickets"
+    M27_TEAMS = "https://majorleaguepickleball.com/teams"
+    M27_HOU = "https://majorleaguepickleball.com/news/houston-hammers-to-join-major-league-pickleball-as-21st-team-for-2027-season"
+    m27_rows = [
+        ("May 20–23", "MLP Mesa (season opener)", "Mesa, AZ", "Arizona Athletic Grounds", ""),
+        ("May 27–30", "MLP Boca Raton", "Boca Raton, FL", "Boca Paddle", "Palm Beach Royals"),
+        ("May 27–30", "MLP San Diego", "San Diego, CA", "Barnes Tennis Center", ""),
+        ("Jun 3–6", "MLP Houston", "Houston, TX", "Rice University Tudor Fieldhouse", "Houston Hammers"),
+        ("Jun 10–13", "MLP Columbus", "Columbus, OH", "Pickle &amp; Chill", "Columbus Sliders"),
+        ("Jun 17–20", "MLP New York", "New York, NY", "SPORTIME Randall's Island", "Brooklyn Pickleball Team"),
+        ("Jun 17–20", "MLP Seattle", "Seattle, WA", "Sideout Tsunami", ""),
+        ("Jun 24–27", "MLP Austin", "Austin, TX", "Rush Austin", "Texas Ranchers"),
+        ("Jul 7–11", "Mid-Season Tournament", "Grand Rapids, MI", "Beer City Open, Belknap Park", ""),
+        ("Jul 15–18", "MLP St. Petersburg", "St. Petersburg, FL", "St. Pete Athletic", "Florida Smash"),
+        ("Jul 22–25", "MLP St. Louis", "St. Louis, MO", "Chaifetz Arena", "St. Louis Shock"),
+        ("Jul 29–Aug 1", "MLP Orlando", "Kissimmee, FL", "ESPN Wide World of Sports Complex at Walt Disney World Resort", "Orlando Squeeze"),
+        ("Aug 6–8", "Playoffs", "Dallas, TX", "Pickler Universe", ""),
+        ("Aug 13–15", "Playoffs", "Newport Beach, CA", "Tennis &amp; Pickleball Club at Newport Beach", ""),
+        ("Aug 27–29", "MLP Finals", "New York, NY", "CityPickle at Wollman Rink", ""),
+    ]
+    m27_table = "".join(f'<tr><td>{d}</td><td>{ev}</td><td>{city}</td><td>{venue}</td><td>{host or "—"}</td></tr>' for d, ev, city, venue, host in m27_rows)
+    m27_faq = [
+        ("When does the 2027 MLP season start?",
+         "May 20–23, 2027, with the season opener at Arizona Athletic Grounds in Mesa, Arizona. MLP says all 2027 events run from May through August."),
+        ("Where are the 2027 MLP Finals?",
+         "New York City, August 27–29, 2027, at CityPickle at Wollman Rink, the same venue as the 2026 Final. Two playoff rounds come first: Dallas (Pickler Universe, August 6–8) and Newport Beach, California (August 13–15)."),
+        ("When do 2027 MLP tickets go on sale?",
+         "MLP says pre-sale tickets are available January 5–11, 2027, for fans who register for pre-sale information on its site, and all regular-season tickets go on sale January 12, 2027. MLP has not listed 2027 ticket prices yet."),
+        ("Which cities host MLP in 2027?",
+         "Regular-season events are in Mesa, Boca Raton, San Diego, Houston, Columbus, New York, Seattle, Austin, St. Petersburg, St. Louis and Orlando (Kissimmee), with the Mid-Season Tournament in Grand Rapids, playoffs in Dallas and Newport Beach, and the Finals in New York City."),
+        ("What is new in the 2027 MLP schedule?",
+         "For the first time, two cities host events in the same regular-season week: Boca Raton and San Diego on May 27–30, and New York and Seattle on June 17–20. Houston, home of the new Houston Hammers, hosts an MLP event for the first time."),
+        ("How many teams are in MLP in 2027?",
+         "21. The Houston Hammers join as MLP's 21st team for the 2027 season."),
+        ("What days of the week are MLP events?",
+         "MLP says regular-season events run Thursday to Sunday, the Mid-Season Tournament runs Wednesday to Sunday, and each playoff round runs Friday to Sunday."),
+    ]
+    m27_faq_html, m27_faq_ld = faq(m27_faq)
+    m27_iso = [("05-20", "05-23"), ("05-27", "05-30"), ("05-27", "05-30"), ("06-03", "06-06"), ("06-10", "06-13"), ("06-17", "06-20"),
+               ("06-17", "06-20"), ("06-24", "06-27"), ("07-07", "07-11"), ("07-15", "07-18"), ("07-22", "07-25"), ("07-29", "08-01"),
+               ("08-06", "08-08"), ("08-13", "08-15"), ("08-27", "08-29")]
+    assert len(m27_iso) == len(m27_rows)
+    m27_events_ld = {"@type": "ItemList", "name": "2027 Major League Pickleball schedule",
+        "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {
+            "@type": "SportsEvent", "name": (ev if ev.startswith("MLP") else f"MLP {ev}") + f" 2027 ({city})", "startDate": f"2027-{m27_iso[i][0]}", "endDate": f"2027-{m27_iso[i][1]}", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": venue.replace("&amp;", "&"), "address": city},
+            "organizer": {"@type": "SportsOrganization", "name": "Major League Pickleball", "url": "https://majorleaguepickleball.com/"},
+            "url": M27_SCHED}} for i, (d, ev, city, venue, host) in enumerate(m27_rows)]}
+    m27 = f'''<h1>MLP 2027 schedule: dates, cities, venues and tickets</h1>
+<p class="meta">From Major League Pickleball's <a href="{M27_SCHED}" target="_blank" rel="noopener">2027 schedule</a>, its <a href="{M27_PR}" target="_blank" rel="noopener">December 16, 2026 announcement</a> and its <a href="{M27_TIX}" target="_blank" rel="noopener">tickets page</a>, all read {m27_checked}. Dates can change: confirm on MLP's site before you book travel.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>Season:</b> May 20 to August 29, 2027. Eleven regular-season events, a Mid-Season Tournament, two playoff rounds and the Finals.</li>
+<li><b>Opener:</b> Mesa, Arizona, May 20–23.</li>
+<li><b>Finals:</b> New York City, CityPickle at Wollman Rink, August 27–29.</li>
+<li><b>Tickets:</b> pre-sale January 5–11, 2027. Everyone else from January 12.</li>
+<li><b>Teams:</b> 21, with the new <a href="{M27_HOU}" target="_blank" rel="noopener">Houston Hammers</a>.</li>
+</ul>
+<h2>Full 2027 MLP schedule</h2>
+<div class="tbl"><table><thead><tr><th scope="col">Dates (2027)</th><th scope="col">Event</th><th scope="col">City</th><th scope="col">Venue</th><th scope="col">Host team</th></tr></thead><tbody>{m27_table}</tbody></table></div>
+<p class="meta">Host teams are the ones MLP lists on its schedule page. A dash means MLP doesn't name a host team there.</p>
+<h2>What's new in 2027</h2>
+<ul>
+<li><b>Two cities in one week.</b> For the first time, MLP runs two regular-season events in the same week: Boca Raton and San Diego on May 27–30, and New York and Seattle on June 17–20.</li>
+<li><b>Houston's first MLP event.</b> The Houston Hammers, MLP's 21st team, host at Rice University's Tudor Fieldhouse on June 3–6.</li>
+<li><b>Same rhythm as before.</b> For the third season in a row, regular-season events run Thursday to Sunday. The Mid-Season Tournament in Grand Rapids runs Wednesday to Sunday, and each playoff round runs Friday to Sunday.</li>
+<li><b>Jr. MLP.</b> Some 2027 events will include registered amateur junior competition. MLP says registration is open.</li>
+</ul>
+<h2>Texas and Florida: three stops each</h2>
+<p>Texas has three 2027 MLP stops: Houston (June 3–6), Austin (June 24–27, hosted by the Texas Ranchers), and the first playoff round in Dallas at Pickler Universe (August 6–8). Florida also has three: Boca Raton (May 27–30), St. Petersburg (July 15–18) and Orlando in Kissimmee (July 29–August 1).</p>
+<h2>How to get 2027 MLP tickets</h2>
+<p>MLP's <a href="{M27_TIX}" target="_blank" rel="noopener">tickets page</a> says to sign up for an access code for the pre-sale, which runs January 5–11, 2027. All regular-season tickets go on sale January 12. It lists three ticket types:</p>
+<ul>
+<li><b>Courtside Pass:</b> bleacher seating at Championship Court, first come, first served (entry is guaranteed, a seat isn't), plus all match courts.</li>
+<li><b>VIP Pass:</b> VIP seating on Championship Court and the VIP Lounge with lunch, snacks, soft drinks and two alcoholic drink tickets.</li>
+<li><b>Hospitality &amp; Groups:</b> suites, courtside tables and company outings.</li>
+</ul>
+<p>MLP hasn't published 2027 ticket prices yet, so we don't list any. MLP also says team-by-team schedules, keepers and player moves will be shared "in the coming weeks."</p>
+<h2>How to watch</h2>
+<p>The announcement doesn't name 2027 broadcast partners. Until it does, our <a href="how-to-watch-pro-pickleball.html">how to watch pro pickleball</a> guide covers where PPA Tour and MLP matches stream now. For the off-season, see <a href="../tournaments.html">upcoming pro tournaments</a>.</p>
+<h2>Gear up before the season</h2>
+<p>Want the paddle a pro uses on the broadcast? Our <a href="../pro-paddles.html">pro paddles page</a> lists them. Then check the <a href="/discount-codes">pickleball discount codes</a> and today's <a href="/deals">paddle deals</a> before you pay full price. The <a href="usap-approved-paddles.html">2027 PPA/MLP paddle rules</a> don't affect rec play, but they explain which paddles you'll see on court.</p>
+{m27_faq_html}
+{sources([("Major League Pickleball: 2027 Schedule", M27_SCHED, f"all 15 events, dates, venues and host teams, read {m27_checked}"),
+          ("Major League Pickleball: Major League Pickleball Announces Full 2027 May-August Season Schedule (December 16, 2026)", M27_PR, f"pre-sale and on-sale dates, two-city weeks, Houston's first event, event days, Jr. MLP, read {m27_checked}"),
+          ("Major League Pickleball: Tickets", M27_TIX, f"pre-sale access code, ticket types, read {m27_checked}"),
+          ("Major League Pickleball: Teams", M27_TEAMS, f"21 teams, Houston Hammers new for 2027, read {m27_checked}"),
+          ("Major League Pickleball: Houston Hammers to join MLP as 21st team for 2027", M27_HOU, f"read {m27_checked}")])}
+{more("guides/mlp-2027-schedule.html")}'''
+    page("guides/mlp-2027-schedule.html", "MLP 2027 Schedule: Dates, Cities and Tickets", m27,
+         "The full 2027 Major League Pickleball schedule: all 15 events from the May 20 Mesa opener to the Aug 27–29 NYC Finals, venues, host teams and ticket dates.",
+         fresh={"checked": M27_CHECKED, "faq": m27_faq},
+         schema=[m27_faq_ld, m27_events_ld])
 
     # ----- How to watch pro pickleball (Oct 29, 2026) -----
     # Every fact below was read on the linked official page on WT_CHECKED. Broadcast windows move; no invented times.
