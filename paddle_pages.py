@@ -591,7 +591,9 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
     elongated = [p for p in PP if "elongated" in (p.get("shape") or "").lower()]
     lst("Best elongated paddles", "best-elongated-paddles.html", f"Filter: the shape field includes elongated ({len(elongated)} paddles). A blank shape is left out, even if another field mentions an elongated option. Not a ranking.", elongated, listed)
     tennis = [p for p in elongated if 16.0 in cores(p)]
-    lst("Best for tennis players", "best-paddles-for-tennis-players.html", f"Filter only: the shape field includes elongated and the core field lists 16mm ({len(tennis)} paddles). Our database has no tennis-player field, so this is not a playtest ranking and not a claim about who should buy them.", tennis, listed)
+    # Dec 16, 2026 intent pass: the title/H1 said only "Best for tennis players", with no "pickleball" or "paddles".
+    lst("Best pickleball paddles for tennis players", "best-paddles-for-tennis-players.html", f"Filter only: the shape field includes elongated and the core field lists 16mm ({len(tennis)} paddles). Our database has no tennis-player field, so this is not a playtest ranking and not a claim about who should buy them.", tennis, listed,
+        desc=f"Best pickleball paddles for tennis players: a spec filter of elongated 16mm paddles in our database ({len(tennis)} paddles), with published maker specs and the latest checked maker price. Not a playtest.")
     # Spin: grouped only by what each maker's own product page says about spin (read Nov 23, 2026). We do not measure spin.
     # USA Pickleball spin rate test (2,100 RPM cap for paddles submitted from Oct 1, 2026):
     # usapickleball.org/usap-news/equipment-news/update-regarding-the-usa-pickleball-spin-rate-test-and-implementation-timeline/
