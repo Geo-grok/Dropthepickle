@@ -1,11 +1,215 @@
 {
- "updated": "2026-12-15T06:00-06:00",
- "date": "2026-12-15",
- "source_file": "dtp-newsroom/buzz-2026-12-15.json",
+ "updated": "2026-12-16T06:00-06:00",
+ "date": "2026-12-16",
+ "source_file": "dtp-newsroom/buzz-2026-12-16.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Hong Kong Cannons Win MLP Asia",
- "seo_desc": "The PPA/MLP 2027 paddle license rule, Franklin's WHIP paddle and X-44 ball, Hong Kong's MLP Asia title and MLP Australia, DUPR's Japan and Rally deals, and The Picklr bankruptcy, all sourced.",
+ "seo_desc": "PPA Malibu's first week, the PPA/MLP 2027 paddle license rule, Franklin's WHIP paddle and X-44 ball, Hong Kong's MLP Asia title, DUPR's Japan and Rally deals, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "PPA Veolia Malibu Showcase round of 64: qualifiers William Hsieh, Martin Stanchev and Ram Kotnana win singles upsets, Daniel Miron gets revenge on Vasyl Yazadzhiev, and eight seeded places change hands",
+   "summary": "The pro round of 64 at the Veolia Malibu Showcase was played Tuesday at Pepperdine, and three of the eight men's singles qualifiers won: No. 33 seed William Hsieh beat No. 19 Pesa Teoni 11-3, 11-7, No. 34 Martin Stanchev beat No. 23 Indigo Dagnall 11-6, 11-6, and No. 36 Ram Kotnana beat No. 21 Eduardo Santini Ayon 11-6, 12-10, per World Pickleball Magazine and PickLM's log of the official draws. In women's singles, No. 30 E. Elenga Satuala came back to beat No. 24 CC Eleven Sacca 1-11, 11-4, 11-3. Daniel Miron, who lost to Yazadzhiev in Monday's qualifying, re-entered in Brandon French's 18th-seed place and beat him 11-7, 11-3; WPM counts new names in eight seeded places since Sunday's bracket, including the singles spots of Elsie Hendershot, Allyce Jones and Lauren Stratman, who are still playing doubles, and says the tour has published no reason. In mixed, qualifiers Ryan Camras and Chloe Igleski beat No. 19 Hannah Blatt and Grayson Goldin, the No. 3 men's singles seed, 11-3, 11-7. Adelie Osher, 5-0 in qualifying to reach three main draws (Pickleballer), lost her singles 13-11 in the third game to fellow qualifier Frida Mudsam but won the mixed with Miles Hoover 11-1, 11-4. Wednesday's round of 32 has 50 matches across all five draws, with doubles starting; most top-four seeds wait until Thursday.",
+   "status": "confirmed",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Malibu day two, Miron lost to Yazadzhiev on Monday and beat him on Tuesday",
+     "url": "https://worldpickleballmagazine.com/ppa-veolia-malibu-showcase-day-two-miron-yazadzhiev-qualifiers/"
+    },
+    {
+     "label": "PickLM: Veolia Malibu Showcase 2026 live results (per the official draws)",
+     "url": "https://www.picklm.com/news/ppa-malibu-showcase-2026/"
+    },
+    {
+     "label": "Bad Pickleball: Stanchev, Kotnana and Satuala pull off first-round singles upsets",
+     "url": "https://www.badpickleball.com/news/2026-12-15/ppa-malibu-showcase-2026-round-of-64-singles-upsets"
+    },
+    {
+     "label": "Pickleballer: Osher goes 5-0 in Malibu qualifying and lands in three main draws",
+     "url": "https://pickleballer.world/stories/osher-stanchev-reach-three-malibu-main-draws-pro-qualifying/"
+    },
+    {
+     "label": "PPA Tour: Veolia Malibu Showcase event page",
+     "url": "https://www.ppatour.com/events/2026/veolia-malibu-showcase/"
+    }
+   ],
+   "embeds": [
+    "https://x.com/PPAtour/status/2132918977072332965"
+   ],
+   "social_angle": "Lose in qualifying Monday, get back in the draw and beat the same guy Tuesday. Has a lucky loser ever had a better 24 hours?",
+   "tags": [
+    "PPA",
+    "Malibu",
+    "Results",
+    "Upsets"
+   ]
+  },
+  {
+   "title": "The Picklr's franchisor files for Chapter 11 too: Picklr Franchise Inc., which holds the agreements for 82 of the chain's roughly 90 clubs, joins its parent in Dallas bankruptcy court",
+   "summary": "Picklr Franchise Inc., the Kaysville, Utah, company that signs and supports The Picklr's franchisees, filed a voluntary Chapter 11 petition under Subchapter V on Dec. 15 in the U.S. Bankruptcy Court for the Northern District of Texas, case 26-35724, with a plan due by March 15, 2027, the docket shows. The parent, Picklr Inc., and Picklr Clubs filed in October; in a Nov. 12 status report the debtors said the chain has about 90 clubs, eight company-run and 82 franchised through the then non-debtor franchisor, across about 32 states. World Pickleball Magazine reports the franchisor was named as guarantor on several disputed club leases and that the rescue loan is built around a sale of franchise agreements. WPM says the filing does not close franchised clubs, which franchisees own, and members can still book courts.",
+   "status": "confirmed",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: The Picklr's franchisor has now filed too, and 82 of its 90 clubs run through it",
+     "url": "https://worldpickleballmagazine.com/picklr-franchise-chapter-11-82-clubs/"
+    },
+    {
+     "label": "Bankruptcy Observer: Picklr Franchise Inc. Chapter 11, case 26-35724 (N.D. Tex.) docket summary",
+     "url": "https://www.bankruptcyobserver.com/bankruptcy-case/picklr-franchise"
+    },
+    {
+     "label": "Picklr debtors' Nov. 12 status report (Case 26-34687, Doc 117)",
+     "url": "https://casedocs.omniagentsolutions.com/cmsvol2/pub_47622/f69511b4-b0fc-402c-bae3-6a7d26854fb3_117.pdf"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "82 Picklr clubs now have a franchisor in bankruptcy court. If your local indoor club is a Picklr, has anything changed for you yet?",
+   "tags": [
+    "Business",
+    "Picklr",
+    "Clubs",
+    "Bankruptcy"
+   ]
+  },
+  {
+   "title": "ANZ will present the AO Pickleball Slam at the 2027 Australian Open: six teams, more than $100,000 in prize money, Jan. 29-31 at ANZ Arena",
+   "summary": "Tennis Australia and ANZ announced on Dec. 16 in Melbourne that the bank will present the third AO Pickleball Slam, Jan. 29-31, 2027, at ANZ Arena, formerly Show Court 3, at Melbourne Park, with more than $100,000 in prize money, B&T and Mi3 report. Six teams will play a round robin, with the top two meeting for the title on finals day; there is also a celebrity showdown, and all of it is open to anyone with an Australian Open ground pass. ANZ's Tennis Australia partnership spans 17 years. World Pickleball Magazine notes the 2026 Slam also used six teams, a round robin and a top-two final, that its advertised $100,000 purse paid $104,000 in total, and that the 2027 teams and prize split have not been announced.",
+   "status": "confirmed",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "label": "B&T: ANZ Serves Up New Pickleball Partnership At Australian Open",
+     "url": "https://www.bandt.com.au/anz-serves-up-new-pickleball-partnership-at-australian-open/"
+    },
+    {
+     "label": "Mi3: ANZ unveils AO Pickleball Slam at Australian Open 2027",
+     "url": "https://www.mi-3.com.au/16-12-2026/anz-unveils-ao-pickleball-slam-australian-open-2027"
+    },
+    {
+     "label": "World Pickleball Magazine: The AO Pickleball Slam gets a bank's name, and a 'new' format that looks familiar",
+     "url": "https://worldpickleballmagazine.com/ao-pickleball-slam-2027-anz-format/"
+    },
+    {
+     "label": "Pickleball Surge: ANZ to present AO Pickleball Slam at Australian Open 2027",
+     "url": "https://pickleballsurge.com/ao-pickleball-slam-2027-anz-australian-open-six-team-format/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Pickleball at a tennis Grand Slam for a third straight year, now with a bank's name on it. Would you watch pickleball at the Australian Open?",
+   "tags": [
+    "Australia",
+    "Australian Open",
+    "Events",
+    "Sponsorship"
+   ]
+  },
+  {
+   "title": "Courts and clubs: Life Time expects its 1,000th pickleball court in early 2027, Mahomet, Ill. lines up a $667,000 build of four courts at 13 Acres Park, and Essex, Ont. approves four courts in Harrow",
+   "summary": "Life Time expects to open its 1,000th pickleball court in early 2027 and runs 93 courts in Minnesota, while some pickleball-only businesses have struggled, the Minneapolis/St. Paul Business Journal reported Dec. 15; the chain opened its 200th club, Life Time Durango in Las Vegas with six indoor courts, on Dec. 14. In Mahomet, Ill., Tuesday's village board agenda included the $667,000 Stark Excavating contract for four courts plus parking and drainage at 13 Acres Park, funded by $425,000 in park capital money, $125,000 in drainage funds and about $117,000 in fundraising, with construction July to October 2027, The News-Gazette reports; lighting could be deferred if fundraising falls short. Essex, Ont., council approved a C$717,000 plan for two tennis and four pickleball courts at the Harrow Soccer Complex, backed by a C$315,000 grant, AM800 reports.",
+   "status": "confirmed",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "label": "Minneapolis/St. Paul Business Journal on X: Life Time expects to open its 1,000th pickleball court in early 2027",
+     "url": "https://x.com/MSPBJnews/status/2133075937235267603"
+    },
+    {
+     "label": "Life Time via PR Newswire: Life Time Durango opens as the 200th athletic country club",
+     "url": "https://www.prnewswire.com/news-releases/december-14-marks-life-times-200th-athletic-country-club-with-opening-of-life-time-durango-in-las-vegas-302966713.html"
+    },
+    {
+     "label": "The News-Gazette: Mahomet pickleball project slated for '27 construction",
+     "url": "https://www.news-gazette.com/news/local/parks-recreation/mahomet-pickleball-project-slated-for-27-construction/article_eaeac184-2004-42b7-87fc-8bca9504ed17.html"
+    },
+    {
+     "label": "AM800 CKLW: Essex council opts for smaller tennis and pickleball project in Harrow",
+     "url": "https://www.am800cklw.com/news/essex-council-opts-for-smaller-tennis-and-pickleball-project-in-harrow/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Life Time is about to pass 1,000 courts while pickleball-only clubs struggle. Where do you play most: a big gym, a dedicated club or the park?",
+   "tags": [
+    "Courts",
+    "Clubs",
+    "Life Time",
+    "Community"
+   ]
+  },
+  {
+   "title": "Around the world: a record 556 entries for India's IPA Junior Nationals in Ahmedabad, Dec. 18-20, and 372 entries for Bangkok's LJA International Championships the same weekend",
+   "summary": "The Indian Pickleball Association's 2026 Junior Nationals run Dec. 18-20 at Dinkers Pickleball Academy in Ahmedabad with a record 556 entries across boys' and girls' under-12, under-14, under-16 and under-18 divisions and a 5 lakh rupee prize purse; per the IPA, it is the first Indian junior event with official Asian Pickleball Association continental ranking status, and it also carries PWR 2000 points, Gujarat Samachar reports. IPA president Suryaveer Singh Bhullar called crossing 550 entries a landmark. In Thailand, the fifth LJA International Championships, presented by Heritage Group and ASICS, run Dec. 18-20 at BEAT Discovery in Bangkok with 372 entries across 18 events, eight of them pro events, organizer Arise Pickleball says.",
+   "status": "confirmed",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "label": "Gujarat Samachar: Ahmedabad to host Asia's largest junior pickleball tournament as 556 players enter IPA Nationals",
+     "url": "https://english.gujaratsamachar.com/news/ahmedabad/ahmedabad-to-host-asias-largest-junior-pickleball-tournament-as-556-players-enter-ipa-nationals-59638789544"
+    },
+    {
+     "label": "Times Now: IPA Junior Nationals set new benchmark with record 556 entries",
+     "url": "https://www.timesnownews.com/sports/pickleball/beyond-the-boom-ipa-junior-nationals-set-new-benchmark-with-record-556-entries-article-156649877"
+    },
+    {
+     "label": "Arise Pickleball: LJA International Championships 2026 attracts 372 player entries across 18 events",
+     "url": "https://pickleballth.com/th/blogs/news/lja-international-championships-2026-presented-by-heritage-group-and-asics-attracts-372-player-entries-across-18-events"
+    },
+    {
+     "label": "Bad Pickleball: Bangkok's fifth LJA championship draws 372 entries",
+     "url": "https://www.badpickleball.com/news/2026-12-15/bangkok-lja-international-championships-asics-2026"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "556 juniors in one Indian tournament. Is Asia's next wave of pros already here?",
+   "tags": [
+    "India",
+    "Thailand",
+    "Juniors",
+    "International"
+   ]
+  },
+  {
+   "title": "Watch and coming up: MLP says its first look at the 2027 season schedule drops today on a redesigned website at a new URL, and Malibu's 50-match round of 32 starts at 10 a.m. PT",
+   "summary": "Major League Pickleball said on Dec. 15 that its first look at the 2027 MLP season schedule drops today, Dec. 16, on a redesigned MLP website at a new URL, thanking Hyperspace Ventures for securing the domain; the schedule was not yet posted at 6 a.m. CT. MLP also posted a Jr. MLP 2027 video, with registration open on its site. In Malibu, Wednesday's round of 32 starts at 10 a.m. PT, World Pickleball Magazine reports, and the PPA says Dec. 15-16 matches are on the PickleballTV app only. The PPA posted Tuesday's FireFight Zone stream and a 'Santa Dave' Fleming breakdown of all five draws on YouTube, and APPTV posted the 2026 APP Tour Championships mixed pro doubles final.",
+   "status": "confirmed",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "label": "Major League Pickleball on X: 2027 season schedule coming Dec. 16 on the redesigned MLP website",
+     "url": "https://x.com/MajorLeaguePB/status/2132898489998737849"
+    },
+    {
+     "label": "Major League Pickleball on YouTube: Jr. MLP 2027 | Team Pickleball Starts Here",
+     "url": "https://www.youtube.com/watch?v=ydgTLMd4wRY"
+    },
+    {
+     "label": "PPA Tour on YouTube: FireFight Zone (Tuesday) - Veolia Malibu Showcase",
+     "url": "https://www.youtube.com/watch?v=iLPKyNgjuqU"
+    },
+    {
+     "label": "PPA Tour on X: Dave Fleming breaks down all five Malibu draws",
+     "url": "https://x.com/PPAtour/status/2132960123400155409"
+    },
+    {
+     "label": "APPTV on YouTube: 2026 APP Tour Champs Mixed Pro Doubles Final",
+     "url": "https://www.youtube.com/watch?v=pDuPlQq3dJA"
+    },
+    {
+     "label": "World Pickleball Magazine: Malibu day two (Wednesday order of business)",
+     "url": "https://worldpickleballmagazine.com/ppa-veolia-malibu-showcase-day-two-miron-yazadzhiev-qualifiers/"
+    }
+   ],
+   "embeds": [
+    "https://x.com/MajorLeaguePB/status/2132898489998737849"
+   ],
+   "social_angle": "MLP's 2027 schedule drops today. Which city do you want an MLP event in next year?",
+   "tags": [
+    "MLP",
+    "Schedule",
+    "Watch",
+    "PPA"
+   ]
+  },
   {
    "title": "PPA Veolia Malibu Showcase: the pro round of 64 starts today, but 17 of the 20 top-four seeds, including Judit Castillo, Kiora Kunimoto and John Lucian Goins, have byes until Thursday",
    "summary": "Pro qualifying at the Veolia Malibu Showcase was Monday, Dec. 14, and the pro round of 64 starts today at 9 a.m. local at Pepperdine's Ralphs-Straus Tennis Center, the PPA's order of play shows, followed by the round of 32 Wednesday, round of 16 Thursday, quarterfinals Friday and finals Sunday, Dec. 20. Today's 30 matches are in women's singles (4), men's singles (12) and mixed (14), and 17 of the 20 top-four seeds start Thursday, World Pickleball Magazine counts; Castillo, Kunimoto and Goins have byes in all three of their draws. Monday's qualifying had upsets: Vasyl Yazadzhiev beat third seed Daniel Miron 11-8, 8-11, 11-6, per WPM. The PPA says Dec. 15-16 matches are on the PickleballTV app only, with Championship Sunday at 10 a.m. PT (1 p.m. ET).",
@@ -3089,157 +3293,6 @@
     "Blaine Hovenier",
     "Media",
     "PPA"
-   ]
-  },
-  {
-   "title": "MLP Asia confirms its Finals bracket and a US$219,000 season purse, with US$71,175 and championship rings for the first champion",
-   "summary": "MLP Asia's official bracket has the top-seeded Hong Kong Cannons (4-0, 11 points) against THE DOTS TOKYO (2-2, 5 points) and the second-seeded Viet Panthers (3-1, 9 points) against the Dragon Warriors (2-2, 6 points) in the Dec. 11 semifinals at Tomaz Pickleball Club in Kuala Lumpur, starting at 6 p.m. local time; the Cannons and Panthers, as the top two, each drew their opponent at random from the third- and fourth-place teams, the league said. The season's US$219,000 prize pool is shared by all six teams, with US$71,175 and championship rings for the winner of the Dec. 12 final. Playoff ties go to the first team to win three games, with a DreamBreaker at 2-2. Pickleball.com lists the Panthers' Kaitlyn Christian and Tama Shimabukuro (both 7-1), the Cannons' Hong Kit Wong (6-0) and Armaan Bhatia (6-1) and the Malayan Stripes' Xiao Yi Wang-Beckvall (6-2) among the season's top performers. Pickleballer's season review notes two of the six home nights were played in Kuala Lumpur after the league's visa agency failed to file work visas for Hong Kong's Nov. 14 match day, as MLP Asia said at the time. Tickets are not on sale yet.",
-   "status": "confirmed",
-   "date": "2026-12-01",
-   "sources": [
-    {
-     "label": "MLP Asia: MLP Asia Finals bracket revealed",
-     "url": "https://mlp-asia.com/mlp-asia-finals-bracket-revealed/"
-    },
-    {
-     "label": "Pickleball.com: Teams, matchups set for MLP Asia Finals",
-     "url": "https://pickleball.com/news/teams-matchups-set-for-mlp-asia-finals"
-    },
-    {
-     "label": "Pickleballer: MLP Asia's first season, a $219,000 purse and a visa failure that moved the schedule",
-     "url": "https://pickleballer.world/stories/mlp-asia-first-season-219000-purse-visa-failure-moved-matches-kuala-lumpur/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "US$71,175 and a ring for the first MLP Asia champion. Unbeaten Hong Kong or a 4-0 Panthers rematch: who takes it?",
-   "tags": [
-    "MLP",
-    "MLP Asia",
-    "Kuala Lumpur",
-    "Prize Money",
-    "Schedule"
-   ]
-  },
-  {
-   "title": "How to watch the APP Tour Championships and Atlantic Cup: free YouTube streams Dec. 4-6, gold-medal matches on ESPN+, an hour on CBS Dec. 5",
-   "summary": "The APP has posted its free YouTube streams for this week's season finale at The Fort in Fort Lauderdale: mixed doubles from the Chex Mix Players Court on Friday, Dec. 4, gender doubles from the Players Court on Saturday, Dec. 5, and the Team USA vs. Team Europe Atlantic Cup on Friday night, Dec. 4. Gold-medal matches from the Championship Court are on ESPN+ on Dec. 5 (gender doubles) and Dec. 6, bronze-medal matches stream free on YouTube on Dec. 6, and ESPN2 airs highlights on Dec. 20 and Dec. 27, per the APP event page as summarized by Pickleballer. CBS shows an hour of the Atlantic Cup from 4:30 to 5:30 p.m. ET on Saturday, Dec. 5, the APP announced; the APP Tour posted on Nov. 30 that Atlantic Cup tickets are on sale. The Tour Championships carry US$125,000 in prize money, according to the APP.",
-   "status": "confirmed",
-   "date": "2026-12-01",
-   "sources": [
-    {
-     "label": "APP: 2026 APP Tour Championships",
-     "url": "https://theapp.global/tour-schedule/2026-app-tour-championships"
-    },
-    {
-     "label": "APPTV on YouTube: 2026 APP Atlantic Cup presented by Discover, Dec. 4",
-     "url": "https://www.youtube.com/watch?v=KBL0fMyg5vg"
-    },
-    {
-     "label": "APPTV on YouTube: Chex Mix Players Court, Dec. 4, mixed pro doubles",
-     "url": "https://www.youtube.com/watch?v=7g3KVRBjyJI"
-    },
-    {
-     "label": "APPTV on YouTube: Chex Mix Players Court, Dec. 5, gender doubles",
-     "url": "https://www.youtube.com/watch?v=D4e2517lrBo"
-    },
-    {
-     "label": "APP: CBS to broadcast return of Atlantic Cup",
-     "url": "https://www.theapp.global/news/atlantic-cup-returns-2026"
-    },
-    {
-     "label": "Pickleballer: APP Tour Championships, how to watch",
-     "url": "https://pickleballer.world/stories/app-tour-championships-fort-lauderdale-how-to-watch/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/OfficialAPPTour/status/2127568231766335700"
-   ],
-   "social_angle": "Free streams Friday and Saturday, golds on ESPN+, USA vs. Europe on CBS. Where are you watching the APP finale?",
-   "tags": [
-    "APP",
-    "Atlantic Cup",
-    "Fort Lauderdale",
-    "How to Watch",
-    "Schedule"
-   ]
-  },
-  {
-   "title": "Gear: five new paddles landed over Thanksgiving week, from Six Zero, Gearbox, GRUVN, PAKLE and Volair, with Aireo, Pickleball Apes and Spartus due in December",
-   "summary": "New releases over Thanksgiving week include the Six Zero Coral Pro Flat Top Elongated ($220, out Nov. 27), Gearbox GBX Power V2 ($149.99, Nov. 26), GRUVN BRUZN-16X New Grit Elongated ($80, Nov. 26), PAKLE FUSE+ ($119, Nov. 22) and Volair CMD ($179.99, Nov. 22), all 16mm, Pickleballer reported from Nico the Lefty's release calendar. Listed for December: the Aireo Cyclone GrabTech ($209, Dec. 10), Pickleball Apes Zen ($199.99) and Spartus Spitfire Hybrid ($109.99); the Bread & Butter Loco 2 Standard ($220) was still listed as announced. Franklin's Anna Leigh Waters signature Whip remains set for Dec. 9. Pickleballer lists specs only and has not tested the paddles; check the USA Pickleball approved list before using a new paddle in sanctioned play.",
-   "status": "confirmed",
-   "date": "2026-12-01",
-   "sources": [
-    {
-     "label": "Pickleballer: Five paddles landed over Thanksgiving week, and four more are due in December",
-     "url": "https://pickleballer.world/stories/new-paddles-thanksgiving-week-december-release-calendar/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Five new paddles in one holiday week, from $80 to $220. Did anything make your cart?",
-   "tags": [
-    "Gear",
-    "Paddles",
-    "Releases"
-   ]
-  },
-  {
-   "title": "Asia watch: Bangkok opens three new public pickleball centres this month, Philippine film stars swap golf for a celebrity pickleball tournament, and Laos sets a junior pathway",
-   "summary": "Bangkok's city hall is opening three new public pickleball centres in December: covered courts at Nong Bon Lake from Dec. 1, outdoor courts at Lumpini Park Recreation Centre from Dec. 5 and a court at Ram Inthra Sports Centre before the new year, all bookable through the BKK Active app, the Bangkok Post reported. In the Philippines, the Metro Manila Film Festival replaced its usual golf day with its first celebrity pickleball tournament at Pickle Drop PH in Pasig, where actors played for their films and Perfect Marriage took gold, ahead of The Greatest Showdown and Amir, Pickleball News Asia reported. In Laos, juniors get a Dec. 13 tournament at Rio Sports Club ahead of the federation-sanctioned Laos Pickleball Major – Junior 2027 on Jan. 9 at Ruby Sports Pickleball Club, Pickleball News Asia reported.",
-   "status": "confirmed",
-   "date": "2026-12-01",
-   "sources": [
-    {
-     "label": "Bangkok Post: Three new pickleball courts in Bangkok",
-     "url": "https://www.bangkokpost.com/thailand/general/3364316/three-new-pickleball-courts-in-bangkok"
-    },
-    {
-     "label": "Pickleball News Asia: Film stars trade golf clubs for paddles at first MMFF Celebrity Pickleball Tournament",
-     "url": "https://pickleballnewsasia.com/first-mmff-celebrity-pickleball-tournament-in-pasig/"
-    },
-    {
-     "label": "Pickleball News Asia: Laos juniors get a two-step season opener",
-     "url": "https://pickleballnewsasia.com/laos-juniors-get-a-two-step-season-opener/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Public courts in Bangkok, movie stars in Manila, a junior major in Laos: pickleball's Asia boom keeps spreading.",
-   "tags": [
-    "Courts",
-    "Thailand",
-    "Philippines",
-    "Laos",
-    "Asia",
-    "Growth"
-   ]
-  },
-  {
-   "title": "Watch and listen: Ben Johns tries Michelin-star Indian food on the PPA's Pickleball Eats, Mari Humberg's flick advice is 'don't do it' (yet), and Pickleball Therapy on Serve for Strength",
-   "summary": "The PPA Tour's Pickleball Eats series released Episode 6 on Nov. 30, with Ben Johns taking on Michelin-star Indian cuisine. Pickleball.com wrote up Mari Humberg's advice from the Pickleballers podcast on her signature backhand flick: club players should first learn to get to the kitchen line, hit a reliable third shot and cut unforced errors, and she suggests a high 4.0 level before working on the flick. Tony Roig's Pickleball Therapy posted a special episode with Daniella Simon, CEO of Serve for Strength, a Tampa Bay nonprofit started by the Simon family.",
-   "status": "confirmed",
-   "date": "2026-12-01",
-   "sources": [
-    {
-     "label": "PPA Tour on YouTube: Ben Johns takes on Michelin-star Indian cuisine, Pickleball Eats Ep. 6",
-     "url": "https://www.youtube.com/watch?v=H9mqGLtR1ks"
-    },
-    {
-     "label": "Pickleball.com: Mari Humberg shares her most practical pickleball advice to level up",
-     "url": "https://pickleball.com/learn/mari-humberg-shares-her-most-practical-pickleball-advice-to-level-up"
-    },
-    {
-     "label": "Pickleball Therapy: Special episode, Serve for Strength with Daniella Simon",
-     "url": "https://share.transistor.fm/s/5a8f6a63"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "A pro who's famous for the flick says most of us shouldn't hit it yet. Agree?",
-   "tags": [
-    "Video",
-    "Podcast",
-    "PPA",
-    "Ben Johns",
-    "Mari Humberg",
-    "Tips"
    ]
   }
  ]
