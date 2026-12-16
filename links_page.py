@@ -82,7 +82,7 @@ def make(C, e, canon, CATALOG, DIST, extra=None):
 <link rel="icon" href="{pre}favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="{pre}apple-touch-icon.png"><link rel="canonical" href="{e(url)}">
 <style>{CSS}</style>
 <script async src="https://aromatic-caribou-889.convex.site/api/a/am_WGwXq9YSwrdbKKse"></script></head>
-<body data-src="{src}"><main class="w"><header class="hd"><a class="av" href="{e(utm('/', src))}" data-utm aria-label="{e(n)} home"><picture><source srcset="{pre}avatar.webp" type="image/webp"><img src="{pre}avatar.png" alt="Big Dill, the DropThePickle mascot" width="100" height="100"></picture></a>
+<body data-src="{src}"><main class="w"><header class="hd"><a class="av" href="{e(utm('/', src))}" data-utm aria-label="{e(n)} home"><picture><source srcset="{pre}avatar.avif" type="image/avif"><source srcset="{pre}avatar.webp" type="image/webp"><img src="{pre}avatar.png" alt="Big Dill, the DropThePickle mascot" width="100" height="100"></picture></a>
 <a class="wm" href="{e(utm('/', src))}" data-utm>DropThe<span>Pickle</span></a><h1 class="tg">Big Dill's pickleball links</h1><p class="tg">Discount codes, deals, buzz and the latest video.</p></header>
 <nav aria-label="Links">{btns}</nav>
 <p class="ft">Big Dill's home: <a href="{e(utm('/', src))}" data-utm>dropthepickle.com</a></p></main>
