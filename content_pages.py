@@ -44,7 +44,7 @@ GUIDES = [
     ("guides/indoor-vs-outdoor-pickleball-balls.html", "Indoor vs outdoor pickleball balls"),
     ("guides/how-to-choose-pickleball-shoes.html", "How to choose pickleball shoes"),
     ("guides/pickleball-court-dimensions.html", "Pickleball court dimensions"),
-    ("guides/pickleball-grip-size.html", "Pickleball grip size chart"),
+    ("guides/pickleball-grip-size.html", "Pickleball grip size and regrip"),
     ("guides/pickleball-drills.html", "Pickleball drills"),
     ("guides/pickleball-warmup.html", "Pickleball warm-up routine"),
     ("guides/pickleball-split-step.html", "Pickleball split step"),
@@ -1155,6 +1155,11 @@ def make(page, e, fmt, PP, cur, ph):
     GR_SLK = "https://www.selkirk.com/blogs/pickleball-education/how-do-i-know-my-pickleball-grip-size"
     GR_SLK_GUIDE = "https://www.selkirk.com/pages/selkirk-grip-guide"
     GR_ARTI = "https://www.playwitharti.com/blogs/news/pickleball-paddle-grip-size-guide-circumference"
+    # Regrip section (Dec 17, 2026, Growth-approved target "how to regrip a pickleball paddle"): signs and steps paraphrase
+    # Selkirk's "How to replace the grip on a pickleball paddle", read on GR_RG_CHECKED. Overgrip size is ARTI's (above).
+    GR_RG_CHECKED = "2026-12-17"
+    gr_rg_checked = _dt.date.fromisoformat(GR_RG_CHECKED).strftime("%B %-d, %Y")
+    GR_SLK_RG = "https://www.selkirk.com/blogs/selkirk-university/how-to-replace-the-grip-on-a-pickleball-paddle"
     GR_HEIGHT = [("Below 5 ft 3 in (160 cm)", "4 in (10.2 cm)"), ("5 ft 3 in to 5 ft 8 in (160-173 cm)", "4.25 in (10.8 cm)"), ("Above 5 ft 8 in (173 cm)", "4.5 in (11.4 cm)")]
     GR_ARTI_CHART = [("Under 4 in", "4 1/8 in"), ("4 to 4 1/4 in", "4 1/4 in"), ("4 1/4 to 4 1/2 in", "4 3/8 in")]
     GR_SLK_GRIPS = [("Thin Grip", "4 in", "Small hands; about 0.2 oz lighter than the Comfort Grip"),
@@ -1176,6 +1181,12 @@ def make(page, e, fmt, PP, cur, ph):
          "Selkirk calls it a myth for pickleball. It says the tennis rule of thumb, fitting an index finger between your fingertips and palm, tends to push players into a bigger grip than is most comfortable."),
         ("Can I change my grip size and still play in sanctioned events?",
          "Yes. The 2026 USA Pickleball rulebook lists changing grip size with inserts, adding or replacing grip wrap, and replacing OEM interchangeable grips as allowed alterations (Rule 3.D.6). The altered paddle must still meet all specifications."),
+        ("How do I regrip a pickleball paddle?",
+         "Selkirk's steps: cut along the old grip and peel it off, remove leftover adhesive, wipe the handle clean, then start the new grip at the bottom of the handle with its tapered end and wrap it in a spiral, overlapping each layer slightly and pulling it snug. Trim the excess and secure the end with the finishing tape."),
+        ("What is the difference between an overgrip and a replacement grip?",
+         "An overgrip is a thin wrap that goes on top of the grip already on your paddle. ARTI says one layer adds about 1/16 inch to the circumference. A replacement grip swaps out the cushioned base grip itself, so you remove the old one first."),
+        ("When should I replace my pickleball grip?",
+         "Selkirk's signs: cracks, tears or worn spots, discoloration or residue, less cushioning, or a paddle that slips or that you keep readjusting in your hand."),
         ("Can I use my height to pick a grip size?",
          "Selkirk publishes a height chart: under 5 ft 3 in, a 4-inch grip; 5 ft 3 in to 5 ft 8 in, 4.25 inches; over 5 ft 8 in, 4.5 inches. It says this is less accurate than measuring your hand."),
     ]
@@ -1192,14 +1203,15 @@ def make(page, e, fmt, PP, cur, ph):
 <div class="tbl"><table><thead><tr><th>Volair paddle</th><th>Grip circumference</th><th>Handle length</th><th>Shape</th></tr></thead><tbody>{gr_v_rows}</tbody></table></div>
 <p>By that list, the Forza paddles and the V.1F/ XL-W list 4.15 inches and the CMD paddles 4.125, just under the common 4 1/4. Smaller grips like these can be built up with overgrip. The Pro and Mach 2 paddles list 4.25 inches in 14mm and 4.3 inches in 16mm.</p>
 {gr_code}''') if gr_vol else ""
-    grip = f'''<h1>Pickleball grip size: how to measure your hand and pick a paddle grip (2026)</h1>
-<p class="meta">Sizing methods and charts are from paddle makers <a href="{GR_SLK}" target="_blank" rel="noopener">Selkirk</a> and <a href="{GR_ARTI}" target="_blank" rel="noopener">ARTI</a>. Grip alteration rules are from the <a href="{RULES}" target="_blank" rel="noopener">2026 USA Pickleball Official Rulebook</a>. All read {gr_checked}. This is not medical advice. If you have arm pain, see a doctor.</p>
+    grip = f'''<h1>Pickleball grip size: how to measure your hand, pick a grip and regrip your paddle (2026)</h1>
+<p class="meta">Sizing methods and charts are from paddle makers <a href="{GR_SLK}" target="_blank" rel="noopener">Selkirk</a> and <a href="{GR_ARTI}" target="_blank" rel="noopener">ARTI</a>. Grip alteration rules are from the <a href="{RULES}" target="_blank" rel="noopener">2026 USA Pickleball Official Rulebook</a>. All read {gr_checked}. Regrip steps are from <a href="{GR_SLK_RG}" target="_blank" rel="noopener">Selkirk</a>, read {gr_rg_checked}. This is not medical advice. If you have arm pain, see a doctor.</p>
 <h2>The short answer</h2>
 <ul>
 <li><b>Measure:</b> palm up, fingers together. Measure from the middle palm crease to the tip of your ring finger. That number, in inches, is about your grip circumference (Selkirk, ARTI).</li>
 <li><b>Most players:</b> 4 1/4 inches is the common starting size.</li>
 <li><b>Between sizes:</b> go smaller and add overgrip (ARTI).</li>
 <li><b>Legal:</b> grip wrap and grip-size inserts are allowed alterations under the 2026 rulebook (Rule 3.D.6).</li>
+<li><b>Regrip:</b> cut off the old grip, clean the handle, wrap the new one from the bottom with a slight overlap, then trim and tape (Selkirk).</li>
 </ul>
 <h2>Why grip size matters</h2>
 <p>Grip size is the <b>circumference</b> of the handle, measured around it in inches. Selkirk says a grip that is too small makes you squeeze the paddle harder than you need to, and one that is too big makes you strain for control. Over time, either one can tire your hand and arm. ARTI adds that an oversized grip limits the wrist movement you use for spin and soft shots at the kitchen.</p>
@@ -1224,6 +1236,26 @@ def make(page, e, fmt, PP, cur, ph):
 <h2>Overgrips: the easy way to size up</h2>
 <p>ARTI says one layer of standard overgrip adds about 1/16 inch to the circumference. It also absorbs sweat and is cheap to replace. That only works in one direction: you can build a small grip up, but you can't make a big grip smaller. That's why ARTI says to go smaller when you're between sizes. Selkirk adds that grips change size over time as they wear down or swell with moisture, so check yours now and then.</p>
 <p>Under the <a href="{RULES}" target="_blank" rel="noopener">2026 USA Pickleball rulebook</a>, adding or replacing grip wrap (Rule 3.D.6.h), changing grip size with inserts (3.D.6.g) and replacing OEM interchangeable grips (3.D.6.d) are allowed alterations. The altered paddle still has to meet all specifications. The rulebook also says decals and tape on the paddle face can't extend more than 1 inch above the top of the grip (Rule 3.D.7).</p>
+<h2>How to regrip a pickleball paddle</h2>
+<p>There are two ways to refresh a handle. An <b>overgrip</b> is a thin wrap that goes on top of the grip that's already there, so there's nothing to remove, and ARTI says each layer adds about 1/16 inch. A <b>replacement grip</b> swaps out the cushioned base grip itself. Use it when the original is worn out, or when you want to start over at the stock size.</p>
+<p><a href="{GR_SLK_RG}" target="_blank" rel="noopener">Selkirk</a> lists the signs that a grip needs replacing:</p>
+<ul>
+<li>Cracks, tears or worn spots, especially where your hand sits, or discoloration and leftover residue.</li>
+<li>Less cushioning, so long sessions feel less comfortable.</li>
+<li>A paddle that slips in your hand, or that you keep readjusting.</li>
+</ul>
+<h3>Replacing the grip, step by step</h3>
+<p>These are Selkirk's steps for a replacement grip:</p>
+<ol>
+<li><b>Remove the old grip.</b> Cut along its length with a utility knife or scissors and peel it off. Clear away any chunks of adhesive so the new grip sits flat.</li>
+<li><b>Clean the handle.</b> Wipe off dirt, sweat and debris with a damp cloth.</li>
+<li><b>Prepare the new grip.</b> Take off any plastic wrapping and stickers, and roll it out flat so it isn't twisted or creased.</li>
+<li><b>Find the tapered end.</b> Many replacement grips have one. That's the end you start with.</li>
+<li><b>Wrap it.</b> Peel off the protective strip, start at the bottom of the handle and wrap in a spiral, overlapping each layer slightly and keeping firm, even pressure.</li>
+<li><b>Trim the excess</b> at the top and bottom. Selkirk suggests angling the top cut so it's parallel to the bottom of the handle for a cleaner finish.</li>
+<li><b>Tape the end</b> with the finishing tape that comes in the package.</li>
+</ol>
+<p>If a section goes on uneven, Selkirk says to pull the grip back and redo it. After you're done, check the size: a new base grip brings the handle back to roughly stock size, and every overgrip layer on top adds about 1/16 inch (ARTI). Under the 2026 rulebook, adding or replacing grip wrap is an allowed alteration (Rule 3.D.6.h).</p>
 <h2>Handle length is a separate number</h2>
 <p>Circumference is how thick the handle is. Handle length is how long it is. Selkirk says handles are usually around 4.5 inches long, and a longer handle helps if you hit two-handed shots. The paddle as a whole is capped by Rule 3.D.2: length plus width can't exceed 24 inches, and length can't exceed 17 inches, so a longer handle means less face. For the rest of the spec sheet, see <a href="paddle-weight-and-core.html">paddle weight and core</a> and <a href="how-to-choose-a-paddle.html">how to choose a paddle</a>.</p>
 {gr_vol_html}
@@ -1233,13 +1265,14 @@ def make(page, e, fmt, PP, cur, ph):
 {gr_faq_html}
 {sources([("Selkirk: How do I find my pickleball paddle grip size?", GR_SLK, f"ruler test, height chart, sizing effects, handle length, read {gr_checked}"),
           ("Selkirk: Grip guide", GR_SLK_GUIDE, f"Thin, Comfort, Contour and Double Grip sizes and weights, index finger test, read {gr_checked}"),
+          ("Selkirk: How to replace the grip on a pickleball paddle", GR_SLK_RG, f"signs of a worn grip, seven regrip steps, read {gr_rg_checked}"),
           ("ARTI Pickleball: Pickleball paddle grip size guide", GR_ARTI, f"measurement chart, size names, overgrip adds about 1/16 inch, read {gr_checked}"),
           ("USA Pickleball: 2026 Official Rulebook", RULES, f"Rules 3.D.2 (dimensions), 3.D.6 (allowable alterations) and 3.D.7, read {gr_checked}"),
           ("Volair product pages (one per paddle, linked from each paddle page)", "https://volair.com/", f"grip circumference and handle length for each paddle listed, re-read {gr_checked}")])}
 {more("guides/pickleball-grip-size.html")}'''
-    page("guides/pickleball-grip-size.html", "Pickleball Grip Size Chart: How to Measure Your Paddle Grip (2026)", grip,
-         "Find your pickleball grip size: the ruler test, Selkirk's height chart, ARTI's sizing chart, overgrip tips, the 2026 rulebook on grip changes, and Volair grip specs.",
-         fresh={"checked": GR_CHECKED, "height": GR_HEIGHT, "arti": GR_ARTI_CHART, "selkirk": GR_SLK_GRIPS,
+    page("guides/pickleball-grip-size.html", "Pickleball Grip Size Chart: Measure, Overgrip and Regrip (2026)", grip,
+         "Find your pickleball grip size with the ruler test and sizing charts, then regrip your paddle step by step: overgrip vs replacement grip, and the grip rules.",
+         fresh={"checked": GR_CHECKED, "regrip": GR_RG_CHECKED, "height": GR_HEIGHT, "arti": GR_ARTI_CHART, "selkirk": GR_SLK_GRIPS,
                 "volair": [[p["model"], p["grip"], p.get("handle")] for p in gr_vol], "faq": gr_faq},
          schema=[gr_faq_ld])
 
