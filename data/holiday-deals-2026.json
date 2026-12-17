@@ -206,9 +206,9 @@
    "sale": "White Christmas Sale",
    "url": "https://www.choruspickleball.com/collections/white-christmas-deals",
    "home": "https://www.choruspickleball.com/",
-   "says": "Chorus says \"No discount code needed: the sale prices are already on everything below, while supplies last. White Christmas sale items are final sale.\"",
+   "says": "Chorus says \"No discount code needed: the sale prices are already on everything below, while supplies last. White Christmas sale items can be returned within 30 days for store credit in the amount paid; items marked “Final sale” can’t be returned.\"",
    "ends": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-17",
    "items": [
     {
      "name": "Coda Harmony Grit Elongated",
@@ -218,7 +218,7 @@
     },
     {
      "name": "Coda Hybrid All-Foam",
-     "price": 89.99,
+     "price": 69.99,
      "compare_at": 179.99,
      "url": "https://www.choruspickleball.com/products/coda-all-foam-power-hybrid"
     },
