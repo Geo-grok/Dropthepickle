@@ -318,6 +318,23 @@ CSS += """
 .tbl.pin tbody th{background:#fff}
 }
 """
+# Mobile UX (2026-12-17), phones only (<=560px): the 3-column "side by side" spec table on the 72 paddle vs pages (.tbl.vs)
+# was 22-97px wider than its box on 19-21 pages at 360-390px (the UNAVAILABLE tag, "✓ edge" badge and long words like
+# "Polypropylene" set the column widths), so the second paddle's values were cut off behind a sideways scroll.
+# On phones each row is now the spec name on its own line, then the two paddles' values side by side (50/50).
+# Paddle-name header row stays on top; text stays 16px; links keep 48px tap height; desktop unchanged.
+CSS += """
+@media(max-width:560px){
+.tbl.vs table,.tbl.vs tbody{display:block;width:100%}
+.tbl.vs tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.tbl.vs tr>:first-child{grid-column:1/-1;width:auto;padding:.55rem .9rem .1rem;border-bottom:0}
+.tbl.vs tr:first-child>:first-child:empty{display:none}
+.tbl.vs tr>:not(:first-child){padding:.35rem .9rem .7rem}
+.tbl.vs tr:first-child>*{padding:.75rem .9rem}
+.tbl.vs tr>:first-child:not(:empty){background:#f4f6fa;color:var(--navy3);font-weight:700}
+.tbl.vs td.win::after{display:inline-block;white-space:nowrap}
+}
+"""
 # Mobile UX pass (2026-11-04): phone-only (<=720px). Event-week strip text was 14-15px and cut off with "..." on 320-390px phones
 # (incl. the Volair code discount at 320px); now 16px and wraps instead. Thumb-size (44px) hit areas for the brand-page Shop link,
 # code chips, breadcrumbs and Buzz "watch" links. Sizes only grow; no copy, price or link changes.
