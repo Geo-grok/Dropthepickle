@@ -95,38 +95,8 @@
   "v": 3
  },
  "buzz.html": {
-  "hash": "90f75fff2688dc92534258ffbcc7d5bbef9ee2ca7b8b1ef0b97bbd36993be570",
-  "updated": "2026-12-16",
-  "v": 3
- },
- "buzz/2026-12-02-app-tour-championships-start-thursday-ammar-wazir-6.html": {
-  "hash": "d3a763c6604817e7f9f0ba53907500899f10ae0e51f0f7fcf9c7acf6693e4e17",
-  "updated": "2026-12-03",
-  "v": 3
- },
- "buzz/2026-12-02-courts-watch-fairfax-county-va-leaders-cool-new.html": {
-  "hash": "a5d0d5ea7f65cdb0455587c08a046d93a4e3c203e69845fd7a7cc86b0d9d9154",
-  "updated": "2026-12-03",
-  "v": 3
- },
- "buzz/2026-12-02-gear-taiwans-j-star-carbon-fiber-drone-frame.html": {
-  "hash": "26560f3b0ae5ad0a40206715024161fbf2b73747d2dfbdebc111abcc9faa03ae",
-  "updated": "2026-12-03",
-  "v": 3
- },
- "buzz/2026-12-02-listen-blaine-hovenier-joins-picklepod-talk-herniated-disc.html": {
-  "hash": "181d2129391ebe39e8d0b80199346757eab34690b1a7412ca66dcd629ff327e9",
-  "updated": "2026-12-03",
-  "v": 3
- },
- "buzz/2026-12-02-mlp-australia-brisbane-breakers-win-2026-title-dreambreaker.html": {
-  "hash": "790489f510cdcf64df458fe1e5d0ae33e2daa24a53a083c71864f26741651196",
-  "updated": "2026-12-03",
-  "v": 3
- },
- "buzz/2026-12-02-picklr-bankruptcy-debtors-move-reject-leases-two-closed.html": {
-  "hash": "8636c8b691a10437e86a59bea1e10c881cf4dd85d6b8d4661402f031ca77da34",
-  "updated": "2026-12-03",
+  "hash": "82c6154e626574e95d75893d8a12c04241108fba3baed8bde82c3125c81f197a",
+  "updated": "2026-12-17",
   "v": 3
  },
  "buzz/2026-12-03-also-starting-this-week-ppa-canadas-vancouver-125.html": {
@@ -632,6 +602,16 @@
  "buzz/2026-12-16-watch-coming-up-mlp-says-its-first-look.html": {
   "hash": "e5b8e3d123a3704cb4a81071ec63cd7245f846b3c63d14b9359e2d3a40b969d0",
   "updated": "2026-12-16",
+  "v": 3
+ },
+ "buzz/2026-12-17-mlp-releases-its-2027-schedule-11-regular-season.html": {
+  "hash": "8a5340343c37a01666da17942344dff25a8551d426cc73a356233e772b9d5125",
+  "updated": "2026-12-17",
+  "v": 3
+ },
+ "buzz/2026-12-17-ppa-veolia-malibu-showcase-round-32-lower-seeds.html": {
+  "hash": "19f3ec4acd16804d3a79b160f3b430e08f5a3b67bf2843bdf89c368aaff980b5",
+  "updated": "2026-12-17",
   "v": 3
  },
  "community.html": {
@@ -1325,8 +1305,8 @@
   "v": 3
  },
  "guides.html": {
-  "hash": "d595cb7da6c3e634d73e8360ae8062d440bebcbce14c96ea9d6fa84649aaf1c1",
-  "updated": "2026-12-16",
+  "hash": "8248938122369ad52479389be622ac62c72162aa6da4a7ebda8b0b9c3cc31db9",
+  "updated": "2026-12-17",
   "v": 3
  },
  "guides/14mm-vs-16mm-pickleball-paddles.html": {
@@ -1520,13 +1500,13 @@
   "v": 3
  },
  "index.html": {
-  "hash": "60654531b178ef298827c46f9200dc25c3a4b9f831dd8b04666e9b8bf92eaadd",
-  "updated": "2026-12-16",
+  "hash": "69082a6aabdf1863368f23cfebf9420ed0d69bf9171f3dbb43312d00a8ad24ab",
+  "updated": "2026-12-17",
   "v": 3
  },
  "news.html": {
-  "hash": "edb320f4311668670e158236f2023ba710892861ce74eff98c3115fdde4b37ad",
-  "updated": "2026-12-16",
+  "hash": "0d78971b16c26e8049c8c7b4210c54a326553c809f20afdddcfc98d14d57bedf",
+  "updated": "2026-12-17",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
@@ -1755,8 +1735,8 @@
   "v": 3
  },
  "podcasts.html": {
-  "hash": "b4d0417723a14dbf5b66ad2836fe4f814d162b875fac55010ea475d632120e81",
-  "updated": "2026-12-13",
+  "hash": "3f7c129031b4f44f2ce9a3fd2e514049bb77ed1bcd526cd3402db6e0dfabfc1e",
+  "updated": "2026-12-17",
   "v": 3
  },
  "price-index.html": {
@@ -1785,8 +1765,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "1daf48aebba7c5daa82d808281106d16cb032681c5c900620b1710591cf511e9",
-  "updated": "2026-12-16",
+  "hash": "90db8704746dd960dbe3ff691390d9aac19a0d9bb2b7b77d4840daad0a143198",
+  "updated": "2026-12-17",
   "v": 3
  },
  "science.html": {

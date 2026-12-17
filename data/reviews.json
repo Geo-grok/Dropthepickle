@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "channel": "The Kitchen Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
+   "title": "Jack Sock Says Jannik Sinner WOULDN'T Be a Top 3 Pickleball Player",
+   "link": "https://www.youtube.com/watch?v=VVs4tFYnCh4",
+   "video_id": "VVs4tFYnCh4",
+   "date": "2026-12-17"
+  },
+  {
+   "channel": "PickleballPlaybook - Austin Hardy",
+   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
+   "title": "Honolulu J6M+ JAM vs J6CR vs J6CR M105: Which paddle is best?",
+   "link": "https://www.youtube.com/watch?v=NkpnYXF3LoM",
+   "video_id": "NkpnYXF3LoM",
+   "date": "2026-12-17"
+  },
+  {
+   "channel": "Pickleball Advocate",
+   "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
+   "title": "RPM Diesel Gameplay",
+   "link": "https://www.youtube.com/watch?v=iAkaONU_Maw",
+   "video_id": "iAkaONU_Maw",
+   "date": "2026-12-17"
+  },
+  {
    "channel": "PickleballPlaybook - Austin Hardy",
    "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
    "title": "Diadem Edge Flex 14mm Paddle Review",
@@ -43,7 +67,7 @@
   {
    "channel": "Matthew K Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "[GIVEAWAY!] A Power Paddle for EVERYONE?!? | RPM Jade Review (14 & 16mm)",
+   "title": "[GIVEAWAY!] Should YOU Buy It?!? | RPM Jade Review (14 & 16mm)",
    "link": "https://www.youtube.com/watch?v=4CkUruAr6is",
    "video_id": "4CkUruAr6is",
    "date": "2026-12-15"
@@ -153,14 +177,6 @@
    "date": "2026-12-11"
   },
   {
-   "channel": "PickleballPlaybook - Austin Hardy",
-   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
-   "title": "This New Sport Is Taking Over Pickleball",
-   "link": "https://www.youtube.com/watch?v=BZI3vkwfGOc",
-   "video_id": "BZI3vkwfGOc",
-   "date": "2026-12-10"
-  },
-  {
    "channel": "All Drive No Drop Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
    "title": "Best Pickleball Paddles of 2026: Hundreds Tested, Which One Makes it to the Top?",
@@ -190,14 +206,6 @@
    "title": "Franklin WHIP Review: I Like One of the 3",
    "link": "https://www.youtube.com/watch?v=aVArIs47AHI",
    "video_id": "aVArIs47AHI",
-   "date": "2026-12-09"
-  },
-  {
-   "channel": "Matt's Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
-   "title": "I’d Pick the Spartus Spitfire Hybrid Over the Franklin WHIP",
-   "link": "https://www.youtube.com/watch?v=hqC0-HrAFKI",
-   "video_id": "hqC0-HrAFKI",
    "date": "2026-12-09"
   },
   {
@@ -471,17 +479,33 @@
    "link": "https://www.youtube.com/watch?v=CMj60TWz6cw",
    "video_id": "CMj60TWz6cw",
    "date": "2026-11-12"
-  },
-  {
-   "channel": "PickleBaller",
-   "channel_url": "https://www.youtube.com/channel/UCvTXVCFzDzF8Po0JvVAtdrg",
-   "title": "Selkirk Boomstik ST vs Original Boomstik vs Omni Pickleball Paddle Review: Which Is Best?",
-   "link": "https://www.youtube.com/watch?v=uxXX3DTIMhY",
-   "video_id": "uxXX3DTIMhY",
-   "date": "2026-11-11"
   }
  ],
  "all_items": [
+  {
+   "channel": "The Kitchen Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
+   "title": "Jack Sock Says Jannik Sinner WOULDN'T Be a Top 3 Pickleball Player",
+   "link": "https://www.youtube.com/watch?v=VVs4tFYnCh4",
+   "video_id": "VVs4tFYnCh4",
+   "date": "2026-12-17"
+  },
+  {
+   "channel": "PickleballPlaybook - Austin Hardy",
+   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
+   "title": "Honolulu J6M+ JAM vs J6CR vs J6CR M105: Which paddle is best?",
+   "link": "https://www.youtube.com/watch?v=NkpnYXF3LoM",
+   "video_id": "NkpnYXF3LoM",
+   "date": "2026-12-17"
+  },
+  {
+   "channel": "Pickleball Advocate",
+   "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
+   "title": "RPM Diesel Gameplay",
+   "link": "https://www.youtube.com/watch?v=iAkaONU_Maw",
+   "video_id": "iAkaONU_Maw",
+   "date": "2026-12-17"
+  },
   {
    "channel": "PickleballPlaybook - Austin Hardy",
    "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
@@ -525,7 +549,7 @@
   {
    "channel": "Matthew K Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "[GIVEAWAY!] A Power Paddle for EVERYONE?!? | RPM Jade Review (14 & 16mm)",
+   "title": "[GIVEAWAY!] Should YOU Buy It?!? | RPM Jade Review (14 & 16mm)",
    "link": "https://www.youtube.com/watch?v=4CkUruAr6is",
    "video_id": "4CkUruAr6is",
    "date": "2026-12-15"
@@ -672,14 +696,6 @@
    "title": "Franklin WHIP Review: I Like One of the 3",
    "link": "https://www.youtube.com/watch?v=aVArIs47AHI",
    "video_id": "aVArIs47AHI",
-   "date": "2026-12-09"
-  },
-  {
-   "channel": "Matt's Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
-   "title": "I’d Pick the Spartus Spitfire Hybrid Over the Franklin WHIP",
-   "link": "https://www.youtube.com/watch?v=hqC0-HrAFKI",
-   "video_id": "hqC0-HrAFKI",
    "date": "2026-12-09"
   },
   {
@@ -915,14 +931,6 @@
    "date": "2026-11-21"
   },
   {
-   "channel": "PickleballPlaybook - Austin Hardy",
-   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
-   "title": "How Good Is GripNotGrit vs Armorgrit+? Gherkin Draco OP & Enhance Echo Paddle Review",
-   "link": "https://www.youtube.com/watch?v=eUP1SoMcO1I",
-   "video_id": "eUP1SoMcO1I",
-   "date": "2026-11-21"
-  },
-  {
    "channel": "ThatPickleballGuy",
    "channel_url": "https://www.youtube.com/channel/UCuHP7q94VYp-9W19pk8cjjw",
    "title": "Friday’s NEW paddle is insane",
@@ -944,14 +952,6 @@
    "title": "LUZZ Cannon XPP M1 Review - I Didn't Expect to Love This Paddle",
    "link": "https://www.youtube.com/watch?v=4kxtwlypp-s",
    "video_id": "4kxtwlypp-s",
-   "date": "2026-11-19"
-  },
-  {
-   "channel": "PickleballPlaybook - Austin Hardy",
-   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
-   "title": "Enhance Echo Pickleball Paddle Review | Tier 1 Grit, Quick Hands, Big Sweet Spot.",
-   "link": "https://www.youtube.com/watch?v=pc7-Z8QbFuA",
-   "video_id": "pc7-Z8QbFuA",
    "date": "2026-11-19"
   },
   {
@@ -1168,14 +1168,6 @@
    "title": "The Quanta Pro is an AMAZING paddle!! Ronbus Quanta Pro Review | Rackets & Runners",
    "link": "https://www.youtube.com/watch?v=IkvRfgId4ag",
    "video_id": "IkvRfgId4ag",
-   "date": "2026-10-30"
-  },
-  {
-   "channel": "Pickleball Advocate",
-   "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
-   "title": "The $130 Paddle Built for Ping Pong Players | Vanwin Alpha Power Quick Review",
-   "link": "https://www.youtube.com/watch?v=OQY04l3nMlM",
-   "video_id": "OQY04l3nMlM",
    "date": "2026-10-30"
   },
   {
@@ -1585,13 +1577,13 @@
   "Pickleball Effect": "ok (8)",
   "Zane Navratil Pickleball": "ok (3)",
   "ThatPickleballGuy": "ok (1)",
-  "The Kitchen Pickleball": "ok (0)",
+  "The Kitchen Pickleball": "ok (1)",
   "Enhance Pickleball": "ok (2)",
-  "PickleballPlaybook - Austin Hardy": "ok (12)",
+  "PickleballPlaybook - Austin Hardy": "ok (11)",
   "Pickleball Kitchen": "ok (0)",
   "PickleballCentral": "ok (4)",
   "Pickleball Warehouse": "ok (6)",
-  "Matt's Pickleball": "ok (2)",
+  "Matt's Pickleball": "ok (1)",
   "Rackets & Runners - Pickleball": "ok (14)",
   "Pickleball Pursuit": "ok (7)",
   "All Drive No Drop Pickleball": "ok (7)",
@@ -1604,5 +1596,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (9)"
  },
- "updated": "2026-12-16T20:13"
+ "updated": "2026-12-17T17:09"
 }
