@@ -46,6 +46,7 @@ GUIDES = [
     ("guides/pickleball-court-dimensions.html", "Pickleball court dimensions"),
     ("guides/pickleball-grip-size.html", "Pickleball grip size chart"),
     ("guides/pickleball-drills.html", "Pickleball drills"),
+    ("guides/pickleball-warmup.html", "Pickleball warm-up routine"),
     ("guides/pickleball-split-step.html", "Pickleball split step"),
     ("guides/pickleball-kitchen-rules.html", "Pickleball kitchen rules"),
     ("guides/how-to-keep-score-in-pickleball.html", "How to keep score in pickleball"),
@@ -3369,7 +3370,7 @@ def make(page, e, fmt, PP, cur, ph):
 <p>What that means on a cold morning: bring more balls than usual, check them between games, and swap any ball the moment you see a crack around a hole.</p>
 <h2>Warm up longer than you think</h2>
 <p>Dr. Kelechi Okoroha, an orthopedic surgeon at Mayo Clinic, writes in a <a href="{CW_MAYO}" target="_blank" rel="noopener">Mayo Clinic Q&amp;A</a> that a proper warm-up is essential in the cold and "warmup time should be doubled," because muscles take longer to acclimate. He says to do the aerobic part of the warm-up before static stretching, start at lower intensity and ramp up slowly, and finish with a cool-down. The <a href="{CW_ACE}" target="_blank" rel="noopener">American Council on Exercise</a> puts a number on it: warm up for at least 10 to 15 minutes, and cool down for at least 10 to 15 minutes at the end. USA Pickleball's <a href="{CW_USAP}" target="_blank" rel="noopener">safety tips</a> follow the same order: warm up first, then stretch, and stretch or take a slow walk after you play.</p>
-<p>A simple court version, built from that advice:</p>
+<p>A simple court version, built from that advice (our <a href="pickleball-warmup.html">pickleball warm-up routine</a> has the full sequence):</p>
 <ol>
 <li><b>Get warm first.</b> Light jogging or side shuffles along the baseline until you're breathing a bit harder.</li>
 <li><b>Footwork at low speed.</b> A few rounds of your <a href="pickleball-split-step.html">split step</a> and shuffles from the baseline to the kitchen.</li>
@@ -3588,6 +3589,79 @@ def make(page, e, fmt, PP, cur, ph):
          "Pickleball skill levels explained: USA Pickleball's 1.0 to 5.5+ scale, what a 3.0, 3.5, 4.0 and 4.5 player can do, and how skill levels differ from DUPR.",
          fresh={"checked": SL_CHECKED, "rows": SL_ROWS, "faq": sl_faq},
          schema=[sl_faq_ld])
+
+    # ----- Pickleball warm-up routine (Dec 17, 2026) -----
+    # Growth-approved target "pickleball warm up routine" (approved 2026-12-17). The four-part sequence, times and
+    # stretch advice come from Pickleball.com's two HelpGuides articles (last updated June 30, 2026), read on WU_CHECKED.
+    # The cold-weather line repeats the Mayo Clinic advice our cold-weather guide cites. The on-court ramp-up is a plain
+    # ordering of shots we already explain in other guides. No medical claims of our own, no products, no prices.
+    WU_CHECKED = "2026-12-17"
+    wu_checked = _dt.date.fromisoformat(WU_CHECKED).strftime("%B %-d, %Y")
+    WU_PBC = "https://pickleball.com/docs/en/article/how-do-you-warm-up-for-pickleball"
+    WU_PBC_ST = "https://pickleball.com/docs/en/article/what-stretches-should-i-do-before-playing-pickleball"
+    WU_MAYO = "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-q-and-a-exercise-safety-in-cold-weather/"
+    WU_STEPS = [
+        ("1. Light cardio", "2 to 3 min", "Brisk walking, light jogging in place or slow side shuffles along the baseline, to raise your heart rate and body temperature."),
+        ("2. Dynamic lower body", "2 to 3 min", "Leg swings front to back and side to side, walking lunges, hip circles and ankle circles, to open up the hips, knees and ankles for lateral movement."),
+        ("3. Dynamic upper body", "1 to 2 min", "Arm circles from small to large, shoulder rolls, gentle trunk rotations, and wrist and forearm circles, to get the shoulders, core and forearms ready to swing."),
+        ("4. Dinking", "3 to 5 min", "Soft rallies at the kitchen line with a partner, or easy dinks against a wall, to wake up your touch and reactions."),
+    ]
+    wu_rows = "".join(f'<tr><th scope="row">{e(a)}</th><td data-label="Time">{e(b)}</td><td data-label="What to do">{e(c)}</td></tr>' for a, b, c in WU_STEPS)
+    wu_faq = [
+        ("How long should I warm up before playing pickleball?",
+         "Pickleball.com says about 5 to 10 minutes is enough for most recreational play. It suggests 10 to 15 minutes if it's cold, if you're older or if you have a history of injury."),
+        ("Should I stretch before playing pickleball?",
+         "Do dynamic stretches, not long static holds. Pickleball.com says holding a stretch for 30 seconds or more on cold muscles can temporarily reduce muscle power and may increase acute injury risk. Save static stretching for after you play."),
+        ("What dynamic stretches are good for pickleball?",
+         "Pickleball.com lists ankle circles, dynamic hip flexor lunges, torso rotations, wrist and forearm circles, and shoulder pendulums. Its warm-up article adds leg swings, walking lunges, hip circles, arm circles and shoulder rolls."),
+        ("Can I skip the warm-up if I'm short on time?",
+         "Pickleball.com advises against it. It says even a condensed 3 to 5 minute version with light cardio and a few dynamic stretches is much better than starting cold."),
+        ("How should I warm up for pickleball in cold weather?",
+         "Longer. A Mayo Clinic orthopedic surgeon advises doubling your warm-up time in the cold because muscles take longer to acclimate. Our cold-weather guide covers layers, cracked balls and wind chill."),
+        ("What should I do after playing pickleball?",
+         "Cool down and then stretch. Pickleball.com suggests static stretches once your muscles are warm, such as calf, quadriceps, forearm extensor and posterior shoulder stretches."),
+    ]
+    wu_faq_html, wu_faq_ld = faq(wu_faq)
+    warm = f'''<h1>Pickleball warm-up routine: a 5 to 10 minute warm-up before you play</h1>
+<p class="meta">Based on Pickleball.com's articles on <a href="{WU_PBC}" target="_blank" rel="noopener">how to warm up for pickleball</a> and <a href="{WU_PBC_ST}" target="_blank" rel="noopener">which stretches to do before playing</a>, read {wu_checked}. This is general information, not medical advice. If you have pain or a health condition, ask your doctor.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>How long:</b> about 5 to 10 minutes for most rec play, and 10 to 15 if it's cold, you're older or you've been injured (Pickleball.com).</li>
+<li><b>Order:</b> light cardio, dynamic lower body, dynamic upper body, then dinking.</li>
+<li><b>Stretching:</b> moving stretches before you play, long static holds after.</li>
+<li><b>Short on time:</b> 3 to 5 minutes of light cardio and a few dynamic moves still beats starting cold.</li>
+</ul>
+<h2>Why warm up for pickleball</h2>
+<p>Pickleball asks for quick lateral steps, pivots and changes of direction from the very first point. <a href="{WU_PBC}" target="_blank" rel="noopener">Pickleball.com</a> says cold, unprepared muscles and tendons are much more prone to strains, sprains and tendon injuries under that kind of sudden load, and that a proper warm-up bridges the gap from rest to game speed.</p>
+<h2>The 4-part warm-up</h2>
+<p>This is the sequence Pickleball.com recommends, with its suggested times:</p>
+<div class="tbl"><table><thead><tr><th>Step</th><th>Time</th><th>What to do</th></tr></thead><tbody>{wu_rows}</tbody></table></div>
+<p>For the dynamic hip flexor lunge, Pickleball.com says to step forward into a lunge, hold for 1 to 2 seconds, return and switch sides. For shoulder pendulums, lean forward slightly and let one arm hang loose, swinging it in small circles.</p>
+<h2>Then ramp up on court</h2>
+<p>If you have a few more minutes before games start, build up in the same order a rally does, staying at medium pace until you feel loose:</p>
+<ol>
+<li><b>Dinks, crosscourt and straight.</b> Keep them soft and low. See <a href="how-to-dink.html">how to dink</a>.</li>
+<li><b>Volleys.</b> Easy volleys back and forth from the kitchen line, then a few blocks.</li>
+<li><b>Third shot drops.</b> One player moves back to the baseline and hits drops into the kitchen. See the <a href="third-shot-drop.html">third shot drop</a> guide.</li>
+<li><b>Serves and returns.</b> A few of each, aiming deep. See <a href="how-to-serve-in-pickleball.html">how to serve</a> and the <a href="pickleball-return-of-serve.html">return of serve</a>.</li>
+<li><b>Overheads last.</b> Only once your shoulder feels warm. See <a href="how-to-smash-in-pickleball.html">how to smash</a>.</li>
+</ol>
+<p>Add a few <a href="pickleball-split-step.html">split steps</a> as you go so your footwork is ready too. For longer practice sessions, use our <a href="pickleball-drills.html">pickleball drills</a>.</p>
+<h2>Skip static stretching before you play</h2>
+<p>Pickleball.com says static stretches held for 30 seconds or more are no longer recommended before play. On cold muscles they can temporarily reduce power and may increase acute injury risk. It suggests saving them for after play, when your muscles are warm: calf stretches, quadriceps stretches, forearm extensor stretches (it calls these particularly important for elbow health) and a posterior shoulder stretch.</p>
+<h2>Warming up in the cold</h2>
+<p>A Mayo Clinic orthopedic surgeon advises <a href="{WU_MAYO}" target="_blank" rel="noopener">doubling your warm-up time</a> in cold weather, because muscles take longer to acclimate. Pickleball.com also suggests 10 to 15 minutes when it's cold. For balls that crack, layers and wind chill, see <a href="pickleball-in-cold-weather.html">pickleball in cold weather</a>.</p>
+<p>Protecting your eyes is part of getting ready too. See <a href="pickleball-eye-protection.html">pickleball eye protection</a>, and make sure your <a href="how-to-choose-pickleball-shoes.html">shoes</a> are built for court movement.</p>
+{money_links()}
+{wu_faq_html}
+{sources([("Pickleball.com: How do you warm up for pickleball? (last updated June 30, 2026)", WU_PBC, f"5 to 10 minutes, four-part sequence and times, static stretching warning, 10 to 15 minutes in cold or with injury history, condensed 3 to 5 minute version, read {wu_checked}"),
+          ("Pickleball.com: What stretches should I do before playing pickleball? (last updated June 30, 2026)", WU_PBC_ST, f"dynamic stretches before play, static stretches after play, read {wu_checked}"),
+          ("Mayo Clinic News Network: Mayo Clinic Q and A, exercise safety in cold weather", WU_MAYO, "double warm-up time in the cold, as cited in our cold-weather guide")])}
+{more("guides/pickleball-warmup.html")}'''
+    page("guides/pickleball-warmup.html", "Pickleball Warm-Up Routine: Dynamic Stretches and Dinking (5-10 Min)", warm,
+         "A 5 to 10 minute pickleball warm-up: light cardio, dynamic leg and arm moves, a dinking ramp-up, then volleys and drops. Save static stretches for after.",
+         fresh={"checked": WU_CHECKED, "steps": WU_STEPS, "faq": wu_faq},
+         schema=[wu_faq_ld])
 
     # ----- How to watch pro pickleball (Oct 29, 2026) -----
     # Every fact below was read on the linked official page on WT_CHECKED. Broadcast windows move; no invented times.
