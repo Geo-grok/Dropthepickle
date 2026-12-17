@@ -1,11 +1,70 @@
 {
- "updated": "2026-12-16T06:00-06:00",
- "date": "2026-12-16",
- "source_file": "dtp-newsroom/buzz-2026-12-16.json",
+ "updated": "2026-12-17T06:00-06:00",
+ "date": "2026-12-17",
+ "source_file": "dtp-newsroom/buzz-2026-12-17.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Hong Kong Cannons Win MLP Asia",
  "seo_desc": "PPA Malibu's first week, the PPA/MLP 2027 paddle license rule, Franklin's WHIP paddle and X-44 ball, Hong Kong's MLP Asia title, DUPR's Japan and Rally deals, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "PPA Veolia Malibu Showcase round of 32: lower seeds win 13 of 49 matches, Frida Mudsam, Jessica Evanier and Valerie Simon knock out three top-nine women's singles seeds, and Andrew Caldarella goes 3-0 on the day",
+   "summary": "Wednesday's round of 32 at the Veolia Malibu Showcase at Pepperdine went to the lower seed in 13 of the 49 matches played, and 11 of the 13 beaten seeds were seeded 15th or higher, per World Pickleball Magazine's count from the official draws. In women's singles, No. 26 Frida Mudsam beat No. 5 Jalina Ingram 9-11, 11-9, 11-7, No. 29 Jessica Evanier beat No. 6 Hannah Blatt 11-5, 11-6, and No. 23 Valerie Simon beat No. 9 Marcela Aguila Ampon 11-4, 11-0. In mixed, Kyle Koszuta and Nicole Conard (26) beat Lingwei Kong and Max Freeman (6) 11-5, 12-10. No. 24 Andrew Caldarella won all three of his matches, including 11-3, 11-8 over No. 11 Matt Burkhardt in singles. Collin Johns and Ava Cavataio lost their mixed match 11-6, 11-0 to Carlota Trevino and Elliott Schupp, and Daniel Miron's run ended against No. 13 Mota Alhouni 11-2, 11-1. Conard advanced in singles on a walkover over Melissa Beré; the tour has given no reason. Thursday's round of 16 (40 matches, from noon PT) is when the top-four seeds start, including No. 1 Judit Castillo against Conard and No. 1 John Lucian Goins against Christopher Crouch.",
+   "status": "confirmed",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Malibu day three, the lower seeds won 13 of 49 matches, and the busiest players came through",
+     "url": "https://worldpickleballmagazine.com/ppa-veolia-malibu-showcase-day-three-lower-seeds-busiest-players/"
+    },
+    {
+     "label": "PPA Tour on X: Wednesday's round of 32 order of play, noon PT, PickleballTV app",
+     "url": "https://x.com/PPAtour/status/2133244631156703310"
+    },
+    {
+     "label": "PPA Tour: Veolia Malibu Showcase event page",
+     "url": "https://www.ppatour.com/events/2026/veolia-malibu-showcase/"
+    }
+   ],
+   "embeds": [
+    "https://x.com/PPAtour/status/2133244631156703310"
+   ],
+   "social_angle": "A 29th seed beat the 6th seed in straight games and a 23rd seed won 11-0 in the second. Is the Malibu draw wide open now that the top seeds finally take the court?",
+   "tags": [
+    "PPA",
+    "Malibu",
+    "Results",
+    "Upsets"
+   ]
+  },
+  {
+   "title": "MLP releases its 2027 schedule: 11 regular-season events in nine weeks from May 20 in Mesa, first-time stops in Houston, Seattle and Boca Raton, no Chicago, and the Finals back at Central Park's Wollman Rink Aug. 27-29",
+   "summary": "Major League Pickleball published its 2027 schedule on Dec. 16. The season opens May 20-23 in Mesa, Ariz., and for the first time two markets host in the same week twice: Boca Raton (Boca Paddle) and San Diego (Barnes Tennis Center) May 27-30, then New York (Sportime Randall's Island) and Seattle (Sideout Tsunami) June 17-20, per The Dink. Houston, home of the new Hammers franchise, hosts June 3-6 at Rice University's Tudor Fieldhouse. Columbus, Austin (now at Rush Austin), St. Petersburg, St. Louis and Orlando return; Chicago is off the map and Dallas keeps only a playoff weekend. The Mid-Season Tournament is back in Grand Rapids July 7-11, playoffs are Aug. 6-8 in Dallas and Aug. 13-15 in Newport Beach, and the Finals return to CityPickle at Wollman Rink Aug. 27-29. MLP says regular-season tickets go on sale Jan. 12, and The Dink says which teams play at each stop will be announced later. World Pickleball Magazine counts 11 events in nine weeks versus nine in 2026, with eight of 21 teams hosting.",
+   "status": "confirmed",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "label": "Major League Pickleball on X: the 2027 MLP schedule is here",
+     "url": "https://x.com/MajorLeaguePB/status/2133170281342456070"
+    },
+    {
+     "label": "The Dink: MLP 2027 schedule, Houston, Seattle and Boca join the map",
+     "url": "https://www.thedinkpickleball.com/mlp-2027-schedule/"
+    },
+    {
+     "label": "World Pickleball Magazine: MLP's 2027 map, 11 events, nine weeks",
+     "url": "https://worldpickleballmagazine.com/mlp-2027-schedule-map-11-events-nine-weeks/"
+    }
+   ],
+   "embeds": [
+    "https://x.com/MajorLeaguePB/status/2133170281342456070"
+   ],
+   "social_angle": "Houston, Seattle and Boca are in, Chicago is out, and the Finals are back in Central Park. Which 2027 MLP stop are you circling?",
+   "tags": [
+    "MLP",
+    "Schedule",
+    "2027"
+   ]
+  },
   {
    "title": "PPA Veolia Malibu Showcase round of 64: qualifiers William Hsieh, Martin Stanchev and Ram Kotnana win singles upsets, Daniel Miron gets revenge on Vasyl Yazadzhiev, and eight seeded places change hands",
    "summary": "The pro round of 64 at the Veolia Malibu Showcase was played Tuesday at Pepperdine, and three of the eight men's singles qualifiers won: No. 33 seed William Hsieh beat No. 19 Pesa Teoni 11-3, 11-7, No. 34 Martin Stanchev beat No. 23 Indigo Dagnall 11-6, 11-6, and No. 36 Ram Kotnana beat No. 21 Eduardo Santini Ayon 11-6, 12-10, per World Pickleball Magazine and PickLM's log of the official draws. In women's singles, No. 30 E. Elenga Satuala came back to beat No. 24 CC Eleven Sacca 1-11, 11-4, 11-3. Daniel Miron, who lost to Yazadzhiev in Monday's qualifying, re-entered in Brandon French's 18th-seed place and beat him 11-7, 11-3; WPM counts new names in eight seeded places since Sunday's bracket, including the singles spots of Elsie Hendershot, Allyce Jones and Lauren Stratman, who are still playing doubles, and says the tour has published no reason. In mixed, qualifiers Ryan Camras and Chloe Igleski beat No. 19 Hannah Blatt and Grayson Goldin, the No. 3 men's singles seed, 11-3, 11-7. Adelie Osher, 5-0 in qualifying to reach three main draws (Pickleballer), lost her singles 13-11 in the third game to fellow qualifier Frida Mudsam but won the mixed with Miles Hoover 11-1, 11-4. Wednesday's round of 32 has 50 matches across all five draws, with doubles starting; most top-four seeds wait until Thursday.",
@@ -3095,204 +3154,6 @@
     "Video",
     "PPA",
     "Kate Fahey"
-   ]
-  },
-  {
-   "title": "MLP Australia: the Brisbane Breakers win the 2026 title in a DreamBreaker, 21-13 over Pacific Flame, a week after Flame swept them",
-   "summary": "The Brisbane Breakers are the 2026 MLP Australia champions after beating Pacific Flame in the playoff final in Sydney on Sunday, Nov. 29: the four doubles games were split 2-2 and Brisbane won the DreamBreaker 21-13, PIKL Australia reported. Flame's Sahra Dennehy and Bee Massih won the women's doubles 11-3; Harrison Brown and captain Joey Wild saved a match point at 9-10 to take the men's doubles 12-10; Wild and Brittany Yang beat the previously unbeaten mixed pair of Massih and Lucas Pascoe; and Dennehy and Nic Malegeneas won the second mixed 11-2. In the DreamBreaker, Kat Valos went on a 4-0 run against Massih from 6-6 and Brown closed it out, per PIKL. The fourth-seeded Breakers beat Bondi 3-1 in the quarterfinals and the top-seeded Northern Crocs in a 21-14 DreamBreaker in the semifinals. It is Brisbane's second title in four seasons, Forbes reported, and comes a week after Flame beat them 3-0 in the Round 3 final on the Gold Coast; PIKL said Brisbane had not won any of the season's three earlier events.",
-   "status": "confirmed",
-   "date": "2026-12-02",
-   "sources": [
-    {
-     "label": "PIKL Australia: The Breakers complete the fairytale",
-     "url": "https://www.pikl.com.au/news/the-breakers-complete-the-fairytale"
-    },
-    {
-     "label": "Pickleballer: Brisbane Breakers win MLP Australia title, 21-13 in the DreamBreaker",
-     "url": "https://pickleballer.world/stories/brisbane-breakers-win-mlp-australia-title-dreambreaker-pacific-flame/"
-    },
-    {
-     "label": "Forbes via Yahoo Sports: MLP Australia 2026 season wraps up with the Brisbane Breakers winning the Premier title",
-     "url": "https://sports.yahoo.com/general/articles/mlp-australia-2026-season-wraps-133050043.html"
-    },
-    {
-     "label": "World Pickleball Magazine: Swept a week earlier, the Brisbane Breakers won MLP Australia in a DreamBreaker",
-     "url": "https://worldpickleballmagazine.com/brisbane-breakers-win-mlp-australia-2026-dreambreaker-final/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Swept 3-0 one week, champions the next. Is the DreamBreaker the fairest way to settle a final, or a coin flip?",
-   "tags": [
-    "MLP",
-    "MLP Australia",
-    "Brisbane Breakers",
-    "Pacific Flame",
-    "DreamBreaker",
-    "Results"
-   ]
-  },
-  {
-   "title": "APP Tour Championships start Thursday: Ammar Wazir is 6-0 in pro singles finals, and the Atlantic Cup goes Friday 6-7 p.m. ET in a sprint-and-relay format",
-   "summary": "The APP's season finale runs Dec. 3-6 at The Fort in Fort Lauderdale, with pro singles on Thursday, mixed doubles and the Atlantic Cup on Friday, gender doubles on Saturday and gold-medal matches on Championship Sunday, per the APP's ticket page; draws had not been posted as of Tuesday morning, Pickleballer said. In an APP profile published Nov. 30, 23-year-old Ammar Wazir, a University of Illinois Chicago dental student, is 6-0 in pro singles title matches with no silver medals; his 2026 golds came in Sacramento, Chicago and Overland Park, and one of his three 2025 titles was the AARP Open in Fort Lauderdale. The APP's official Atlantic Cup page lays out the Team USA vs. Team Europe format: three women and three men a side, all mixed doubles; six eight-minute rally-scoring Sprints, with each player in two; each Sprint win is a starting point in a 24-minute Championship Relay that changes pairings every four minutes, and whoever leads when the clock runs out wins (ties go to the next rally). The APP posted that the Cup is Friday, Dec. 4, from 6 to 7 p.m. ET; CBS airs an hour on Saturday, Dec. 5, 4:30-5:30 p.m. ET. The Tour Championships are also a USA Pickleball Golden Ticket National Qualifier, and USA Pickleball's list confirms two 2027 APP stops: the Seattle Open (Apr. 1-4) and the Sacramento Open (Apr. 29-May 2).",
-   "status": "confirmed",
-   "date": "2026-12-02",
-   "sources": [
-    {
-     "label": "APP: Crowning Moments (Ammar Wazir profile)",
-     "url": "https://www.theapp.global/news/crowning-moments-ammar-wazir"
-    },
-    {
-     "label": "APP: 2026 APP Atlantic Cup presented by Discover",
-     "url": "https://theapp.global/tour-schedule/2026-app-atlantic-cup"
-    },
-    {
-     "label": "APP shop: 2026 APP Tour Championships schedule of play",
-     "url": "https://shop.theapp.global/products/2026-app-tour-championships"
-    },
-    {
-     "label": "Pickleballer: Ammar Wazir, unbeaten in six title matches, returns to Fort Lauderdale",
-     "url": "https://pickleballer.world/stories/ammar-wazir-unbeaten-six-title-matches-app-tour-championships/"
-    },
-    {
-     "label": "APPTV on YouTube: 2026 APP Atlantic Cup format of play",
-     "url": "https://www.youtube.com/shorts/NfFsZzClkWA"
-    },
-    {
-     "label": "USA Pickleball: Eight APP Tour events named 2027 Golden Ticket National Qualifiers",
-     "url": "https://usapickleball.org/usap-news/usa-pickleball-announces-eight-app-tour-events-as-2027-golden-ticket-national-qualifiers/"
-    },
-    {
-     "label": "APP: 2027 APP Sacramento Open",
-     "url": "https://www.theapp.global/tour-schedule/2027-app-sacramento"
-    }
-   ],
-   "embeds": [
-    "https://x.com/OfficialAPPTour/status/2127900858998300724",
-    "https://x.com/OfficialAPPTour/status/2127862379622875459"
-   ],
-   "social_angle": "A dental student who has never lost a final. Does Ammar Wazir make it 7-0 in Fort Lauderdale?",
-   "tags": [
-    "APP",
-    "APP Tour Championships",
-    "Atlantic Cup",
-    "Ammar Wazir",
-    "Fort Lauderdale",
-    "Schedule"
-   ]
-  },
-  {
-   "title": "The Picklr bankruptcy: debtors move to reject the leases of two closed Texas clubs, in Conroe (The Woodlands) and Austin, and Bosse reopens the former Picklr in Danvers, Mass.",
-   "summary": "Picklr Clubs filed a second omnibus motion on Nov. 30 to reject the leases of two clubs it has closed, in Conroe, Texas (The Woodlands) and Austin, and to abandon any property left behind; the filing says the company runs about six company-operated clubs and that the closed clubs did not cover their occupancy costs (Dkt. 149). A hearing is set for Dec. 21 at 2 p.m. CT before Judge Scott W. Everett (Dkt. 151). The first omnibus motion, covering five closed clubs in Utah and Illinois, and the Naperville lease motion are set for Dec. 8. Separately, Natick-based Bosse said it is taking over the former Picklr clubs in Burlington and Danvers, Mass.: Burlington has reopened as Bosse, and Danvers, a 12-court, 31,000-square-foot club on Endicott Street, opens under the Bosse name the first week of December with the same hours, Patch reported Dec. 1. Bosse says it will share membership and prepaid-credit details directly with players.",
-   "status": "confirmed",
-   "date": "2026-12-02",
-   "sources": [
-    {
-     "label": "Court filing (Omni): Debtors' second omnibus motion to reject leases, Dkt. 149",
-     "url": "https://casedocs.omniagentsolutions.com/cmsvol2/pub_47622/686bfbd7-6e29-42c8-b97a-41fedaf94709_149.pdf"
-    },
-    {
-     "label": "Court filing (Omni): Notice of Dec. 21 hearing, Dkt. 151",
-     "url": "https://casedocs.omniagentsolutions.com/cmsvol2/pub_47622/f9fef5ed-f412-4155-b8d8-3898f878bb40_151.pdf"
-    },
-    {
-     "label": "Patch: North Shore pickleball venue to reopen under new ownership",
-     "url": "https://patch.com/massachusetts/danvers/north-shore-pickleball-venue-reopen-under-new-ownership"
-    },
-    {
-     "label": "ElevenFlo: Picklr case analysis (Dec. 8 hearing)",
-     "url": "https://elevenflo.com/cases/picklr-inc-20229/analysis"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Two more closed Picklr clubs head to court, while a Picklr club in Massachusetts gets a new name. Has your club changed hands?",
-   "tags": [
-    "Business",
-    "The Picklr",
-    "Bankruptcy",
-    "Clubs",
-    "Bosse",
-    "Texas",
-    "Massachusetts"
-   ]
-  },
-  {
-   "title": "Courts watch: Fairfax County, Va. leaders cool on new zoning rules for backyard pickleball courts and say noise is the issue",
-   "summary": "At a Nov. 24 meeting of the Fairfax County Board of Supervisors' Land Use Policy Committee, county planning staff said new zoning rules for home pickleball courts were not the right approach because the driving issue is noise, not the court itself, FFXnow reported Nov. 30. Mount Vernon Supervisor Dan Storck agreed (\"To me, it's all about noise\") and said constituents routinely complain about pickleball noise from nearby homes. Staff acknowledged noise limits are hard to enforce: complaints must be corroborated firsthand, and police sent on calls typically don't carry noise meters. Home courts are currently regulated under general accessory-structure rules; last year the county's Board of Zoning Appeals found a front-yard court in Great Falls violated setback rules and the ban on commercial uses in residential districts.",
-   "status": "confirmed",
-   "date": "2026-12-02",
-   "sources": [
-    {
-     "label": "FFXnow: Fairfax leaders bat down idea of zoning regulations for home pickleball courts",
-     "url": "https://www.ffxnow.com/2026/11/30/fairfax-leaders-bat-down-idea-of-zoning-regulations-for-home-pickleball-courts/"
-    },
-    {
-     "label": "Fairfax County: Land Use Policy Committee presentation on accessory structures, Nov. 24",
-     "url": "https://www.fairfaxcounty.gov/boardofsupervisors/sites/boardofsupervisors/files/Assets/documents/LUPC_Accessory-Structures_11.24.2026.pdf"
-    },
-    {
-     "label": "FOX 5 DC: Fairfax County leaders recommend against new zoning rules for residential pickleball courts",
-     "url": "https://www.fox5dc.com/news/fairfax-county-leaders-recommend-against-new-zoning-rules-residential-pickleball-courts"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Backyard court next door: should towns regulate the court, or just the noise?",
-   "tags": [
-    "Courts",
-    "Noise",
-    "Virginia",
-    "Fairfax County",
-    "Public Policy"
-   ]
-  },
-  {
-   "title": "Gear: Taiwan's J-Star, a carbon-fiber and drone-frame maker, files two pickleball paddle patents and plans to mold paddles at a planned Houston plant",
-   "summary": "J-Star Holding (Nasdaq: YMAT) said Nov. 30 that it filed two patent applications on Nov. 27: one for a hollow interlocking skeleton design for composite pickleball paddles, built around its internal I-Beam structure, and one for an automated microcellular one-shot molding process that it says replaces manual layup and segmented core-to-shell assembly. The Taichung company says the approach brings structural ideas from its drone airframes to paddles and is meant to give consistent weight, core thickness and rebound from unit to unit. It plans compact paddle-molding cells alongside drone production at a planned Houston facility and says it is in talks with existing brand customers. These are patent applications and plans, not a paddle on sale.",
-   "status": "confirmed",
-   "date": "2026-12-02",
-   "sources": [
-    {
-     "label": "GlobeNewswire: J-Star Holding extends UAV structural technologies into carbon fiber pickleball racquets",
-     "url": "https://www.globenewswire.com/news-release/2026/11/30/3411950/0/en/j-star-holding-extends-uav-structural-technologies-into-carbon-fiber-pickleball-racquets-with-two-new-patent-applications.html"
-    },
-    {
-     "label": "Pickleballer: J-Star files carbon-fiber pickleball paddle patents",
-     "url": "https://pickleballer.world/stories/j-star-files-carbon-fiber-pickleball-paddle-patents-houston/"
-    },
-    {
-     "label": "Pickleball News Asia: Taiwan's J-Star files patents on new paddle tech",
-     "url": "https://pickleballnewsasia.com/taiwans-j-star-files-patents/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Drone engineering meets paddle making. Would you pay more for a Made-in-USA paddle?",
-   "tags": [
-    "Gear",
-    "Paddles",
-    "Manufacturing",
-    "J-Star",
-    "Houston",
-    "Business"
-   ]
-  },
-  {
-   "title": "Listen: Blaine Hovenier joins PicklePod to talk herniated-disc recovery, the new prize-money model and the cost of chasing a pro career",
-   "summary": "On The Dink's PicklePod, released Dec. 1, Blaine Hovenier tells host Nico about recovering from a herniated disc and what the new prize-money model could mean for pro pickleball, per the episode notes. They also cover what a tour career costs, how players find partners, whether rising juniors will have an easier path than pros who fund themselves, PPA Toronto and a round of Guess My DUPR. The episode is titled \"Who's Leaving the PPA? Blaine Hovenier Names Names\"; any player moves discussed are Hovenier's opinions, not announcements.",
-   "status": "confirmed",
-   "date": "2026-12-02",
-   "sources": [
-    {
-     "label": "The Dink: Who's Leaving the PPA? Blaine Hovenier Names Names (PicklePod)",
-     "url": "https://newsletter.thedinkpickleball.com/podcast/who-s-leaving-the-ppa-blaine-hovenier-names-names/fc7f2f8f-717b-4ada-be98-0d782789e00a"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "What does it really cost to chase a pro pickleball career? Hovenier gets honest on PicklePod.",
-   "tags": [
-    "Podcasts",
-    "PicklePod",
-    "Blaine Hovenier",
-    "Media",
-    "PPA"
    ]
   }
  ]
