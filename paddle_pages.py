@@ -1002,6 +1002,121 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
                       '<a href="vs-selkirk-labs-project-boomstik-vs-selkirk-omni.html">Selkirk Omni vs Boomstik price and specs</a>, or '
                       '<a href="vs-joola-perseus-pro-v-vs-selkirk-labs-project-boomstik.html">Boomstik vs JOOLA Perseus Pro V</a>.')
         lst(f"Best {brand} paddles", f"best-{slugb}-paddles.html", intro, items, listed)
+    # Overall "Best Pickleball Paddles 2026" hub (/best-pickleball-paddles, tracked keyword K01). Added 2026-12-17.
+    # One pick per category. Every pick must be in our database AND on the site's own list for that category, and every
+    # independent-review note must match the reviewer's own label (sources read 2026-12-17, listed under Sources).
+    # Specs come from paddles.json; prices and check dates from price_history.json. Not a playtest or a scored ranking.
+    BPP_CHECKED = "2026-12-17"
+    BPP_PBE = "https://pickleballeffect.com/hot-list/"
+    BPP_PH = "https://www.pickleheads.com/pickleball-gear/pickleball-paddles"
+    BPP_PBC = "https://pickleballcentral.com/blog/best-pickleball-paddles/"
+    BPP_USAP = "https://equipment.usapickleball.org/paddle-list/"
+    bpp_lists = {fn: [p for p in PP if any(f == fn for f, _t in on_list.get(id(p), []))] for fn in
+                 ("best-paddles-for-beginners.html", "best-paddles-for-control.html", "best-paddles-for-power.html",
+                  "best-paddles-for-tennis-players.html")}
+    def bpp_on(fn, model):
+        return any(p["model"] == model for p in bpp_lists.get(fn, []))
+    BPP_PICKS = [
+        # category, list fn, list label, model, why, independent note (html) or ""
+        ("Beginners", "best-paddles-for-beginners.html", "best paddles for beginners", "Pro 1",
+         "On our beginner shortlist, which keeps paddles at $200 or less with a 16mm core option or a wider or hybrid face. Volair describes the Pro 1 as a hybrid shape, offers 14mm and 16mm cores, and says it is USAP-approved.", ""),
+        ("Control", "best-paddles-for-control.html", "best paddles for control", "LUXX Control Air (InfiniGrit)",
+         "On our control list, and Selkirk markets it for control (the product page headline reads “Ultimate control”). It has the thickest core in our database, 19mm; thicker cores are generally described as softer.", ""),
+        ("Power", "best-paddles-for-power.html", "best paddles for power", "LABS Project Boomstik",
+         "On our power list, which covers paddles their makers market for power.",
+         f'Pickleball Central names the Boomstik Elongated 16mm its <a href="{BPP_PBC}" target="_blank" rel="noopener">best for power</a> pick (updated October 2026).'),
+        ("Tennis players", "best-paddles-for-tennis-players.html", "best for tennis players", "Perseus Pro V",
+         "On our tennis-player filter, which keeps paddles whose shape field includes elongated and whose core field lists 16mm. JOOLA describes the Perseus Pro V as having an elongated profile.",
+         f'Pickleheads lists the “JOOLA Pro V” as its <a href="{BPP_PH}" target="_blank" rel="noopener">best pro</a> pick and notes that Ben Johns uses the Perseus Pro V (updated November 9, 2026).'),
+        ("Under $100", "guides/best-paddles-under-100.html", "best paddles under $100", "GBX Power Elongated (Gen-3)",
+         "On our under-$100 guide, which only includes paddles whose checked maker price is at or under $100. Gearbox lists an 8.0 oz weight, a 16mm core and an elongated shape.", ""),
+        ("All-court value", "best-paddles-for-control.html", "best paddles for control", "Glider 2026 Hybrid",
+         "On our control list: Luzz describes the Glider 2026 as a paddle for control and lists a hybrid shape and a 16mm core.",
+         f'Pickleball Effect names the “LUZZ Glider 2026” <a href="{BPP_PBE}" target="_blank" rel="noopener">best value</a> on its all-court list and best all-court around $100 on its budget list (Hot List read December 17, 2026).'),
+    ]
+    bpp = []
+    for cat, lfn, llab, model, why, note in BPP_PICKS:
+        p = byname.get(model)
+        if not p: continue
+        if lfn != "guides/best-paddles-under-100.html" and not bpp_on(lfn, model): continue
+        if lfn == "guides/best-paddles-under-100.html" and not (p["currency"] == "USD" and cur(p) <= 100): continue
+        bpp.append((cat, lfn, llab, p, why, note))
+    def bpp_specs(p):
+        bits = []
+        if p.get("weight"): bits.append(f'weight {p["weight"]}')
+        if p.get("core"): bits.append(f'core {p["core"]}')
+        if p.get("shape"): bits.append(f'shape {p["shape"]}')
+        return f'{p["brand"]} lists ' + ", ".join(bits) + "." if bits else f'{p["brand"]} does not publish weight, core or shape.'
+    bpp_cards = "".join(
+        f'<div class="card"><h3>{e(cat)}: <a href="{slug(p)}">{e(p["brand"])} {e(p["model"])}</a></h3>'
+        f'<p>{e(why)}</p><p class="meta">{e(bpp_specs(p))}</p>' + (f'<p class="meta">{note}</p>' if note else "")
+        + f'<p class="meta">Full list: <a href="{lfn}">{e(llab)}</a> · Code page: <a href="discount-codes/{re.sub(r"[^a-z0-9]+", "-", p["brand"].lower()).strip("-")}.html">{e(p["brand"])} discount codes</a></p></div>'
+        for cat, lfn, llab, p, why, note in bpp)
+    bpp_ps = [p for _c, _f, _l, p, _w, _n in bpp]
+    bpp_upd = D("price_history.json").get("updated", "")
+    bpp_cats = [
+        ("best-paddles-for-beginners.html", "Best paddles for beginners", "Spec shortlist: $200 or less, plus a 16mm core option or a wider or hybrid face."),
+        ("best-paddles-for-control.html", "Best paddles for control", "Paddles their makers market for control, plus 16mm+ hybrids."),
+        ("best-paddles-for-power.html", "Best paddles for power", "Paddles their makers market for power."),
+        ("best-paddles-for-tennis-players.html", "Best for tennis players", "Elongated shape and a 16mm core option."),
+        ("guides/best-paddles-under-100.html", "Best paddles under $100", "Only paddles whose checked maker price is at or under $100."),
+        ("best-elongated-paddles.html", "Best elongated paddles", "Every paddle whose shape field includes elongated."),
+        ("best-16mm-paddles.html", "Best 16mm paddles", "Every paddle whose core field lists 16mm."),
+        ("best-full-foam-paddles.html", "Best full foam paddles", "Paddles whose makers describe the core itself as foam."),
+        ("pro-paddles.html", "What paddle do the pros use?", "Paddles listed on official PPA Tour player profiles."),
+        ("paddle-quiz.html", "Paddle quiz", "Three questions, three spec-matched picks."),
+        ("compare.html", "Compare paddles", "Head-to-head spec pages and every best-of list."),
+        ("paddles.html", "Paddle database", "Every paddle we track, with maker specs and latest checked price."),
+    ]
+    bpp_faq = [
+        ("What is the best pickleball paddle in 2026?",
+         "There isn't one best paddle for everyone. Independent reviewers split their 2026 lists by playing style, and so do we. This page gives one pick per category from our own lists: beginners, control, power, tennis players, under $100 and all-court value. Start with the category that fits how you play."),
+        ("How did DropThePickle choose these picks?",
+         "Each pick is a paddle in our database that is already on our own list for that category. The specs shown are the maker's published weight, core and shape, and prices are the maker's own price from our latest check, with the check date. Where an independent reviewer labels the same paddle, we say so and link the review. We have not playtested these paddles and we do not give scores."),
+        ("Where do the prices on this page come from?",
+         "From each maker's own website, checked by us and dated in the table. Prices change, and some paddles are on sale, so confirm the price at checkout. Brand discount codes are on our discount codes pages."),
+        ("Is a more expensive paddle always better?",
+         "Not necessarily. Pickleball Effect says price doesn't guarantee better performance, and some of its Hot List winners cost less than other paddles. Pick the shape, core and weight that fit your game and budget."),
+        ("Do I need a USA Pickleball approved paddle?",
+         "For USA Pickleball sanctioned tournaments, check the exact model on the official USA Pickleball approved paddle list before you buy or play. Approval is per model, so check the version you plan to use."),
+        ("Which paddle database is this based on?",
+         "Our paddle database, a short list of major-brand models with specs copied from each maker. It is not a catalog of every paddle on the market, so a paddle missing here is not a judgment on it."),
+    ]
+    bpp_faq_html = '<h2>Best pickleball paddles FAQ</h2>' + "".join(f'<details class="faq"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in bpp_faq)
+    bpp_sources = [
+        ("Pickleball Effect: The Best Pickleball Paddles of 2026 (Hot List)", BPP_PBE, "lab and on-court tested; LUZZ Glider 2026 best value all-court; read " + BPP_CHECKED),
+        ("Pickleheads: Best pickleball paddles in 2026", BPP_PH, "JOOLA Pro V best pro pick; updated November 9, 2026; read " + BPP_CHECKED),
+        ("Pickleball Central: Best Pickleball Paddles of 2026", BPP_PBC, "Boomstik best for power; updated October 2026; read " + BPP_CHECKED),
+        ("USA Pickleball: Approved Paddle List", BPP_USAP, "official list of USA Pickleball approved paddles; read " + BPP_CHECKED),
+    ] + [(f'{p["brand"]} {p["model"]}: maker spec page', p["source_url"], "weight, core and shape") for p in bpp_ps if p.get("source_url")]
+    bpp_src_html = '<h2>Sources</h2><ul class="ll">' + "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a> — {e(n)}</li>' for t, u, n in bpp_sources) + '</ul>'
+    bpp_title = "Best Pickleball Paddles 2026 by Category"
+    bpp_desc = "Best pickleball paddles 2026 by category: picks for beginners, control, power, tennis players and under $100, with maker specs and dated prices."
+    bpp_body = (
+        f'<h1>Best Pickleball Paddles 2026</h1>{DISC}'
+        '<p>There is no single best pickleball paddle for 2026. The right one depends on your level, your budget and whether you want control, power or a mix. '
+        f'This hub gives one pick for each kind of player, chosen from the paddles in our database and our own category lists, with the maker\'s published specs. Below the picks you can jump to the full list for your category. DropThePickle has not playtested these paddles, and this is not a scored ranking.</p>'
+        f'{own_codes.volair_link(OWN, "Looking at a Volair paddle?")}'
+        f'<p class="meta">Specs come from each maker\'s own product page. {price_checked(bpp_upd, fmt, e, label="Maker prices last checked")}</p>'
+        f'<h2>Our picks by category</h2><div class="grid">{bpp_cards}</div>'
+        + spec_table(bpp_ps, "Maker specs and latest checked maker price for each category pick. Not a playtest.") +
+        '<h2>Browse by category</h2><ul class="ll">' + "".join(f'<li><a href="{f}">{e(t)}</a>: {e(d)}</li>' for f, t, d in bpp_cats) + '</ul>'
+        '<h2>How we pick</h2><p>Every pick on this page is a paddle in our database that already appears on our own list for that category, such as the beginner shortlist, the control list or the under-$100 guide. '
+        'Those lists are spec filters built from the makers\' published weight, core thickness and shape, and from our dated checks of each maker\'s price. '
+        f'Where an independent reviewer gives the same paddle a category label, we note it and link the source: <a href="{BPP_PBE}" target="_blank" rel="noopener">Pickleball Effect\'s Hot List</a>, <a href="{BPP_PH}" target="_blank" rel="noopener">Pickleheads\' best paddles of 2026</a> and <a href="{BPP_PBC}" target="_blank" rel="noopener">Pickleball Central\'s best paddles of 2026</a>, all read on December 17, 2026. '
+        'We do not copy their scores, and we do not claim to have tested any paddle ourselves. New to paddle specs? Read <a href="guides/how-to-choose-a-paddle.html">how to choose a paddle</a>.</p>'
+        '<h2>Before you buy</h2><p>Check <a href="/discount-codes">pickleball discount codes</a> and <a href="deals.html">current paddle deals</a> before you pay full price. '
+        'Playing sanctioned events? See <a href="guides/usap-approved-paddles.html">USA Pickleball approved paddles</a>. '
+        'Still deciding? Take the <a href="paddle-quiz.html">paddle quiz</a> or put two paddles side by side on <a href="compare.html">compare paddles</a>.</p>'
+        + bpp_faq_html + bpp_src_html
+    )
+    bpp_schema = [item_list(bpp_ps, "Best pickleball paddles 2026: picks by category"),
+                  {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in bpp_faq]}]
+    page("best-pickleball-paddles.html", bpp_title, bpp_body, bpp_desc,
+         fresh={"desc": bpp_desc, "picks": [(c, p["brand"], p["model"]) for c, _f, _l, p, _w, _n in bpp], "rows": [fresh_p(p) for p in bpp_ps], "faq": bpp_faq},
+         schema=bpp_schema)
+    list_links.insert(0, ("best-pickleball-paddles.html", bpp_title))
+    for p in bpp_ps: on_list.setdefault(id(p), []).append(("best-pickleball-paddles.html", bpp_title))
     for write in detail_pages: write()  # paddle detail pages, now that every best-of list is known
     # hub
     cmp_table = spec_table(sorted(PP, key=lambda p: (p["brand"].lower(), p["model"].lower())), "Every paddle in this database: maker price, check date, and published specs. Not a playtest.")
