@@ -38,6 +38,7 @@ GUIDES = [
     ("guides/is-my-paddle-dead.html", "Is my paddle dead? Core crush signs"),
     ("guides/pickleball-rules-cheat-sheet-2026.html", "Pickleball rules cheat sheet 2026"),
     ("guides/how-to-read-dupr-ratings.html", "How to read DUPR ratings"),
+    ("guides/pickleball-skill-levels.html", "Pickleball skill levels"),
     ("guides/pickleball-paddles-under-30.html", "Pickleball paddles under $30"),
     ("guides/six-zero-paddle-review.html", "Six Zero paddle lineup and prices"),
     ("guides/indoor-vs-outdoor-pickleball-balls.html", "Indoor vs outdoor pickleball balls"),
@@ -3504,6 +3505,89 @@ def make(page, e, fmt, PP, cur, ph):
          "The full 2027 Major League Pickleball schedule: all 15 events from the May 20 Mesa opener to the Aug 27–29 NYC Finals, venues, host teams and ticket dates.",
          fresh={"checked": M27_CHECKED, "faq": m27_faq},
          schema=[m27_faq_ld, m27_events_ld])
+
+    # ----- Pickleball skill levels (Dec 17, 2026) -----
+    # Growth-approved target "pickleball skill levels / what is a 3.5 pickleball player" (approved 2026-12-17).
+    # Every level description paraphrases USA Pickleball's Skill Level page and its 2.5 to 5.0 assessment sheets,
+    # read on SL_CHECKED. The DUPR facts link to our own DUPR guide. No mapping between skill levels and DUPR is claimed.
+    SL_CHECKED = "2026-12-17"
+    sl_checked = _dt.date.fromisoformat(SL_CHECKED).strftime("%B %-d, %Y")
+    SL_USAP = "https://usapickleball.org/skill-level/"
+    SL_ROWS = [
+        ("1.0", "The Rookies", "New to pickleball", "Little or no court experience. Leans heavily on instructions and the rules while learning the basics."),
+        ("2.0 and 2.5", "The Kitchen Cruisers", "Beginner (2.5)", "Can sustain a short rally with players of equal ability and keep score. Hits medium-paced shots with little direction, avoids the backhand, and makes frequent unforced errors."),
+        ("3.0", "The Dinkers", "Advanced beginner", "Gets most serves and returns in play, with limited control of depth. Sustains medium-length dink rallies, is developing the third shot drop, and moves up to the kitchen when there's a chance."),
+        ("3.5", "The Dinkers", "Intermediate", "Places most serves and returns with varying depth and speed. Mixes soft shots with power shots, is starting to understand the block and reset volley, moves as a team with a partner and understands stacking."),
+        ("4.0", "The Smashers", "Advanced intermediate", "Consistent forehand and backhand with pace and depth. Dinks with offensive intent, blocks hard volleys into the kitchen, hits overheads as put-aways, and is starting to use the ATP, erne, resets and counter-attacks."),
+        ("4.5", "The Smashers", "Advanced", "Has mastered the dink and drop, drops and drives from both sides, turns defense into offense and uses deception. Rarely makes unforced errors."),
+        ("5.0", "The Aces", "Expert", "A top caliber player whose performance and tournament wins speak for their ability."),
+        ("5.5+", "The Aces", "Expert pro", "Skilled in all parts of the game and consistently executes advanced shots under pressure."),
+    ]
+    sl_rows = "".join(f'<tr><th scope="row">{e(lv)}</th><td data-label="Group">{e(gp)}</td><td data-label="Label">{e(lb)}</td><td data-label="What it looks like">{e(tx)}</td></tr>' for lv, gp, lb, tx in SL_ROWS)
+    sl_faq = [
+        ("What are the pickleball skill levels?",
+         "USA Pickleball's scale, first set up in 2005, runs from 1.0 to 5.5+. It labels 2.5 as beginner, 3.0 as advanced beginner, 3.5 as intermediate, 4.0 as advanced intermediate, 4.5 as advanced, 5.0 as expert and 5.5+ as expert pro. Each level describes the shots and strategy a player can execute consistently."),
+        ("What is a 3.5 pickleball player?",
+         "USA Pickleball labels 3.5 as intermediate. Its 3.5 sheet describes a player who places most serves and returns with varying depth and speed, is developing patience at the kitchen and learning which balls are attackable, is starting to understand the block and reset volley, and moves as a team with a partner."),
+        ("What makes someone a 4.0 pickleball player?",
+         "On USA Pickleball's 4.0 sheet, the big changes are consistency and intent: dinks placed with offensive purpose, third shots that are hard to attack, hard volleys blocked back into the kitchen, overheads as put-aways, good footwork, and limited unforced errors. A 4.0 is also starting to use the ATP, erne, resets and counter-attacks."),
+        ("Is a skill level the same as a DUPR rating?",
+         "No. USA Pickleball says a skill level is based on what you can consistently do on court, while ratings and rankings are based on match results. DUPR is a results-based rating from 2.000 to 8.000. The numbers look similar, but a 3.5 skill level and a 3.500 DUPR are not guaranteed to match."),
+        ("What level is a beginner in pickleball?",
+         "On USA Pickleball's scale, a brand-new player is a 1.0, 2.0 and 2.5 are the Kitchen Cruisers, and 2.5 is labeled beginner. 3.0 is advanced beginner."),
+        ("How do I find out my pickleball skill level?",
+         "USA Pickleball has a free Player Skill Level Self Assessment on its skill level page. It has 12 questions and takes 3 to 5 minutes. Read the assessment sheets honestly, or ask a coach or a league organizer to watch you play."),
+    ]
+    sl_faq_html, sl_faq_ld = faq(sl_faq)
+    skill = f'''<h1>Pickleball skill levels explained: 1.0 to 5.5+ and what a 3.5 looks like</h1>
+<p class="meta">Level names and descriptions are from <a href="{SL_USAP}" target="_blank" rel="noopener">USA Pickleball's skill level page</a> and its assessment sheets, read {sl_checked}. We paraphrase them here. This is not an official rating.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>The scale:</b> USA Pickleball set up the first nationwide skill level scale in 2005. It runs from 1.0 to 5.5+.</li>
+<li><b>Labels:</b> 2.5 beginner, 3.0 advanced beginner, 3.5 intermediate, 4.0 advanced intermediate, 4.5 advanced, 5.0 expert, 5.5+ expert pro.</li>
+<li><b>What it measures:</b> the shots and strategy you can execute consistently, not your match results.</li>
+<li><b>Not DUPR:</b> a <a href="how-to-read-dupr-ratings.html">DUPR rating</a> comes from match results, so the two numbers can differ.</li>
+</ul>
+<h2>Pickleball skill levels chart</h2>
+<p>USA Pickleball groups its levels into five named groups and publishes an assessment sheet for each level from 2.5 to 5.0. This chart sums up each one:</p>
+<div class="tbl"><table><thead><tr><th>Level</th><th>Group</th><th>USA Pickleball label</th><th>What it looks like</th></tr></thead><tbody>{sl_rows}</tbody></table></div>
+<p>USA Pickleball compares skill levels to a golf handicap: a way to know where you stand, find fair games and see what to work on next. It says the definitions are not official ratings.</p>
+<h2>What is a 3.5 pickleball player?</h2>
+<p>3.5 is the level USA Pickleball calls intermediate, and it's where a lot of rec players sit. Its 3.5 sheet describes a player who:</p>
+<ul>
+<li>Hits forehands consistently with depth and control, and has moderate success with the backhand.</li>
+<li>Places a high majority of serves and returns, with varying depth and speed.</li>
+<li>Dinks with more consistency, is developing patience and is beginning to understand which balls are attackable.</li>
+<li>Mixes soft third shots with power shots, though the results are still inconsistent.</li>
+<li>Volleys a variety of shots and is starting to understand the block and <a href="pickleball-reset.html">reset</a> volley.</li>
+<li>Moves as a team with a partner, understands <a href="pickleball-stacking.html">stacking</a>, and is starting to spot an opponent's weaknesses and plan around them.</li>
+</ul>
+<p>The sheet also says a 3.5 has a moderate number of unforced errors per game and is beginning to seek out more competitive play.</p>
+<h2>3.0 vs 3.5 vs 4.0: what changes</h2>
+<ul>
+<li><b>3.0 to 3.5:</b> the serve and return go from "in play" to placed. The <a href="third-shot-drop.html">third shot drop</a> goes from developing to a real choice, mixed with drives. Dinks get more patient.</li>
+<li><b>3.5 to 4.0:</b> consistency becomes the weapon. A 4.0 dinks with offensive intent, blocks hard volleys back into the kitchen, hits overheads as put-aways and has limited unforced errors. The sheet also mentions the ATP, the <a href="pickleball-erne.html">erne</a>, resets and counter-attacks.</li>
+<li><b>4.0 to 4.5:</b> a 4.5 has mastered the dink and drop, can drop and drive from both sides, turns defensive shots into offense, uses deception, and rarely makes unforced errors.</li>
+</ul>
+<h2>Skill level vs DUPR rating</h2>
+<p>USA Pickleball separates the two ideas. A skill level is based on the knowledge and shots you can show. Ratings and rankings are based on match results. <a href="how-to-read-dupr-ratings.html">DUPR</a> is a results-based rating on a 2.000 to 8.000 scale, and our DUPR guide notes that 53% of active DUPR doubles players are somewhere in the 3s. The numbers use the same range, but they measure different things, so don't assume a 3.5 skill level equals a 3.500 DUPR. When a league, clinic or tournament asks for your level, ask which one it means.</p>
+<h2>How to find your level</h2>
+<ol>
+<li><b>Take the self assessment.</b> <a href="{SL_USAP}" target="_blank" rel="noopener">USA Pickleball's Player Skill Level Self Assessment</a> has 12 questions and takes 3 to 5 minutes.</li>
+<li><b>Read the sheet for your level and the one above.</b> Be honest about consistency. The sheets describe what you do most of the time, not your best shot of the day.</li>
+<li><b>Play rated matches.</b> If you want a results-based number too, see <a href="how-to-read-dupr-ratings.html">how DUPR ratings work</a>.</li>
+</ol>
+<h2>How to move up a level</h2>
+<p>The assessment sheets double as a practice list. Pick the skills on the next level's sheet and work on them: <a href="how-to-dink.html">dinking</a>, the <a href="third-shot-drop.html">third shot drop</a>, the <a href="pickleball-return-of-serve.html">return of serve</a>, the <a href="pickleball-reset.html">reset</a> and your <a href="pickleball-split-step.html">split step</a>. Our <a href="pickleball-drills.html">pickleball drills</a> guide has partner and solo drills for most of them, and the <a href="pickleball-doubles-strategy.html">doubles strategy</a> guide covers moving as a team.</p>
+<p>Paddle shopping? New players can start with the <a href="../best-paddles-for-beginners.html">beginner paddle shortlist</a> or the <a href="../paddle-quiz.html">paddle quiz</a>.</p>
+{money_links()}
+{sl_faq_html}
+{sources([("USA Pickleball: Determining pickleball skill levels for every player", SL_USAP, f"2005 scale, five groups, level labels, 2.5 to 5.0 assessment sheets, 12-question self assessment, read {sl_checked}")])}
+{more("guides/pickleball-skill-levels.html")}'''
+    page("guides/pickleball-skill-levels.html", "Pickleball Skill Levels Explained: 2.0 to 5.0+ (USA Pickleball)", skill,
+         "Pickleball skill levels explained: USA Pickleball's 1.0 to 5.5+ scale, what a 3.0, 3.5, 4.0 and 4.5 player can do, and how skill levels differ from DUPR.",
+         fresh={"checked": SL_CHECKED, "rows": SL_ROWS, "faq": sl_faq},
+         schema=[sl_faq_ld])
 
     # ----- How to watch pro pickleball (Oct 29, 2026) -----
     # Every fact below was read on the linked official page on WT_CHECKED. Broadcast windows move; no invented times.
