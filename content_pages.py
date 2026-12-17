@@ -29,6 +29,7 @@ GUIDES = [
     ("guides/how-to-choose-a-paddle.html", "How to choose a paddle"),
     ("guides/best-paddles-under-100.html", "Best paddles under $100"),
     ("guides/pickleball-rules-for-beginners.html", "Pickleball rules for beginners"),
+    ("guides/pickleball-terms.html", "Pickleball terms glossary"),
     ("guides/how-to-dink.html", "How to dink"),
     ("guides/paddle-weight-and-core.html", "Paddle weight and core"),
     ("guides/14mm-vs-16mm-pickleball-paddles.html", "14mm vs 16mm pickleball paddles"),
@@ -3695,6 +3696,126 @@ def make(page, e, fmt, PP, cur, ph):
          "A 5 to 10 minute pickleball warm-up: light cardio, dynamic leg and arm moves, a dinking ramp-up, then volleys and drops. Save static stretches for after.",
          fresh={"checked": WU_CHECKED, "steps": WU_STEPS, "faq": wu_faq},
          schema=[wu_faq_ld])
+
+    # ----- Pickleball terms glossary (Dec 17, 2026) -----
+    # Growth-approved target "pickleball terms / glossary" (approved 2026-12-17). Definitions paraphrase Pickleball.com's
+    # A-Z glossary and Bounce's slang guide (June 20, 2026), both read on TM_CHECKED. Where they disagree (Bert, golden
+    # pickle) we say so. Rule terms link to our rule guides, which cite the 2026 USA Pickleball rulebook.
+    TM_CHECKED = "2026-12-17"
+    tm_checked = _dt.date.fromisoformat(TM_CHECKED).strftime("%B %-d, %Y")
+    TM_PBC = "https://pickleball.com/docs/en/article/pickleball-glossary-complete-az-guide-to-pickleball-terms.html"
+    TM_BOUNCE = "https://www.bounce.game/blog/pickleball-slang-terms"
+    # (term, meaning, related guide or "")
+    TM_GROUPS = [
+        ("Court terms", [
+            ("Kitchen", "The informal name for the non-volley zone, the 7-foot area on each side of the net. You can stand in it, but you can't volley while touching it.", "pickleball-kitchen-rules.html"),
+            ("Non-volley zone (NVZ)", "The official name for the kitchen. Coaches and rule-minded players say NVZ.", "pickleball-kitchen-rules.html"),
+            ("Kitchen line", "The line at the front edge of the non-volley zone. Controlling it is a main goal in doubles.", "pickleball-doubles-strategy.html"),
+            ("Centerline", "The line that splits each service area into left and right service boxes.", "pickleball-court-dimensions.html"),
+            ("No man's land", "The area between the baseline and the kitchen line, also called the transition zone. You pass through it rather than stay in it.", "pickleball-reset.html"),
+            ("T-zone", "Where the centerline meets the kitchen line. A ball there can split two players' coverage.", ""),
+        ]),
+        ("Rules and scoring terms", [
+            ("Two-bounce rule", "After the serve, the ball must bounce once on each side before either team can volley. Also called the double bounce rule.", "pickleball-rules-for-beginners.html"),
+            ("Volley", "Any shot hit out of the air before it bounces.", "pickleball-kitchen-rules.html"),
+            ("Fault", "A rule violation that ends the rally.", "pickleball-rules-for-beginners.html"),
+            ("Side out", "When the serve passes to the other team. In traditional scoring, only the serving team can score.", "how-to-keep-score-in-pickleball.html"),
+            ("Zero-zero-two (0-0-2)", "The score call that starts a doubles game in traditional scoring, because the first server of the game is treated as the second server.", "how-to-keep-score-in-pickleball.html"),
+            ("Rally scoring", "A format where every rally wins a point, whoever served.", "how-to-keep-score-in-pickleball.html"),
+            ("Let", "A replay. Pickleball.com notes that service lets were eliminated in 2021, so a serve that clips the net and lands in is played.", "how-to-serve-in-pickleball.html"),
+            ("Hinder", "Outside interference, like a ball rolling onto the court, that stops a legitimate shot, so the rally can be replayed.", ""),
+            ("Volley llama", "A joke name for volleying while standing in the kitchen. The name is silly, but the fault is real.", "pickleball-kitchen-rules.html"),
+            ("DUPR", "Dynamic Universal Pickleball Rating, a results-based rating from 2.000 to 8.000.", "how-to-read-dupr-ratings.html"),
+            ("Skill level", "USA Pickleball's 1.0 to 5.5+ scale, based on the shots and strategy you can execute consistently.", "pickleball-skill-levels.html"),
+        ]),
+        ("Shots", [
+            ("Dink", "A soft, controlled shot from near the kitchen line that lands in your opponent's kitchen.", "how-to-dink.html"),
+            ("Drive", "A hard, fast shot hit with power and pace.", "third-shot-drop.html"),
+            ("Third shot drop", "A soft shot from the baseline that lands in the kitchen, so the serving team can move up to the net.", "third-shot-drop.html"),
+            ("Reset", "A soft defensive shot that takes the pace off a fast ball and gets the rally back to neutral.", "pickleball-reset.html"),
+            ("Lob", "A high, arcing shot over opponents standing at the kitchen line.", "how-to-lob-in-pickleball.html"),
+            ("Overhead (smash)", "A hard shot hit from above your head, usually to put away a high ball or a short lob.", "how-to-smash-in-pickleball.html"),
+            ("Speedup", "A sudden attack during a slow dink exchange.", ""),
+            ("Roll shot", "A low topspin shot that dips after it crosses the net.", ""),
+            ("Punch volley", "A short, firm volley with almost no backswing.", ""),
+            ("Body bag", "A shot aimed straight at an opponent's body to jam them. It's legal.", ""),
+            ("Tweener", "A shot hit between the legs, usually a desperation play when chasing a lob.", ""),
+            ("Falafel", "A weak, dead shot with almost no pace, often from an off-center hit.", ""),
+        ]),
+        ("Named shots", [
+            ("Erne", "A volley hit near the net post after stepping or jumping outside the sideline, so you aren't in the kitchen.", "pickleball-erne.html"),
+            ("Bert", "A variation of the erne. Bounce describes it as an erne hit on your partner's side of the court. Pickleball.com describes it as a variation hit from outside the sideline. Either way, it's riskier than an erne.", "pickleball-erne.html"),
+            ("ATP (around the post)", "A shot hit around the outside of the net post instead of over the net. Because it doesn't cross the net, it has no height limit.", ""),
+            ("Nasty Nelson", "A serve that hits the receiver's partner. Bounce notes it's legal under the rules, if irritating.", ""),
+            ("Chainsaw serve", "A spin serve that used an exaggerated spinning motion on the ball before contact. It's now banned.", "how-to-serve-in-pickleball.html"),
+        ]),
+        ("Doubles and player terms", [
+            ("Stacking", "A positioning strategy that keeps each player on their preferred side, whatever the score rotation says.", "pickleball-stacking.html"),
+            ("Poaching", "Crossing into your partner's half to intercept a ball.", "pickleball-doubles-strategy.html"),
+            ("Shake-n-Bake", "A two-player play: one partner drives the third shot and the other crashes forward to finish.", ""),
+            ("Split step", "A small hop that lands you balanced just as your opponent hits.", "pickleball-split-step.html"),
+            ("Firefight", "A fast volley exchange at the kitchen line.", ""),
+            ("Banger", "A player who relies on hard drives and smashes instead of a soft, patient game.", ""),
+            ("Dinker", "A player who wins with soft, patient kitchen play.", ""),
+            ("Skinny singles", "Singles played on half the court width, often as a drill.", "pickleball-drills.html"),
+        ]),
+        ("Slang for the score", [
+            ("Pickled", "Losing a game 11-0 without scoring a point.", ""),
+            ("Pickle", "Slang for a shutout, winning a game 11-0.", ""),
+            ("Golden pickle", "An 11-0 win. Bounce uses it for an 11-0 win where the first server never loses serve. Pickleball.com uses it for any 11-0 win.", ""),
+            ("Pickler", "A pickleball player.", ""),
+        ]),
+    ]
+    tm_n = sum(len(items) for _g, items in TM_GROUPS)
+    def tm_row(t, m, g):
+        more_link = f' <a href="{g}">More →</a>' if g else ""
+        return f'<tr><th scope="row" id="{slug_id(t)}">{e(t)}</th><td data-label="Meaning">{e(m)}{more_link}</td></tr>'
+    def slug_id(t):
+        return "t-" + "".join(ch if ch.isalnum() else "-" for ch in t.lower()).strip("-").replace("--", "-")
+    tm_jump = " · ".join(f'<a href="#g-{i}">{e(g)}</a>' for i, (g, _items) in enumerate(TM_GROUPS, 1))
+    tm_tables = "".join(
+        f'<h2 id="g-{i}">{e(g)}</h2><div class="tbl"><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody>'
+        + "".join(tm_row(t, m, gd) for t, m, gd in sorted(items, key=lambda x: x[0].lower())) + '</tbody></table></div>'
+        for i, (g, items) in enumerate(TM_GROUPS, 1))
+    tm_faq = [
+        ("What does kitchen mean in pickleball?",
+         "The kitchen is the informal name for the non-volley zone, the 7-foot area on each side of the net. You can stand in it, but you can't hit a volley while you're touching it."),
+        ("What is the difference between an erne and a Bert?",
+         "Both are volleys hit from outside the court near the net post. An erne is hit on your own side. Bounce describes a Bert as the same move on your partner's side of the court, which leaves your own side open, so it's riskier."),
+        ("What does it mean to get pickled?",
+         "Getting pickled means losing a game 11-0 without scoring a point. Some players use golden pickle for an 11-0 win where the first server never loses serve, while Pickleball.com uses it for any 11-0 win."),
+        ("What is ATP in pickleball?",
+         "ATP means around the post. It's a shot hit around the outside of the net post instead of over the net, usually when a wide ball pulls you off the court. It doesn't have to clear the net height."),
+        ("What is a falafel in pickleball?",
+         "A falafel is a weak, dead shot with almost no pace, usually from poor or off-center contact."),
+        ("What does side out mean in pickleball?",
+         "Side out is when the serve passes to the other team. In traditional scoring, only the serving team can win points, so a side out stops the other team's run."),
+    ]
+    tm_faq_html, tm_faq_ld = faq(tm_faq)
+    terms = f'''<h1>Pickleball terms: a glossary of slang, shots and rules</h1>
+<p class="meta">{tm_n} terms, with definitions based on <a href="{TM_PBC}" target="_blank" rel="noopener">Pickleball.com's A to Z glossary</a> and <a href="{TM_BOUNCE}" target="_blank" rel="noopener">Bounce's pickleball slang guide</a>, read {tm_checked}. Rule terms link to our guides, which follow the USA Pickleball rulebook.</p>
+<h2>The terms to learn first</h2>
+<ul>
+<li><b>Kitchen (NVZ):</b> the 7-foot zone by the net where you can't volley.</li>
+<li><b>Dink:</b> a soft shot into the kitchen.</li>
+<li><b>Side out:</b> the serve passes to the other team.</li>
+<li><b>Two-bounce rule:</b> the serve and the return must each bounce before anyone volleys.</li>
+<li><b>Third shot drop:</b> the soft shot that lets the serving team get to the net.</li>
+</ul>
+<p>Jump to: {tm_jump}</p>
+{tm_tables}
+<h2>Keep learning</h2>
+<p>New to the game? Start with <a href="pickleball-rules-for-beginners.html">pickleball rules for beginners</a> and <a href="how-to-keep-score-in-pickleball.html">how to keep score</a>, then see where you fit on the <a href="pickleball-skill-levels.html">pickleball skill levels</a> chart.</p>
+{money_links()}
+{tm_faq_html}
+{sources([("Pickleball.com: Pickleball glossary, complete A to Z guide to pickleball terms", TM_PBC, f"court, rule, shot and slang definitions, read {tm_checked}"),
+          ("Bounce: 45 pickleball slang terms explained (June 20, 2026)", TM_BOUNCE, f"slang, named shots, doubles terms, Bert and golden pickle wording, read {tm_checked}")])}
+{more("guides/pickleball-terms.html")}'''
+    page("guides/pickleball-terms.html", "Pickleball Terms: Glossary of Slang, Shots and Rules (A to Z)", terms,
+         "Pickleball terms explained: kitchen, NVZ, dink, erne, Bert, ATP, stacking, third shot drop, falafel, pickled and more, with links to full guides.",
+         fresh={"checked": TM_CHECKED, "groups": TM_GROUPS, "faq": tm_faq},
+         schema=[tm_faq_ld, {"@type": "DefinedTermSet", "name": "Pickleball terms", "hasDefinedTerm": [
+             {"@type": "DefinedTerm", "name": t, "description": m} for _g, items in TM_GROUPS for t, m, _l in items]}])
 
     # ----- How to watch pro pickleball (Oct 29, 2026) -----
     # Every fact below was read on the linked official page on WT_CHECKED. Broadcast windows move; no invented times.
