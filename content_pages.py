@@ -54,6 +54,7 @@ GUIDES = [
     ("guides/third-shot-drop.html", "Third shot drop"),
     ("guides/pickleball-stacking.html", "Pickleball stacking"),
     ("guides/pickleball-doubles-strategy.html", "Pickleball doubles strategy"),
+    ("guides/singles-pickleball-strategy.html", "Singles pickleball strategy"),
     ("guides/pickleball-reset.html", "Pickleball reset shot"),
     ("guides/pickleball-return-of-serve.html", "Pickleball return of serve"),
     ("guides/how-to-serve-in-pickleball.html", "How to serve in pickleball"),
@@ -1774,7 +1775,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li><b>Unit slides.</b> Both partners at the kitchen line; opponents dink to different spots and you both slide toward each ball, keeping about the same gap.</li>
 <li><b>Middle calls.</b> Opponents feed balls between you; the player with the forehand in the middle takes it and says "mine" every time.</li>
 </ul>
-<p>More: <a href="pickleball-drills.html">pickleball drills</a>, <a href="pickleball-kitchen-rules.html">kitchen rules</a> (so your volleys at the line are legal), and the shots that make the plan work: <a href="third-shot-drop.html">third shot drop</a>, <a href="how-to-dink.html">how to dink</a> and <a href="pickleball-reset.html">the reset</a>.</p>
+<p>More: <a href="pickleball-drills.html">pickleball drills</a>, <a href="pickleball-kitchen-rules.html">kitchen rules</a> (so your volleys at the line are legal), and the shots that make the plan work: <a href="third-shot-drop.html">third shot drop</a>, <a href="how-to-dink.html">how to dink</a> and <a href="pickleball-reset.html">the reset</a>. Playing one-on-one instead? See <a href="singles-pickleball-strategy.html">singles pickleball strategy</a>.</p>
 {money_links()}
 {ds_faq_html}
 {sources([("USA Pickleball: Top 7 pickleball doubles strategy tips", DS_USAP_TIPS, f"deep serve and return, kitchen line together, crosscourt dinks, the middle, play to strengths, read {ds_checked}"),
@@ -3816,6 +3817,82 @@ def make(page, e, fmt, PP, cur, ph):
          fresh={"checked": TM_CHECKED, "groups": TM_GROUPS, "faq": tm_faq},
          schema=[tm_faq_ld, {"@type": "DefinedTermSet", "name": "Pickleball terms", "hasDefinedTerm": [
              {"@type": "DefinedTerm", "name": t, "description": m} for _g, items in TM_GROUPS for t, m, _l in items]}])
+
+    # ----- Singles pickleball strategy (Dec 17, 2026) -----
+    # Growth-approved target "singles pickleball strategy" (approved 2026-12-17). Strategy principles and scoring follow
+    # Pickleball.com's singles guide (last updated Nov 17, 2026); serve, return, recovery and passing-shot detail follows
+    # Mint Sport's singles guide (Oct 30, 2026). Both read on SG_CHECKED. Selkirk's singles weight line is the one quoted
+    # on our lightweight list. No paddle picks, prices or stats of our own.
+    SG_CHECKED = "2026-12-17"
+    sg_checked = _dt.date.fromisoformat(SG_CHECKED).strftime("%B %-d, %Y")
+    SG_PBC = "https://pickleball.com/docs/en/article/pickleball-singles-strategy-how-to-win-playing-alone"
+    SG_MINT = "https://mintsport.com/blogs/mintsport/pickleball-singles-strategy"
+    SG_VS = [
+        ("Court to cover", "The whole 20-foot width, alone", "Half the court, shared with a partner"),
+        ("Where you serve from", "Right side when your score is even, left when it's odd", "Set by the score and server rotation"),
+        ("Score call", "Two numbers: your score, then your opponent's", "Three numbers, including server 1 or 2"),
+        ("Kitchen line", "Come in when you have an advantage", "Both players work to get there and stay"),
+        ("Main weapon", "Deep, consistent serves, returns and groundstrokes", "Dinks, resets and patience at the net"),
+        ("Fitness", "A much bigger factor", "Work is shared with a partner"),
+    ]
+    sg_vs = "".join(f'<tr><th scope="row">{e(a)}</th><td data-label="Singles">{e(b)}</td><td data-label="Doubles">{e(c)}</td></tr>' for a, b, c in SG_VS)
+    sg_faq = [
+        ("Should I rush the net in singles pickleball?",
+         "No. Pickleball.com says holding the kitchen line by default works in doubles because your partner covers the rest of the court, but in singles it leaves too much open space behind you. Come forward when you have a clear advantage, like a short ball or an opponent out of position."),
+        ("Which side do I serve from in singles pickleball?",
+         "From the right side when your score is even, including zero, and from the left side when it's odd. There is no second server, so the score is called with two numbers: yours, then your opponent's."),
+        ("What is the most important shot in singles pickleball?",
+         "Pickleball.com calls a deep, consistent serve and return arguably the most valuable shots in singles, because they set up the rest of the point. Consistency pays off more than power there."),
+        ("Where should I stand in singles pickleball?",
+         "Recover toward the center after every shot, usually near the baseline. Pickleball.com says that keeps you the same distance from your opponent's possible targets. Mint Sport adds that the best spot shifts slightly toward the side you just hit to."),
+        ("How do I beat someone who comes to the net in singles?",
+         "Mint Sport suggests low passing shots down the line or at their feet, and a well-placed lob if they crowd the net. Make them cover both sidelines on their own."),
+        ("Does the two-bounce rule apply in singles?",
+         "Yes. The serve must bounce before the receiver plays it, and the return must bounce before the server plays it, the same as in doubles."),
+    ]
+    sg_faq_html, sg_faq_ld = faq(sg_faq)
+    singles = f'''<h1>Singles pickleball strategy: positioning, deep serves and passing shots</h1>
+<p class="meta">Based on <a href="{SG_PBC}" target="_blank" rel="noopener">Pickleball.com's singles strategy guide</a> and <a href="{SG_MINT}" target="_blank" rel="noopener">Mint Sport's singles guide</a>, read {sg_checked}. Singles scoring follows the USA Pickleball rules.</p>
+<h2>The short answer</h2>
+<ul>
+<li><b>Serve and return deep,</b> ideally to your opponent's backhand.</li>
+<li><b>Recover to the center</b> after every shot.</li>
+<li><b>Move your opponent side to side</b> with the full width of the court.</li>
+<li><b>Come to the net only with an advantage,</b> not by default like in doubles.</li>
+<li><b>Play the percentages.</b> Consistency wins more singles points than going for winners.</li>
+</ul>
+<h2>How singles differs from doubles</h2>
+<p>In doubles, the main plan is to get both players to the kitchen line and win with dinks and patience (see our <a href="pickleball-doubles-strategy.html">doubles strategy</a> guide). <a href="{SG_PBC}" target="_blank" rel="noopener">Pickleball.com</a> says the much wider area you cover alone in singles changes that: camping at the kitchen line leaves too much court open behind you, so singles is built on consistent baseline play, smart positioning and picking your moments to attack.</p>
+<div class="tbl"><table><thead><tr><th></th><th>Singles</th><th>Doubles</th></tr></thead><tbody>{sg_vs}</tbody></table></div>
+<p>The court is the same 20 by 44 feet for both (see <a href="pickleball-court-dimensions.html">court dimensions</a>), and the <a href="pickleball-kitchen-rules.html">kitchen rules</a> and two-bounce rule still apply.</p>
+<h2>Serving and scoring in singles</h2>
+<p>You serve from the right side when your score is even and from the left when it's odd. Zero counts as even. With no second server, the score is two numbers, yours first, and when you lose a rally on your serve, the serve goes to your opponent. Full details: <a href="how-to-keep-score-in-pickleball.html">how to keep score in pickleball</a>.</p>
+<h2>Serve deep, return deeper</h2>
+<p>Pickleball.com says deep, high-percentage serves and returns, often to the backhand corner, work better in singles than power or trick shots, because there's no partner to bail you out. Mint Sport explains why depth matters even more than in doubles: a short return gives your opponent the whole open court to hit into. A deep serve keeps the receiver behind the baseline and buys you time for the third shot. After you return, move back toward the center of the baseline instead of staying where you hit. See <a href="how-to-serve-in-pickleball.html">how to serve</a> and the <a href="pickleball-return-of-serve.html">return of serve</a>.</p>
+<h2>Hold the center</h2>
+<p>Recover to a central spot after every shot, near the baseline or, when the point allows, the kitchen line. Pickleball.com says this keeps you the same distance from all of your opponent's likely targets. Mint Sport adds two details: <a href="pickleball-split-step.html">split step</a> as your opponent hits, and shade a little toward the side you just hit to, because that's where their best angle goes.</p>
+<h2>Move your opponent side to side</h2>
+<p>You have one opponent to beat, so make them run. Alternate deep crosscourt shots with shots down the line, and look for the open court when they're pulled wide. Mint Sport also points out that a ball hit behind a player who is running back to the center can win the point, because they have to stop and change direction. Placement matters more than pace.</p>
+<h2>When to come to the net</h2>
+<p>Pickleball.com says to advance to the kitchen line only with a clear advantage, like a short ball you can attack or an opponent out of position. Mint Sport suggests approaching behind a deep shot to a corner. Once you're there, stay central with your paddle up and expect a passing shot or a lob, because you're covering both sidelines yourself.</p>
+<h2>Passing shots, lobs and drops</h2>
+<ul>
+<li><b>When your opponent comes in:</b> hit low passing shots down the line or at their feet. If they crowd the net, a well-placed <a href="how-to-lob-in-pickleball.html">lob</a> pushes them back (Mint Sport).</li>
+<li><b>The third shot:</b> a soft <a href="third-shot-drop.html">third shot drop</a> can still help, and a deep drive that draws a short reply gives you a ball to attack. Use both selectively.</li>
+<li><b>Under pressure:</b> go crosscourt. Mint Sport notes the diagonal is the longest shot on the court, so you have more room for error. Save down-the-line shots for when you're balanced.</li>
+</ul>
+<h2>Fitness and practice</h2>
+<p>Pickleball.com says singles puts a much bigger premium on conditioning than doubles, so expect an adjustment if you're switching over. It suggests practicing deep serves, returns and groundstroke consistency against a wall or with a ball machine. With a partner, try <a href="pickleball-drills.html">Skinny Singles</a> and other drills, and warm up properly first with our <a href="pickleball-warmup.html">pickleball warm-up routine</a>.</p>
+<p>Gear: Selkirk says many players pick a lightweight paddle for doubles and a midweight paddle for singles. That's the maker's guidance, not a rule. Compare weights on our <a href="../best-lightweight-paddles.html">lightweight list</a> and in <a href="paddle-weight-and-core.html">paddle weight and core</a>. For a coach's take, Ryan Morneau's <a href="../creators/ryan-morneau.html">Pickleball Breakdowns</a> has a video on <a href="https://www.youtube.com/watch?v={VIDEOS[0][0]}" target="_blank" rel="noopener">the most important singles shots</a>.</p>
+{money_links()}
+{sg_faq_html}
+{sources([("Pickleball.com: Pickleball singles strategy, how to win one-on-one (last updated November 17, 2026)", SG_PBC, f"singles vs doubles, recover to center, deep serve and return, net timing, percentages, fitness, scoring, practice, read {sg_checked}"),
+          ("Mint Sport: Pickleball singles strategy, serve deep, hold the center (October 30, 2026)", SG_MINT, f"short returns, recovery spot, behind-the-runner shots, approach, passing shots, crosscourt margin, read {sg_checked}")])}
+{more("guides/singles-pickleball-strategy.html")}'''
+    page("guides/singles-pickleball-strategy.html", "Singles Pickleball Strategy: Positioning, Serves and Passing Shots", singles,
+         "Singles pickleball strategy: serve and return deep, recover to the center, move your opponent, pick your moments at the net, and how singles scoring works.",
+         fresh={"checked": SG_CHECKED, "vs": SG_VS, "faq": sg_faq},
+         schema=[sg_faq_ld])
 
     # ----- How to watch pro pickleball (Oct 29, 2026) -----
     # Every fact below was read on the linked official page on WT_CHECKED. Broadcast windows move; no invented times.
