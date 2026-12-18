@@ -144,7 +144,7 @@ def make(page, e, fmt, PP, cur, ph, buy, OWN, item_list, absu):
                 f'<p>Too late to ship? A gift card doesn\'t need to: the CRBN eGift Card is in our <a href="#under-25">under-$25 list</a>.</p>')
     gbody = (f'<h1>Pickleball Gift Guide 2026: Christmas Gifts by Budget</h1>{DISC}'
              f'<p class="meta">Gifts sorted by budget, using only prices we checked on each maker\'s own site. {price_checked(last, fmt, e)} We have not playtested these paddles and this is not a ranking.</p>'
-             f'<p class="meta"><a href="../deals.html"><b>Paddle deals →</b></a> · <a href="../{HOL_FN}"><b>Holiday pickleball deals 2026 →</b></a> · <a href="/discount-codes"><b>Discount codes →</b></a></p>{vcall}'
+             f'<p class="meta"><a class="phl" href="../{HOL_FN}"><b>Holiday pickleball deals 2026 →</b></a></p>{vcall}'
              f'<aside class="holi" aria-label="Christmas delivery"><p><b>Ordering for Christmas?</b> USPS recommends sending by {e(USPS_DATES[0][1])} for Ground Advantage or {e(USPS_DATES[2][1])} for Priority Mail to arrive before December 25 in the lower 48 (<a href="{USPS_URL}" target="_blank" rel="noopener">usps.com</a>, checked {fmt(SHIP_CHECKED)}). Brands need 1 to 3 business days to process first, so order earlier.</p>'
              + (f'<p>Volair: our code {e(vol["code"])} takes {e(vol["discount"])} on Volair paddles at checkout. Some paddles may be excluded (see the note next to them).</p>' if vol else "")
              + f'<a class="holia" href="#christmas-shipping">Brand shipping times →</a><a class="holia" href="/deals">All paddle deals →</a></aside>'

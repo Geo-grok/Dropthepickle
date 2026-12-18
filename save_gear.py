@@ -25,9 +25,10 @@ CSS = (".savegear{background:var(--navy);border-radius:16px;padding:12px;margin:
        ".savegear a.hot{flex-basis:100%;background:var(--neon);color:var(--navy);box-shadow:none}.savegear a.hot small{color:var(--navy)}"
        ".savegear a:hover{background:#1f3360}.savegear a.hot:hover{background:#d6ff4a}"
        ".savegear.sgplus a{flex-basis:120px}.savegear.sgplus a.hot{flex-basis:100%}"
-       ".topwrap .savegear{margin:6px 16px 0}")  # home: line up with the Top 5 cards (16px side margins)
+       ".topwrap .savegear{margin:6px 16px 0}"
+       ".pagehead a.phl{display:inline-flex;align-items:center;min-height:48px}")  # home: line up with the Top 5 cards (16px side margins); .phl = gift guide header holiday-deals link, 48px tap height (Dec 18)
 
-SKIP = {"guides/pickleball-gift-guide-2026.html"}
+SKIP = set()  # Dec 18, 2026: the gift guide (December shopping traffic) now gets the row too; its header links were 20px-tall text
 HOL = "deals/holiday-pickleball-deals-2026.html"
 HOL_AT = '<h2>Is that holiday price a real deal?</h2>'  # first section after the per-brand sale list  # already a shopping page full of these links
 def wants(fn):
@@ -54,7 +55,7 @@ def wants(fn):
 # Tournament-traffic pages (Worlds week) also get gift guide, Black Friday hub and Top 5 buttons.
 # Scoped by filename so event pages (events/*) keep their exact built HTML.
 PLUS = {"buzz.html", "tournaments.html", "guides/how-to-watch-pro-pickleball.html"}
-EARLY = {"tournaments.html", "guides.html"}  # intro paragraphs (tournaments) or an all-card list (guides hub, else the row lands at the very end) push it below the fold at 320px, so put it right after the header
+EARLY = {"tournaments.html", "guides.html", "guides/pickleball-gift-guide-2026.html"}  # gift guide: right under the header, before the Volair code box  # intro paragraphs (tournaments) or an all-card list (guides hub, else the row lands at the very end) push it below the fold at 320px, so put it right after the header
 def html(plus=False):
     brands = len({c.get("brand") for c in _load("discount-codes.json").get("codes", []) if c.get("brand")})
     tracked = len(_load("price-tracker.json").get("rows", []))
