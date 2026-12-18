@@ -31,6 +31,7 @@ GUIDES = [
     ("guides/pickleball-rules-for-beginners.html", "Pickleball rules for beginners"),
     ("guides/pickleball-terms.html", "Pickleball terms glossary"),
     ("guides/how-to-dink.html", "How to dink"),
+    ("guides/how-to-stop-popping-up-pickleball.html", "How to stop popping up the ball"),
     ("guides/paddle-weight-and-core.html", "Paddle weight and core"),
     ("guides/14mm-vs-16mm-pickleball-paddles.html", "14mm vs 16mm pickleball paddles"),
     ("guides/elongated-vs-standard-paddle.html", "Elongated vs standard paddle"),
@@ -434,7 +435,7 @@ def make(page, e, fmt, PP, cur, ph):
 <h2>What to watch</h2>
 <p>Ryan Morneau posted "{e(vtitle)}" on his Pickleball Breakdowns channel on {fmt(vdate)}. It is his clip, embedded here so you can watch the idea from a player who breaks down pro points. More of his recent clips are on the <a href="../creators/ryan-morneau.html">spotlight page</a>.</p>
 {embed(vid, vtitle)}
-<p>To build the habit, run the dink drills in our <a href="pickleball-drills.html">pickleball drills guide</a>, starting with the Down the Link Dink Game. When the other team speeds the ball up, the soft answer is a <a href="pickleball-reset.html">reset shot</a>, the same touch under more pressure.</p>
+<p>To build the habit, run the dink drills in our <a href="pickleball-drills.html">pickleball drills guide</a>, starting with the Down the Link Dink Game. When the other team speeds the ball up, the soft answer is a <a href="pickleball-reset.html">reset shot</a>, the same touch under more pressure. If your dinks keep floating high, see <a href="how-to-stop-popping-up-pickleball.html">how to stop popping up the ball</a> for four targeted drills.</p>
 <h2>The paddle is the smaller part</h2>
 <p>A published light weight is easier to reset in a fast exchange. In our file the lightest listed number is {light[0]:.1f} oz, on the {alink(light[2])}. That is a spec, not a promise that the paddle dinks better. Read <a href="paddle-weight-and-core.html">weight and core</a> before you buy a new face to fix a swing.</p>
 {faq_html}
@@ -1999,7 +2000,7 @@ def make(page, e, fmt, PP, cur, ph):
 <h2>Common reset mistakes</h2>
 <ul>
 <li><b>Death grip.</b> A tight grip makes the ball fly. Relax toward 2 or 3 out of 10.</li>
-<li><b>Hitting on the move.</b> Leaning or moving at contact is how resets pop up. Stop first.</li>
+<li><b>Hitting on the move.</b> Leaning or moving at contact is how resets pop up. Stop first (see <a href="how-to-stop-popping-up-pickleball.html">how to stop popping up the ball</a> for more fixes and drills).</li>
 <li><b>Big swings.</b> Keep it a short block or push, not a stroke.</li>
 <li><b>Standing tall in the mid-court.</b> Get your whole body low, not just the paddle.</li>
 <li><b>Tip-down on wide balls.</b> Turn the face more sideways.</li>
@@ -3893,6 +3894,91 @@ def make(page, e, fmt, PP, cur, ph):
          "Singles pickleball strategy: serve and return deep, recover to the center, move your opponent, pick your moments at the net, and how singles scoring works.",
          fresh={"checked": SG_CHECKED, "vs": SG_VS, "faq": sg_faq},
          schema=[sg_faq_ld])
+
+    # ----- How to stop popping up the ball in pickleball (Dec 18, 2026) -----
+    # Grok Bot Dec 18 morning keyword "how to stop popping up pickleball" / "pickleball pop up drill".
+    # Four dink causes, two dink drills, no-paddle footwork drill and pop-up recovery follow Pickleball.com's
+    # Nov 17, 2026 guide (PPA Tour pro Ava Ignatowich); wrist lock, shoulder swing and wide backhand crossover
+    # follow USA Pickleball (Aug 1, 2024); mid-court reset habits follow The Dink's Jul 4, 2026 breakdown
+    # (Coach Austin Hardy). All three read on PU_CHECKED. No invented prices, codes or stats.
+    PU_CHECKED = "2026-12-18"
+    pu_checked = _dt.date.fromisoformat(PU_CHECKED).strftime("%B %-d, %Y")
+    PU_PBC = "https://pickleball.com/learn/how-to-stop-popping-up-your-dinks-in-pickleball-tips-drills-and-defensive-strategies"
+    PU_USAP = "https://usapickleball.org/blog/tips-on-how-to-not-pop-up-your-dinks/"
+    PU_DINK = "https://www.thedinkpickleball.com/3-pickleball-reset-fixes-that-stop-the-pop-up/"
+    PU_FIXES = [
+        ("Open paddle face", "Scooping underneath with the face tilted up", "Keep a neutral paddle face at contact (Pickleball.com)"),
+        ("Late contact", "Letting the ball get beside or behind your body", "Move your feet behind the ball and meet it out in front (Pickleball.com)"),
+        ("Oversized swing", "Long backswing or follow-through at the kitchen", "Shorten to a compact, controlled push (Pickleball.com)"),
+        ("Wrist flick", "Snapping a small, fast muscle through the shot", "Lock the wrist and lift smoothly from the shoulder (USA Pickleball)"),
+        ("Tight grip on resets", "Squeezing the handle when blocking a fast ball", "Loosen grip pressure and bend your knees to absorb pace (The Dink)"),
+    ]
+    pu_fixes = "".join(f'<tr><th scope="row">{e(a)}</th><td data-label="What happens">{e(b)}</td><td data-label="Fix">{e(c)}</td></tr>' for a, b, c in PU_FIXES)
+    pu_faq = [
+        ("Why do I keep popping up the ball in pickleball?",
+         "Pickleball.com (citing PPA Tour pro Ava Ignatowich) names four main causes at the kitchen line: an open paddle face, late contact behind your body, an oversized swing and too much wrist. Poor footwork often drives all four, because failing to get behind the ball forces you to reach and scoop. On mid-court resets, The Dink notes that a tight grip also floats fast balls back up."),
+        ("How do you fix a popped-up dink?",
+         "Move your feet early so you contact the ball out in front of your body, keep the paddle face neutral instead of tilted toward the sky, shorten your swing, and lock your wrist so the motion comes smoothly from your shoulder (Pickleball.com, USA Pickleball)."),
+        ("What is the best pickleball pop-up drill?",
+         "Pickleball.com recommends two partner drills from Ava Ignatowich: the Dink Freeze Check (pause after every dink to verify your paddle is out in front, your swing is compact and your face is neutral) and the No-Out-of-the-Air Dink Game (both players start at 11; volleying a dink costs a point, letting it bounce and winning the rally gains a point, first to zero loses)."),
+        ("Should you use your wrist when dinking in pickleball?",
+         "No. USA Pickleball explains that the wrist is a small muscle that accelerates quickly, which is one of the most common reasons dinks pop up. Keep your wrist still and drive a compact, smooth motion from your shoulder."),
+        ("What should you do right after you pop up a pickleball?",
+         "Take a quick step back and split step to buy reaction time, get low with a wide base, and drop your paddle lower near your knees or feet so you can absorb the downward attack and reset the ball into the kitchen (Pickleball.com)."),
+        ("Can a different paddle stop me from popping up the ball?",
+         "Technique and footwork fix pop-ups first. Gear is secondary, though a thicker 16mm control-oriented core generally absorbs pace more softly than a thinner 14mm core if your resets are flying long."),
+    ]
+    pu_faq_html, pu_faq_ld = faq(pu_faq)
+    pop_up = f'''<h1>How to stop popping up the ball in pickleball</h1>
+<p class="meta">Fixes for dinks, resets and footwork, plus four drills and what to do after a pop-up. Checked {pu_checked}. Sources: <a href="{PU_PBC}" target="_blank" rel="noopener">Pickleball.com</a>, <a href="{PU_USAP}" target="_blank" rel="noopener">USA Pickleball</a> and <a href="{PU_DINK}" target="_blank" rel="noopener">The Dink</a>.</p>
+<p>Popping the ball up above net height hands your opponents an easy attack and puts you on defense right away. The good news is that pop-ups come from a short list of fixable mechanics — and most of them start with your feet, not your hands.</p>
+<div class="tbl"><table><thead><tr><th>Cause</th><th>What happens</th><th>Fix</th></tr></thead><tbody>{pu_fixes}</tbody></table></div>
+<h2>Four reasons you pop up dinks at the kitchen line</h2>
+<p>In <a href="{PU_PBC}" target="_blank" rel="noopener">Pickleball.com's dinking guide</a> (November 17, 2026), PPA Tour pro Ava Ignatowich points to four habits behind most kitchen-line pop-ups:</p>
+<ul>
+<li><b>Paddle face too open.</b> An upward-facing paddle sends the ball upward. Aim for a neutral paddle face at contact instead of scooping underneath the ball.</li>
+<li><b>Contacting the ball too late.</b> Letting the ball get beside or behind you forces an upward lift just to clear the net. Move your feet to get behind the ball and make contact out in front of your body.</li>
+<li><b>Swing too big.</b> Long swings leave too much room for inconsistent angles in a short space. Keep the kitchen-line motion compact and controlled.</li>
+<li><b>Too much wrist.</b> <a href="{PU_USAP}" target="_blank" rel="noopener">USA Pickleball</a> explains that the wrist is a small muscle that accelerates very quickly — and players overuse it most when stretching wide or hitting behind their body. Lock the wrist still and push smoothly from the shoulder instead.</li>
+</ul>
+<p>For the full stroke and kitchen-line basics, see our <a href="how-to-dink.html">how to dink</a> guide.</p>
+<h2>Footwork: the hidden cause of pop-ups</h2>
+<p>Ignatowich calls poor footwork the underlying cause of most pop-ups: when you do not move behind the ball, you make late contact, open the face and flick your wrist to save it. Stay on your toes at the line so you can keep your shoulder swing compact (USA Pickleball).</p>
+<p>USA Pickleball also flags one common footwork myth: while you normally shuffle at the kitchen, a <b>crossover step</b> (moving your dominant foot over your non-dominant foot) helps on very wide backhand dinks you cannot reach with a shuffle. Never cross over on the forehand side, because it pulls your dominant shoulder back instead of giving you reach.</p>
+<h2>Why mid-court resets and blocks pop up</h2>
+<p>Pop-ups do not happen only on dinks. In the transition zone, fast balls often float up when players tense up. In <a href="{PU_DINK}" target="_blank" rel="noopener">The Dink's reset breakdown</a> (July 4, 2026), Coach Austin Hardy points to three habits that keep resets low:</p>
+<ul>
+<li><b>Loosen your grip pressure.</b> A firm, tense grip rebounds pace back up into an easy putaway; a relaxed hand absorbs speed so the ball dies in the kitchen.</li>
+<li><b>Get low before the ball arrives.</b> Bend your knees early on mid-court balls instead of standing tall and reaching down with just the paddle.</li>
+<li><b>Assume the ball is coming hard.</b> Being ready to reset first is easier than expecting a soft ball and panicking when a drive comes at you.</li>
+</ul>
+<p>See our full <a href="pickleball-reset.html">pickleball reset shot</a> and <a href="third-shot-drop.html">third shot drop</a> guides for transition-zone mechanics.</p>
+<h2>Four drills to stop popping up the ball</h2>
+<ul>
+<li><b>Dink Freeze Check (Pickleball.com).</b> Dink with a partner and briefly freeze your paddle after every shot to check three things: is the paddle out in front of your body, was the swing compact, and is the paddle face neutral after contact? Start slow, then add movement and direction changes.</li>
+<li><b>The No-Out-of-the-Air Dink Game (Pickleball.com).</b> Both players start with 11 points. Taking your opponent's dink out of the air costs you a point; letting the ball bounce and winning the rally gains a point. First player to reach zero loses. It trains patience and keeps dinks low.</li>
+<li><b>No-Paddle Footwork Catch (Pickleball.com).</b> Stand at the kitchen line without a paddle, <a href="pickleball-split-step.html">split step</a>, and have a partner toss balls to different spots. Move your feet to get behind every ball and catch it out in front of your body.</li>
+<li><b>Soft-Hands Reset Feed.</b> Pair the dink drills above with the transition-zone feet-feed drill in our <a href="pickleball-reset.html">reset guide</a> and the kitchen games in <a href="pickleball-drills.html">pickleball drills</a>.</li>
+</ul>
+<h2>How to defend right after you pop one up</h2>
+<p>Even pros pop balls up. Pickleball.com's recovery sequence gives you the best chance to stay in the rally:</p>
+<ol>
+<li><b>Step back and split step</b> the instant you see the ball float, buying extra space and reaction time before your opponent swings.</li>
+<li><b>Get low with a wide base</b> and drop your paddle lower than usual — near your knees or feet rather than at chest height — because the attack is coming downward.</li>
+<li><b>Absorb and reset</b> the smash softly back into the kitchen to neutralize the point.</li>
+</ol>
+<h2>Does your paddle matter?</h2>
+<p>Fix your feet, contact point and grip pressure before blaming gear. That said, if your soft shots still jump off the face, a thicker 16mm control-oriented core typically absorbs pace more predictably than a thinner 14mm build. Compare builds in <a href="14mm-vs-16mm-pickleball-paddles.html">14mm vs 16mm paddles</a>, <a href="paddle-weight-and-core.html">paddle weight and core</a> and our <a href="../best-paddles-for-control.html">best control paddles</a> list.</p>
+{money_links()}
+{pu_faq_html}
+{sources([("Pickleball.com: How to stop popping up your dinks in pickleball (November 17, 2026)", PU_PBC, f"Ava Ignatowich's four causes, Dink Freeze Check, No-Out-of-the-Air Dink Game, no-paddle footwork drill, step-back pop-up defense, read {pu_checked}"),
+          ("USA Pickleball: Tips on how to not pop up your dinks (August 1, 2024)", PU_USAP, f"locking the wrist, shoulder swing, staying on your toes, wide backhand crossover step, read {pu_checked}"),
+          ("The Dink: 3 pickleball reset fixes that stop the pop-up (July 4, 2026)", PU_DINK, f"Austin Hardy's loose grip pressure, bending knees early, expecting pace on resets, read {pu_checked}")])}
+{more("guides/how-to-stop-popping-up-pickleball.html")}'''
+    page("guides/how-to-stop-popping-up-pickleball.html", "How to Stop Popping Up the Ball in Pickleball: Fixes and Drills", pop_up,
+         "How to stop popping up the ball in pickleball: fix open paddle faces, late contact, big swings, wrist flicks and tight grips, plus 4 drills and pop-up defense.",
+         fresh={"checked": PU_CHECKED, "fixes": PU_FIXES, "faq": pu_faq},
+         schema=[pu_faq_ld])
 
     # ----- How to watch pro pickleball (Oct 29, 2026) -----
     # Every fact below was read on the linked official page on WT_CHECKED. Broadcast windows move; no invented times.
