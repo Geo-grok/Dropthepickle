@@ -54,6 +54,11 @@
   "updated": "2026-12-16",
   "v": 3
  },
+ "best-lightweight-paddles.html": {
+  "hash": "c191888f6c8504ced86bf0c82ece053b6ba180eb1558751273a4278b27951340",
+  "updated": "2026-12-18",
+  "v": 3
+ },
  "best-luzz-paddles.html": {
   "hash": "8b2ec2910ca7fec68ecccc0ab746f7cc743960434576a67e563361d845dfc74c",
   "updated": "2026-11-11",
@@ -69,14 +74,24 @@
   "updated": "2026-12-06",
   "v": 3
  },
+ "best-paddles-for-intermediate.html": {
+  "hash": "ea0ea28994c0639922b034a9934ba29d8a0b12a672e494445fd9916c282060a2",
+  "updated": "2026-12-18",
+  "v": 3
+ },
  "best-paddles-for-power.html": {
   "hash": "a5848c44aba1e83026c93915d3f950e8b6e9ece031395c8043d1dfe3cd567aad",
   "updated": "2026-12-10",
   "v": 3
  },
+ "best-paddles-for-spin.html": {
+  "hash": "33faacc8d425d499581a3bb329bb5ff0addcb813eec1c0cb8f93190230624d6f",
+  "updated": "2026-12-18",
+  "v": 3
+ },
  "best-paddles-for-tennis-players.html": {
-  "hash": "b60ee5b79db194972bf6c65df9a229beb988bff68adfbaf1e40a9f4b4433681a",
-  "updated": "2026-12-14",
+  "hash": "57904273600f9ec7e3aaf9dd9141169aa3295353bb9f4535b33f973c8faa69bd",
+  "updated": "2026-12-18",
   "v": 3
  },
  "best-paddletek-paddles.html": {
@@ -94,54 +109,19 @@
   "updated": "2026-12-03",
   "v": 3
  },
+ "best-widebody-paddles.html": {
+  "hash": "9b123cab61ad598834bd0297ee38864a0b5d773e65ee4fd4385ddcb25b878fe6",
+  "updated": "2026-12-18",
+  "v": 3
+ },
  "buzz.html": {
-  "hash": "82c6154e626574e95d75893d8a12c04241108fba3baed8bde82c3125c81f197a",
-  "updated": "2026-12-17",
-  "v": 3
- },
- "buzz/2026-12-03-also-starting-this-week-ppa-canadas-vancouver-125.html": {
-  "hash": "1eb9cba03c459e9dd56d6fcd6bda5843cfadd37a43e11a908a9052cd1fb0a46d",
-  "updated": "2026-12-04",
-  "v": 3
- },
- "buzz/2026-12-03-app-goes-africa-tanzanite-pickleball-championship-dar-es.html": {
-  "hash": "42cbca3e5cd1fba1c981112d35f6bfcb7bd00381f34358a9365599ec5a2a1f63",
-  "updated": "2026-12-04",
-  "v": 3
- },
- "buzz/2026-12-03-app-tour-championships-start-today-camron-stewart-top.html": {
-  "hash": "cedc6b5b7c50fa623ba4ade34b54f0076a37ce8855d30d0c6fce5990290f4e19",
-  "updated": "2026-12-04",
-  "v": 3
- },
- "buzz/2026-12-03-courts-watch-belfast-maine-looks-moving-pickleball-out.html": {
-  "hash": "0ef8f916c63ced5e2e015f1084d10debbdf816f75f2b9cdd37dd11f77be30290",
-  "updated": "2026-12-04",
-  "v": 3
- },
- "buzz/2026-12-03-gear-fridays-aura-pro-tour-out-189-pickleball.html": {
-  "hash": "21e1e1afc840595db612384fbc51157f6426c33b6c283736e6706fd85dad7f9e",
-  "updated": "2026-12-04",
-  "v": 3
- },
- "buzz/2026-12-03-ipl-champions-kolkata-knight-riders-launch-knight-play.html": {
-  "hash": "7a7db88e2d703b471e37c23270e65d9b35d0803917542d8b4c56cc8fc45c093d",
-  "updated": "2026-12-04",
-  "v": 3
- },
- "buzz/2026-12-03-picklr-bankruptcy-creditors-meeting-held-dec-1-milestone.html": {
-  "hash": "de23201e3cd452ad29f37b0c22f9bb61dd73d895c4d50a54a7dd23a541a6724f",
-  "updated": "2026-12-04",
-  "v": 3
- },
- "buzz/2026-12-03-watch-ppas-new-before-paddle-series-starts-kate.html": {
-  "hash": "7fde7d34ef75acd4323f0b5b5d544680798746d8357398ab17d27ace1ccb216c",
-  "updated": "2026-12-04",
+  "hash": "8f11dc84005653bec2c00178448a1b36734429555cbb97d888e62c239e08a9ad",
+  "updated": "2026-12-18",
   "v": 3
  },
  "buzz/2026-12-04-app-tour-championships-unbeaten-finalist-ammar-wazir-meets.html": {
-  "hash": "e6082b9046e00e1746910e6765ae6a80801c55befe007e3ef159d10c9320d5bd",
-  "updated": "2026-12-04",
+  "hash": "7b3588e463103de92fef71ee280127dd77ac19deca1e013154e0663b00233d78",
+  "updated": "2026-12-18",
   "v": 3
  },
  "buzz/2026-12-04-asia-this-weekend-manny-pacquiaos-mppt-crowns-its.html": {
@@ -210,8 +190,8 @@
   "v": 3
  },
  "buzz/2026-12-05-vancouver-125-top-seeds-matt-burkhardt-madalina-grigoriu.html": {
-  "hash": "7ba40dd32dd440fbb933f358473ae17db2e81006fda0dc207eed81a85571e9cc",
-  "updated": "2026-12-08",
+  "hash": "fa7c5d058ee94d9995aec4077b6895e470e9f03c5e8908e4b535b3ee19dcade6",
+  "updated": "2026-12-18",
   "v": 3
  },
  "buzz/2026-12-05-watch-listen-full-atlantic-cup-replay-munro-bravermans.html": {
@@ -240,8 +220,8 @@
   "v": 3
  },
  "buzz/2026-12-06-vancouver-125-doubles-burkhardt-adds-mens-title-radermacher.html": {
-  "hash": "1f980b75febd6ba546adce0e225cdaeb7ab063ffbe89cdaf5848d8c14938b4f6",
-  "updated": "2026-12-08",
+  "hash": "eb6560df52e5508777562351470d2effb2bf2a9d4bc41c7030c5eb7f819680fb",
+  "updated": "2026-12-18",
   "v": 3
  },
  "buzz/2026-12-06-watch-oshiro-stewarts-gold-medal-moment-randy-blancos.html": {
@@ -614,14 +594,34 @@
   "updated": "2026-12-17",
   "v": 3
  },
+ "buzz/2026-12-18-app-next-under-23-leaderboards-update-tristan-dussault.html": {
+  "hash": "de0067c71bce3d5ec455c5545fc4d49a37458e0e4d73526584421ce324e7474e",
+  "updated": "2026-12-18",
+  "v": 3
+ },
+ "buzz/2026-12-18-ppa-tour-mlp-report-record-2026-numbers-first.html": {
+  "hash": "2b3d063aff67ab96ca526425586a9cd787cbd82877e5637a79c2dc93fa02f63c",
+  "updated": "2026-12-18",
+  "v": 3
+ },
+ "buzz/2026-12-18-ppa-veolia-malibu-showcase-round-16-19-20.html": {
+  "hash": "50035a971edbe6f41542d72bc9486e86c32cbfcf092851395be8f226e6def186",
+  "updated": "2026-12-18",
+  "v": 3
+ },
+ "buzz/2026-12-18-usa-pickleball-global-pickleball-federation-launch-three-year.html": {
+  "hash": "b90b2abaa5f69fccafaed910de88e141e29340ce182b2cca974788d458f80bb6",
+  "updated": "2026-12-18",
+  "v": 3
+ },
  "community.html": {
   "hash": "c5e0093436989dc224d4ee6455aaef5392e2596fdb531da6f76646902b06a5fd",
   "updated": "2026-10-15",
   "v": 3
  },
  "compare.html": {
-  "hash": "4099aa71a060e144c76339bfb39d78079a5d509bd15d3417f68eccb91040a970",
-  "updated": "2026-11-19",
+  "hash": "93c0c659cfd5c2b9053e23f002cd5a21ee5952fa3c663d62db6060424098649e",
+  "updated": "2026-12-18",
   "v": 3
  },
  "creators.html": {
@@ -645,8 +645,8 @@
   "v": 3
  },
  "deals/holiday-pickleball-deals-2026.html": {
-  "hash": "c3ae2b530907a27bb10b1023a06319bc4c4f0cd93a889e49116aa4f04be1ada5",
-  "updated": "2026-12-08",
+  "hash": "48ac13a10b4e3e3a162c605e4caa700256bf0b46f0e3e9a75db9bfd2e248ffe9",
+  "updated": "2026-12-18",
   "v": 3
  },
  "disclosure.html": {
@@ -1305,8 +1305,8 @@
   "v": 3
  },
  "guides.html": {
-  "hash": "8248938122369ad52479389be622ac62c72162aa6da4a7ebda8b0b9c3cc31db9",
-  "updated": "2026-12-17",
+  "hash": "5435f6edf53e3da4ca56b5f0ecc69f144826928e5df148d518c13d47298e277a",
+  "updated": "2026-12-18",
   "v": 3
  },
  "guides/14mm-vs-16mm-pickleball-paddles.html": {
@@ -1324,14 +1324,19 @@
   "updated": "2026-12-05",
   "v": 3
  },
+ "guides/elongated-vs-standard-paddle.html": {
+  "hash": "5c720405a7fd0fecc93f3b291595e73466afb68d1e5a3b786cba70129a762bec",
+  "updated": "2026-12-18",
+  "v": 3
+ },
  "guides/franklin-whip-paddle.html": {
   "hash": "7a7e85434819cb963ece982aff8e2ebabff4c60849606b5b43862031b2feba86",
   "updated": "2026-12-14",
   "v": 3
  },
  "guides/how-to-choose-a-paddle.html": {
-  "hash": "d7331bd0bc38b6e4b1438bd103e8e892d17100b06d97b1a3310fdd981bc7d51c",
-  "updated": "2026-11-03",
+  "hash": "950729fb1e3abadacae10436122e93e9a056e350720ac582200d29433753ae4f",
+  "updated": "2026-12-18",
   "v": 3
  },
  "guides/how-to-choose-pickleball-shoes.html": {
@@ -1355,8 +1360,8 @@
   "v": 3
  },
  "guides/how-to-read-dupr-ratings.html": {
-  "hash": "43d0bb10b4b04d7051a1026b50bfe9a85a558f70e41606cc9164d470f37b3cdb",
-  "updated": "2026-11-07",
+  "hash": "c3f938f5bd8122888cf9951afbbb8c4629874fb325a9b1ebfea3f39d5f9aac92",
+  "updated": "2026-12-18",
   "v": 3
  },
  "guides/how-to-serve-in-pickleball.html": {
@@ -1367,6 +1372,11 @@
  "guides/how-to-smash-in-pickleball.html": {
   "hash": "191939f0cfbd77f1eb025a61c24b4ad9d376969a68653e2adb804909afcf0b27",
   "updated": "2026-12-08",
+  "v": 3
+ },
+ "guides/how-to-stop-popping-up-pickleball.html": {
+  "hash": "d66752193b35c4afe48d9fffafa19d3059f640d2d928533c28daa46d5a636c9d",
+  "updated": "2026-12-18",
   "v": 3
  },
  "guides/how-to-watch-pro-pickleball.html": {
@@ -1425,8 +1435,8 @@
   "v": 3
  },
  "guides/pickleball-grip-size.html": {
-  "hash": "8b225b3501ed94a914944e1101dcdb043a7bdd52557dbb5bf09118a7262910d5",
-  "updated": "2026-11-04",
+  "hash": "939bcbca1484554d36dc97d10fa609a015b662bdc4f7524925608d83e8e4f059",
+  "updated": "2026-12-18",
   "v": 3
  },
  "guides/pickleball-in-cold-weather.html": {
@@ -1464,6 +1474,11 @@
   "updated": "2026-11-07",
   "v": 3
  },
+ "guides/pickleball-skill-levels.html": {
+  "hash": "30bfa79b00972f154eb0bdf64ca07017f013c1ba911c0b9c6af36d688c3bf2b7",
+  "updated": "2026-12-18",
+  "v": 3
+ },
  "guides/pickleball-split-step.html": {
   "hash": "13ac08e15c1e3c184905915b9d77ba65c155aafd5def7ca7b2bc8316d31a8831",
   "updated": "2026-11-17",
@@ -1477,6 +1492,21 @@
  "guides/pickleball-swing-weight.html": {
   "hash": "008027d7f090be3b9ea8b5a04d5ade91f9dfcb1567ae1e8f159671fcd4a2147a",
   "updated": "2026-11-18",
+  "v": 3
+ },
+ "guides/pickleball-terms.html": {
+  "hash": "c6815129a2af5966da6d383611c2e023da364bcb6986dd3c3c3e118153ddc2f6",
+  "updated": "2026-12-18",
+  "v": 3
+ },
+ "guides/pickleball-warmup.html": {
+  "hash": "76b4083164de86f85853df8053ba4991a4810f66e6b1de6277cafeced7cd9386",
+  "updated": "2026-12-18",
+  "v": 3
+ },
+ "guides/singles-pickleball-strategy.html": {
+  "hash": "67ca57c02ecff149531ddae42f8270484927962ea7127d0ac40116a3c3c1f435",
+  "updated": "2026-12-18",
   "v": 3
  },
  "guides/six-zero-paddle-review.html": {
@@ -1500,13 +1530,13 @@
   "v": 3
  },
  "index.html": {
-  "hash": "69082a6aabdf1863368f23cfebf9420ed0d69bf9171f3dbb43312d00a8ad24ab",
-  "updated": "2026-12-17",
+  "hash": "4332b62a5d616cc732815588cf1b751ee2482a8aa4d0e2c095509fe153339227",
+  "updated": "2026-12-18",
   "v": 3
  },
  "news.html": {
-  "hash": "0d78971b16c26e8049c8c7b4210c54a326553c809f20afdddcfc98d14d57bedf",
-  "updated": "2026-12-17",
+  "hash": "fc367b210d746fbf1f035c3b09571fda443bc045e6880b5a148feef6e37ef85f",
+  "updated": "2026-12-18",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
@@ -1765,8 +1795,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "90db8704746dd960dbe3ff691390d9aac19a0d9bb2b7b77d4840daad0a143198",
-  "updated": "2026-12-17",
+  "hash": "5786c1c8f9520261752c098ee2b6277e9e026c3f9cda35867ab4b403a355b0ce",
+  "updated": "2026-12-18",
   "v": 3
  },
  "science.html": {
