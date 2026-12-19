@@ -1,11 +1,139 @@
 {
- "updated": "2026-12-18T06:00-06:00",
- "date": "2026-12-18",
- "source_file": "dtp-newsroom/buzz-2026-12-18.json",
+ "updated": "2026-12-19T06:00-06:00",
+ "date": "2026-12-19",
+ "source_file": "dtp-newsroom/buzz-2026-12-19.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Hong Kong Cannons Win MLP Asia",
  "seo_desc": "PPA Malibu's first week, the PPA/MLP 2027 paddle license rule, Franklin's WHIP paddle and X-44 ball, Hong Kong's MLP Asia title, DUPR's Japan and Rally deals, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "PPA Veolia Malibu Showcase quarterfinals: singles go 8-for-8 chalk while doubles explode with eight upsets, top two men's and mixed seeds fall, and Kiora Kunimoto is the last player alive in three draws",
+   "summary": "Friday's 20 quarterfinals at the Veolia Malibu Showcase at Pepperdine University split sharply down the middle: all eight top-four singles seeds advanced without a single upset, while lower seeds won eight of 12 doubles matches (40% overall), per World Pickleball Magazine and official PPA Tour results. Both No. 1 and No. 2 seeds were knocked out in men's doubles and mixed doubles. In men's doubles, No. 9 Mohaned Alhouni and Rafael Lenhard upset No. 1 CJ Klinger and Will Howells 11-9, 11-6, and No. 8 Rafa Hewett and Luc Pham beat No. 2 Connor Garnett and Max Freeman 6-11, 11-9, 11-5, joining No. 20 qualifiers Will Mackinnon and Alex Emery (4-11, 11-5, 11-2 over Michael Loyd and Luca Mack) and No. 3 Jaume Martinez Vich and Elliott Schupp (9-11, 11-9, 11-4 over John Lucian Goins and Anouar Braham). In mixed doubles, No. 7 Allyce Jones and Garnett rallied past No. 1 Martinez Vich and Layne Sleeth 10-12, 11-7, 11-5, and No. 17 Daria Walczak and Loyd upset No. 2 Augustus Ge and Judit Castillo 11-4, 11-6. Women's doubles saw No. 8 Jalina Ingram and Jaeda Minniefield upset No. 2 Genie Erokhina and Lingwei Kong 11-2, 11-8 and No. 6 Carlota Trevino and Isabella Dunlap beat No. 4 Lauren Stratman and Castillo 11-5, 11-5, while No. 1 Alix Truong and Sleeth dropped only four points (11-1, 11-3). Of the seven players who entered Friday alive in all three draws, only Kiora Kunimoto went 3-0—edging Naomi Nguyen 11-5, 8-11, 11-9 in singles and eliminating Liz Truluck in both women's doubles and mixed before facing Truluck again in Saturday's women's singles semifinal. Semifinal Saturday starts at 12:00 p.m. PT.",
+   "status": "confirmed",
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Malibu day five, top two men's doubles seeds gone ahead of Semifinal Saturday",
+     "url": "https://worldpickleballmagazine.com/ppa-veolia-malibu-showcase-day-five-doubles-upsets-semifinals/"
+    },
+    {
+     "label": "PPA Tour on X: Alhouni and Lenhard upset No. 1 Klinger and Howells 11-9, 11-6",
+     "url": "https://x.com/PPAtour/status/2134153577715150958"
+    },
+    {
+     "label": "PPA Tour on X: Jones and Garnett rally past No. 1 Martinez Vich and Sleeth 10-12, 11-7, 11-5",
+     "url": "https://x.com/PPAtour/status/2134124431240839202"
+    },
+    {
+     "label": "PPA Tour on X: No. 17 Walczak and Loyd upset No. 2 Ge and Castillo 11-4, 11-6",
+     "url": "https://x.com/PPAtour/status/2134095699897692587"
+    },
+    {
+     "label": "PPA Tour on X: Hewett and Pham upset No. 2 Garnett and Freeman 6-11, 11-9, 11-5",
+     "url": "https://x.com/PPAtour/status/2134154341208539141"
+    },
+    {
+     "label": "PPA Tour on X: Kunimoto holds off Nguyen 11-5, 8-11, 11-9 in women's singles quarterfinal",
+     "url": "https://x.com/PPAtour/status/2134044364057759989"
+    }
+   ],
+   "embeds": [
+    "https://x.com/PPAtour/status/2134153577715150958",
+    "https://x.com/PPAtour/status/2134124431240839202",
+    "https://x.com/PPAtour/status/2134095699897692587"
+   ],
+   "social_angle": "Singles went 8-for-8 chalk in Malibu while doubles went nuclear—both No. 1 and No. 2 seeds out in men's and mixed, and Kiora Kunimoto is the last player alive for a Triple Crown. Who takes Saturday?",
+   "tags": [
+    "PPA",
+    "Malibu",
+    "Results",
+    "Upsets"
+   ]
+  },
+  {
+   "title": "PPA Asia 125 Johor Championships: Hong Kong Cannons teammates Hong Kit Wong and Nok Yiu Tang win all four singles and doubles titles and chase twin Triple Crowns",
+   "summary": "Fresh off winning the MLP Asia championship with the Hong Kong Cannons, Hong Kit Wong and Nok Yiu Tang have swept the first four pro divisions at the PPA Asia 125 Johor Championships at ATP Club Pickleball in Masai, Johor Bahru—the final stop of the 2026 PPA Tour Asia calendar (97 pros from 13 countries) before 2027 opens in Bangkok on Jan. 27. On Thursday, Wong defeated Syed Uzair Sufi 12-10, 11-3 for men's singles gold and Tang beat Vietnam's Sophia Phuong Anh Tran 11-3, 12-10 in women's singles. On Friday, Wong and Julian Chow won men's doubles 11-8, 2-11, 11-6 over Jimmy Liong Kai Long and Loh Shi Sheng, while Tang and Kwan Wun Man took women's doubles 11-7, 7-11, 11-2 over Tran and Aline Morales. On Saturday, top seeds Wong and Tang won their first two mixed doubles matches in the 22-team draw to reach the semifinals—where they face Wong's men's doubles gold partner Chow alongside Morales, with finals set for Sunday, Dec. 20.",
+   "status": "confirmed",
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: PPA Asia Johor, Wong and Tang sweep singles and doubles and chase twin Triple Crowns",
+     "url": "https://worldpickleballmagazine.com/ppa-asia-125-johor-2026-wong-tang-triple-crown-mixed-saturday/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Four titles in two days, and now Hong Kit Wong has to beat his own men's doubles gold-medal partner Julian Chow in the mixed semis to keep twin Triple Crowns alive in Johor.",
+   "tags": [
+    "PPA Asia",
+    "Malaysia",
+    "Hong Kong",
+    "Results",
+    "International"
+   ]
+  },
+  {
+   "title": "India's rival pickleball nationals open on the same day: IPA Junior Nationals draws 556 entries in Ahmedabad while AIPA launches its Rs 10 lakh ranking event in Telangana",
+   "summary": "India's pickleball governance split moved onto the courts on Friday, Dec. 18 as two competing national championships opened 1,100 kilometers apart for Dec. 18-20, per World Pickleball Magazine. In Ahmedabad, Gujarat, the Indian Pickleball Association (IPA)—recognized by India's Ministry of Youth Affairs and Sports as the National Sports Federation—opened the IPA Junior Nationals at Dinkers Pickleball Academy with a published 556 entries across U-12, U-14, U-16 and U-18 divisions, a Rs 5 lakh junior purse, Asian Pickleball Association continental ranking status and PWR 2000 points. The same morning in Telangana, the rival All India Pickleball Association (AIPA) and the Telangana Amateur Pickleball Association opened the 8th RYP Pickleball National Ranking Championship (Tier 4, junior/open/senior) featuring a Rs 10 lakh purse, though its opening-day press releases did not disclose an entry count.",
+   "status": "confirmed",
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: 556 entries in Ahmedabad, a rival ranking event in Telangana when India's two nationals collided",
+     "url": "https://worldpickleballmagazine.com/india-rival-pickleball-nationals-ahmedabad-556-entries-telangana-ryp/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Two rival Indian national pickleball championships opened the exact same morning 1,100 km apart—one publishing 556 junior entries, the other touting a Rs 10 lakh purse without an entry count.",
+   "tags": [
+    "India",
+    "International",
+    "Governance",
+    "Juniors"
+   ]
+  },
+  {
+   "title": "Paddle affiliate economics spark a gear-review debate: creator Nico the Lefty cites $20,000/month while unsigned PPA pro Greg Dow says his Volair review sold one paddle",
+   "summary": "A PicklePod episode co-hosted by paddle reviewer Nico Valencia ('Nico the Lefty') and unsigned PPA Tour pro and broadcaster Greg Dow set off a wider industry conversation over how pickleball's gear-review economy actually works, reported by both The Dink and World Pickleball Magazine. Valencia has said he surpassed $20,000 in a single month from paddle affiliate commissions (up from $10,000/month in an April 2026 interview). Curious whether tour-pro credibility translated to sales, Dow requested paddles from 20 brands and filmed a tongue-in-cheek Volair review; Volair shared it to Instagram Stories for roughly 30 minutes before deleting it and declining a collaboration, and Dow's total sales came to one paddle. Both outlets highlighted the gulf between social distribution volume and pro playing credentials in driving affiliate revenue.",
+   "status": "confirmed",
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "label": "The Dink: Think selling paddles online is easy? This PPA pro only sold one",
+     "url": "https://www.thedinkpickleball.com/pickleball-paddle-reviewers-affiliate-money/"
+    },
+    {
+     "label": "World Pickleball Magazine: Nico the Lefty, Greg Dow and pickleball's paddle affiliate economics",
+     "url": "https://worldpickleballmagazine.com/pickleball-paddle-affiliate-economics-nico-the-lefty-greg-dow/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "A social reviewer says he clears $20K/month in paddle affiliate codes while a PPA pro got 20 paddles and sold literally one. Do you trust paddle reviews from pros or YouTubers?",
+   "tags": [
+    "Paddles",
+    "Gear",
+    "Business",
+    "Creators"
+   ]
+  },
+  {
+   "title": "Gear lab data: the 14mm vs. 16mm paddle swing-weight gap has shrunk to one point across 500+ tested paddles—and flipped in Gen 4 full-foam cores",
+   "summary": "Pickleball's long-standing '14mm for hand speed, 16mm for control' rule of thumb no longer matches lab testing, according to a World Pickleball Magazine breakdown of Braydon Unsicker's Pickleball Effect database (513 paddles in its October 2026 comparison and 541 across 59 brands today). Compared with roughly 200 paddles measured in 2024, the average swing-weight gap between 14mm and 16mm models has collapsed from four points to one. In the newest Gen 4 full-foam construction, 16mm paddles actually average a lower swing weight than 14mm models—and manufacturers have largely standardized around thicker cores, with 144 of the 168 Gen 4 paddles in the database built at 16mm.",
+   "status": "confirmed",
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: 14mm vs 16mm, why pickleball's oldest paddle rule no longer matches the lab data",
+     "url": "https://worldpickleballmagazine.com/14mm-vs-16mm-pickleball-paddle-core-thickness-2026-lab-data/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Still telling people 14mm swings faster than 16mm? Across 500+ lab-tested paddles, the swing-weight gap is down to 1 point—and Gen 4 full-foam 16mm paddles actually swing lighter.",
+   "tags": [
+    "Paddles",
+    "Gear",
+    "Equipment"
+   ]
+  },
   {
    "title": "PPA Veolia Malibu Showcase round of 16: 19 of 20 top-four seeds reach Friday's quarterfinals, Collin Johns is out, and seven players stay alive in all three draws",
    "summary": "Thursday's round of 16 at the Veolia Malibu Showcase at Pepperdine went heavily to the rested favorites, with 19 of the 20 top-four seeds and teams advancing to Friday's quarterfinals, per World Pickleball Magazine's draw count. The lone top-four upset came in men's doubles, where No. 20 qualifiers Will Mackinnon and Alex Emery beat No. 4 Augustus Ge and Caden Nemoff 11-8, 11-5. Lower seeds still won 10 of the 39 played matches, including four in women's singles where No. 23 Valerie Simon (11-2, 11-4 over No. 11 Valeria Montero), No. 26 Frida Mudsam (11-2, 10-12, 11-2 over No. 14 Natalia Simson) and No. 29 Jessica Evanier (11-1, 11-4 over No. 12 Chloe Igleski) all reached the last eight. No. 3 Jaume Martínez Vich and Elliott Schupp rallied from 0-4 and 4-6 down in Game 3 with seven straight points to beat Pesa Teoni and Andrew Caldarella, No. 1 Layne Sleeth and Martínez Vich topped Stratman and Arnold in mixed, and Allyce Jones and Connor Garnett edged Elsie Hendershot and Braden Jacobson 9-11, 11-6, 11-7. Collin Johns's week ended when No. 10 Michael Loyd and Luca Mack beat Johns and Patrick Smith 9-11, 11-9, 11-6. Seven players remain alive in all three draws (down from 14): John Lucian Goins, Garnett, Loyd, Judit Castillo, Kiora Kunimoto, Liz Truluck and Isabella Dunlap. Caldarella, Kelly Goodnow and Nicole Conard each went 0-3. Friday's 20 quarterfinals begin at noon PT on Pickleballtv.",
@@ -2787,249 +2915,6 @@
     "Podcasts",
     "APP",
     "Atlantic Cup"
-   ]
-  },
-  {
-   "title": "APP Tour Championships: unbeaten finalist Ammar Wazir meets 15th seed Bakó Bálint Gergő for the men's singles title, Stewart and Turkovic meet in a fifth final, and the Atlantic Cup is tonight",
-   "summary": "The singles finals at The Fort in Fort Lauderdale are set for Championship Sunday, Dec. 6. Ammar Wazir, the fifth seed and 6-0 in APP title matches, beat ninth seed Eduardo Irizarry 11-9, 10-12, 11-6 in Thursday's semifinal; Irizarry had knocked out top seed Ronan Camron 11-5, 9-11, 11-8 in the quarterfinals, World Pickleball Magazine reported. Wazir's opponent is Bakó Bálint Gergő of Hungary (surname Bakó), seeded 15th, who beat second seed Dusty Boyer, seventh seed Naveen Beasley and third seed Tristan Dussault (13-11, 9-11, 11-9) on the way. In the women's draw, top seed Katerina Stewart beat Maria Ford 11-9, 8-11, 12-10 in the quarterfinals and Seone Mendez 11-5, 11-6 in the semis; second seed Domenika Turkovic beat Bobbi Oshiro 12-10, 12-10. It is their fifth APP final this season, with Stewart leading 3-1, per WPM. Simone Jardim, who shares the APP women's pro gold record (33) with Megan Fudge, lost to Amanda Hendry in the second round of singles; both still have doubles and mixed. Friday's mixed doubles (48 teams) starts at 8 a.m. ET and streams on the APP's YouTube channel from 10 a.m. to 4 p.m. ET; the Atlantic Cup, Team USA (Jill Braverman, Camron, Christine Maddox, Jack Munro, Aidan Schenk, Stewart) vs. Team Europe (Glauka Carvajal-Lane, Ben Cawston, Ignasi de Rueda, Jay Devilliers, Fudge, Turkovic), streams free on YouTube from 6 to 8 p.m. ET, with CBS airing an hour Saturday at 4:30 p.m. ET, per WPM and the APP's preview. In the seniors' events, third seeds Nathalie Bagby and Dan Granot won the AARP Masters (60+) mixed 11-5, 11-3 over Scott Moore and Diane Wainio. Correction (Dec. 17): the APP's Nov. 19 announcement originally named Bobbi Oshiro for Team USA, but Jill Braverman replaced her on the APP roster page and played in the Cup.",
-   "status": "confirmed",
-   "date": "2026-12-04",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Ammar Wazir has never lost an APP final. On Sunday he plays a 15-seed",
-     "url": "https://worldpickleballmagazine.com/app-tour-championships-2026-wazir-bako-stewart-turkovic-atlantic-cup/"
-    },
-    {
-     "label": "APP: All Eyes on The Fort (2026 Tour Championships preview)",
-     "url": "https://www.theapp.global/news/2026-tour-champs-preview"
-    },
-    {
-     "label": "APP: 2026 APP Tour Championships",
-     "url": "https://theapp.global/tour-schedule/2026-app-tour-championships"
-    },
-    {
-     "label": "World Pickleball Magazine: Nathalie Bagby and Dan Granot win the AARP Masters mixed at The Fort",
-     "url": "https://worldpickleballmagazine.com/aarp-masters-mixed-bagby-granot-app-tour-championships/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/OfficialAPPTour/status/2128600703018971380",
-    "https://x.com/OfficialAPPTour/status/2128606431330934954"
-   ],
-   "social_angle": "Wazir is 6-0 in APP finals. The 15th seed just went through the 2, the 7 and the 3. Who wins Sunday?",
-   "tags": [
-    "APP",
-    "APP Tour Championships",
-    "Ammar Wazir",
-    "Katerina Stewart",
-    "Domenika Turkovic",
-    "Atlantic Cup",
-    "Results"
-   ]
-  },
-  {
-   "title": "PPA Tour Canada's Vancouver 125 pro singles start today with Chayton Hauberg the top men's seed; the Junior PPA Finals move to doubles",
-   "summary": "Pro singles at the Vancouver 125 start at noon PT Friday at The Nest at Tsawwassen Mills in Delta, B.C. The 17-man draw is seeded, with Chayton Hauberg No. 1, then Rahil Kassam, Andre Mercado, TJ Rudden and Wil Shaffer, World Pickleball Magazine reported from the draw; West Vancouver's Armaan Jiwa Mawji is the seventh seed. The women's singles lists six spots, four with player names (Francesca Fakidis, Ella Cosma, Arisha Ladhani and Madalina Grigoriu), so it is not yet clear whether Ottawa and Toronto champions Kelly Goodnow or Victoria DiMuzio are in the field, per WPM. In Newport Beach, Calif., the Junior PPA Finals play boys' and girls' doubles Friday from 11:30 a.m. PT after Thursday's singles; the PPA's event page showed no scores yet, and every gold-medal match is Sunday on the Junior PPA YouTube channel.",
-   "status": "confirmed",
-   "date": "2026-12-04",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: The Vancouver 125 singles start at noon, and the draws finally have names",
-     "url": "https://worldpickleballmagazine.com/ppa-canada-vancouver-125-singles-start-names-2026/"
-    },
-    {
-     "label": "PPA Tour Canada: Vancouver 125",
-     "url": "https://ppatourcanada.ca/tournament/2026/vancouver-125/"
-    },
-    {
-     "label": "PPA Tour: Junior PPA Finals 2026",
-     "url": "https://www.ppatour.com/events/2026/junior-ppa-finals/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "PPA Canada's last stop of 2026: does a Canadian-based player finally win a title in Delta?",
-   "tags": [
-    "PPA",
-    "PPA Tour Canada",
-    "Vancouver 125",
-    "Junior PPA",
-    "Draws"
-   ]
-  },
-  {
-   "title": "Hayden Patriquin calls the MLP Finals loss the toughest of his career and the Central Park site \"the worst venue\"",
-   "summary": "Guest-hosting The Dink's PicklePod, St. Louis Shock star Hayden Patriquin said the team's loss to the New Jersey 5s in the 2026 MLP Finals (Aug. 28-30, CityPickle at Wollman Rink in Central Park) was the biggest disappointment of his pickleball career. \"It was awful,\" he said. \"I was trying not to tear up,\" The Dink reported Dec. 2. The Shock lost back-to-back DreamBreakers as New Jersey won its first MLP title, giving Anna Leigh Waters the one major trophy she had been missing. Patriquin called the site \"the worst venue you can ever play at\" and said \"the courts were terrible,\" preferring an indoor arena like MLP's Orlando setup, and said he wants the Shock to keep Gabe Tardio. MLP has said the Central Park finals drew more than 10,000 fans over three days and a record 773,000 average viewers on CBS; Pickleballer noted the league's news page carries no response to his venue comments.",
-   "status": "confirmed",
-   "date": "2026-12-04",
-   "sources": [
-    {
-     "label": "The Dink: Tears, Trash Talk and Unfinished Business: Hayden Patriquin Reflects on MLP Finals",
-     "url": "https://www.thedinkpickleball.com/hayden-patriquin-reflects-on-mlp-finals/"
-    },
-    {
-     "label": "Pickleballer: Patriquin calls MLP Finals loss his worst, and its venue \"the worst\"",
-     "url": "https://pickleballer.world/stories/patriquin-mlp-finals-loss-worst-venue-tardio/"
-    },
-    {
-     "label": "MLP: Major League Pickleball Finals on CBS set all-time league viewership record",
-     "url": "https://majorleaguepickleball.co/news/major-league-pickleball-finals-on-cbs-set-all-time-league-viewership-record/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Patriquin says Central Park was \"the worst venue.\" Outdoor showcase or indoor arena for the MLP Finals?",
-   "tags": [
-    "MLP",
-    "Hayden Patriquin",
-    "St. Louis Shock",
-    "New Jersey 5s",
-    "Podcast"
-   ]
-  },
-  {
-   "title": "Vietnam Masters men's doubles final: a 20-minute cramp stoppage for Richard Livornese Jr., a protest overruled, and a lesson for organizers",
-   "summary": "Richard Livornese Jr. and Jack Munro led Quang Duong and Harsh Mehta two games to one (12-10, 9-11, 11-8) in the Nov. 29 men's doubles final at the D-Joy Vietnam Masters in Ho Chi Minh City when they took a medical time-out for Livornese's cramps and returned about 20 minutes later, Pickleball News Asia reported. Duong and Mehta protested that protocol and the time limit had not been followed; after a long discussion the referees let play continue with no penalty, and Livornese and Munro won the fourth game 11-7 for the title. PNA did not say which rulebook applied, and neither the APP nor D-Joy has published an explanation, Pickleballer noted; under USA Pickleball's rulebook a player gets one medical time-out per match of up to 15 minutes (Rules 21.C.3 and 21.C.6).",
-   "status": "confirmed",
-   "date": "2026-12-04",
-   "sources": [
-    {
-     "label": "Pickleball News Asia: Doubles delayed: why 20-minute stoppage at Vietnam Masters final should serve as lesson to tourney organisers",
-     "url": "https://pickleballnewsasia.com/20-minute-stoppage-at-vietnam-masters-final/"
-    },
-    {
-     "label": "Pickleballer: Livornese cramps, a 20-minute stop, and how the Vietnam Masters final was won",
-     "url": "https://pickleballer.world/stories/livornese-cramps-20-minute-stoppage-vietnam-masters-final/"
-    },
-    {
-     "label": "USA Pickleball: 2026 Official Rulebook",
-     "url": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Rules debate: a 20-minute medical stoppage in a final. Right call, or should there be a penalty?",
-   "tags": [
-    "APP",
-    "Vietnam Masters",
-    "Richard Livornese Jr.",
-    "Jack Munro",
-    "Rules"
-   ]
-  },
-  {
-   "title": "Gear: Spalding Japan starts selling pickleball paddles for its 150th year, but its flagship Airtek Shot is not on USA Pickleball's approved list",
-   "summary": "Spalding Japan began selling three paddles and a 12-ball pack of 40-hole outdoor balls on Dec. 3 through its online shop and stores: the fiberglass Legend+ (¥7,590), the carbon Elitemax Pro (¥10,890) and the 19mm Airtek Shot airflow paddle (¥17,490), per its launch release and pickleball page. World Pickleball Magazine checked USA Pickleball's approved paddle list and found the Legend+ and Elitemax Pro (added Dec. 19, 2025) but no Airtek Shot and no 19mm Spalding paddle, and no Spalding paddle on UPA-A's list. That matters because the Japan Pickleball Association has required USA Pickleball approval at its tournaments since October 2024, WPM noted.",
-   "status": "confirmed",
-   "date": "2026-12-04",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Spalding is 150 and starts selling paddles in Japan on Thursday. Its dearest is not on the approved list",
-     "url": "https://worldpickleballmagazine.com/spalding-japan-pickleball-paddles-airtek-approved-list/"
-    },
-    {
-     "label": "CNET Japan (press release): Spalding Japan pickleball launch",
-     "url": "https://japan.cnet.com/release/31228428/"
-    },
-    {
-     "label": "Spalding Japan: Pickleball",
-     "url": "https://www.spalding.co.jp/view/page/pickleball"
-    },
-    {
-     "label": "USA Pickleball: Approved paddle list",
-     "url": "https://equipment.usapickleball.org/paddle-list/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Buying a new paddle? Check the approved list first. Spalding's flagship isn't on it yet.",
-   "tags": [
-    "Gear",
-    "Paddles",
-    "Spalding",
-    "Japan",
-    "Equipment rules"
-   ]
-  },
-  {
-   "title": "Asia this weekend: Manny Pacquiao's MPPT crowns its first champion in Bacoor, and Vietnam's Viettel Tammi Cup draws 400-plus players as the federation plans a youth center",
-   "summary": "The Maharlika Pilipinas Pickleball Tour, the league founded by Manny Pacquiao, holds its first National Finals Dec. 4-6 at the Bacoor City Strike Gymnasium in Cavite: eight of its 12 franchises in a double-elimination bracket, led by top seed Parañaque Titans (325 points), then the Abra River Paddlers and Rizal Illustrados, Pickleball News Asia reported. In Ho Chi Minh City, the Viettel Tammi Cup Open opened Dec. 3 with more than 400 players at the NSC The Global City complex, and Vietnam Pickleball Federation president Le Van Thanh announced the federation's first youth training center, in Nha Trang, with three regional centers planned for 2027, per Bao Van Hoa. The federation also honored Vietnam's juniors, who won 7 gold, 1 silver and 1 bronze in the U12 and U14 divisions at the 2026 World Junior Pickleball Championships in Dallas.",
-   "status": "confirmed",
-   "date": "2026-12-04",
-   "sources": [
-    {
-     "label": "Pickleball News Asia: Eight teams chase inaugural MPPT crown in National Finals showdown",
-     "url": "https://pickleballnewsasia.com/eight-teams-chase-inaugural-mppt-crown-in-national-finals-showdown/"
-    },
-    {
-     "label": "Pickleballer: Parañaque Titans lead eight teams into Pacquiao's MPPT finals",
-     "url": "https://pickleballer.world/stories/mppt-national-finals-paranaque-titans-top-seed-bacoor/"
-    },
-    {
-     "label": "Vietnam.vn (Bao Van Hoa): Over 400 athletes compete in the Viettel Tammi Cup Open",
-     "url": "https://www.vietnam.vn/en/hon-400-vdv-tranh-tai-tai-giai-pickleball-mo-rong-tranh-cup-viettel-tammi"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "From Pacquiao's pro league to Vietnam's junior medal haul: Asia's pickleball scene keeps growing.",
-   "tags": [
-    "Asia",
-    "Philippines",
-    "MPPT",
-    "Vietnam",
-    "Juniors"
-   ]
-  },
-  {
-   "title": "Courts and community: Logan Square gets its first pickleball gym, and Barbados's tourist board hosts the first Barbados Pickleball Open",
-   "summary": "Logan Square Pickleball opened at 3515 W. Armitage Ave. in Chicago at the end of October after a two-year build-out delayed by renovations and inspections, with three courts, hourly rental, open play and leagues, and tournaments coming, Block Club Chicago reported Dec. 3. In the Caribbean, the inaugural Barbados Pickleball Open (Nov. 26-29, Wyndham Grand Barbados), hosted by the UK office of Barbados Tourism Marketing Inc. and aimed at players from the UK and Ireland, drew more than 96 players and 200 entries at US$30 a division, with results going to DUPR, World Pickleball Magazine reported, citing CBC Barbados.",
-   "status": "confirmed",
-   "date": "2026-12-04",
-   "sources": [
-    {
-     "label": "Block Club Chicago: Logan Square gets its 1st pickleball gym",
-     "url": "https://blockclubchicago.org/2026/12/03/logan-square-gets-its-1st-pickleball-gym/"
-    },
-    {
-     "label": "World Pickleball Magazine: Barbados's tourist board hosted a pickleball Open",
-     "url": "https://worldpickleballmagazine.com/barbados-pickleball-open-tourist-board-hosts-first-open/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Indoor courts in Logan Square, a pickleball vacation in Barbados. Where's your dream pickleball trip?",
-   "tags": [
-    "Courts",
-    "Chicago",
-    "Barbados",
-    "Travel",
-    "Community"
-   ]
-  },
-  {
-   "title": "Watch and listen: UFC's Sean O'Malley on his pickleball obsession, JW Johnson is the PPA's November Player of the Month, and Pickleball Therapy on the \"fun black hole\"",
-   "summary": "On the Pickleballers podcast (S5 E9, Dec. 3), former UFC bantamweight champion Sean O'Malley talks with Roscoe Bellamy and Jared Paul about the Pickle Dojo, his four-court facility next to his gym in Peoria, Ariz., and why he loves watching Anna Leigh Waters and women's doubles, per the episode notes. The PPA named JW Johnson its November Player of the Month: men's doubles gold with Tama Shimabukuro, mixed silver with Jorja Johnson and the Daytona Beach men's doubles gold with Augie Ge, his 15th career men's doubles title. Tony Roig's Pickleball Therapy Ep. 324 looks at players who drain the fun from rec games.",
-   "status": "confirmed",
-   "date": "2026-12-04",
-   "sources": [
-    {
-     "label": "Pickleballers podcast feed: Suga Sean O'Malley: How a UFC star became absolutely obsessed with pickleball (S5 E9)",
-     "url": "https://feeds.redcircle.com/d7af585b-6cc2-4442-a351-6d4d350d98c8"
-    },
-    {
-     "label": "PPA Tour on YouTube: JW Johnson, November Player of the Month",
-     "url": "https://www.youtube.com/shorts/XkIMnlFxV9U"
-    },
-    {
-     "label": "Pickleball Therapy: Ep. 324, The Fun Black Hole",
-     "url": "https://share.transistor.fm/s/6072a062"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2128634319283396976"
-   ],
-   "social_angle": "A UFC champ who says he's the best pickleball player in the UFC. Who's the best athlete-turned-picklehead?",
-   "tags": [
-    "Media",
-    "Podcasts",
-    "Sean O'Malley",
-    "JW Johnson",
-    "PPA"
    ]
   }
  ]
