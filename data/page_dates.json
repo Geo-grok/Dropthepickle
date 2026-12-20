@@ -115,48 +115,8 @@
   "v": 3
  },
  "buzz.html": {
-  "hash": "386570f3e7b9fc4fa979d3ab9b190f48e87dd5e4b002e4e5ebd98009af92e347",
-  "updated": "2026-12-19",
-  "v": 3
- },
- "buzz/2026-12-05-around-world-vietnams-navy-opens-16-team-tournament.html": {
-  "hash": "28669907e3eadf57814f50471025fa10ee2f04b083778b843d27c7d9cdc425e1",
-  "updated": "2026-12-08",
-  "v": 3
- },
- "buzz/2026-12-05-asias-crowded-fortnight-pickleball-debuts-vietnams-national-games.html": {
-  "hash": "4c6e0a513a2f4b9e160fa5eff2bdf1ee0864f3c3474217a18952d11ddf13b544",
-  "updated": "2026-12-08",
-  "v": 3
- },
- "buzz/2026-12-05-business-dallas-flash-owner-mark-molthan-joins-dundons.html": {
-  "hash": "d4e17486e2f33e3a751cbd7fb9a310ca863b4c6d042f35b037e62896a5476295",
-  "updated": "2026-12-08",
-  "v": 3
- },
- "buzz/2026-12-05-seniors-fort-nathalie-bagby-wins-second-aarp-gold.html": {
-  "hash": "beaf5b9411b3088d593eb0ba9b654af42a72373a21d9868646511f7ca5b755f4",
-  "updated": "2026-12-08",
-  "v": 3
- },
- "buzz/2026-12-05-tama-shimabukuro-15-finishes-2026-ppa-tour-asias.html": {
-  "hash": "43a05804599116fd23b3bcec66b5a449964ded8fee120ac06f7db9e4fb1ad7c8",
-  "updated": "2026-12-08",
-  "v": 3
- },
- "buzz/2026-12-05-usa-win-app-atlantic-cup-49-42-over.html": {
-  "hash": "b696762e42638981cc7ba650999e1f667cd728e9d247bc31734ced5650f61317",
-  "updated": "2026-12-08",
-  "v": 3
- },
- "buzz/2026-12-05-vancouver-125-top-seeds-matt-burkhardt-madalina-grigoriu.html": {
-  "hash": "fa7c5d058ee94d9995aec4077b6895e470e9f03c5e8908e4b535b3ee19dcade6",
-  "updated": "2026-12-18",
-  "v": 3
- },
- "buzz/2026-12-05-watch-listen-full-atlantic-cup-replay-munro-bravermans.html": {
-  "hash": "9774a9af9cea58ac2f980789a315685d9e78631b884ed00403134689e50f231f",
-  "updated": "2026-12-08",
+  "hash": "dfd02394b07ae4493a91166906696a496ae7eeaa91096535c79909b61dbad582",
+  "updated": "2026-12-20",
   "v": 3
  },
  "buzz/2026-12-06-app-postpones-its-first-two-2027-u-s.html": {
@@ -597,6 +557,26 @@
  "buzz/2026-12-19-ppa-veolia-malibu-showcase-quarterfinals-singles-go-8.html": {
   "hash": "967a295c80de272cb107ca181edbee65be24e6388fbf814a724292bda846a7ee",
   "updated": "2026-12-19",
+  "v": 3
+ },
+ "buzz/2026-12-20-34th-sea-games-malaysia-2027-approves-pickleball-its.html": {
+  "hash": "165931e68186270c0a654b0a98037628f6c61579c3772d99ac5fe8c2cd2dc860",
+  "updated": "2026-12-20",
+  "v": 3
+ },
+ "buzz/2026-12-20-philippines-1-213-fastest-growing-pickleball-country-headline.html": {
+  "hash": "abb4a6a50d7d61757a3eb9c52370ba104602f3a5746e4c8e2dbbdae7c7f1303e",
+  "updated": "2026-12-20",
+  "v": 3
+ },
+ "buzz/2026-12-20-ppa-asia-125-johor-championships-hong-kit-wong.html": {
+  "hash": "9cbdda61b83438f16939e3a0a06c73107396d3dc99261206ba4c58159b3c2756",
+  "updated": "2026-12-20",
+  "v": 3
+ },
+ "buzz/2026-12-20-ppa-veolia-malibu-showcase-semifinal-saturday-kiora-kunimotos.html": {
+  "hash": "34e4a1b36344209e39846c99bd1da3fffcf7cb7d35fedf79a7932dec1dc78f1b",
+  "updated": "2026-12-20",
   "v": 3
  },
  "community.html": {
@@ -1515,13 +1495,13 @@
   "v": 3
  },
  "index.html": {
-  "hash": "f5adf6d4b4f11bd22528ca415d119bfbe12d6a5fb48164f394e18e9ab53e10d7",
-  "updated": "2026-12-19",
+  "hash": "f8572e9ee0ed48cbcba4d645afa8403f1e24b0a0dd0d2a2f7c091527f75aeada",
+  "updated": "2026-12-20",
   "v": 3
  },
  "news.html": {
-  "hash": "80a0e99fc9bed03f491b5b7073d2e0b45e0d5bbdf1c59cb2560c2dd2c63e4681",
-  "updated": "2026-12-19",
+  "hash": "0636aebb4b1e2b3a1f0635aaf1e8adce9ea7e5821947baf12dc1999e3f5f226e",
+  "updated": "2026-12-20",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
@@ -1780,8 +1760,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "96ef937c83cecc9729fdc7045ae580cdb815e7d1cc1fef346cbf17a482c7add5",
-  "updated": "2026-12-19",
+  "hash": "3e707782eedc96aac628f618c50f4109200de39671a16038a39f6d2fb01540ec",
+  "updated": "2026-12-20",
   "v": 3
  },
  "science.html": {
