@@ -891,7 +891,23 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
     for write in detail_pages: write()  # paddle detail pages, now that every best-of list is known
     # hub
     cmp_table = spec_table(sorted(PP, key=lambda p: (p["brand"].lower(), p["model"].lower())), "Every paddle in this database: maker price, check date, and published specs. Not a playtest.")
-    page("compare.html", "Pickleball Paddle Comparisons: Head-to-Head", f'<h1>Compare pickleball paddles</h1><p class="meta">Head-to-head pages pair paddles that share a brand, or one elongated paddle from each of two brands. Best-of lists are spec filters. The table below is maker facts: latest checked price, the date of that check, weight, core, shape, and the maker spec page. Notes on a head-to-head page are our reading of those fields. None of these pages is a playtest or a performance ranking.</p><h2>Maker specs side by side</h2>{cmp_table}<h2>Head to head</h2><ul class="ll">{"".join(f"<li><a href={chr(34)}{f}{chr(34)}>{e(t)}</a></li>" for f, t in vs_links)}</ul><h2>Best-of lists</h2><ul class="ll">{"".join(f"<li><a href={chr(34)}{f}{chr(34)}>{e(t)}</a></li>" for f, t in list_links)}</ul><h2>All paddles</h2><ul class="ll">{"".join(f"<li><a href={chr(34)}{slug(p)}{chr(34)}>{e(p[chr(98)+chr(114)+chr(97)+chr(110)+chr(100)])} {e(p[chr(109)+chr(111)+chr(100)+chr(101)+chr(108)])}</a></li>" for p in PP)}</ul>',
+    page("compare.html", "Pickleball Paddle Comparisons: Head-to-Head", f'<h1>Compare pickleball paddles</h1><p class="meta">Head-to-head pages pair paddles that share a brand, or one elongated paddle from each of two brands. Best-of lists are spec filters. The table below is maker facts: latest checked price, the date of that check, weight, core, shape, and the maker spec page. Notes on a head-to-head page are our reading of those fields. None of these pages is a playtest or a performance ranking.</p>'
+         # Dec 21, 2026 indexing audit (P0): editorial intro on how to compare paddles.
+         '<h2>How to compare pickleball paddles</h2>'
+         '<p>Start with shape and dimensions. Paddles are usually grouped as elongated, standard (sometimes called widebody) or hybrid, and makers often publish the length and width in inches. '
+         'An elongated shape adds reach, while a wider shape usually gives a bigger sweet spot. '
+         'Our <a href="guides/elongated-vs-standard-paddle.html">elongated vs standard paddle guide</a> explains that tradeoff and the rule that length plus width cannot exceed 24 inches.</p>'
+         '<p>Next, look past the weight on a scale. Swing weight describes how heavy a paddle feels when you swing it, so two paddles with the same listed ounces can feel very different in the hand. '
+         'Twist weight describes how much the paddle twists on off-center contact, which affects stability and forgiveness. '
+         '<a href="guides/pickleball-swing-weight.html">Pickleball swing weight</a> explains both numbers and lists the maker figures we have recorded.</p>'
+         '<p>Core thickness, listed in millimetres, changes how a paddle plays too. Thicker cores, such as 16mm, are often chosen for control and a softer feel, while thinner cores, such as 14mm, are often chosen for pop. '
+         'See <a href="guides/14mm-vs-16mm-pickleball-paddles.html">14mm vs 16mm pickleball paddles</a> for how core thickness relates to feel and maker weights.</p>'
+         '<p>Price is the last check. The table below shows the latest maker price we recorded for each paddle and the date of that check. '
+         'Prices change, and a discount code or sale can change what you pay, so confirm the price before you buy.</p>'
+         '<p>To compare two paddles, put their shapes, swing weight, twist weight, core thickness and latest checked price side by side. '
+         'The head-to-head pages below do this for paired paddles, and the best-of lists filter paddles by spec. None of it is a playtest. '
+         'If you are still working out what you want, start with <a href="guides/how-to-choose-a-paddle.html">how to choose a paddle</a>.</p>'
+         f'<h2>Maker specs side by side</h2>{cmp_table}<h2>Head to head</h2><ul class="ll">{"".join(f"<li><a href={chr(34)}{f}{chr(34)}>{e(t)}</a></li>" for f, t in vs_links)}</ul><h2>Best-of lists</h2><ul class="ll">{"".join(f"<li><a href={chr(34)}{f}{chr(34)}>{e(t)}</a></li>" for f, t in list_links)}</ul><h2>All paddles</h2><ul class="ll">{"".join(f"<li><a href={chr(34)}{slug(p)}{chr(34)}>{e(p[chr(98)+chr(114)+chr(97)+chr(110)+chr(100)])} {e(p[chr(109)+chr(111)+chr(100)+chr(101)+chr(108)])}</a></li>" for p in PP)}</ul>',
          "Compare pickleball paddles head to head: Selkirk Era vs Omni and more, with maker specs and latest checked prices, plus best-of spec lists.",
          raw_title=True, fresh={"vs": [fn for fn, _t in vs_links], "lists": [fn for fn, _t in list_links]}, schema=[item_list(PP, "All paddles")])
     # deals
@@ -919,7 +935,21 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
     LPCARDS = "".join(lpcard(f) for f in (C.get("DEALS_AFFILIATE_FEATURES") or []))
     LPSTRIP = ('<style>.lpfeat .lpshop{align-self:stretch;min-height:48px;font-size:1.05rem}.lpfeat .lplogo{height:40px;width:auto}.lpfeat .owndisc{font-size:1rem}</style>'
                '<h2>Partner shops</h2>' + LPCARDS) if LPCARDS else ""
-    page("deals.html", "Pickleball paddle deals & price drops", f'<h1>Pickleball paddle deals</h1>{DISC}{own_codes.volair_link(OWN)}{OWNSTRIP}{LPSTRIP}<p class="meta">{price_checked(upd, fmt, e)} We check each paddle\'s price on its maker\'s own site (only where robots.txt allows). A <b>price drop</b> means the price fell since our last check. <b>On sale</b> means the maker shows a higher compare-at price. Prices can change at any time, so confirm at checkout.</p>{__import__("bf_card").html("deals", OWN)}<p class="meta"><a href="discount-codes.html"><b>See current discount codes →</b></a> · <a href="price-tracker.html"><b>Paddle Price Tracker →</b></a> · <a href="guides/pickleball-gift-guide-2026.html"><b>Pickleball gift guide 2026 →</b></a> · <a href="deals/holiday-pickleball-deals-2026.html"><b>Holiday paddle deals 2026 →</b></a> · <a href="guides/best-paddles-under-100.html"><b>Best paddles under $100 (2026) →</b></a> · Shopping for touch? See <a href="best-paddles-for-control.html"><b>best paddles for control</b></a>.</p><div class="grid">{"".join(dcard(p) for p in deals) or "<p>No deals at our last check. Check back later.</p>"}</div>',
+    page("deals.html", "Pickleball paddle deals & price drops", f'<h1>Pickleball paddle deals</h1>{DISC}{own_codes.volair_link(OWN)}{OWNSTRIP}{LPSTRIP}<p class="meta">{price_checked(upd, fmt, e)} We check each paddle\'s price on its maker\'s own site (only where robots.txt allows). A <b>price drop</b> means the price fell since our last check. <b>On sale</b> means the maker shows a higher compare-at price. Prices can change at any time, so confirm at checkout.</p>'
+         # Dec 21, 2026 indexing audit (P0): editorial intro on how prices and codes are checked.
+         '<h2>How we check pickleball paddle deals</h2>'
+         '<p>Every price on this page comes from the paddle maker\'s own website, checked on the maker\'s product page where the site\'s robots.txt allows it. '
+         'We do not post a sale that the maker\'s page does not show. '
+         'Each deal card shows the current maker price, what it is compared with, and the lowest price we have recorded for that paddle.</p>'
+         '<p>A <b>price drop</b> means the maker\'s price is lower than the price we recorded at our previous check. <b>On sale</b> means the maker shows a higher compare-at price next to the current price. '
+         'The lowest price we have seen helps you judge a deal: if today\'s price is above that low, the paddle has been cheaper before. '
+         'Confirm the price at checkout.</p>'
+         '<p>Discount codes are tracked separately. Our <a href="discount-codes.html">pickleball discount codes</a> page lists the codes brands gave DropThePickle and the creator codes we track, '
+         'with the date each code was last found on its source page. Codes that disappear from their source are removed. '
+         'Most brands allow one code per order, and a brand may exclude sale items from a code, so a code and a sale price may not combine. Check your cart total before you pay.</p>'
+         '<p>A lower price does not make a paddle the right fit. Before you buy, compare shape, core thickness, weight and grip size in <a href="guides/how-to-choose-a-paddle.html">how to choose a paddle</a>. '
+         'The <a href="price-tracker.html">Paddle Price Tracker</a> shows popular paddles with their price history.</p>'
+         f'{__import__("bf_card").html("deals", OWN)}<p class="meta"><a href="discount-codes.html"><b>See current discount codes →</b></a> · <a href="price-tracker.html"><b>Paddle Price Tracker →</b></a> · <a href="guides/pickleball-gift-guide-2026.html"><b>Pickleball gift guide 2026 →</b></a> · <a href="deals/holiday-pickleball-deals-2026.html"><b>Holiday paddle deals 2026 →</b></a> · <a href="guides/best-paddles-under-100.html"><b>Best paddles under $100 (2026) →</b></a> · Shopping for touch? See <a href="best-paddles-for-control.html"><b>best paddles for control</b></a>.</p><div class="grid">{"".join(dcard(p) for p in deals) or "<p>No deals at our last check. Check back later.</p>"}</div>',
          f"Pickleball paddle price drops and maker-site sales, checked on each brand's own page. {price_checked(upd, fmt, e, html=False)}",
          fresh=[fresh_p(p) for p in deals], schema=[item_list(deals)] if deals else None)
     # paddle database (re-rendered with links + badges)
@@ -1052,10 +1082,71 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
                 "pros": [(x.get("name"), x.get("paddle")) for x in teaser]},
          schema=[item_list(dl[:8])] if dl else None)
     gl = [("guides/how-to-choose-a-paddle.html","How to choose a paddle","Budget, shape, core, weight"),("guides/pickleball-gift-guide-2026.html","Pickleball gift guide 2026","Gifts by budget, dated prices"),("guides/pickleball-paddles-under-30.html","Pickleball paddles under $30","Retailer-confirmed prices only"),("guides/six-zero-paddle-review.html","Six Zero paddle lineup","Models, specs and US prices"),("events/opendoor-pickleball-world-championships.html","PPA Worlds 2026","Dates, venue, parking, tickets"),("guides/best-paddles-under-100.html","Best pickleball paddles under $100","Verified maker prices, dated"),("guides/pickleball-rules-for-beginners.html","Rules for beginners","Serve, kitchen, scoring"),("guides/pickleball-terms.html","Pickleball terms","Glossary of slang, shots and rules"),("guides/how-to-dink.html","How to dink","The soft kitchen shot"),("guides/how-to-stop-popping-up-pickleball.html","How to stop popping up the ball","5 fixes, 4 drills, pop-up defense"),("guides/pickleball-drills.html","Pickleball drills","10 drills for partners and solo"),("guides/pickleball-warmup.html","Pickleball warm-up routine","5 to 10 minutes, dynamic moves, dinking"),("guides/pickleball-kitchen-rules.html","Pickleball kitchen rules","NVZ faults, paddle touch, momentum"),("guides/how-to-keep-score-in-pickleball.html","How to keep score in pickleball","Doubles 0-0-2, singles, rally scoring"),("guides/third-shot-drop.html","Third shot drop","How to hit it, drop vs drive"),("guides/pickleball-stacking.html","Pickleball stacking","Serve and return stacks, the rules"),("guides/pickleball-doubles-strategy.html","Pickleball doubles strategy","Kitchen line, the middle, partner calls"),("guides/singles-pickleball-strategy.html","Singles pickleball strategy","Deep serves, the center, passing shots"),("guides/pickleball-reset.html","Pickleball reset shot","Soft defense, reset vs attack"),("guides/pickleball-split-step.html","Pickleball split step","Timing, landing, footwork drills"),("guides/pickleball-return-of-serve.html","Pickleball return of serve","Rules, where to aim, drills"),("guides/how-to-serve-in-pickleball.html","How to serve in pickleball","2026 serve rules, technique, targets"),("guides/how-to-lob-in-pickleball.html","How to lob in pickleball","When, where to aim, defending it"),("guides/how-to-smash-in-pickleball.html","How to smash in pickleball","Overhead footwork, trophy position, aim"),("guides/pickleball-erne.html","What is an erne in pickleball","Rules, setup, how to defend it"),("guides/tennis-vs-pickleball.html","Tennis vs pickleball","Court, net, serve, scoring compared"),("guides/pickleball-eye-protection.html","Pickleball eye protection","Rules, ASTM F3164 goggles, if you're hit"),("guides/pickleball-in-cold-weather.html","Pickleball in cold weather","Cracked balls, warm-up, layers, wind chill"),("guides/pickleball-swing-weight.html","Pickleball swing weight","What it means, chart of maker numbers"),("guides/how-to-choose-pickleball-shoes.html","How to choose pickleball shoes","Court vs running shoes, indoor vs outdoor"),("guides/pickleball-court-dimensions.html","Pickleball court dimensions","Court size, kitchen, net height, space"),("guides/pickleball-grip-size.html","Pickleball grip size and regrip","Measure your hand, overgrip, regrip"),("guides/paddle-weight-and-core.html","Paddle weight and core","Ounces and millimetres"),("guides/14mm-vs-16mm-pickleball-paddles.html","14mm vs 16mm pickleball paddles","Core thickness, feel, maker weights"),("guides/elongated-vs-standard-paddle.html","Elongated vs standard paddle","Reach vs sweet spot, 24-inch rule"),("guides/franklin-whip-paddle.html","Franklin WHIP paddle","Price, specs, 14mm vs 16mm"),("guides/usap-approved-paddles.html","USA Pickleball approved paddles","USAP vs UPA-A lists, 2027 blackout rule"),("guides/is-my-paddle-dead.html","Is my paddle dead? Core crush signs","Symptoms, tests, when to replace"),("guides/pickleball-rules-cheat-sheet-2026.html","2027 pickleball rules cheat sheet","USA Pickleball 2027 rulebook & changes"),("guides/how-to-read-dupr-ratings.html","How to read DUPR ratings","Scale, calculation, percentiles"),("guides/pickleball-skill-levels.html","Pickleball skill levels","1.0 to 5.5+, what a 3.5 looks like"),("best-paddles-for-beginners.html","Best paddles for beginners","Spec filter"),("best-paddles-for-intermediate.html","Best paddles for intermediate players","Hybrid and widebody spec filter"),("best-widebody-paddles.html","Best widebody paddles","Every widebody shape in our database"),("price-index.html","Paddle Price Index","Every recorded maker price")]
-    page("guides.html", "Pickleball guides", '<h1>Pickleball guides</h1><p class="meta">Plain-language guides for new players and paddle shoppers.</p><div class="grid secs">' + "".join(f'<a class="card" href="{f}"><h3>{e(t)}</h3><div class="meta">{e(d)} →</div></a>' + ('<a class="card" href="guides/mlp-2027-schedule.html"><h3>MLP 2027 schedule</h3><div class="meta">Dates, cities, venues and tickets →</div></a>' if f == "events/opendoor-pickleball-world-championships.html" else "") for f, t, d in gl) + '</div>',
-         "Pickleball guides: choosing a paddle, paddles under $30 and $100, the Six Zero lineup, PPA Worlds 2026, the 2026 rules cheat sheet, DUPR ratings, core crush signs, how to dink, and paddle weight and core.",
-         schema=[{"@type": "ItemList", "name": "Pickleball guides", "numberOfItems": len(gl), "itemListElement": [
-             {"@type": "ListItem", "position": i, "name": t, "url": absu(f)} for i, (f, t, d) in enumerate(gl, 1)]}])
+    # Dec 21, 2026 indexing audit (P0): the guides hub gets an editorial intro, section groupings, the 3 guides it did
+    # not link (best Volair paddles, how to watch pro pickleball, indoor vs outdoor balls), a descriptive title and a
+    # current meta description.
+    gl = gl + [("guides/best-volair-paddles.html", "Best Volair paddle by player type", "Power, control, all-court, beginner"),
+               ("guides/how-to-watch-pro-pickleball.html", "How to watch pro pickleball", "Where and when to watch the pros"),
+               ("guides/indoor-vs-outdoor-pickleball-balls.html", "Indoor vs outdoor pickleball balls", "Holes, specs and pro balls")]
+    cards = []
+    for f, t, d in gl:
+        cards.append((f, t, d))
+        if f == "events/opendoor-pickleball-world-championships.html":
+            cards.append(("guides/mlp-2027-schedule.html", "MLP 2027 schedule", "Dates, cities, venues and tickets"))
+    GROUPS = [
+        ("Start here: rules and basics", "New to pickleball? Start with the rules, the words players use and how scoring works.",
+         ["guides/pickleball-rules-for-beginners.html", "guides/pickleball-terms.html", "guides/how-to-keep-score-in-pickleball.html",
+          "guides/pickleball-kitchen-rules.html", "guides/pickleball-rules-cheat-sheet-2026.html", "guides/tennis-vs-pickleball.html",
+          "guides/pickleball-court-dimensions.html", "guides/how-to-read-dupr-ratings.html", "guides/pickleball-skill-levels.html"]),
+        ("Shots and technique", "How to hit the main shots, from the serve and return to the dink, drop, reset and overhead.",
+         ["guides/how-to-serve-in-pickleball.html", "guides/pickleball-return-of-serve.html", "guides/how-to-dink.html",
+          "guides/third-shot-drop.html", "guides/pickleball-reset.html", "guides/how-to-stop-popping-up-pickleball.html",
+          "guides/how-to-lob-in-pickleball.html", "guides/how-to-smash-in-pickleball.html", "guides/pickleball-erne.html"]),
+        ("Strategy, footwork and practice", "Doubles and singles tactics, stacking, footwork, drills and warm-ups.",
+         ["guides/pickleball-doubles-strategy.html", "guides/singles-pickleball-strategy.html", "guides/pickleball-stacking.html",
+          "guides/pickleball-split-step.html", "guides/pickleball-drills.html", "guides/pickleball-warmup.html"]),
+        ("Choosing a paddle", "Shape, core, weight, swing weight and grip size, plus budget picks and brand lineups.",
+         ["guides/how-to-choose-a-paddle.html", "guides/paddle-weight-and-core.html", "guides/14mm-vs-16mm-pickleball-paddles.html",
+          "guides/elongated-vs-standard-paddle.html", "guides/pickleball-swing-weight.html", "guides/pickleball-grip-size.html",
+          "guides/is-my-paddle-dead.html", "guides/usap-approved-paddles.html", "guides/best-paddles-under-100.html",
+          "guides/pickleball-paddles-under-30.html", "best-paddles-for-beginners.html", "best-paddles-for-intermediate.html",
+          "best-widebody-paddles.html", "guides/six-zero-paddle-review.html", "guides/best-volair-paddles.html",
+          "guides/franklin-whip-paddle.html", "price-index.html"]),
+        ("Gear, health and playing conditions", "Shoes, balls, eye protection, cold weather and gifts.",
+         ["guides/how-to-choose-pickleball-shoes.html", "guides/indoor-vs-outdoor-pickleball-balls.html",
+          "guides/pickleball-eye-protection.html", "guides/pickleball-in-cold-weather.html", "guides/pickleball-gift-guide-2026.html"]),
+        ("Watching pro pickleball", "Where to watch pro events, plus tournament dates and venues.",
+         ["guides/how-to-watch-pro-pickleball.html", "guides/mlp-2027-schedule.html", "events/opendoor-pickleball-world-championships.html"]),
+    ]
+    by_fn = {c[0]: c for c in cards}
+    placed = [f for _h, _d, fs in GROUPS for f in fs]
+    missing = [c[0] for c in cards if c[0] not in placed]
+    dupes = [f for f in placed if placed.count(f) > 1 or f not in by_fn]
+    if missing or dupes:
+        raise SystemExit(f"guides hub grouping out of date: unplaced={missing} unknown_or_duplicate={sorted(set(dupes))}")
+    def gcard(f):
+        _f, t, d = by_fn[f]
+        return f'<a class="card" href="{f}"><h3>{e(t)}</h3><div class="meta">{e(d)} →</div></a>'
+    sections = "".join(f'<h2 id="g{i}">{e(h)}</h2><p class="meta">{e(d)}</p><div class="grid secs">{"".join(gcard(f) for f in fs)}</div>'
+                       for i, (h, d, fs) in enumerate(GROUPS, 1))
+    jump = " · ".join(f'<a href="#g{i}">{e(h)}</a>' for i, (h, _d, _fs) in enumerate(GROUPS, 1))
+    intro = (
+        '<p>These pickleball guides explain the rules, shots, strategy and paddle choices that come up on the court, in plain language. '
+        'They are written for new players learning how a rally works and for players who want to tighten one shot or pick their next paddle.</p>'
+        '<p>Each guide starts from published sources. Rules guides follow the USA Pickleball rulebook, and the rules cheat sheet notes what changed in the 2027 edition. '
+        'Paddle guides use the specs and prices that makers publish on their own product pages, and they show the date a price was checked. '
+        'Where a maker does not publish a spec, the guide says so instead of guessing. DropThePickle does not publish its own paddle ratings or playtest scores, '
+        'so paddle guides describe specs, prices and who a paddle may suit rather than ranking how paddles feel.</p>'
+        '<p>If you are new, start with <a href="guides/pickleball-rules-for-beginners.html">rules for beginners</a>, the <a href="guides/pickleball-terms.html">pickleball terms glossary</a> '
+        'and <a href="guides/how-to-keep-score-in-pickleball.html">how to keep score</a>. To work on a shot, open the shot guides, then use the drills and warm-up routine to practice it. '
+        'For doubles or singles tactics, see the strategy guides. If you are shopping, start with <a href="guides/how-to-choose-a-paddle.html">how to choose a paddle</a>, '
+        'then compare shape, core thickness, swing weight and grip size in the paddle guides below. You can also put two paddles side by side on the <a href="compare.html">compare page</a>.</p>'
+        f'<p class="meta">Jump to a section: {jump}</p>')
+    page("guides.html", "Pickleball Guides: Rules, Shots, Strategy and Paddle Buying",
+         '<h1>Pickleball guides</h1>' + intro + sections,
+         "Plain-language pickleball guides: rules for beginners, scoring, dinks, drops and resets, doubles and singles strategy, and how to choose a paddle by shape, core, weight and grip.",
+         schema=[{"@type": "ItemList", "name": "Pickleball guides", "numberOfItems": len(cards), "itemListElement": [
+             {"@type": "ListItem", "position": i, "name": by_fn[f][1], "url": absu(f)} for i, f in enumerate(placed, 1)]}])
     import content_pages
     content_pages.make(page, e, fmt, PP, cur, ph)
     import gift_pages  # gift guide 2026 + Black Friday 2026 hub

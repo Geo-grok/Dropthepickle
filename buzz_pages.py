@@ -128,13 +128,50 @@ def make(page, e, fmt, C, B, *, nudge, NUDGEJS, XLAZY, SIGNUP_TITLE, SIGNUP_BLUR
              fresh={k: b.get(k) for k in ("title", "summary", "status", "date", "sources", "embeds", "links", "tags", "video_id")},
              schema=[art], crumbs=crumbs, noindex=not indexable(b))
     # hub
+    # Dec 21, 2026 indexing audit (P0): the hub repeated most of every story's text. It now shows the latest LATEST_DAYS
+    # story dates as cards with a short headline-length teaser, links the older stories by headline in a dated list on the
+    # hub, and links a full dated archive at /buzz/archive. Every story stays linked. The title is evergreen instead of
+    # data/buzz.json seo_title, which named one Dec 13 story.
+    LATEST_DAYS = 3
+    pairs = list(zip(items, slugs))
+    dates = sorted({b.get("date", "") for b in items}, reverse=True)
+    latest_dates = set(dates[:LATEST_DAYS])
+    latest = [(b, s) for b, s in pairs if b.get("date", "") in latest_dates]
+    older = [(b, s) for b, s in pairs if b.get("date", "") not in latest_dates]
+    def hcard(b, s, rel=""):
+        return (f'<div class="card buzzcard"><div class="pub">{sbadge(b)}</div><h3><a href="{rel}buzz/{s}">{e(b["title"])}</a></h3>'
+                f'<div class="meta"><time datetime="{e(b.get("date", ""))}">{fmt(b.get("date"))}</time></div>'
+                f'<p class="watch"><a href="{rel}buzz/{s}">Read the story and sources →</a></p></div>')
+    def dated_list(group, rel=""):
+        out = []
+        for d in sorted({b.get("date", "") for b, _s in group}, reverse=True):
+            lis = "".join(f'<li><a href="{rel}buzz/{s}">{e(b["title"])}</a>{"" if b.get("status") == "confirmed" else " (Unconfirmed)"}</li>'
+                          for b, s in group if b.get("date", "") == d)
+            out.append(f'<h3><time datetime="{e(d)}">{fmt(d)}</time></h3><ul class="ll">{lis}</ul>')
+        return "".join(out)
+    hub_title = "Pickleball Buzz: Daily Pro Tour, Gear and Industry News"
     il = {"@type": "ItemList", "name": "Pickleball Buzz stories", "numberOfItems": len(items), "itemListElement": [
-        {"@type": "ListItem", "position": i, "url": canon(fn_of(s)), "name": b["title"]} for i, (b, s) in enumerate(zip(items, slugs), 1)]}
-    page("buzz.html", B.get("seo_title") or "Pickleball Buzz",
-         f'<h1>Pickleball Buzz</h1><p class="meta">What the pickleball world is talking about (updated {e(B.get("updated", ""))}). Each story has its own page with its sources and any official posts. Items marked <b>Unconfirmed</b> are rumors or chatter with no official confirmation.</p>'
-         f'{nudge("buzz", "buzz", SIGNUP_TITLE, SIGNUP_BLURB)}{holiday_note("buzz")}<div class="grid">{"".join(tcard(b, s) for b, s in zip(items, slugs)) or "<p>No buzz right now.</p>"}</div>'
+        {"@type": "ListItem", "position": i, "url": canon(fn_of(s)), "name": b["title"]} for i, (b, s) in enumerate(pairs, 1)]}
+    older_html = (f'<h2 id="earlier">Earlier stories</h2><p class="meta">Older Buzz stories, newest first. '
+                  f'The <a href="buzz/archive.html">full Buzz archive</a> lists every story by date.</p>{dated_list(older)}') if older else \
+                 '<p class="meta">Every story so far is listed above. The <a href="buzz/archive.html">full Buzz archive</a> lists every story by date.</p>'
+    page("buzz.html", hub_title,
+         f'<h1>Pickleball Buzz</h1><p class="meta">Daily pickleball news from the pro tours, the gear world and the industry (updated {e(B.get("updated", ""))}). Each story has its own page with its sources and any official posts. Items marked <b>Unconfirmed</b> are rumors or chatter with no official confirmation.</p>'
+         f'{nudge("buzz", "buzz", SIGNUP_TITLE, SIGNUP_BLURB)}{holiday_note("buzz")}'
+         f'<h2>Latest stories</h2><div class="grid">{"".join(hcard(b, s) for b, s in latest) or "<p>No buzz right now.</p>"}</div>'
+         f'{older_html}'
          f'{nudge("buzz-bottom", "buzzb", "Like the buzz? Get codes by email", SIGNUP_BLURB)}{NUDGEJS}',
-         B.get("seo_desc") or "Pickleball Buzz: what the pickleball world is talking about, with confirmed stories and clearly labeled rumors, each linked to its sources.",
-         raw_title=bool(B.get("seo_title")), schema=[il],
-         fresh={"items": [(b.get("title"), b.get("status"), b.get("date"), s) for b, s in zip(items, slugs)]})
+         "Daily pickleball news: PPA, APP and MLP results, paddle and gear launches, rules changes and industry news, each story linked to its sources.",
+         schema=[il],
+         fresh={"items": [(b.get("title"), b.get("status"), b.get("date"), s) for b, s in pairs]})
+    # archive: every story, grouped by date, headline links only
+    afn = "buzz/archive.html"
+    page(afn, "Pickleball Buzz Archive: Every Story by Date",
+         f'<article><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="../buzz.html">Buzz</a> › <span>Archive</span></nav>'
+         f'<h1>Pickleball Buzz archive</h1><p class="meta">Every Pickleball Buzz story still on the site, grouped by date, newest first. '
+         f'Each headline opens the story page with its sources. For the latest stories, go back to <a href="../buzz.html">Pickleball Buzz</a>.</p>'
+         f'{dated_list(pairs, "../")}</article>',
+         "Every Pickleball Buzz story by date: pro tour results, gear launches, rules changes and industry news, each linked to its sources.",
+         crumbs=[{"name": "Home", "url": base + "/"}, {"name": "Pickleball Buzz", "url": canon("buzz.html")}, {"name": "Archive", "url": canon(afn)}],
+         fresh={"items": [(b.get("title"), b.get("status"), b.get("date"), s) for b, s in pairs]})
     return teaser, {"stories": len(items), "indexed": sum(1 for b in items if indexable(b))}
