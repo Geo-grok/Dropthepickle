@@ -2,15 +2,6 @@
  "items": [
   {
    "source": "Carvana PPA Tour",
-   "name": "Veolia Malibu Showcase",
-   "link": "https://www.ppatour.com/events/2026/veolia-malibu-showcase/",
-   "start": "2026-12-14",
-   "end": "2026-12-20",
-   "location": "Pepperdine University, 24255 Pacific Coast Hwy, Malibu, CA 90263",
-   "tickets": "https://www.tixr.com/groups/ppa/events/veolia-ppa-malibu-212667"
-  },
-  {
-   "source": "Carvana PPA Tour",
    "name": "Carvana Pickleball Masters Powered by Invited",
    "link": "https://www.ppatour.com/events/2027/carvana-pickleball-masters/",
    "start": "2027-01-11",
@@ -83,12 +74,12 @@
   },
   {
    "source": "Carvana PPA Tour",
-   "name": "Cincinnati Open",
+   "name": "Mojo Energy Pouches Ohio Open",
    "link": "https://www.ppatour.com/events/2027/cincinnati-open/",
    "start": "2027-04-12",
    "end": "2027-04-18",
-   "location": "Cincinnati, OH",
-   "tickets": ""
+   "location": "Match Point Pickleball Club, 350 McCormick Blvd, Columbus, OH 43213",
+   "tickets": "https://www.tixr.com/groups/ppa/events/mojo-energy-pouches-ppa-ohio-219475"
   },
   {
    "source": "Carvana PPA Tour",
@@ -110,7 +101,7 @@
   }
  ],
  "sources": {
-  "Carvana PPA Tour": "ok (12)"
+  "Carvana PPA Tour": "ok (11)"
  },
- "updated": "2026-12-20T16:01"
+ "updated": "2026-12-21T20:08"
 }

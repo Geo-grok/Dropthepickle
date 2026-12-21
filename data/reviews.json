@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "channel": "John Kew Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
+   "title": "55% of Paddles Now Spin 2,400+ RPM. Last Year: 0% | KewCast 134",
+   "link": "https://www.youtube.com/watch?v=f-UQ7avbDL0",
+   "video_id": "f-UQ7avbDL0",
+   "date": "2026-12-21"
+  },
+  {
+   "channel": "PickleballPlaybook - Austin Hardy",
+   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
+   "title": "Spartus Spitfire Pickleball Paddle Review",
+   "link": "https://www.youtube.com/watch?v=0WMrfYJApFU",
+   "video_id": "0WMrfYJApFU",
+   "date": "2026-12-21"
+  },
+  {
+   "channel": "The Kitchen Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
+   "title": "RPM Diesel Review | Is Different Actually Better?",
+   "link": "https://www.youtube.com/watch?v=zingVxtb3GE",
+   "video_id": "zingVxtb3GE",
+   "date": "2026-12-20"
+  },
+  {
    "channel": "Matthew K Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
    "title": "James... Really? | RPM Diesel Review | #QuickTake 📸",
@@ -63,14 +87,6 @@
    "link": "https://www.youtube.com/watch?v=h_nYY56rerA",
    "video_id": "h_nYY56rerA",
    "date": "2026-12-18"
-  },
-  {
-   "channel": "The Kitchen Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
-   "title": "Jack Sock Says Jannik Sinner WOULDN'T Be a Top 3 Pickleball Player",
-   "link": "https://www.youtube.com/watch?v=VVs4tFYnCh4",
-   "video_id": "VVs4tFYnCh4",
-   "date": "2026-12-17"
   },
   {
    "channel": "PickleballPlaybook - Austin Hardy",
@@ -137,14 +153,6 @@
    "date": "2026-12-15"
   },
   {
-   "channel": "Matthew K Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "[GIVEAWAY!] Should YOU Buy It?!? | RPM Jade Review (14 & 16mm)",
-   "link": "https://www.youtube.com/watch?v=4CkUruAr6is",
-   "video_id": "4CkUruAr6is",
-   "date": "2026-12-15"
-  },
-  {
    "channel": "PickleBaller",
    "channel_url": "https://www.youtube.com/channel/UCvTXVCFzDzF8Po0JvVAtdrg",
    "title": "Luzz Inferno2 M3 vs J6M+ vs Ronbus Refoam 2 vs Six Zero Coral Pro Flat Top Paddle Review",
@@ -183,14 +191,6 @@
    "link": "https://www.youtube.com/watch?v=nlRDz0MPEJc",
    "video_id": "nlRDz0MPEJc",
    "date": "2026-12-14"
-  },
-  {
-   "channel": "PickleballPlaybook - Austin Hardy",
-   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
-   "title": "Luzz Inferno 2 M3 Pickleball Paddle Review",
-   "link": "https://www.youtube.com/watch?v=fFLgulLzREM",
-   "video_id": "fFLgulLzREM",
-   "date": "2026-12-13"
   },
   {
    "channel": "All Drive No Drop Pickleball",
@@ -263,14 +263,6 @@
    "link": "https://www.youtube.com/watch?v=aVArIs47AHI",
    "video_id": "aVArIs47AHI",
    "date": "2026-12-09"
-  },
-  {
-   "channel": "Zane Navratil Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCAszu64fi9oHIFpexKGGxlw",
-   "title": "2026 Men's Pro Pickleball Tier List",
-   "link": "https://www.youtube.com/watch?v=MhGjz2WoTXQ",
-   "video_id": "MhGjz2WoTXQ",
-   "date": "2026-12-07"
   },
   {
    "channel": "All Drive No Drop Pickleball",
@@ -479,9 +471,41 @@
    "link": "https://www.youtube.com/watch?v=6LnJUaN8_Zw",
    "video_id": "6LnJUaN8_Zw",
    "date": "2026-11-18"
+  },
+  {
+   "channel": "Pickleball Playbook Paddles",
+   "channel_url": "https://www.youtube.com/channel/UCikz-D2j4_jMVYZrQuPin6A",
+   "title": "RPM Jade Pickleball Paddle Review",
+   "link": "https://www.youtube.com/watch?v=EWnpEpvN5bM",
+   "video_id": "EWnpEpvN5bM",
+   "date": "2026-11-17"
   }
  ],
  "all_items": [
+  {
+   "channel": "John Kew Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
+   "title": "55% of Paddles Now Spin 2,400+ RPM. Last Year: 0% | KewCast 134",
+   "link": "https://www.youtube.com/watch?v=f-UQ7avbDL0",
+   "video_id": "f-UQ7avbDL0",
+   "date": "2026-12-21"
+  },
+  {
+   "channel": "PickleballPlaybook - Austin Hardy",
+   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
+   "title": "Spartus Spitfire Pickleball Paddle Review",
+   "link": "https://www.youtube.com/watch?v=0WMrfYJApFU",
+   "video_id": "0WMrfYJApFU",
+   "date": "2026-12-21"
+  },
+  {
+   "channel": "The Kitchen Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
+   "title": "RPM Diesel Review | Is Different Actually Better?",
+   "link": "https://www.youtube.com/watch?v=zingVxtb3GE",
+   "video_id": "zingVxtb3GE",
+   "date": "2026-12-20"
+  },
   {
    "channel": "Matthew K Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
@@ -547,14 +571,6 @@
    "date": "2026-12-18"
   },
   {
-   "channel": "The Kitchen Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
-   "title": "Jack Sock Says Jannik Sinner WOULDN'T Be a Top 3 Pickleball Player",
-   "link": "https://www.youtube.com/watch?v=VVs4tFYnCh4",
-   "video_id": "VVs4tFYnCh4",
-   "date": "2026-12-17"
-  },
-  {
    "channel": "PickleballPlaybook - Austin Hardy",
    "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
    "title": "Honolulu J6M+ JAM vs J6CR vs J6CR M105: Which paddle is best?",
@@ -616,14 +632,6 @@
    "title": "Spartus Spitfire Hybrid First Impressions: Paddle of the Year But In A  Flat Top Hybrid",
    "link": "https://www.youtube.com/watch?v=QbOZTk2sdjo",
    "video_id": "QbOZTk2sdjo",
-   "date": "2026-12-15"
-  },
-  {
-   "channel": "Matthew K Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "[GIVEAWAY!] Should YOU Buy It?!? | RPM Jade Review (14 & 16mm)",
-   "link": "https://www.youtube.com/watch?v=4CkUruAr6is",
-   "video_id": "4CkUruAr6is",
    "date": "2026-12-15"
   },
   {
@@ -763,14 +771,6 @@
    "date": "2026-12-09"
   },
   {
-   "channel": "Zane Navratil Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCAszu64fi9oHIFpexKGGxlw",
-   "title": "2026 Men's Pro Pickleball Tier List",
-   "link": "https://www.youtube.com/watch?v=MhGjz2WoTXQ",
-   "video_id": "MhGjz2WoTXQ",
-   "date": "2026-12-07"
-  },
-  {
    "channel": "PickleballPlaybook - Austin Hardy",
    "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
    "title": "Volair CMD Paddle Review HYB vs EL vs WB",
@@ -864,14 +864,6 @@
    "title": "Does More Grit Really Mean More Pickleball Spin? | KewCast 132",
    "link": "https://www.youtube.com/watch?v=mYdP79bvbo8",
    "video_id": "mYdP79bvbo8",
-   "date": "2026-11-30"
-  },
-  {
-   "channel": "PickleballPlaybook - Austin Hardy",
-   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
-   "title": "11SIX24 Ultre vs Volair CMD HYB Paddle Review",
-   "link": "https://www.youtube.com/watch?v=NGAkr7I4B9g",
-   "video_id": "NGAkr7I4B9g",
    "date": "2026-11-30"
   },
   {
@@ -1597,9 +1589,9 @@
  ],
  "sources": {
   "Pickleball Studio": "ok (3)",
-  "John Kew Pickleball": "ok (4)",
+  "John Kew Pickleball": "ok (5)",
   "Pickleball Effect": "ok (9)",
-  "Zane Navratil Pickleball": "ok (2)",
+  "Zane Navratil Pickleball": "ok (1)",
   "ThatPickleballGuy": "ok (1)",
   "The Kitchen Pickleball": "ok (2)",
   "Enhance Pickleball": "ok (2)",
@@ -1611,7 +1603,7 @@
   "Rackets & Runners - Pickleball": "ok (14)",
   "Pickleball Pursuit": "ok (7)",
   "All Drive No Drop Pickleball": "ok (7)",
-  "Matthew K Pickleball": "ok (3)",
+  "Matthew K Pickleball": "ok (2)",
   "Tickle My Pickleball": "ok (9)",
   "PickleBaller": "ok (8)",
   "Farmer Lanky Pickleball": "ok (12)",
@@ -1620,5 +1612,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (9)"
  },
- "updated": "2026-12-20T16:01"
+ "updated": "2026-12-21T20:08"
 }
