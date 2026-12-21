@@ -11,6 +11,16 @@ import json, re, pathlib
 ROOT = pathlib.Path(__file__).parent
 SLUGS = ROOT / "data" / "buzz_slugs.json"
 MIN_WORDS = 60
+# Dec 21, 2026 indexing audit (P0): one-paragraph Buzz summaries are noindex,follow unless the story body (the summary
+# text, the same count the audit used) reaches INDEX_MIN_WORDS. They stay live and linked from /buzz and the archive.
+INDEX_MIN_WORDS = 200
+
+def body_words(b):
+    """Story body words: whitespace-separated words of the summary, excluding the template around it."""
+    return len((b.get("summary") or "").split())
+
+def body_paragraphs(b):
+    return len([x for x in re.split(r"\n\s*\n", (b.get("summary") or "").strip()) if x.strip()])
 
 def _source_urls(b):
     return [s.get("url") for s in b.get("sources", []) if s.get("url")]
@@ -75,7 +85,10 @@ def make(page, e, fmt, C, B, *, nudge, NUDGEJS, XLAZY, SIGNUP_TITLE, SIGNUP_BLUR
     base = C["BASE_URL"].rstrip("/")
     def fn_of(s): return f"buzz/{s}.html"
     def sbadge(b): return '<span class="tag b-unconf">⚠ Unconfirmed</span>' if b.get("status") != "confirmed" else '<span class="tag b-conf">Confirmed</span>'
-    def indexable(b): return b.get("status") == "confirmed" and len(b.get("summary", "").split()) >= MIN_WORDS
+    def indexable(b):
+        if b.get("status") != "confirmed" or body_words(b) < MIN_WORDS: return False
+        # A one-paragraph story needs INDEX_MIN_WORDS body words to be indexable.
+        return body_paragraphs(b) > 1 or body_words(b) >= INDEX_MIN_WORDS
     def tcard(b, s, *, rel=""):
         """Hub/teaser card: headline links to the story page; no embeds, no source list (those live on the story page)."""
         links = "".join(f'<p class="watch"><a href="{e(l["href"])}">{e(l["label"])} →</a></p>' for l in b.get("links", []))
