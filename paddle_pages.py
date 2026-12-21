@@ -872,9 +872,11 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
                 ("Sold in a widebody version", "The maker sells a widebody version alongside an elongated or hybrid shape. Check the shape before you order.", wide_multi)],
         desc=("Widebody pickleball paddles for 2026: Volair, Selkirk OMNI, ERA and Boomstik, Six Zero Coral and Paddletek, with maker dimensions and prices. Not a playtest."),
         extra=wide_extra, extra_schema=wide_schema)
+    brand_list_fns = set()
     for brand in ("CRBN", "Engage", "Gearbox", "JOOLA", "Luzz", "Paddletek", "Selkirk", "Six Zero"):
         items = [p for p in PP if p["brand"] == brand]
         slugb = re.sub(r"[^a-z0-9]+", "-", brand.lower()).strip("-")
+        brand_list_fns.add(f"best-{slugb}-paddles.html")
         aud = " Maker prices for this brand are in AUD." if items and items[0]["currency"] != "USD" else ""
         intro = f"Filter: brand is {brand} ({len(items)} paddles in our database).{aud} Not a ranking of {brand} models."
         if brand == "JOOLA":
@@ -921,8 +923,22 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
          f"Pickleball paddle price drops and maker-site sales, checked on each brand's own page. {price_checked(upd, fmt, e, html=False)}",
          fresh=[fresh_p(p) for p in deals], schema=[item_list(deals)] if deals else None)
     # paddle database (re-rendered with links + badges)
+    # Dec 21, 2026: /paddles is the main Paddles tab hub but had 0 links to the 19 best-of lists.
+    # Link every spec/playstyle list (plus under-$100) and every brand list (plus Volair) using .saverow (52px min tap targets).
+    spec_lists = [(fn, t) for fn, t in list_links if fn not in brand_list_fns] + [("guides/best-paddles-under-100.html", "Best paddles under $100")]
+    brand_lists = [(fn, t) for fn, t in list_links if fn in brand_list_fns] + [("guides/best-volair-paddles.html", "Best Volair paddles")]
+    browse_lists = (
+        '<h2 id="browse-lists">Browse paddles by playstyle &amp; spec</h2>'
+        '<nav class="saverow" aria-label="Best-of paddle lists by playstyle and spec">'
+        + "".join(f'<a href="{fn}">📋 {e(t)}</a>' for fn, t in spec_lists)
+        + '</nav>'
+        '<h2>Browse paddles by brand</h2>'
+        '<nav class="saverow" aria-label="Best-of paddle lists by brand">'
+        + "".join(f'<a href="{fn}">🏓 {e(t)}</a>' for fn, t in brand_lists)
+        + '</nav>'
+    )
     prow = "".join(f'<tr><td><a href="{slug(p)}"><b>{e(p["brand"])}</b><br>{e(p["model"])}</a> {badge(ph(p), p)}</td><td>{e(p["weight"])}</td><td>{e(p["core"])}</td><td>{e(p["shape"])}</td><td>{pricecell(p)}</td><td>{buy(p)}</td></tr>' for p in PP)
-    page("paddles.html", "Pickleball paddle database", f'<h1>Pickleball paddle database</h1>{DISC}<p><a class="btn" href="paddle-quiz.html" style="min-height:56px;font-size:1.1rem">🎯 Not sure? Take the 3-question paddle quiz →</a></p><p class="meta">Specs and list prices come from each manufacturer\'s own product page (retrieved {e(PD["retrieved"])}). {price_checked(upd, fmt, e)} Blank means the maker doesn\'t clearly publish it. Six Zero prices are in AUD. See <a href="deals.html">current deals</a>, <a href="compare.html">compare paddles</a>, or the <a href="price-index.html">price index</a>.</p><div class="tbl"><table><tr><th>Paddle</th><th>Weight</th><th>Core</th><th>Shape</th><th>Latest price</th><th>Where to buy</th></tr>{prow}</table></div>',
+    page("paddles.html", "Pickleball paddle database", f'<h1>Pickleball paddle database</h1>{DISC}<p><a class="btn" href="paddle-quiz.html" style="min-height:56px;font-size:1.1rem">🎯 Not sure? Take the 3-question paddle quiz →</a></p><p class="meta">Specs and list prices come from each manufacturer\'s own product page (retrieved {e(PD["retrieved"])}). {price_checked(upd, fmt, e)} Blank means the maker doesn\'t clearly publish it. Six Zero prices are in AUD. See <a href="deals.html">current deals</a>, <a href="compare.html">compare paddles</a>, the <a href="price-index.html">price index</a>, or <a href="#browse-lists">best-of lists by spec &amp; brand</a>.</p><div class="tbl"><table><tr><th>Paddle</th><th>Weight</th><th>Core</th><th>Shape</th><th>Latest price</th><th>Where to buy</th></tr>{prow}</table></div>{browse_lists}',
          f"Pickleball paddle specs, core thickness, shape and the latest maker price, sourced from each brand's product page. {price_checked(upd, fmt, e, html=False)}",
          fresh=[fresh_p(p) for p in PP], schema=[item_list(PP)])
     import csv, io
