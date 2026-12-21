@@ -1215,6 +1215,19 @@ def build():
         for x in share[:3] + near:
             if x not in out: out.append(x)
         return out[:5]
+    # Dec 21, 2026 indexing audit (P0): a brand page that lists exactly one code, where that code is a creator code
+    # shared by SHARED_CODE_BRANDS or more brands, is noindex,follow and stays out of the sitemaps. Our own-code pages,
+    # Selkirk, pages with 2+ codes and pages whose single code is not widely shared stay indexable. Pages stay live.
+    SHARED_CODE_BRANDS = 5
+    KEEP_INDEXABLE_BRANDS = {"Selkirk"}
+    _code_brands = {}
+    for c in codes: _code_brands.setdefault(c["code"].strip().upper(), set()).add(c["brand"])
+    def shared_single_code(b, bc):
+        if b in OWN or b in KEEP_INDEXABLE_BRANDS: return False
+        listed = {c["code"].strip().upper() for c in bc}
+        if len(listed) != 1: return False
+        return len(_code_brands.get(next(iter(listed)), ())) >= SHARED_CODE_BRANDS
+    shared_single_noindex = []
     for b in all_b:
         s = slugb(b); fn = f"discount-codes/{s}.html"; url = canon(fn)
         bc = sorted([c for c in codes if c["brand"] == b], key=lambda c: -score(c))
@@ -1244,6 +1257,8 @@ def build():
             volair_guides.make(page, e, fmt, OWN, PD, D("price_history.json").get("paddles", {}), paddle_pages.slug)
             continue
         thin = False  # code-less brand pages: kept for visitors, noindex + out of the sitemap (nothing unique to rank)
+        if bc and shared_single_code(b, bc):
+            thin = True; shared_single_noindex.append(b)
         if bc:
             title = f"{b} discount codes & promo codes (verified {month})"
             srcs = sorted({c["source"] for c in bc}, key=str.lower)
@@ -1324,6 +1339,7 @@ def build():
         fit = lambda t: len(f"{t} · {C['SITE_NAME']}") <= 60
         short = next((t for t in (f"{b} Discount Codes: {ds[0].title()} ({month})", f"{b} Discount Codes: {ds[0].title()}") if fit(t)), "") if len(ds) == 1 and b in CODE_SEO_BRANDS else ""
         page(fn, short if short and len(short) <= 60 else title, body, desc, fresh=fresh, schema=extra, crumbs=crumbs, raw_title=bool(short and len(short) <= 60), noindex=thin)
+    print(f"brand code pages: {len(shared_single_noindex)} single shared-code pages noindex")
     page("404.html", "Page not found", f'''<h1>Out of bounds</h1><p class="meta">That page isn't on the court. The point is over.</p>
 <p><a class="btn" href="index.html">Back to {e(C["SITE_NAME"])}</a></p>''', "That page isn't on the court. Head back to the DropThePickle hub.")
     evwk_apply()
