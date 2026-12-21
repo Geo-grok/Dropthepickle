@@ -1,11 +1,125 @@
 {
- "updated": "2026-12-20T06:00-06:00",
- "date": "2026-12-20",
- "source_file": "dtp-newsroom/buzz-2026-12-20.json",
+ "updated": "2026-12-21T06:00-06:00",
+ "date": "2026-12-21",
+ "source_file": "dtp-newsroom/buzz-2026-12-21.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Hong Kong Cannons Win MLP Asia",
  "seo_desc": "PPA Malibu's first week, the PPA/MLP 2027 paddle license rule, Franklin's WHIP paddle and X-44 ball, Hong Kong's MLP Asia title, DUPR's Japan and Rally deals, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "PPA Veolia Malibu Showcase Championship Sunday: All five finals go the distance as No. 20 qualifiers Will MacKinnon and Alex Emery win men's doubles on a walk-off ATP, Alix Truong takes double gold, and Luc Pham and Kiora Kunimoto win their first singles titles",
+   "summary": "All five championship matches at the Veolia Malibu Showcase at Pepperdine University went to a deciding third game on Sunday, Dec. 20—closing the final domestic PPA Tour event of 2026 before the 2027 season opens at the Carvana Pickleball Masters in Palm Springs (Jan. 11–17), per Pickleball.com, World Pickleball Magazine, and official PPA Tour results. No. 20 qualifiers Will MacKinnon and Alex Emery—who saved eight match points in Monday qualifying just to reach the main draw—became the first 20 seed to win a PPA Tour men's doubles title, beating No. 3 Jaume Martinez Vich and Elliott Schupp 11-5, 6-11, 11-8 on a walk-off ATP to complete seven straight wins. Alix Truong was the only one of four double-gold contenders to win both finals: she and John Lucian Goins (No. 5) rallied from 3-11 and 6-7 in Game 3 with five straight points to beat No. 3 CJ Klinger and Kiora Kunimoto 3-11, 11-2, 11-7 in mixed doubles, then top seeds Truong and Layne Sleeth beat No. 6 Isabella Dunlap and Carlota Treviño 11-2, 9-11, 11-2 in women's doubles. Both singles draws crowned first-time PPA singles champions: No. 4 Luc Pham rallied past top seed Goins 9-11, 11-4, 11-9 (reversing an 11-1, 11-0 Las Vegas Open loss in October), while 18-year-old No. 2 seed Kiora Kunimoto beat No. 3 Dunlap 11-1, 9-11, 11-8 in her third career singles final.",
+   "status": "confirmed",
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Malibu Championship Sunday, all five PPA finals go the distance and qualifiers win men's doubles",
+     "url": "https://worldpickleballmagazine.com/ppa-malibu-showcase-championship-sunday-five-deciding-game-finals/"
+    },
+    {
+     "label": "Pickleball.com: Top storylines from Championship Sunday at PPA Malibu",
+     "url": "https://pickleball.com/news/top-storylines-from-championship-sunday-at-ppa-malibu"
+    },
+    {
+     "label": "PPA Tour on X: Will MacKinnon and Alex Emery win men's doubles gold (11-5, 6-11, 11-8) after saving eight match points in qualifying",
+     "url": "https://x.com/PPAtour/status/2134753561749954717"
+    },
+    {
+     "label": "PPA Tour on X: First 20 seed to win a PPA Tour Men's Doubles title, sealed with a walk-off ATP",
+     "url": "https://x.com/PPAtour/status/2134759671433249167"
+    },
+    {
+     "label": "PPA Tour on X: Double gold for Alix Truong (mixed with Goins, women's doubles with Sleeth)",
+     "url": "https://x.com/PPAtour/status/2134772290353279303"
+    },
+    {
+     "label": "PPA Tour on X: Luc Pham rallies past John Lucian Goins 9-11, 11-4, 11-9 for men's singles gold",
+     "url": "https://x.com/PPAtour/status/2134798199844131020"
+    },
+    {
+     "label": "PPA Tour on X: Kiora Kunimoto defeats Isabella Dunlap 11-1, 9-11, 11-8 for women's singles gold",
+     "url": "https://x.com/PPAtour/status/2134814510833865035"
+    }
+   ],
+   "embeds": [
+    "https://x.com/PPAtour/status/2134759671433249167",
+    "https://x.com/PPAtour/status/2134772290353279303",
+    "https://x.com/PPAtour/status/2134798199844131020",
+    "https://x.com/PPAtour/status/2134814510833865035"
+   ],
+   "social_angle": "From saving EIGHT match points on Monday to a walk-off ATP for men's doubles gold on Sunday—Will MacKinnon and Alex Emery just became the first 20 seed to win a PPA men's doubles title, while ALL FIVE Malibu finals went the distance.",
+   "tags": [
+    "PPA",
+    "Malibu",
+    "Results",
+    "Upsets"
+   ]
+  },
+  {
+   "title": "RTA European Finals (St. Anton): Three 2025 champions defend their Arlberg titles as Spain's Ignasi de Rueda becomes the first man to win two golds",
+   "summary": "The fourth Arlberg Pickleball Championship—the RTA Pickleball Tour's €20,000, double-elimination season-ending European Finals at Arlberg WellCom in St. Anton am Arlberg, Austria (Dec. 18–20), played as best-of-five games for the first time—closed Sunday with three defending champions keeping their 2025 titles and Spain's Ignasi de Rueda claiming double gold, per World Pickleball Magazine. Germany's Caroline Nothnagel defended women's singles over Emilia Richter (Sweden's Klara Thell-Lenntorp took bronze), Hungary's Bálint Bakó defended men's singles over de Rueda (Great Britain's Alexander Minogue-Stone took bronze), and Swedish twins Alma and Klara Thell-Lenntorp rallied from dropping Game 1 15-13 to win three straight over Eliana Radino and Richter for back-to-back women's doubles gold. De Rueda became the first man to win two Arlberg golds, taking men's doubles on Saturday with fellow Spaniard Jorge Rodríguez Agudo in a five-game final over Great Britain's Ben Cawston and Louis Laville, then winning mixed doubles on Sunday with Germany's Emilia Richter over Bakó and Spain's Claudia Caymel.",
+   "status": "confirmed",
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: RTA European Finals, three champions defend and de Rueda becomes the first man to win two Arlberg golds",
+     "url": "https://worldpickleballmagazine.com/rta-european-finals-2026-st-anton-de-rueda-double-gold/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Three defending champions kept their crowns in the Austrian Alps, and Spain's Ignasi de Rueda just became the first man to win two Arlberg golds at the RTA European Finals.",
+   "tags": [
+    "Europe",
+    "RTA",
+    "Austria",
+    "Results",
+    "International"
+   ]
+  },
+  {
+   "title": "Vietnam 2026 National Para Pickleball Championship: Ho Chi Minh City tops the medal table with 12 golds as Nguyễn Thị Lệ Quyên sweeps three wheelchair titles",
+   "summary": "Host city Ho Chi Minh City won Vietnam's 2026 National Para Pickleball Championship with 12 gold medals (29 total: 12 gold, 6 silver, 11 bronze), ahead of Thái Nguyên (4 gold) and Đồng Tháp (0 gold, 2 silver, 3 bronze), per World Pickleball Magazine citing Vietnam Sports Administration event reports. Organised by the Vietnam Sports Administration at Garden Pickleball Cộng Hòa in Ho Chi Minh City, the championship brought together 61 athletes from five delegations across 16 events in standing lower limb (SL), standing upper limb (SU), and wheelchair (WH) classes, finishing Saturday morning, Dec. 19—one day ahead of its original Dec. 20 schedule. Ho Chi Minh City's Nguyễn Thị Lệ Quyên led the individual standings with three wheelchair golds in women's singles, women's doubles, and mixed doubles.",
+   "status": "confirmed",
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Ho Chi Minh City tops Vietnam's para pickleball nationals and Lệ Quyên's three golds show where the depth lies",
+     "url": "https://worldpickleballmagazine.com/vietnam-para-pickleball-national-championship-2026-hcmc-le-quyen/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Ho Chi Minh City swept 12 of 16 golds at Vietnam's National Para Pickleball Championship, led by wheelchair triple-gold winner Nguyễn Thị Lệ Quyên.",
+   "tags": [
+    "Vietnam",
+    "Para Pickleball",
+    "Results",
+    "International"
+   ]
+  },
+  {
+   "title": "IPA Junior Nationals (Ahmedabad): 556 entries close with 12 reported junior titles—including three for Vidisha Shinde and a defended U16 singles crown for Kiaan Contractor—while the IPA has yet to post a full official results list",
+   "summary": "The Indian Pickleball Association's Junior Nationals closed Sunday, Dec. 20 at Dinkers Pickleball Academy in Ahmedabad after three days of play among 556 entries across U12, U14, U16, and U18 categories, per World Pickleball Magazine and Times Now. Promoted from yesterday's watch list, the event carried official Asian Pickleball Association (APA) continental ranking status alongside PWR 2000 points, though the IPA had not published a complete official results list by Monday morning. Among 12 finals reported by Times Now: Vidisha Shinde won three U12 titles (girls' singles 11-10, 11-0 over Samaira Surana; girls' doubles 15-8 with Kriya Sathiyamoorthy; mixed doubles 11-3, 11-4 with Aarin Ballani), Aarush Bajaj won U12 boys' singles (11-6, 11-0 over Ballani), Aahaan Kumar and Dhven Gala won U12 boys' doubles (11-7, 8-11, 11-6 over Veer Chugh and Ballani), Kiaan Contractor defended U16 boys' singles (11-9, 11-8 over Vivan Patel), Niesha Enja won U16 girls' singles (11-9, 11-1 over Gia Gandhi) and paired with Gandhi for U16 girls' doubles (11-5, 11-5), Panth Thakkar and Vivan Patel won U16 boys' doubles, Shlok Gaba and Evana Mankani won U16 mixed doubles (9-11, 11-7, 11-6), Ashritha Raju and Purvansh Patel won U18 mixed doubles (11-6, 11-8), and Tamil Nadu won the U14 boys' inter-state team title.",
+   "status": "confirmed",
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: IPA Junior Nationals, young champions emerge in Ahmedabad but India still has no full official results list",
+     "url": "https://worldpickleballmagazine.com/ipa-junior-nationals-2026-ahmedabad-champions-results/"
+    },
+    {
+     "label": "Times Now: IPA Junior Nationals, Aahaan Kumar and Dhven Gala claim U12 boys doubles title",
+     "url": "https://www.timesnownews.com/sports/pickleball/ipa-junior-nationals-aahaan-kumar-dhven-gala-claim-u12-boys-doubles-title-article-156703670"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "556 junior entries in Ahmedabad, a U12 triple crown for Vidisha Shinde, and a defended U16 title for Kiaan Contractor—India's junior pipeline is growing fast even before the full official results sheet drops.",
+   "tags": [
+    "India",
+    "Juniors",
+    "Results",
+    "International"
+   ]
+  },
   {
    "title": "PPA Veolia Malibu Showcase Semifinal Saturday: Kiora Kunimoto's Triple Crown bid ends in women's doubles, four players chase double gold, and No. 20 qualifiers Will Mackinnon and Alex Emery reach the men's doubles final",
    "summary": "Semifinal Saturday at Pepperdine University ended Kiora Kunimoto's bid for a Triple Crown while setting up five finals where four players—Kunimoto, John Lucian Goins, Alix Truong and Isabella Dunlap—can each win double gold on Carvana Championship Sunday (starting 10:00 a.m. PT on Pickleballtv), per World Pickleball Magazine and official PPA Tour results. Top women's doubles seeds Truong and Layne Sleeth ended Kunimoto's three-title run by beating Kunimoto and Xiao Yi Wang-Beckvall 11-2, 11-4; Truong and Sleeth have surrendered just 17 points across six games all week, never allowing more than five in a game, and face No. 6 Carlota Trevino and Dunlap (11-0, 11-7 over Jalina Ingram and Jaeda Minniefield) for gold. Singles delivered two upsets after going chalk through the quarterfinals: No. 3 Dunlap knocked out top seed Judit Castillo 13-11, 11-7 to meet No. 2 Kunimoto (11-1, 11-6 over No. 4 Liz Truluck), while No. 4 Luc Pham upset No. 2 Connor Garnett 11-2, 5-11, 11-1 to face top seed Goins (11-1, 11-2 over No. 3 Grayson Goldin). In men's doubles, No. 20 qualifiers Will Mackinnon and Alex Emery—who saved eight match points in Monday qualifying just to reach the main draw—rallied past No. 9 Mohaned Alhouni and Rafael Lenhard 9-11, 11-5, 11-3 to reach the final against No. 3 Jaume Martinez Vich and Elliott Schupp, who came back from a game down for the third straight match to beat No. 8 Rafa Hewett and Pham 8-11, 11-3, 11-6 (including nine straight points from 0-3 in Game 3). In mixed doubles, No. 3 CJ Klinger and Kunimoto rallied past No. 7 Allyce Jones and Garnett 8-11, 11-8, 11-9 to meet No. 5 Goins and Truong (11-6, 11-6 over No. 17 Daria Walczak and Michael Loyd).",
@@ -2638,166 +2752,6 @@
    ],
    "embeds": [],
    "social_angle": "Shot of the week: Braverman's tweeners or Schenk's get?",
-   "tags": [
-    "Media",
-    "APP",
-    "APP Tour Championships"
-   ]
-  },
-  {
-   "title": "APP Tour Championships doubles golds: Oshiro and Stewart win women's doubles, fourth seeds Kawka and Blanco take men's, and Fudge's record bid comes down to Sunday's mixed final",
-   "summary": "Top seeds Bobbi Oshiro and Katerina Stewart won the women's pro doubles gold at the APP Tour Championships at The Fort in Fort Lauderdale on Saturday, beating third seeds Domenika Turkovic and Shelby Bates 11-5, 11-9, per World Pickleball Magazine and Pickleballer (the APP's own post listed 11-4, 11-9). Pickleballer reported the pair went 4-0 and dropped one game all week. Fourth seeds Patrick Kawka and Randy Blanco won the men's doubles in their first event as a pair, routing top seeds Jack Munro and Ronan Camron 11-3, 11-5 in the semifinals and beating second seeds Jay Devilliers and Tanner Tomassi 11-8, 11-8 in the final; the APP said it was Blanco's first gold. Bronzes: Christine Maddox and Amanda Hendry beat Jill Braverman and Simone Jardim 11-3, 12-10, and the APP announced Zack Marceau and Aidan Schenk as men's bronze medalists over Munro and Camron (Pickleballer says Munro and Camron withdrew). Megan Fudge's bid for a record 34th APP women's pro gold did not come in doubles: Braverman and Jardim, the player whose record of 33 she shares, beat Fudge and Kara Wheatley 11-9, 11-5 in the quarterfinals. Fudge and Schenk now play Braverman and Munro in Sunday's mixed final, alongside the singles finals (Ammar Wazir, 6-0 in APP finals per the APP, vs. 15th seed Bakó Bálint Gergő; Stewart vs. Turkovic). Bronze matches start at 8 a.m. ET free on the APP's YouTube channel; Championship Sunday starts at 10 a.m. ET on ESPN+.",
-   "status": "confirmed",
-   "date": "2026-12-06",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Jardim stopped Fudge on Saturday. On Sunday, Fudge can still take the record",
-     "url": "https://worldpickleballmagazine.com/fudge-app-record-mixed-final-tour-championships-sunday/"
-    },
-    {
-     "label": "Pickleballer: Team USA sweeps the sprints, beats Europe 49-42; Oshiro/Stewart and Kawka/Blanco win doubles gold",
-     "url": "https://pickleballer.world/stories/team-usa-wins-atlantic-cup-49-42-munro-mvp-oshiro-stewart-kawka-blanco-gold/"
-    },
-    {
-     "label": "APP on X: Oshiro and Stewart win the women's pro doubles title",
-     "url": "https://x.com/OfficialAPPTour/status/2129351699714212323"
-    },
-    {
-     "label": "APP on X: Kawka and Blanco win men's pro doubles gold",
-     "url": "https://x.com/OfficialAPPTour/status/2129362967175057660"
-    },
-    {
-     "label": "APP on X: Marceau and Schenk finish third",
-     "url": "https://x.com/OfficialAPPTour/status/2129383199801274800"
-    },
-    {
-     "label": "APP on X: Championship Sunday at 10 a.m. ET, bronze matches at 8 a.m. ET",
-     "url": "https://x.com/OfficialAPPTour/status/2129399085811613889"
-    }
-   ],
-   "embeds": [
-    "https://x.com/OfficialAPPTour/status/2129351699714212323",
-    "https://x.com/OfficialAPPTour/status/2129362967175057660"
-   ],
-   "social_angle": "Fourth seeds, first event together, gold. Is Kawka and Blanco the APP's new team to beat in 2027?",
-   "tags": [
-    "APP",
-    "APP Tour Championships",
-    "Bobbi Oshiro",
-    "Katerina Stewart",
-    "Megan Fudge",
-    "Results"
-   ]
-  },
-  {
-   "title": "APP postpones its first two 2027 U.S. stops, Boca Raton and Palm Beach Gardens, leaving Seattle in April as the next main-tour event",
-   "summary": "The APP has postponed the Boca Raton Open (scheduled Jan. 21-24) and the Palm Beaches Open in Palm Beach Gardens (Feb. 18-21), the first two U.S. stops of its 2027 season, The Dink's Erik Tice reported. An APP spokesperson confirmed the postponements on Dec. 2 and said the 2027 season will start with \"an optimized schedule which will include 24 US events, rather than the previously announced 12 event schedule.\" Asked whether the 24 are full APP Tour stops or also count APP Next, Pro Invitationals and Moneyball events, the spokesperson said \"More details will be announced in due course.\" No replacement dates have been announced. The next U.S. main-tour stop on the calendar is the Seattle Open, April 1-4, nearly four months after this week's Tour Championships, per The Dink. In August the APP had announced 12 U.S. stops for 2027 and $3 million in pro prize money, double 2026's $1.5 million.",
-   "status": "confirmed",
-   "date": "2026-12-06",
-   "sources": [
-    {
-     "label": "The Dink: APP Tour Postpones Its First Two U.S. Stops of 2027",
-     "url": "https://www.thedinkpickleball.com/app-tour-postpones-its-first-two-u-s-stops-of-2027/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "From 12 stops to '24 events' and no tour stop until April. Good news or bad news for APP pros?",
-   "tags": [
-    "APP",
-    "Schedule",
-    "2027",
-    "Business"
-   ]
-  },
-  {
-   "title": "Vancouver 125 doubles: Burkhardt adds the men's title with Radermacher, Trevino and Sacca win the women's, and Burkhardt chases a sweep in Sunday's mixed",
-   "summary": "Matt Burkhardt won the men's doubles at PPA Tour Canada's Vancouver 125 in Delta, B.C., a day after his singles title: he and Mike Radermacher, the second seeds, beat top seeds Andre Mercado and Will MacKinnon 11-7, 11-6 in the final after dropping the first game in both the quarterfinals and semifinals, World Pickleball Magazine reported. West Vancouver's Armaan Jiwa Mawji, with Maverick Messinger, took his second bronze of the event over the all-Canadian pair of James Kwan and Bradley Saffran. Top seeds Carlota Trevino (Mexico) and CC Eleven Sacca (U.S.) won the women's doubles, beating Ella Cosma and Brianna Kemp 11-3, 11-9. By WPM's count, the tour still has no champion with a Canadian hometown in its first season. Sunday's mixed (13 teams, from 11 a.m. PT) is the last chance: the top two seeds each include a Canadian (Steve Deakin with Trevino; Arisha Ladhani with MacKinnon), and Burkhardt, seeded third with Cosma, can complete a sweep. Correction (Dec. 7): WPM has since said its count missed Mya Bui of Pickering, Ont., who won the Vancouver 250 women's doubles with Jalina Ingram in August.",
-   "status": "confirmed",
-   "date": "2026-12-06",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Burkhardt can sweep Vancouver. The home title now rests on mixed",
-     "url": "https://worldpickleballmagazine.com/ppa-canada-vancouver-125-burkhardt-sweep-mixed-final-day/"
-    },
-    {
-     "label": "PPA Tour Canada: Vancouver 125",
-     "url": "https://ppatourcanada.ca/tournament/2026/vancouver-125/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Zero Canadian champions in PPA Tour Canada's first season so far. Does the mixed change that today?",
-   "tags": [
-    "PPA Tour Canada",
-    "Vancouver 125",
-    "Matt Burkhardt",
-    "Results"
-   ]
-  },
-  {
-   "title": "Scotts Valley weighs more changes at Skypark courts as the 8 p.m. closing stays in place after the pilot",
-   "summary": "Scotts Valley, Calif., is considering further measures at the Skypark Tennis and Pickleball Courts after years of neighbor complaints about noise, parking and traffic, TPG Online Daily reported. Options outlined in a Nov. 18 report to the City Council include different operating hours, parking and traffic safety rules, access controls and noise mitigation. The three-month pilot that closed the courts at 8 p.m. seven days a week ended Nov. 13, and those hours remain in effect while the city evaluates the results; follow-up surveys of neighbors and court users are due at the Parks and Recreation Commission in December.",
-   "status": "confirmed",
-   "date": "2026-12-06",
-   "sources": [
-    {
-     "label": "TPG Online Daily: Scotts Valley Mulls Possible Changes at Skypark Courts",
-     "url": "https://tpgonlinedaily.com/scotts-valley-mulls-possible-changes-at-skypark-courts/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "8 p.m. curfew for courts: fair compromise for neighbors, or too early?",
-   "tags": [
-    "Courts",
-    "Noise",
-    "California",
-    "Local"
-   ]
-  },
-  {
-   "title": "Around the world: India's sports minister opens the first Hornbill Grand Slam in Kohima, and a Maryland student delegation returns to China for 'Pickleball Diplomacy'",
-   "summary": "India's Minister of State for Youth Affairs and Sports, Raksha Nikhil Khadse, attended the inaugural Hornbill Grand Slam Pickleball Championship at The Heritage Pickleball Arena in Kohima, Nagaland, on Dec. 5, the Nagaland Tribune reported. The two-day event, part of the Hornbill Festival, has more than 146 players from six Indian states and Bhutan, with ₹30,000 for the winners of each of seven categories. In China, 39 high school students from Montgomery County Public Schools in Maryland visited Hebi in Henan Province for a pickleball friendship tournament this week, five of them returning from an earlier trip, CGTN reported. \"It is great to be home,\" said Jeffrey Sullivan, who leads the district's Pickleball Diplomacy program and is its director of systemwide athletics.",
-   "status": "confirmed",
-   "date": "2026-12-06",
-   "sources": [
-    {
-     "label": "Nagaland Tribune: Union Minister Raksha Khadse graces Hornbill Grand Slam Pickleball Championship 2026",
-     "url": "https://nagalandtribune.in/union-minister-raksha-khadse-graces-hornbill-grand-slam-pickleball-championship-2026/"
-    },
-    {
-     "label": "CGTN: 'It is great to be home': American pickleball players return to China",
-     "url": "https://news.cgtn.com/news/2026-12-06/-It-is-great-to-be-home-American-pickleball-players-return-to-China-1SCS4D4aKis/p.html"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Pickleball as diplomacy: would you travel abroad for a friendship tournament?",
-   "tags": [
-    "Around the world",
-    "India",
-    "China",
-    "Community"
-   ]
-  },
-  {
-   "title": "Watch: Oshiro and Stewart's gold-medal moment and Randy Blanco's first APP title, from the APP's YouTube channel",
-   "summary": "The APP's YouTube channel posted Saturday shorts from The Fort, including Bobbi Oshiro and Katerina Stewart winning women's doubles gold and Randy Blanco celebrating the men's doubles title. Ronan Camron's Tour Championships player blog, which the APP shared, covers his week, including the semifinal loss with Jack Munro.",
-   "status": "confirmed",
-   "date": "2026-12-06",
-   "sources": [
-    {
-     "label": "APPTV on YouTube: Bobbi Oshiro & Kat Stewart Win Gold!",
-     "url": "https://www.youtube.com/shorts/7cuAbqs2M_8"
-    },
-    {
-     "label": "APPTV on YouTube: RANDY BLANCO CHIIIILLLLLLLL",
-     "url": "https://www.youtube.com/shorts/GaX6GrKIR_I"
-    },
-    {
-     "label": "APP on X: Read Ronan Camron's blog from the APP Tour Championships",
-     "url": "https://x.com/OfficialAPPTour/status/2129262739587530842"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Best celebration of the week?",
    "tags": [
     "Media",
     "APP",
