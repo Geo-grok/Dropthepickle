@@ -38,7 +38,7 @@ GUIDES = [
     ("guides/usap-approved-paddles.html", "USA Pickleball approved paddles"),
     ("guides/franklin-whip-paddle.html", "Franklin WHIP paddle"),
     ("guides/is-my-paddle-dead.html", "Is my paddle dead? Core crush signs"),
-    ("guides/pickleball-rules-cheat-sheet-2026.html", "Pickleball rules cheat sheet 2026"),
+    ("guides/pickleball-rules-cheat-sheet-2026.html", "2027 pickleball rules cheat sheet"),
     ("guides/how-to-read-dupr-ratings.html", "How to read DUPR ratings"),
     ("guides/pickleball-skill-levels.html", "Pickleball skill levels"),
     ("guides/pickleball-paddles-under-30.html", "Pickleball paddles under $30"),
@@ -73,6 +73,8 @@ GUIDES = [
 RULES_CHANGES = "https://usapickleball.org/docs/rules/USAP-Rulebook-Change-Document.pdf"
 RULES_CHANGES_VIEW = "https://rules.usapickleball.org/view/rule-changes-view-all/"
 RULES_HUB = "https://usapickleball.org/rules/"
+RULES_2027 = "https://usapickleball.org/wp-content/uploads/usa-pickleball-official-rulebook-2027.pdf"
+RULES_2027_NEWS = "https://usapickleball.org/usap-news/usa-pickleball-releases-the-2027-official-pickleball-rulebook/"
 
 
 def make(page, e, fmt, PP, cur, ph):
@@ -552,60 +554,77 @@ def make(page, e, fmt, PP, cur, ph):
          fresh={"faq": dead_faq, "links": [SELKIRK, SLABS, USAP_FIELD, USAP_EQ, PBSCI, DINK_CC]},
          schema=[faq_ld])
 
-    # ----- rules cheat sheet 2026 -----
+    # ----- rules cheat sheet 2027 (URL kept at /guides/pickleball-rules-cheat-sheet-2026) -----
+    # Refreshed 2026-12-21 after USA Pickleball published the 2027 Official Pickleball Rulebook
+    # on December 18, 2026 (effective January 1, 2027; 2026 rulebook remains in effect through
+    # December 31, 2026). Every rule number and statement below was verified directly against
+    # RULES_2027 on 2026-12-21.
     cheat_faq = [
-        ("What rulebook is this cheat sheet based on?",
-         "The 2026 USA Pickleball Official Rulebook, plus the USA Pickleball 2026 Rulebook Change Document, published December 17, 2025. The rulebook wins if this page ever disagrees."),
-        ("Did rally scoring change in 2026?",
-         "Yes. Rally scoring is still a provisional option. In 2026 a point is scored by whoever wins each rally, including when the receiving side has game point. Under the 2025 rule, a receiver could not win the game on a rally."),
-        ("Can I put spin on the serve in 2026?",
-         "You may not manipulate the ball to add spin when you release it, except letting it roll off the paddle face. The 2026 rule adds that spin may be applied when the paddle contacts the ball."),
-        ("Is the two-bounce rule the same in 2026?",
-         "Yes. The serve and the return of serve must each bounce before being hit."),
+        ("When do the 2027 USA Pickleball rules take effect?",
+         "USA Pickleball published the 2027 Official Pickleball Rulebook on December 18, 2026. The 2026 rulebook stays in effect through December 31, 2026, and the 2027 rulebook takes effect January 1, 2027 for USA Pickleball sanctioned play."),
+        ("What are the biggest 2027 pickleball rule changes for open play?",
+         "The main rec-play updates are a new rule for rallies when no score is called (Rule 6.G), a unified return-of-serve deadline for stopping play on server/receiver or position errors (Rule 5.C.1), a before-the-next-score-call deadline for calling faults or deferring line calls (Rules 8.J, 9.B.2, 9.B.3.a), a fault for blowing or waving at the ball from the kitchen (Rule 10.C.6), and permission to hand back a partner's dropped paddle as long as you do not hit the ball while holding two (Rule 12.A)."),
+        ("What happens in 2027 if nobody calls the score before a serve?",
+         "Under new Rule 6.G, any player may stop the rally to ask for a score call before the return of serve is hit and before the ball becomes dead, whichever comes first, and the rally is replayed with the correct score called (6.G.1). Stopping play after the return of serve is a fault on the player who stopped it (6.G.2). If nobody stops play and the rally finishes, the result stands (6.G.3)."),
+        ("Did pickleball serve rules change for 2027?",
+         "The core volley serve and drop serve mechanics did not change. The volley serve still requires a clear upward paddle arc, paddle head clearly not above the wrist, and contact clearly no higher than the waist (Rule 7.C.1 to 7.C.3), and the drop serve still has no bounce limit (Rule 7.D). One clarification was added for hidden releases: a receiver can request a re-serve before the return only if the server or the server's partner blocks the view of the release, not the receiver's own partner (Rule 7.B.3.a)."),
+        ("Did the kitchen line rule change on the serve in 2027?",
+         "No. Under Rule 8.D of the 2027 Official Rulebook, a served ball that lands on the non-volley zone line is still out (a fault on the server)."),
+        ("Is rally scoring mandatory in 2027?",
+         "No. Rally scoring remains a provisionally approved option (Rule 14.A) where whoever wins each rally scores a point, including on game point. Under Rule 15.C.2, tournament directors may choose rally scoring except in double-elimination doubles events, all 2027 USA Pickleball Golden Ticket events, and the 2027 USA Pickleball National Championships."),
     ]
     faq_html, faq_ld = faq(cheat_faq)
-    cheat = f'''<h1>Pickleball rules cheat sheet 2026</h1>
-<p class="meta">One-page summary of the 2026 USA Pickleball Official Rulebook, in our words, with the confirmed 2026 changes. The rulebook wins if we ever disagree. No named reviewer; send corrections from the <a href="../about.html">about page</a>.</p>
-<p>Source: the <a href="{RULES}" target="_blank" rel="noopener">2026 USA Pickleball Official Rulebook</a> (PDF) and the <a href="{RULES_CHANGES}" target="_blank" rel="noopener">2026 Rulebook Change Document</a> (PDF, published December 17, 2025). The 2026 book was renumbered, so rule numbers below are the 2026 numbers.</p>
-<h2>The basics</h2>
+    cheat = f'''<h1>2027 pickleball rules cheat sheet &amp; official rule changes</h1>
+<p class="meta">One-page summary of the 2027 USA Pickleball Official Rulebook (published December 18, 2026; effective January 1, 2027). The 2026 rulebook remains in effect through December 31, 2026. Rulebook text verified December 21, 2026; the official PDF wins if we ever disagree. No named reviewer; send corrections from the <a href="../about.html">about page</a>.</p>
+<p>USA Pickleball <a href="{RULES_2027_NEWS}" target="_blank" rel="noopener">released the 2027 Official Pickleball Rulebook</a> on December 18, 2026. Every rule number below is checked directly against the <a href="{RULES_2027}" target="_blank" rel="noopener">2027 USA Pickleball Official Rulebook</a> (PDF). Pro tours can publish their own deviations, so check an event's rules before you play.</p>
+<h2>Confirmed 2027 rule changes for open play</h2>
 <ul>
-<li><b>Court:</b> 20 by 44 feet for singles and doubles, with a non-volley zone (the kitchen) on each side of the net. Full measurements: <a href="pickleball-court-dimensions.html">pickleball court dimensions</a>.</li>
-<li><b>Serve:</b> diagonal, into the opposite service court, using a legal volley serve or drop serve.</li>
-<li><b>Two-bounce rule (10.A):</b> the serve and the return of serve must each bounce before being hit.</li>
-<li><b>Double bounce (10.B):</b> you must return the ball before its second bounce.</li>
-<li><b>Kitchen:</b> you may stand in it, but you may not volley while touching it. See the <a href="pickleball-rules-for-beginners.html">beginner rules guide</a> for the full kitchen walk-through.</li>
-<li><b>Standard scoring (4.A):</b> a point is scored by serving and winning the rally. A typical game is to 11, win by 2. Worked examples: <a href="how-to-keep-score-in-pickleball.html">how to keep score in pickleball</a>.</li>
+<li><b>No score called before the serve (new Rule 6.G).</b> If nobody calls the score, any player may stop the rally to ask for a score call <em>before</em> the return of serve is hit and before the ball becomes dead, whichever comes first, and the rally is replayed with the correct score called (6.G.1). Stop play after the return of serve and it is a fault against you (6.G.2). If the rally finishes without being stopped, the result stands (6.G.3). Serving while the score is still being called remains a fault on the server (6.C.1).</li>
+<li><b>Stopping play for server, receiver, or position errors (Rule 5.C.1).</b> Any player may stop a rally to claim an incorrect server, incorrect receiver, or incorrect player position before the return of serve is hit and before the ball becomes dead, whichever comes first. A correct claim replays the rally (5.C.1.a); an incorrect claim is a fault against the player who stopped play (5.C.1.b). Calling an incorrect receiver when players started in their correct positions must be made before the score call starts for the next serve (5.C.1.c).</li>
+<li><b>10-second serve rule and irretrievable ball replay (Rule 6.D, 6.D.1).</b> The server still has 10 seconds to serve after the score call is completed (6.D), with the general-rules fault removed from Section 6. Under new Rule 6.D.1, if the server mishandles the ball after the score call and outside interference or a physical obstruction prevents retrieving it, the score is re-called to restart the 10-second clock.</li>
+<li><b>Fault-call and line-call deadlines (Rules 8.J, 9.B.2, 9.B.3, 9.C).</b> Players are now <em>required</em> to call faults on themselves or their partner as soon as committed or detected, before the score call starts for the next serve (9.B.2). Non-volley zone faults and service foot faults remain the only faults you can call on an opponent, and they also must be called before the score call starts for the next serve (9.B.3, 9.B.3.a); team disagreements replay the rally (9.B.3.b). Asking your opponent to make a line call on your side follows the same deadline (8.J), and the old Section 8 sentence about not consulting spectators was removed (line calls stay with the players). Hinders must be called before the ball becomes dead (9.C).</li>
+<li><b>No blowing or waving at the ball in the kitchen (Rule 10.C.6).</b> You must return the ball with your paddle or paddle hand below the wrist while in contact with the paddle (10.C). Rule 10.C.6 makes it a fault to alter or attempt to alter a live ball's flight by blowing toward it or waving a paddle, hat, or anything else while inside the non-volley zone or its imaginary extension beyond the sidelines.</li>
+<li><b>Handing back a partner's dropped paddle (Rule 12.A).</b> You must start each rally with no more than one paddle and may not switch paddles mid-rally. You may retrieve and return a partner's dropped paddle, but striking the ball while holding or carrying more than one paddle is a fault.</li>
+<li><b>Hidden serve release (Rule 7.B.3.a).</b> The receiver may call for a re-serve before the return of serve (and before the ball is dead) only if the <em>server or the server's partner</em> obscures the view of the ball release — not if the receiver's own partner blocks the view.</li>
+<li><b>Kitchen contact during a volley (Rule 11.A.1).</b> If a volleying player — or anything that has or had contact with the volleying player during the act of volleying, including a partner or dropped gear — contacts the non-volley zone, it is a fault.</li>
+<li><b>Crossing the net on a backspin ball (Rules 13.H.2, 13.I.2).</b> When a ball bounces on your side and spins back across the net, you may cross over, under, or around the net to hit it once it crosses back (13.I.2), and opponents must not impede you (13.H.2). If that ball contacts any part of the net support system inside the court boundary or the crossbar before bouncing or hitting a permanent object, the rally is replayed (13.I.2.b).</li>
 </ul>
-<h2>Volley serve (7.C)</h2>
+<h2>2027 tournament and officiated-play updates</h2>
 <ul>
-<li>The paddle must move in a <b>clear</b> upward arc when it contacts the ball (7.C.1).</li>
-<li>The highest point of the paddle head must <b>clearly</b> not be above the server's wrist joint at contact (7.C.2).</li>
-<li>The ball must <b>clearly</b> be no higher than the server's waist at contact (7.C.3).</li>
+<li><b>No opponent fault calls in officiated matches (Rule 17.D.8).</b> In officiated matches, the referee calls rule violations; players must not call faults on their opponent.</li>
+<li><b>Line-call appeals (Rule 19.D, 19.D.1).</b> Any player may appeal a rally-ending shot regardless of any (or no) prior line call by a player or line judge, as long as the appeal is made before the score call starts for the next serve.</li>
+<li><b>Non-compliant paddles before a match (Rule 16.R).</b> In USA Pickleball sanctioned play, if a paddle not on the USA Pickleball Approved Paddle List or not compliant with Rule 3.D is discovered before a match starts, the Tournament Director takes possession of the paddle until the player finishes playing in the event. Check models first on our <a href="usap-approved-paddles.html">USA Pickleball approved paddles</a> guide.</li>
+<li><b>Rally scoring in 2027 events (Rules 14.A, 15.C.2).</b> Rally scoring remains a provisionally approved option (1 game or best 2-of-3 to 11, 15, or 21). Tournament Directors may use it <em>except</em> in double-elimination doubles events, all 2027 USA Pickleball Golden Ticket events, and the 2027 USA Pickleball National Championships.</li>
 </ul>
-<p>Serve technique, the drop serve and where to aim: <a href="how-to-serve-in-pickleball.html">how to serve in pickleball</a>.</p>
-<h2>Confirmed 2026 changes</h2>
-<p>Each item below is listed in the USA Pickleball 2026 Rulebook Change Document.</p>
+<h2>What did not change in 2027</h2>
+<p>Several widely discussed rule proposals did not enter the published 2027 rulebook. These core rules remain unchanged:</p>
 <ul>
-<li><b>Rally scoring game point (14.A.2, 15.C.2).</b> Rally scoring stays a provisional option. A point now goes to whoever wins each rally, including when the receiving side has game point. Tournament directors may not use rally scoring in double-elimination doubles events, 2026 Golden Ticket events, or the 2026 National Championships.</li>
-<li><b>"Clearly" added to the volley serve (7.C).</b> USA Pickleball says the word makes the rule stronger and more enforceable.</li>
-<li><b>Serve spin (7.B.2).</b> You still may not add spin when releasing the ball, except by letting it roll off the paddle face. The 2026 text adds that spin may be applied on contact with the paddle.</li>
-<li><b>Double hit (10.D).</b> A ball may be hit more than once in one continuous, single-direction stroke by one player. A non-continuous stroke, or both partners hitting the ball, is a fault.</li>
-<li><b>Out calls (8.F, 8.F.3).</b> Signal "out" by voice, hand signal, or both. If you return the ball, call it before the opponent hits it or before the ball becomes dead.</li>
-<li><b>Wrong score (6.F).</b> A player may stop a rally to fix the score before the return of serve. Stopping play to challenge a correct score is a fault.</li>
-<li><b>Spectators (8.J).</b> Spectators must not be consulted on any call. The old wording was "should not."</li>
+<li><b>Serve on the kitchen line is still out (Rule 8.D).</b> A served ball landing on the non-volley zone line remains a fault.</li>
+<li><b>Volley serve rules (Rule 7.C).</b> Still the same three "clearly" checks: clear upward paddle arc (7.C.1), highest point of the paddle head clearly not above the wrist joint (7.C.2), and ball clearly no higher than the waist at contact (7.C.3). Serve spin (7.B.2) is unchanged: no spin added on release except natural rotation or rolling off the paddle face; spin may be applied on paddle contact.</li>
+<li><b>Drop serve (Rule 7.D).</b> Unchanged — release from a natural (unaided) height without propelling the ball, with no limit on bounces before contact. Full breakdown: <a href="how-to-serve-in-pickleball.html">how to serve in pickleball</a>.</li>
+<li><b>Doubles start and NVZ momentum (Rules 6.B, 11.A.2).</b> Doubles still starts at 0-0-2, and momentum carrying a volleying player into the non-volley zone remains a fault even after the ball becomes dead.</li>
+<li><b>Two-bounce rule and double hits (Rules 10.A, 10.D).</b> The serve and return must each bounce before being volleyed, and a double hit is still legal only in one continuous, single-direction stroke by one player.</li>
 </ul>
-<p>The change document also lists other updates, including adaptive standing play, timeouts, ejections, and wheelchair rules. Read the full <a href="{RULES_CHANGES}" target="_blank" rel="noopener">change document</a> or USA Pickleball's <a href="{RULES_CHANGES_VIEW}" target="_blank" rel="noopener">rule change list</a> for every entry. Pro tours can publish their own deviations, so check the event's rules before you play it.</p>
-<p>Once the rules click, see <a href="how-to-dink.html">how to dink</a>, <a href="pickleball-stacking.html">how to stack in doubles</a> (legal under the position rules in Section 5) and <a href="how-to-read-dupr-ratings.html">how to read DUPR ratings</a>.</p>
+<h2>The basics at a glance</h2>
+<ul>
+<li><b>Court:</b> 20 by 44 feet for singles and doubles, with a 7-foot non-volley zone (the kitchen) on each side of the net. Full measurements: <a href="pickleball-court-dimensions.html">pickleball court dimensions</a>.</li>
+<li><b>Serve (Section 7):</b> diagonal, into the opposite service court, using a legal volley serve or drop serve.</li>
+<li><b>Two-bounce rule (10.A) &amp; double bounce (10.B):</b> the serve and return must each bounce once; every shot must be returned before its second bounce.</li>
+<li><b>Kitchen / NVZ (Section 11):</b> you may stand in it, but you may not volley while touching it or let volley momentum carry you in. Deep dive: <a href="pickleball-kitchen-rules.html">pickleball kitchen rules</a> and <a href="pickleball-rules-for-beginners.html">rules for beginners</a>.</li>
+<li><b>Standard scoring (Section 4 &amp; 6):</b> only the serving side scores; standard games go to 11, win by 2. Worked examples: <a href="how-to-keep-score-in-pickleball.html">how to keep score in pickleball</a>.</li>
+</ul>
+<p>Once the rules click, see <a href="how-to-dink.html">how to dink</a>, <a href="pickleball-stacking.html">how to stack in doubles</a> (legal under Section 5 position rules) and <a href="how-to-read-dupr-ratings.html">how to read DUPR ratings</a>.</p>
 {money_links()}
 {faq_html}
-{sources([("USA Pickleball 2026 Official Rulebook (PDF)", RULES, ""),
-          ("USA Pickleball 2026 Rulebook Change Document (PDF)", RULES_CHANGES, "published December 17, 2025"),
-          ("USA Pickleball rule changes, all entries", RULES_CHANGES_VIEW, ""),
-          ("USA Pickleball rules hub", RULES_HUB, "")])}
+{sources([("USA Pickleball 2027 Official Rulebook (PDF)", RULES_2027, "published December 18, 2026; effective January 1, 2027; read 2026-12-21"),
+          ("USA Pickleball: Releases the 2027 Official Pickleball Rulebook", RULES_2027_NEWS, "December 18, 2026"),
+          ("USA Pickleball rules hub", RULES_HUB, ""),
+          ("USA Pickleball rule changes archive", RULES_CHANGES_VIEW, ""),
+          ("USA Pickleball 2026 Rulebook Change Document (PDF)", RULES_CHANGES, "published December 17, 2025; prior-year reference")])}
 {more("guides/pickleball-rules-cheat-sheet-2026.html")}'''
-    page("guides/pickleball-rules-cheat-sheet-2026.html", "Pickleball rules cheat sheet 2026 (USA Pickleball rulebook)", cheat,
-         "A one-page 2026 pickleball rules cheat sheet from the USA Pickleball Official Rulebook, with the confirmed 2026 changes to rally scoring, serves, double hits and out calls.",
-         fresh={"source": [RULES, RULES_CHANGES], "faq": cheat_faq, "reviewer": "none named"},
+    page("guides/pickleball-rules-cheat-sheet-2026.html", "2027 pickleball rules cheat sheet & official rule changes", cheat,
+         "2027 pickleball rules cheat sheet from the USA Pickleball 2027 Official Rulebook (effective Jan 1, 2027): new no-score-call rule, call deadlines, serves and NVZ.",
+         fresh={"source": [RULES_2027, RULES_2027_NEWS], "faq": cheat_faq, "reviewer": "none named"},
          schema=[faq_ld])
 
     # ----- DUPR -----
