@@ -229,7 +229,8 @@ def make(page, e, fmt, PP, cur, ph, buy, OWN, item_list, absu):
          fresh={"sale": [(p["brand"], p["model"], cur(p)) for p in blist],  # no daily "checked" stamp
                 "faq": bqa, "watch": BF_WATCH, "checked": BF_CHECKED},
          schema=[{**item_list(blist), "name": "Black Friday pickleball paddle deals 2026"}, faq_ld(bqa)], raw_title=True,
-         crumbs=[{"name": "Home", "url": base}, {"name": "Deals", "url": absu("deals.html")}, {"name": "Black Friday Pickleball Paddle Deals 2026", "url": absu(BF_FN)}])
+         crumbs=[{"name": "Home", "url": base}, {"name": "Deals", "url": absu("deals.html")}, {"name": "Black Friday Pickleball Paddle Deals 2026", "url": absu(BF_FN)}],
+         noindex=True)  # Dec 21, 2026 indexing audit (P0): expired Black Friday archive, kept live with its pointer to the holiday deals page
 
     # ---------------- Holiday deals 2026 (December, takes over from the Black Friday hub) ----------------
     # Only sales a maker publishes on its own site, read on the date in data/holiday-deals-2026.json. Prices come from

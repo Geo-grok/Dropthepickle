@@ -37,8 +37,12 @@ def make(page, e, fmt, C, OWN, PD, H, go_slug, paddle_slug, cards, copyjs, crumb
         go = "/go/" + go_slug(p["buy_url"])
         return (f'<div class="vrow"><h3><a href="../{paddle_slug(p)}">{e(p["model"])}</a></h3><div class="vp">{usd(now)}{was}</div><ul>{li}</ul>{note}'
                 f'<div class="vlinks"><a href="../{paddle_slug(p)}">Full specs →</a><a href="{e(go)}" target="_blank" rel="sponsored nofollow noopener">Check price at Volair →</a></div></div>')
-    checked = max([p.get("checked", "") for p in pp] or [""])
-    lineup = (f'<h2>The Volair lineup</h2><p class="meta">Prices and specs from volair.com{", checked " + fmt(checked) if checked else ""}. Prices change, so confirm on Volair before you buy.</p>'
+    checked = max([p.get("checked", "") for p in pp] or [""])  # date the specs in data/paddles.json were read
+    # Prices shown in the lineup come from data/price_history.json, so their check date comes from there too.
+    price_checked_on = max([(cur(p).get("checked") or "")[:10] for p in pp] or [""])
+    lineup_dates = ((f"prices checked {fmt(price_checked_on)}" if price_checked_on else "")
+                    + (", " if price_checked_on and checked else "") + (f"specs read {fmt(checked)}" if checked else ""))
+    lineup = (f'<h2>The Volair lineup</h2><p class="meta">Prices and specs from volair.com{": " + lineup_dates if lineup_dates else ""}. Prices change, so confirm on Volair before you buy.</p>'
               f'<div class="vline">{"".join(row(p) for p in sorted(pp, key=lambda p: (p["price"], p["model"])))}</div>') if pp else ""
     how = (oc or {}).get("how") or "Type the code in the discount code box at checkout on volair.com and tap Apply."
     popular = " · ".join('<a href="../' + paddle_slug(p) + '">' + e(p["model"]) + '</a>' for p in pp if p["model"] in ("Mach 1 Forza", "Mach 2 Forza", "Pro 1", "CTRL 2 Forza", "CMD EL 16mm"))
@@ -51,7 +55,7 @@ def make(page, e, fmt, C, OWN, PD, H, go_slug, paddle_slug, cards, copyjs, crumb
         ("How do I use the Volair discount code?", f"Add your paddle to the cart on volair.com and go to checkout. {how}"),
         ("Does the Volair discount code work on a first order?", "Volair doesn't publish a first-order-only rule for this code. Enter it at checkout; if it applies, you'll see the discount in your total before you pay."),
         ("Does the code work on the Mach 2 Forza, Pro 1 and other Volair paddles?", "Usually, but not on everything. Volair's ambassador page says licensed paddles are excluded, and its licensed art editions (such as the Keith Haring Mach 2 Forza) say promo codes don't apply. Volair also doesn't tag the V.1F as included in its discounts. If the discount doesn't show at checkout, that item is excluded."),
-        ("How much do Volair paddles cost?", f"The Volair paddles we track run {rng} at our last check of volair.com{', ' + fmt(checked) if checked else ''}, before the code. Prices change, so confirm on Volair." if rng else "See volair.com for current prices."),
+        ("How much do Volair paddles cost?", f"The Volair paddles we track run {rng} at our last check of volair.com{', ' + fmt(price_checked_on) if price_checked_on else ''}, before the code. Prices change, so confirm on Volair." if rng else "See volair.com for current prices."),
         ("Does DropThePickle earn money from this code?", own_codes.earn_line(oc) if oc else "Some codes on this page are affiliate codes."),
     ]
     faq_html = "<h2>Volair promo code FAQ</h2>" + "".join(f'<details class="faq"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in faq)
