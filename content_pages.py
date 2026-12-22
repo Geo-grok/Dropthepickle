@@ -3637,7 +3637,7 @@ def make(page, e, fmt, PP, cur, ph):
 </ol>
 <h2>How to move up a level</h2>
 <p>The assessment sheets double as a practice list. Pick the skills on the next level's sheet and work on them: <a href="how-to-dink.html">dinking</a>, the <a href="third-shot-drop.html">third shot drop</a>, the <a href="pickleball-return-of-serve.html">return of serve</a>, the <a href="pickleball-reset.html">reset</a> and your <a href="pickleball-split-step.html">split step</a>. Our <a href="pickleball-drills.html">pickleball drills</a> guide has partner and solo drills for most of them, and the <a href="pickleball-doubles-strategy.html">doubles strategy</a> guide covers moving as a team.</p>
-<p>Paddle shopping? New players can start with the <a href="../best-paddles-for-beginners.html">beginner paddle shortlist</a> or the <a href="../paddle-quiz.html">paddle quiz</a>. Around 3.5 and up, compare the <a href="../best-paddles-for-intermediate.html">best paddles for intermediate players</a>.</p>
+<p>Paddle shopping? New players can start with the <a href="../best-paddles-for-beginners.html">beginner paddle shortlist</a> or the <a href="../paddle-quiz.html">paddle quiz</a>. Around 3.5 and up, compare the <a href="../best-paddles-for-intermediate.html">best paddles for intermediate players</a>. At 4.5, which USA Pickleball labels advanced, see the <a href="../best-paddles-for-advanced.html">best paddles for advanced players</a>.</p>
 {money_links()}
 {sl_faq_html}
 {sources([("USA Pickleball: Determining pickleball skill levels for every player", SL_USAP, f"2005 scale, five groups, level labels, 2.5 to 5.0 assessment sheets, 12-question self assessment, read {sl_checked}")])}
