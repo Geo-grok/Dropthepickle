@@ -5,6 +5,7 @@ Rule statements follow the USA Pickleball rulebook. Nothing here is a playtest r
 """
 from paddle_pages import slug, weights, cores, money
 import gift_pages
+import round_robin
 
 # Newest uploads on https://www.youtube.com/@pickleball_breakdowns as of 2026-10-16.
 # A post titled "Test V44" from that same feed is left out.
@@ -52,6 +53,7 @@ GUIDES = [
     ("guides/pickleball-split-step.html", "Pickleball split step"),
     ("guides/pickleball-kitchen-rules.html", "Pickleball kitchen rules"),
     ("guides/how-to-keep-score-in-pickleball.html", "How to keep score in pickleball"),
+    ("guides/pickleball-round-robin.html", "Pickleball round robin charts"),
     ("guides/third-shot-drop.html", "Third shot drop"),
     ("guides/pickleball-stacking.html", "Pickleball stacking"),
     ("guides/pickleball-doubles-strategy.html", "Pickleball doubles strategy"),
@@ -3001,7 +3003,7 @@ def make(page, e, fmt, PP, cur, ph):
 <h2>Tournament formats and switching ends</h2>
 <p>All USA Pickleball tournament scoring options are win by two, except that team play may use win by one (Rule 15.C).</p>
 <ul>
-<li><b>Standard scoring (15.C.1):</b> best 2 of 3 games to 11; best 3 of 5 games to 11; one game to 15 or 21; or one game to 11 for round robins with six or more teams.</li>
+<li><b>Standard scoring (15.C.1):</b> best 2 of 3 games to 11; best 3 of 5 games to 11; one game to 15 or 21; or one game to 11 for round robins with six or more teams. Running your own? Use our <a href="pickleball-round-robin.html">round robin charts</a>.</li>
 <li><b>Rally scoring (15.C.2):</b> one game, best 2 of 3, or best 3 of 5, each to 11, 15 or 21. For bad weather, the tournament director may approve games to 7 with an end change at 4.</li>
 <li><b>End changes (21.B):</b> in a single game or tie-breaker game, players change ends when the first side reaches 6 (game to 11), 8 (game to 15) or 11 (game to 21). Play continues with the same server.</li>
 <li><b>Between games (21.F.2):</b> players change ends, and initial service goes to the other side for the next game.</li>
@@ -3998,6 +4000,9 @@ def make(page, e, fmt, PP, cur, ph):
          "How to stop popping up the ball in pickleball: fix open paddle faces, late contact, big swings, wrist flicks and tight grips, plus 4 drills and pop-up defense.",
          fresh={"checked": PU_CHECKED, "fixes": PU_FIXES, "faq": pu_faq},
          schema=[pu_faq_ld])
+
+    # ----- Pickleball round robin charts and generator (Dec 22, 2026) -----
+    round_robin.make_page(page, e, faq, sources, money_links, more)
 
     # ----- How to watch pro pickleball (Oct 29, 2026) -----
     # Every fact below was read on the linked official page on WT_CHECKED. Broadcast windows move; no invented times.
