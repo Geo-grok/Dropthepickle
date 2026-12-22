@@ -1,11 +1,155 @@
 {
- "updated": "2026-12-21T06:00-06:00",
- "date": "2026-12-21",
- "source_file": "dtp-newsroom/buzz-2026-12-21.json",
+ "updated": "2026-12-22T06:00-06:00",
+ "date": "2026-12-22",
+ "source_file": "dtp-newsroom/buzz-2026-12-22.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Hong Kong Cannons Win MLP Asia",
  "seo_desc": "PPA Malibu's first week, the PPA/MLP 2027 paddle license rule, Franklin's WHIP paddle and X-44 ball, Hong Kong's MLP Asia title, DUPR's Japan and Rally deals, and The Picklr bankruptcy, all sourced.",
  "items": [
+  {
+   "title": "USA Pickleball's 2027 rulebook takes effect Jan. 1: coaching between rallies is legal at tournaments, directors must hold non-compliant paddles, and blowing at the ball is a fault",
+   "summary": "USA Pickleball has released its 2027 Official Rulebook, which takes effect Jan. 1, 2027; the 2026 rules apply through Dec. 31. In tournament play, coaching is now allowed after a rally ends and until the next score call begins, as long as it doesn't delay play (Rule 20.G). At sanctioned events, a non-compliant paddle found before a match must be handed to the tournament director, who holds it until the player is finished for the tournament or the day (16.R). For all play, a wrong server, receiver or position, or a missing score call, must be challenged before the return of serve is hit (5.C.1, 6.G). Trying to alter the ball's flight without hitting it, including blowing or waving at it from the kitchen, is prohibited (10.C), and players may hand back a partner's dropped paddle but can't switch paddles mid-rally (12.A). The Dink's comparison with the 2026 edition notes that serves on the kitchen line are still out. It also says USA Pickleball has not yet published its own change guide, and that the PPA Tour and MLP play under the separate UPA-A rulebook.",
+   "status": "confirmed",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "label": "USA Pickleball: USA Pickleball Releases the 2027 Official Pickleball Rulebook",
+     "url": "https://usapickleball.org/usap-news/usa-pickleball-releases-the-2027-official-pickleball-rulebook/"
+    },
+    {
+     "label": "USA Pickleball: 2027 Official Rulebook (PDF)",
+     "url": "https://usapickleball.org/wp-content/uploads/usa-pickleball-official-rulebook-2027.pdf"
+    },
+    {
+     "label": "The Dink: 10 Pickleball Rule Changes for 2027 That Actually Matter",
+     "url": "https://www.thedinkpickleball.com/usa-pickleball-2027-rulebook/"
+    }
+   ],
+   "embeds": [
+    "https://x.com/Pickleball/status/2135058762599727197"
+   ],
+   "social_angle": "Starting Jan. 1, your coach can talk to you between rallies at USA Pickleball tournaments. Good for the game, or too much?",
+   "tags": [
+    "Rules",
+    "USA Pickleball",
+    "Tournaments"
+   ]
+  },
+  {
+   "title": "DJ Young retires from pro pickleball at 26: the 2021 world champion and 2022 MLP champion once knocked out Ben and Collin Johns",
+   "summary": "DJ Young announced on Instagram on Monday, Dec. 21 that he is retiring from professional pickleball at 26, The Kitchen and World Pickleball Magazine report. He did not give a reason. Born in Spain, Young moved to Southern California at 13 and turned pro in 2018. He won men's doubles with Thomas Wilson and mixed doubles with Vivienne David at the APP World Pickleball Open in December 2021, then an MLP title with the Texas Ranchers in August 2022. His signature PPA win came on July 29, 2023, when he and Patrick Smith beat top seeds Ben and Collin Johns 4-11, 11-5, 11-7 in the Seattle Open quarterfinals. \"This sport gave me lifelong friendships, unforgettable memories and a chance to live out a dream,\" Young wrote.",
+   "status": "confirmed",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "label": "The Kitchen: DJ Young retires from pro pickleball at 26",
+     "url": "https://thekitchenpickle.com/blogs/news/dj-young-retires-from-pro-pickleball-at-26/"
+    },
+    {
+     "label": "World Pickleball Magazine: DJ Young retires at 26, the world champion who beat the Johns brothers says goodbye to pro pickleball",
+     "url": "https://worldpickleballmagazine.com/dj-young-retires-pro-pickleball-26/"
+    }
+   ],
+   "embeds": [
+    "https://x.com/TheKitchenPB/status/2135174026259832858"
+   ],
+   "social_angle": "World champion, MLP champion, and one of the few to beat the Johns brothers in 2023. What's your favorite DJ Young memory?",
+   "tags": [
+    "Pros",
+    "Retirement",
+    "MLP",
+    "PPA"
+   ]
+  },
+  {
+   "title": "Paddle brands: JOOLA players won 34% of 2026 PPA Tour gold medals and Franklin players 30.5%, as eight brands won their first titles",
+   "summary": "JOOLA players won 34% of the 144 gold medals handed out at the PPA Tour's 18 U.S. events in 2026, with Franklin next at 30.5%, according to The Kitchen's paddle tracker, which leaves out Challenger events. The Kitchen credits Ben Johns and Anna Bright for JOOLA's lead, and Anna Leigh Waters' January move to Franklin plus Hayden Patriquin's titles for Franklin's share. Eight brands won PPA titles for the first time: Friday (Rachel Rohrabacher), Facolos (Gabe Tardio), MEHAU (Hunter Johnson), NOX (Judit Castillo), 11SIX24 (Augie Ge, Will MacKinnon), Kamito (Alix Truong), Sypik (Luc Pham) and Thrive (Alex Emery).",
+   "status": "confirmed",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "label": "The Kitchen: Which paddle brands won the most titles on the PPA Tour in 2026?",
+     "url": "https://thekitchenpickle.com/blogs/gear/ppa-tour-gold-medals-by-paddle-brand-2026-joola-franklin/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "JOOLA and Franklin players took nearly two-thirds of 2026 PPA gold. Is it the paddle or the player?",
+   "tags": [
+    "Gear",
+    "Paddles",
+    "PPA",
+    "Stats"
+   ]
+  },
+  {
+   "title": "Gear: RPM's boxy $279.99 Diesel paddle starts shipping, with an elongated-length face, widebody width and a 4.5-inch handle",
+   "summary": "RPM Pickleball started shipping the Diesel on Sunday, Dec. 20 at $279.99, The Dink reports. The 16mm foam-core paddle measures 16.1 by 7.9 inches, which stays within the 24-inch combined limit, and gets its longer face by cutting the grip to 4.5 inches. RPM claims up to 20% more surface area than standard shapes. The Kitchen's testers found it very stable on off-center hits, with power close to RPM's Q2. The Dink cautions that the short grip leaves little room for a two-handed backhand. RPM lists the paddle as USA Pickleball approved but doesn't mention UPA-A certification, which PPA Tour and MLP pros need, so check the approved list before a sanctioned event.",
+   "status": "confirmed",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "label": "The Dink: The RPM Diesel Paddle Looks Like Nothing Else in Pickleball. Here's Why",
+     "url": "https://www.thedinkpickleball.com/rpm-diesel-paddle/"
+    },
+    {
+     "label": "The Kitchen: RPM Diesel review, is different actually better?",
+     "url": "https://thekitchenpickle.com/blogs/gear/rpm-diesel-pickleball-paddle-review-2026/"
+    }
+   ],
+   "embeds": [
+    "https://x.com/TheKitchenPB/status/2135066172475461855"
+   ],
+   "social_angle": "The Dink says it looks a little like a griddle pan. Would you play with the RPM Diesel?",
+   "tags": [
+    "Gear",
+    "Paddles",
+    "RPM"
+   ]
+  },
+  {
+   "title": "IPA Junior Nationals: Purvansh Patel and Trilok Sundaresan each win two titles as more U14 and U18 finals are reported from Ahmedabad",
+   "summary": "Times Now has reported seven more finals from the Indian Pickleball Association's Junior Nationals, all played Dec. 20 in Ahmedabad according to its photo captions. Purvansh Patel won U18 boys' singles 11-2, 11-0 over Sean Todiwalla, adding to his U18 mixed title. Shanesh Patil and Piyush Gaikwad came back to win U18 boys' doubles 5-11, 11-6, 11-6 over Dhruva Hegde and Prajwal Reddy Patlolla, and Diya Mattipati and Ashritha Raju won U18 girls' doubles 11-3, 11-9 over Kiran Patil and Minal. In U14, Trilok Sundaresan won boys' singles 11-5, 11-7 over Viransh Chopra and boys' doubles with Kaveer Mehta, 11-9, 11-5 over Jayden S Mathew and Chopra. Mehta and Praathnaa Motiani won mixed 11-3, 11-5 over Maanasi Karthik and Mathew, and Dhiyaa Prasanna and Aashrithaa won girls' doubles 11-4, 11-0 over Mahika Rathod and Karthik.",
+   "status": "confirmed",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "label": "Times Now: Purvansh Patel completes double, wins U18 boys' singles",
+     "url": "https://www.timesnownews.com/sports/pickleball/ipa-junior-nationals-purvansh-patel-completes-double-wins-u18-boys-singles-title-article-156707873"
+    },
+    {
+     "label": "Times Now: Shanesh Patil and Piyush Gaikwad win U18 boys' doubles",
+     "url": "https://www.timesnownews.com/sports/pickleball/ipa-junior-nationals-shanesh-patil-piyush-gaikwad-win-u18-boys-doubles-title-article-156708347"
+    },
+    {
+     "label": "Times Now: Diya Mattipati and Ashritha Raju win U18 girls' doubles",
+     "url": "https://www.timesnownews.com/sports/pickleball/ipa-junior-nationals-diya-mattipati-ashritha-raju-clinch-u18-girls-doubles-title-article-156708028"
+    },
+    {
+     "label": "Times Now: Trilok Sundaresan wins U14 boys' singles",
+     "url": "https://www.timesnownews.com/sports/pickleball/ipa-junior-nationals-trilok-sundaresan-outshines-viransh-chopra-to-claim-u14-boys-singles-crown-article-156708190"
+    },
+    {
+     "label": "Times Now: Trilok Sundaresan and Kaveer Mehta win U14 boys' doubles",
+     "url": "https://www.timesnownews.com/sports/pickleball/ipa-junior-nationals-trilok-sundaresan-kaveer-mehta-seal-u14-boys-doubles-title-article-156708581"
+    },
+    {
+     "label": "Times Now: Praathnaa Motiani and Kaveer Mehta win U14 mixed doubles",
+     "url": "https://www.timesnownews.com/sports/pickleball/ipa-junior-nationals-praathnaa-motiani-kaveer-mehta-claim-u14-mixed-doubles-title-article-156707245"
+    },
+    {
+     "label": "Times Now: Dhiyaa Prasanna and Aashrithaa win U14 girls' doubles",
+     "url": "https://www.timesnownews.com/sports/pickleball/ipa-junior-nationals-dhiyaa-aashrithaa-capture-u14-girls-doubles-title-in-style-article-156708464"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Two titles each for Purvansh Patel (U18) and Trilok Sundaresan (U14) at India's Junior Nationals.",
+   "tags": [
+    "India",
+    "Juniors",
+    "Results",
+    "International"
+   ]
+  },
   {
    "title": "PPA Veolia Malibu Showcase Championship Sunday: All five finals go the distance as No. 20 qualifiers Will MacKinnon and Alex Emery win men's doubles on a walk-off ATP, Alix Truong takes double gold, and Luc Pham and Kiora Kunimoto win their first singles titles",
    "summary": "All five championship matches at the Veolia Malibu Showcase at Pepperdine University went to a deciding third game on Sunday, Dec. 20—closing the final domestic PPA Tour event of 2026 before the 2027 season opens at the Carvana Pickleball Masters in Palm Springs (Jan. 11–17), per Pickleball.com, World Pickleball Magazine, and official PPA Tour results. No. 20 qualifiers Will MacKinnon and Alex Emery—who saved eight match points in Monday qualifying just to reach the main draw—became the first 20 seed to win a PPA Tour men's doubles title, beating No. 3 Jaume Martinez Vich and Elliott Schupp 11-5, 6-11, 11-8 on a walk-off ATP to complete seven straight wins. Alix Truong was the only one of four double-gold contenders to win both finals: she and John Lucian Goins (No. 5) rallied from 3-11 and 6-7 in Game 3 with five straight points to beat No. 3 CJ Klinger and Kiora Kunimoto 3-11, 11-2, 11-7 in mixed doubles, then top seeds Truong and Layne Sleeth beat No. 6 Isabella Dunlap and Carlota Treviño 11-2, 9-11, 11-2 in women's doubles. Both singles draws crowned first-time PPA singles champions: No. 4 Luc Pham rallied past top seed Goins 9-11, 11-4, 11-9 (reversing an 11-1, 11-0 Las Vegas Open loss in October), while 18-year-old No. 2 seed Kiora Kunimoto beat No. 3 Dunlap 11-1, 9-11, 11-8 in her third career singles final.",
@@ -2560,198 +2704,6 @@
     "https://x.com/OfficialAPPTour/status/2130093271078900138"
    ],
    "social_angle": "Rewatch the women's doubles final. Who was the player of the week at The Fort?",
-   "tags": [
-    "Media",
-    "APP",
-    "APP Tour Championships"
-   ]
-  },
-  {
-   "title": "Megan Fudge breaks the APP women's record with her 34th gold, beating Braverman and Munro 11-2, 11-5 with Aidan Schenk; Stewart and Wazir win the Tour Championships singles",
-   "summary": "Megan Fudge became the winningest women's pro in APP Tour history on Sunday at the APP Tour Championships at The Fort in Fort Lauderdale, the city she lives in. She and Aidan Schenk, the top seeds, beat second seeds Jill Braverman and Jack Munro 11-2, 11-5 in the mixed pro doubles final for her 34th career APP gold, one more than Hall of Famer Simone Jardim's 33, the APP said. By World Pickleball Magazine's count from the APP's results archive, Braverman (nine women's doubles golds) and Munro (seven in mixed) are the two partners Fudge had won most with; the same pair beat Fudge and Schenk 11-6, 11-6 in the Columbus mixed final two months ago. \"It feels surreal,\" Fudge said, per the APP. Stewart and Ronan Camron took mixed bronze over Patrick Kawka and Bobbi Oshiro. Katerina Stewart beat Domenika Turkovic 11-4, 11-8 for the women's singles title, her 11th gold of 2026 (an APP Tour high) and sixth singles title of the year, a day after winning the women's doubles with Oshiro; Oshiro took singles bronze over Seone Mendez. Ammar Wazir beat 15th seed Bakó Bálint Gergő of Hungary 11-9, 5-11, 11-7 for his fourth men's singles title of the season and stayed perfect in APP singles finals at 7-0; Eduardo Irizarry took bronze over Tristan Dussault. In the AARP divisions, Youssef Bouzidi (50+) and Nathalie Bagby (60+) each won two golds. The APP said highlights will air on ESPN2 and CBS Sports Network in the coming weeks, and the tour returns in April 2027 in Seattle.",
-   "status": "confirmed",
-   "date": "2026-12-07",
-   "sources": [
-    {
-     "label": "APP: Megan Fudge Wins Historic Hometown Gold at 2026 APP Tour Championships",
-     "url": "https://www.theapp.global/news/2026-tour-championships-recap"
-    },
-    {
-     "label": "World Pickleball Magazine: Fudge broke Jardim's record by beating the partners who built it",
-     "url": "https://worldpickleballmagazine.com/megan-fudge-34th-app-gold-record-tour-championships-2026/"
-    },
-    {
-     "label": "Bad Pickleball: Megan Fudge sets APP gold record; Stewart and Wazir win singles titles",
-     "url": "https://www.badpickleball.com/news/2026-12-06"
-    },
-    {
-     "label": "APP on X: Schenk and Fudge win mixed pro doubles, Fudge's 34th gold",
-     "url": "https://x.com/OfficialAPPTour/status/2129651603871347093"
-    },
-    {
-     "label": "APP on X: Kat Stewart wins women's pro singles gold",
-     "url": "https://x.com/OfficialAPPTour/status/2129659947784843419"
-    },
-    {
-     "label": "APP on X: Ammar Wazir wins men's pro singles gold, 7 for 7 in gold-medal matches",
-     "url": "https://x.com/OfficialAPPTour/status/2129686561209893356"
-    }
-   ],
-   "embeds": [
-    "https://x.com/OfficialAPPTour/status/2129651603871347093",
-    "https://x.com/OfficialAPPTour/status/2129659947784843419"
-   ],
-   "social_angle": "34 APP golds, and the record-breaker came against the two partners she won most with. Where does Fudge rank all-time?",
-   "tags": [
-    "APP",
-    "APP Tour Championships",
-    "Megan Fudge",
-    "Katerina Stewart",
-    "Ammar Wazir",
-    "Results"
-   ]
-  },
-  {
-   "title": "Vancouver 125 mixed: Steve Deakin, who runs PPA Tour Canada, wins its last title of the year with Carlota Trevino",
-   "summary": "Steve Deakin of Pitt Meadows, B.C., and Carlota Trevino of Mexico, the top seeds, won the mixed doubles at PPA Tour Canada's Vancouver 125 in Delta on Sunday, beating sixth seeds Mike Radermacher and Maddy Rasmusen 11-5, 12-10, World Pickleball Magazine reported. It was the last title of the tour's first season and Trevino's second of the week after Saturday's women's doubles. WPM noted that Deakin is also the tour's operator (PPA Canada's February launch release called him \"CEO of Steve Deakin Pickleball and PPA Canada Tour Operator\") and said nothing in the official results suggests the title was anything other than won on court. WPM also corrected its earlier count: Mya Bui of Pickering, Ont., won the Vancouver 250 women's doubles with Jalina Ingram in August, so Deakin's is the second title by a Canadian-listed player out of the season's 20, and the first by a man. Matt Burkhardt's bid for a third title ended in the quarterfinals against his doubles partner Radermacher (11-5, 11-2); Armaan Jiwa Mawji and CC Eleven Sacca took bronze over Will MacKinnon and Arisha Ladhani 11-8, 11-7, Mawji's third bronze of the event.",
-   "status": "confirmed",
-   "date": "2026-12-07",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: The man who runs PPA Tour Canada won its last title of the year",
-     "url": "https://worldpickleballmagazine.com/steve-deakin-vancouver-125-ppa-tour-canada-season-numbers/"
-    },
-    {
-     "label": "Bad Pickleball: Deakin and Trevino win Vancouver mixed doubles",
-     "url": "https://www.badpickleball.com/news/2026-12-06"
-    },
-    {
-     "label": "PPA Tour Canada: Vancouver 125",
-     "url": "https://ppatourcanada.ca/tournament/2026/vancouver-125/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Two Canadian-listed champions in 20 titles in year one. What would it take for PPA Tour Canada to produce home-grown winners?",
-   "tags": [
-    "PPA Tour Canada",
-    "Vancouver 125",
-    "Results"
-   ]
-  },
-  {
-   "title": "PPA Asia 125 Tokyo Challenger: Rika Fujiwara completes a Tokyo singles double, and South Korea's Eunggwon Kim beats his own doubles partner, Hong Kit Wong; Ben Johns and Anna Bright play doubles Tuesday and Wednesday",
-   "summary": "Japan's Rika Fujiwara won the women's singles at the PPA Asia 125 Infomart PJ Tokyo Challenger at Ariake Tennis Forest Park on Monday, beating Mihae Kwon 11-6, 5-11, 11-6, her second pro singles title in Tokyo this year after July's PPA Asia 500 Sansan Tokyo Open, World Pickleball Magazine reported. South Korea's Eunggwon Kim won the men's singles over his men's doubles partner, Hong Kong's Hong Kit Wong, 11-3, 7-11, 11-6; Nasa Hatakeyama took bronze over Marco Leung. Mixed doubles is Tuesday, Dec. 8, from 9:30 a.m. JST and the gender doubles are Wednesday, with Ben Johns and Anna Bright making their first appearances in Japan: Johns plays the mixed with Bright and the men's doubles with Yuta Funemizu. Per WPM, the Pickleball Japan Federation's prize table pays ¥1,000,000 (about US$6,000) to each doubles-winning team and ¥200,000 (about US$1,300) to each singles champion.",
-   "status": "confirmed",
-   "date": "2026-12-07",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Fujiwara completes a Tokyo double as Kim beats his doubles partner Wong",
-     "url": "https://worldpickleballmagazine.com/ppa-asia-125-tokyo-challenger-2026-singles-fujiwara-wong-kim/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Ben Johns and Anna Bright in Japan this week. Who wins the Tokyo mixed?",
-   "tags": [
-    "PPA Tour Asia",
-    "Japan",
-    "Ben Johns",
-    "Anna Bright",
-    "Results"
-   ]
-  },
-  {
-   "title": "The Picklr bankruptcy: Tuesday's 1:30 p.m. CT omnibus hearing takes up more closed-club lease rejections, professional-fee procedures and the final utilities order",
-   "summary": "Judge Scott W. Everett's calendar for Tuesday, Dec. 8, lists an omnibus hearing at 1:30 p.m. Central in The Picklr's Subchapter V case (No. 26-34687) in the U.S. Bankruptcy Court in Dallas, held hybrid. On the docket: the debtors' motion to reject the lease with CR Fox River, LLC in Naperville, Ill. (Dkt. 109); a motion setting procedures for interim compensation and expense reimbursement of professionals (Dkt. 121); the omnibus motion to reject certain nonresidential leases and abandon related personal property (Dkt. 122); and the final hearing on the utilities motion (Dkt. 83), whose interim order the judge signed Nov. 25. The court calendar notes it was current as of Dec. 3; outcomes are not yet known.",
-   "status": "confirmed",
-   "date": "2026-12-07",
-   "sources": [
-    {
-     "label": "U.S. Bankruptcy Court, N.D. Texas: Judge Everett's hearing calendar, Dec. 8, 2026",
-     "url": "https://www.txnb.uscourts.gov/sites/txnb/files/hearings/December%208%2C%202026_3.pdf"
-    },
-    {
-     "label": "Omni Agent Solutions: Notice of omnibus hearing, Dec. 8 (Picklr case)",
-     "url": "https://casedocs.omniagentsolutions.com/cmsvol2/pub_47622/735ab4bd-97be-423e-b2c9-fae9d042301c_124.pdf"
-    },
-    {
-     "label": "Omni Agent Solutions: Picklr, Inc. case calendar",
-     "url": "https://cases.omniagentsolutions.com/calendar?clientId=3812&sd=12%2F8%2F2026"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Is your local Picklr club on the lease-rejection list? Check the docket before you renew.",
-   "tags": [
-    "Business",
-    "The Picklr",
-    "Bankruptcy",
-    "Clubs"
-   ]
-  },
-  {
-   "title": "Around the world: Vietnam crowns its first National Sports Games pickleball singles champions, and a census counts 348 pickleball venues in Australia",
-   "summary": "Ho Chi Minh City's Huỳnh Thiên Phúc (Phúc Huỳnh) beat Lý Hoàng Nam 11-7, 4-11, 11-8 on Dec. 6 to win the men's singles gold in pickleball's debut as a medal sport at Vietnam's National Sports Games, Thanh Niên reported; Tiền Phong reported Đài Trang won the women's singles, the first pickleball golds in the Games' history (Bad Pickleball gives the women's final as Huỳnh Phương Đài Trang over Hồ Thị Trúc Tâm 1-11, 11-0, 11-3). In Australia, the venue directory CourtMap's independent Australian Pickleball Census counts 348 publicly documented venues across all eight states and territories, led by Queensland (144), New South Wales (70) and Victoria (66), Australasian Leisure Management reported; only 109 publish recurring weekly sessions, 366 slots a week. CourtMap notes Pickleball Australia reports more than 500 venues under a different threshold.",
-   "status": "confirmed",
-   "date": "2026-12-07",
-   "sources": [
-    {
-     "label": "Thanh Niên: Phúc Huỳnh beats Hoàng Nam for men's singles gold at the National Sports Games",
-     "url": "https://thanhnien.vn/phuc-huynh-danh-bai-hoang-nam-doat-hcv-don-nam-pickleball-dai-hoi-the-thao-toan-quoc-185261206140221089.htm"
-    },
-    {
-     "label": "Tiền Phong: Phúc Huỳnh, Đài Trang win the first pickleball golds in National Sports Games history",
-     "url": "https://tienphong.vn/phuc-huynh-dai-trang-gianh-hcv-pickleball-dau-tien-trong-lich-su-dai-hoi-the-thao-toan-quoc-post1900604.tpo"
-    },
-    {
-     "label": "Bad Pickleball: Vietnam crowns its first National Sports Games pickleball singles champions",
-     "url": "https://www.badpickleball.com/news/2026-12-06"
-    },
-    {
-     "label": "Australasian Leisure Management: Independent census shows Australia approaching 350 pickleball venues",
-     "url": "https://www.ausleisure.com.au/news/independent-census-shows-australia-approaching-350-pickleball-venues"
-    },
-    {
-     "label": "CourtMap: Australian Pickleball Census",
-     "url": "https://courtmap.com.au/pickleball-census/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Pickleball is now a National Games medal sport in Vietnam. Which country adds it next?",
-   "tags": [
-    "Around the world",
-    "Vietnam",
-    "Australia",
-    "Courts"
-   ]
-  },
-  {
-   "title": "Watch: Championship Sunday from The Fort, Braverman's tweeners and Schenk's 'insane get', from the APP's YouTube channel",
-   "summary": "The APP's YouTube channel posted the full Championship Sunday stream from the APP Tour Championships (Chex Mix Players Court, Dec. 6) and Saturday's Championship Court doubles replay, plus shorts including Jill Braverman's tweeners in the mixed gold-medal match, an \"insane get\" by Aidan Schenk and Bakó Bálint's run to the men's singles final.",
-   "status": "confirmed",
-   "date": "2026-12-07",
-   "sources": [
-    {
-     "label": "APPTV on YouTube: Chex Mix Players Court | 2026 APP Tour Championships | Championship Sunday | December 6",
-     "url": "https://www.youtube.com/watch?v=wLFL1uBSrnc"
-    },
-    {
-     "label": "APPTV on YouTube: Championship Court | 2026 APP Tour Championships | Gender Doubles | December 5",
-     "url": "https://www.youtube.com/watch?v=14gdSS4uFCQ"
-    },
-    {
-     "label": "APPTV on YouTube: Jill Braverman TWEENERS in Gold Medal Match",
-     "url": "https://www.youtube.com/shorts/Fb9a9_q19Xc"
-    },
-    {
-     "label": "APPTV on YouTube: INSANE GET by Aidan Schenk",
-     "url": "https://www.youtube.com/shorts/labQ98nLDfc"
-    },
-    {
-     "label": "APPTV on YouTube: Bakó Bálint in the APP Tour Championships",
-     "url": "https://www.youtube.com/shorts/otb625_VQxg"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Shot of the week: Braverman's tweeners or Schenk's get?",
    "tags": [
     "Media",
     "APP",
