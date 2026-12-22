@@ -1179,7 +1179,9 @@ def build():
         if thumb: node["thumbnailUrl"] = [thumb]
         return node if node["uploadDate"] and thumb else None
     def scicard(slug, t, d):
-        poster = next((f"media/{slug}{x}" for x in (".jpg", ".png", ".webp") if (ROOT / "media" / f"{slug}{x}").exists()), "")
+        # Dec 22, 2026: the <video poster> prefers a same-size AVIF copy (about 28-31 KB vs 117-120 KB JPEG).
+        # The VideoObject thumbnailUrl above stays the .jpg, so search thumbnails are unchanged.
+        poster = next((f"media/{slug}{x}" for x in (".avif", ".jpg", ".png", ".webp") if (ROOT / "media" / f"{slug}{x}").exists()), "")
         pa = f' poster="{poster}"' if poster else ""
         return f'<article class="scicard"><video controls playsinline preload="metadata"{pa} src="media/{slug}.mp4"></video><h3>{e(t)}</h3><p>{e(d)}</p></article>'
     page("science.html", "Big Dill Science: pickleball physics videos",
