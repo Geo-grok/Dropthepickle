@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "channel": "Matt's Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
+   "title": "I'd Take This $100 Paddle Over a $300 One | Best Pickleball Paddles 2026",
+   "link": "https://www.youtube.com/watch?v=A5RpZtq1hNM",
+   "video_id": "A5RpZtq1hNM",
+   "date": "2026-12-22"
+  },
+  {
+   "channel": "Matthew K Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
+   "title": "Top 10 Paddles of 2026 | Plus, Special Giveaway! | Which Paddle Should YOU Choose?",
+   "link": "https://www.youtube.com/watch?v=GKMg_FMgu0M",
+   "video_id": "GKMg_FMgu0M",
+   "date": "2026-12-22"
+  },
+  {
    "channel": "John Kew Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
    "title": "55% of Paddles Now Spin 2,400+ RPM. Last Year: 0% | KewCast 134",
@@ -46,14 +62,6 @@
    "title": "The Best Paddles of the Year | 2026 Paddle Awards",
    "link": "https://www.youtube.com/watch?v=RmevC9ziBk0",
    "video_id": "RmevC9ziBk0",
-   "date": "2026-12-18"
-  },
-  {
-   "channel": "The Kitchen Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
-   "title": "Witness Rival vs JOOLA Pro V | Which Is Best for Your Game?",
-   "link": "https://www.youtube.com/watch?v=7LX_LBRKkz0",
-   "video_id": "7LX_LBRKkz0",
    "date": "2026-12-18"
   },
   {
@@ -471,17 +479,25 @@
    "link": "https://www.youtube.com/watch?v=6LnJUaN8_Zw",
    "video_id": "6LnJUaN8_Zw",
    "date": "2026-11-18"
-  },
-  {
-   "channel": "Pickleball Playbook Paddles",
-   "channel_url": "https://www.youtube.com/channel/UCikz-D2j4_jMVYZrQuPin6A",
-   "title": "RPM Jade Pickleball Paddle Review",
-   "link": "https://www.youtube.com/watch?v=EWnpEpvN5bM",
-   "video_id": "EWnpEpvN5bM",
-   "date": "2026-11-17"
   }
  ],
  "all_items": [
+  {
+   "channel": "Matt's Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
+   "title": "I'd Take This $100 Paddle Over a $300 One | Best Pickleball Paddles 2026",
+   "link": "https://www.youtube.com/watch?v=A5RpZtq1hNM",
+   "video_id": "A5RpZtq1hNM",
+   "date": "2026-12-22"
+  },
+  {
+   "channel": "Matthew K Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
+   "title": "Top 10 Paddles of 2026 | Plus, Special Giveaway! | Which Paddle Should YOU Choose?",
+   "link": "https://www.youtube.com/watch?v=GKMg_FMgu0M",
+   "video_id": "GKMg_FMgu0M",
+   "date": "2026-12-22"
+  },
   {
    "channel": "John Kew Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
@@ -528,14 +544,6 @@
    "title": "The Best Paddles of the Year | 2026 Paddle Awards",
    "link": "https://www.youtube.com/watch?v=RmevC9ziBk0",
    "video_id": "RmevC9ziBk0",
-   "date": "2026-12-18"
-  },
-  {
-   "channel": "The Kitchen Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
-   "title": "Witness Rival vs JOOLA Pro V | Which Is Best for Your Game?",
-   "link": "https://www.youtube.com/watch?v=7LX_LBRKkz0",
-   "video_id": "7LX_LBRKkz0",
    "date": "2026-12-18"
   },
   {
@@ -1593,17 +1601,17 @@
   "Pickleball Effect": "ok (9)",
   "Zane Navratil Pickleball": "ok (1)",
   "ThatPickleballGuy": "ok (1)",
-  "The Kitchen Pickleball": "ok (2)",
+  "The Kitchen Pickleball": "ok (1)",
   "Enhance Pickleball": "ok (2)",
   "PickleballPlaybook - Austin Hardy": "ok (11)",
   "Pickleball Kitchen": "ok (0)",
   "PickleballCentral": "ok (4)",
   "Pickleball Warehouse": "ok (6)",
-  "Matt's Pickleball": "ok (1)",
+  "Matt's Pickleball": "ok (2)",
   "Rackets & Runners - Pickleball": "ok (14)",
   "Pickleball Pursuit": "ok (7)",
   "All Drive No Drop Pickleball": "ok (7)",
-  "Matthew K Pickleball": "ok (2)",
+  "Matthew K Pickleball": "ok (3)",
   "Tickle My Pickleball": "ok (9)",
   "PickleBaller": "ok (8)",
   "Farmer Lanky Pickleball": "ok (12)",
@@ -1612,5 +1620,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (9)"
  },
- "updated": "2026-12-21T20:08"
+ "updated": "2026-12-22T17:54"
 }
