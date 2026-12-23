@@ -335,6 +335,17 @@ CSS += """
 .tbl.vs td.win::after{display:inline-block;white-space:nowrap}
 }
 """
+# Mobile UX (2026-12-23), phones only (<=720px): the caption above each sideways-scrolling maker-spec table (.tbl.pin, on the
+# best-X paddle lists, the new /best-pickleball-paddles hub and /compare) is as wide as the whole table (630-760px) and centered,
+# so on 320-390px phones it read "Side-by-side maker st" / "Side-by-side maker specs. Not a p" with the rest cut off.
+# The caption is now pinned to the left edge of the visible box, limited to the box width (container units) and left-aligned,
+# so the full caption shows and wraps, and stays in view while the specs scroll sideways. Desktop unchanged.
+CSS += """
+@media(max-width:720px){
+.tbl.pin{container-type:inline-size}
+.tbl.pin caption{position:sticky;left:0;width:100cqi;box-sizing:border-box;text-align:left;padding:.45rem .9rem;white-space:normal}
+}
+"""
 # Mobile UX pass (2026-11-04): phone-only (<=720px). Event-week strip text was 14-15px and cut off with "..." on 320-390px phones
 # (incl. the Volair code discount at 320px); now 16px and wraps instead. Thumb-size (44px) hit areas for the brand-page Shop link,
 # code chips, breadcrumbs and Buzz "watch" links. Sizes only grow; no copy, price or link changes.
