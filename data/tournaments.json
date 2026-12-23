@@ -2,7 +2,7 @@
  "items": [
   {
    "source": "Carvana PPA Tour",
-   "name": "Carvana Pickleball Masters Powered by Invited",
+   "name": "Carvana Pickleball Masters",
    "link": "https://www.ppatour.com/events/2027/carvana-pickleball-masters/",
    "start": "2027-01-11",
    "end": "2027-01-17",
@@ -83,7 +83,7 @@
   },
   {
    "source": "Carvana PPA Tour",
-   "name": "Pickleball Players Championships",
+   "name": "Veolia Pickleball Players Championships",
    "link": "https://www.ppatour.com/events/2027/atlanta-pickleball-championships/",
    "start": "2027-04-26",
    "end": "2027-05-02",
@@ -103,5 +103,5 @@
  "sources": {
   "Carvana PPA Tour": "ok (11)"
  },
- "updated": "2026-12-22T17:54"
+ "updated": "2026-12-23T17:47"
 }

@@ -64,14 +64,19 @@
   "updated": "2026-11-11",
   "v": 3
  },
+ "best-paddles-for-advanced.html": {
+  "hash": "881a37a96062b201ab139f3a710ddda96cc3ccb19ae30d62e79e1260dc0651bb",
+  "updated": "2026-12-23",
+  "v": 3
+ },
  "best-paddles-for-beginners.html": {
   "hash": "8925d30b1b8e87d5e47e8f620cbdf5f7abcd839698a3ac70a6334bcd15327cbf",
   "updated": "2026-12-10",
   "v": 3
  },
  "best-paddles-for-control.html": {
-  "hash": "23a13eeaeda65817ca3a0abc5c24ecbf41fc3ac333d0267b43bb55bc6e018147",
-  "updated": "2026-12-06",
+  "hash": "a9bb7c3701f320e12bb4660eea4671b4d67c0738dd7c223b66e0119294a9a568",
+  "updated": "2026-12-23",
   "v": 3
  },
  "best-paddles-for-intermediate.html": {
@@ -85,8 +90,13 @@
   "v": 3
  },
  "best-paddles-for-spin.html": {
-  "hash": "c50a723824101607798374cc20d84c20291e7806f36425f6f0822263ccb180b0",
-  "updated": "2026-12-22",
+  "hash": "8c7ff6ec674b315e2eba46d83c6375499eb8cc702e755b4a700220c538921fd8",
+  "updated": "2026-12-23",
+  "v": 3
+ },
+ "best-paddles-for-tennis-elbow.html": {
+  "hash": "21d535dabf5f377fe613dad4da35a37320d6956ce9edcae05cb48867b655b461",
+  "updated": "2026-12-23",
   "v": 3
  },
  "best-paddles-for-tennis-players.html": {
@@ -99,9 +109,14 @@
   "updated": "2026-11-11",
   "v": 3
  },
+ "best-pickleball-paddles.html": {
+  "hash": "830f1a14df73a07737f6c6e92968c00f3bdeef431c0ca598e16dad9b4196dd99",
+  "updated": "2026-12-23",
+  "v": 3
+ },
  "best-selkirk-paddles.html": {
-  "hash": "5f323e30d7afbc9e163eda1d4469810a020a1e3908acad53a3317879469b30e5",
-  "updated": "2026-12-10",
+  "hash": "9091565f556a23de6d95e1142b6efbd13e6c94404894192d5f5b1b7267471b80",
+  "updated": "2026-12-23",
   "v": 3
  },
  "best-six-zero-paddles.html": {
@@ -115,48 +130,8 @@
   "v": 3
  },
  "buzz.html": {
-  "hash": "a0f3279a9f3331f55521f1d2dbd29676884343fca05cef9d988facfe6abff14b",
-  "updated": "2026-12-22",
-  "v": 3
- },
- "buzz/2026-12-08-around-world-indias-ipa-earns-full-global-pickleball.html": {
-  "hash": "47e143e3dfe5256afb57827680d576fa7fd98b4c968141d7ca2d9d9392e95377",
-  "updated": "2026-12-08",
-  "v": 3
- },
- "buzz/2026-12-08-courts-oxford-mississippi-breaks-ground-7-63-million.html": {
-  "hash": "649a821db919786aa785383c1723c1090db73b3e58199238bc8d9ebda507b0b7",
-  "updated": "2026-12-08",
-  "v": 3
- },
- "buzz/2026-12-08-dupr-becomes-official-rating-system-rally-so-club.html": {
-  "hash": "ef714699818d1a8ab189ba07d152f310e2378907fa38111122713db8e1ff5b71",
-  "updated": "2026-12-08",
-  "v": 3
- },
- "buzz/2026-12-08-gear-joolas-power-fx-freeze-colorway-drops-today.html": {
-  "hash": "bfa917d10d740c39ece6782f2ae384e693dabfe3f517a194a67c40a26e571bea",
-  "updated": "2026-12-08",
-  "v": 3
- },
- "buzz/2026-12-08-ppa-asia-125-tokyo-ben-johns-anna-bright.html": {
-  "hash": "5db5e7fe9334a7e7308e0e4ecfcfcb74cc16fb38bb6cceb5aad79f68bdd357b7",
-  "updated": "2026-12-08",
-  "v": 3
- },
- "buzz/2026-12-08-ppa-tour-europe-pros-need-upa-certified-paddles.html": {
-  "hash": "b0534001de446d017baafcdcf03a2a957ae236d5489106190a7e092b95832244",
-  "updated": "2026-12-08",
-  "v": 3
- },
- "buzz/2026-12-08-vietnam-national-games-tr-ng-vinh-hi-n.html": {
-  "hash": "8741654a38a4b731c9371ce9f7aaa28a90e78c3a1fa4fc9e3c6d937e9b30fdee",
-  "updated": "2026-12-08",
-  "v": 3
- },
- "buzz/2026-12-08-watch-app-tour-championships-womens-doubles-final-oshiro.html": {
-  "hash": "47efb9ff7eec74eacbfd7c4eea0a6382c754bced7ae9c7a70eb417c8e990084b",
-  "updated": "2026-12-08",
+  "hash": "e5e335fb27a6c8bf0180ad1fb5b053c6f8d1f47a7b13d5b39766a9279cd2391e",
+  "updated": "2026-12-23",
   "v": 3
  },
  "buzz/2026-12-09-app-tour-2027-domestic-season-now-starts-seattle.html": {
@@ -564,9 +539,34 @@
   "updated": "2026-12-22",
   "v": 3
  },
+ "buzz/2026-12-23-collin-johns-retires-full-time-pro-pickleball-33.html": {
+  "hash": "d71118dbe12879b4c909af52decd637932f11b4fdfc044e5b74d41e50738bec7",
+  "updated": "2026-12-23",
+  "v": 3
+ },
+ "buzz/2026-12-23-ipa-junior-nationals-full-medal-list-out-niesha.html": {
+  "hash": "9e2959f8afb7711d856ec1d904bd0cbb22019623c607ce8fc049fb372a938cdc",
+  "updated": "2026-12-23",
+  "v": 3
+ },
+ "buzz/2026-12-23-philippines-quezon-city-wins-first-philippine-pickleball-cup.html": {
+  "hash": "bcb2c91fc6ce2330ff456b013383be6f7014870276cebf0714ad69d51edbd442",
+  "updated": "2026-12-23",
+  "v": 3
+ },
+ "buzz/2026-12-23-picklrs-bankruptcy-plan-would-hand-its-brand-franchise.html": {
+  "hash": "3c24285b7df08b70ab3df5a8570affba56cde0cda117f2b107b62c143420628e",
+  "updated": "2026-12-23",
+  "v": 3
+ },
+ "buzz/2026-12-23-zane-navratil-plans-retire-after-2028-season-citing.html": {
+  "hash": "9d573ec1e56fdd6bba1ad2d40acd2af04edd97c4387fdaf4fff57d2fc1c82384",
+  "updated": "2026-12-23",
+  "v": 3
+ },
  "buzz/archive.html": {
-  "hash": "a0f3279a9f3331f55521f1d2dbd29676884343fca05cef9d988facfe6abff14b",
-  "updated": "2026-12-22",
+  "hash": "e5e335fb27a6c8bf0180ad1fb5b053c6f8d1f47a7b13d5b39766a9279cd2391e",
+  "updated": "2026-12-23",
   "v": 3
  },
  "community.html": {
@@ -575,8 +575,8 @@
   "v": 3
  },
  "compare.html": {
-  "hash": "93c0c659cfd5c2b9053e23f002cd5a21ee5952fa3c663d62db6060424098649e",
-  "updated": "2026-12-18",
+  "hash": "189df58d02ba7fef5ea22160a8af587fa1b66818e6895ddbfbf3d268616b4dbf",
+  "updated": "2026-12-23",
   "v": 3
  },
  "creators.html": {
@@ -590,13 +590,13 @@
   "v": 3
  },
  "deals.html": {
-  "hash": "70bb35e46abcec66de86d56ff15a4d198b5a6908b2844c4e8468e22fed514d51",
-  "updated": "2026-12-21",
+  "hash": "d0afb1d49213f4c3f9a2eaa710ff4942b763a750e427f684784499a83386dec8",
+  "updated": "2026-12-23",
   "v": 3
  },
  "deals/black-friday-pickleball-deals-2026.html": {
-  "hash": "746f77bdf34e77b14b9439af4547bff73b18dcf09de1c51621701968df75a800",
-  "updated": "2026-12-21",
+  "hash": "908a4d7981b7f933a2a018c20db60bdbae25851fb51a5498aedd791be9890006",
+  "updated": "2026-12-23",
   "v": 3
  },
  "deals/holiday-pickleball-deals-2026.html": {
@@ -1194,9 +1194,9 @@
   "updated": "2026-10-24",
   "v": 3
  },
- "events/carvana-pickleball-masters-powered-by-invited.html": {
-  "hash": "c165e5ad99605e7362f4b925fb796ee26cf770eee0470e69d175013d6f3a14ca",
-  "updated": "2026-10-24",
+ "events/carvana-pickleball-masters.html": {
+  "hash": "ec0a49a7041b43a2bc07a4e741a6c4ded5070dafaa14df51d58f27af0d7fbc12",
+  "updated": "2026-12-23",
   "v": 3
  },
  "events/greater-zion-cup.html": {
@@ -1229,11 +1229,6 @@
   "updated": "2026-11-08",
   "v": 3
  },
- "events/pickleball-players-championships.html": {
-  "hash": "6705998aedb9ac4dd9dda8c331334b446d8a0c4cb3eb47947ab6057326db2661",
-  "updated": "2026-10-24",
-  "v": 3
- },
  "events/ppa-finals.html": {
   "hash": "145e6fd2057216b739db4ab05e0ee9c9956fbe6412fa74ec1f92750a9229f233",
   "updated": "2026-10-15",
@@ -1254,9 +1249,14 @@
   "updated": "2026-10-27",
   "v": 3
  },
+ "events/veolia-pickleball-players-championships.html": {
+  "hash": "7ab62c1745a5475e1ee1b6f034787ae770dbd43064d12bbc53f21b099e7cf4ef",
+  "updated": "2026-12-23",
+  "v": 3
+ },
  "guides.html": {
-  "hash": "e6d2f09690a66c96a551a22643dca2974c794bc126b408f627b4d53675a526f8",
-  "updated": "2026-12-22",
+  "hash": "68148d2265b71225877b3bb0bb2be48cc4bb32ba2aa38318f69ef90440014111",
+  "updated": "2026-12-23",
   "v": 3
  },
  "guides/14mm-vs-16mm-pickleball-paddles.html": {
@@ -1374,14 +1374,19 @@
   "updated": "2026-12-08",
   "v": 3
  },
+ "guides/pickleball-etiquette.html": {
+  "hash": "5da7fb2ffb01a42af11a2ba711deca3f1e6ff564a62a9a440c431349e4489025",
+  "updated": "2026-12-23",
+  "v": 3
+ },
  "guides/pickleball-eye-protection.html": {
   "hash": "0581ebbde5b76aabb8aa0938fbaf1f8fa911f5ab1389c4b17b147244404d6553",
   "updated": "2026-12-08",
   "v": 3
  },
  "guides/pickleball-gift-guide-2026.html": {
-  "hash": "f4e5da47f8d2b8cdcdfdfcbf28acd3fdd6f91acd3278af691587f184e8b0a230",
-  "updated": "2026-12-21",
+  "hash": "2cc6cdf0b6d96e70161694d833a4c2b1800942fa2422f19f6a90c3345a0cdbeb",
+  "updated": "2026-12-23",
   "v": 3
  },
  "guides/pickleball-grip-size.html": {
@@ -1485,13 +1490,13 @@
   "v": 3
  },
  "index.html": {
-  "hash": "0fec0b6cc6b2b39a643981a9aa48f9439761f37b980a9de890fb6cf7f9dc7442",
-  "updated": "2026-12-22",
+  "hash": "23bc8456002d7ce293c7a45eb442ceaf8546eddb90f7814526085cfaee9e011a",
+  "updated": "2026-12-23",
   "v": 3
  },
  "news.html": {
-  "hash": "76514735cd3d4fe8fcad7d635ef175ae99ad52860a82f86f390f818972306bf5",
-  "updated": "2026-12-22",
+  "hash": "c8856f1ea9523d94441afdc25d70eebcfa19bb0fa347c8a6fd81f18a2347555d",
+  "updated": "2026-12-23",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
@@ -1620,8 +1625,8 @@
   "v": 3
  },
  "paddle-selkirk-luxx-control-air-infinigrit.html": {
-  "hash": "533815583d5b09b2428fd42997b569e979c14ed15d571d198f100dcf2258b21f",
-  "updated": "2026-10-15",
+  "hash": "be75aa3e2a3cd3b0964e540b07af0713b30018258a8ec5d362287e40e3901927",
+  "updated": "2026-12-23",
   "v": 3
  },
  "paddle-selkirk-omni.html": {
@@ -1715,8 +1720,8 @@
   "v": 3
  },
  "paddles.html": {
-  "hash": "3496447853a5b2c925cda9f372456584c78172b6b830e8ef89c4e1caae62aa09",
-  "updated": "2026-12-22",
+  "hash": "ef994df6af2c5cd842a61f42e489b4d26b8f57fa2438bf81870e949719be7297",
+  "updated": "2026-12-23",
   "v": 3
  },
  "podcasts.html": {
@@ -1725,8 +1730,8 @@
   "v": 3
  },
  "price-index.html": {
-  "hash": "657134d66fa08e019792abe85009c3db3618728737b63496b0f6debadc8c468a",
-  "updated": "2026-12-22",
+  "hash": "4e8d94c4ac3d3fe159ace8b6bfe938885722b6f933d7176480350cfb98700a98",
+  "updated": "2026-12-23",
   "v": 3
  },
  "price-tracker.html": {
@@ -1750,8 +1755,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "24fb3d55552978afb1716037588f57de2c3081198edefcf886b00ce2130c0f74",
-  "updated": "2026-12-22",
+  "hash": "bfd5c713be7f29ca8502231950c6d70ff3d5956937081a48c9a172f55150a5e4",
+  "updated": "2026-12-23",
   "v": 3
  },
  "science.html": {
@@ -1765,8 +1770,8 @@
   "v": 3
  },
  "tournaments.html": {
-  "hash": "6353df04f67612521aa4e1eb42ca6f86012c6eec2f5507d3480c0ed54370133d",
-  "updated": "2026-12-22",
+  "hash": "74d039c7c916215f8d7d54b6881ccfe04874cd421f0491a0638045b764ba6262",
+  "updated": "2026-12-23",
   "v": 3
  },
  "vs-crbn-crbn1-trufoam-barrage-vs-crbn-crbn1-trufoam-genesis.html": {
@@ -1965,8 +1970,8 @@
   "v": 3
  },
  "vs-selkirk-labs-project-boomstik-vs-selkirk-luxx-control-air-infinigrit.html": {
-  "hash": "eeaecdbc8d7d688af2873ad9bab71065d430bb1512f020fb59ef69be6e6aeef5",
-  "updated": "2026-11-09",
+  "hash": "c17093fb7be97469e80e3a1562ce9641204a61cea13811f16d13a0c119914750",
+  "updated": "2026-12-23",
   "v": 3
  },
  "vs-selkirk-labs-project-boomstik-vs-selkirk-omni.html": {
@@ -1985,18 +1990,18 @@
   "v": 3
  },
  "vs-selkirk-luxx-control-air-infinigrit-vs-selkirk-omni.html": {
-  "hash": "67eb2f6030caba0f62f3f30a63b6655f5cfa9c6d40a952e1b5345db539d9ea19",
-  "updated": "2026-11-09",
+  "hash": "a2631a5c4e2239245fbabd663f499a83c565926bd4cf8cd3eb83b6be30e8d575",
+  "updated": "2026-12-23",
   "v": 3
  },
  "vs-selkirk-luxx-control-air-infinigrit-vs-selkirk-slk-era-power.html": {
-  "hash": "301b1747a245c1775b86f297a4fb9f9416a30b50e91a94126813ea392e1fd1c4",
-  "updated": "2026-12-10",
+  "hash": "84ac1b17381f33100226d4e12d6cb684971b4a15740db7218868237864e487ff",
+  "updated": "2026-12-23",
   "v": 3
  },
  "vs-selkirk-luxx-control-air-infinigrit-vs-selkirk-slk-halo-power.html": {
-  "hash": "824d6f7a51aad40d0529206b5d26188a293f99e72204f1d788858b76baa54f17",
-  "updated": "2026-12-10",
+  "hash": "e53915e69115f9179e43b50a74578b8982a90b1ab0a6ad3a3669c4a4c4214310",
+  "updated": "2026-12-23",
   "v": 3
  },
  "vs-selkirk-omni-vs-selkirk-slk-era-power.html": {

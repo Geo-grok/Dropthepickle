@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "channel": "Enhance Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCb6veypzEzufZ38NaY3fd_w",
+   "title": "New Pickleball Rules for 2027 (Must Know)",
+   "link": "https://www.youtube.com/watch?v=2WmGnSCj1vE",
+   "video_id": "2WmGnSCj1vE",
+   "date": "2026-12-23"
+  },
+  {
    "channel": "Matt's Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
    "title": "I'd Take This $100 Paddle Over a $300 One | Best Pickleball Paddles 2026",
@@ -35,7 +43,7 @@
   {
    "channel": "The Kitchen Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
-   "title": "RPM Diesel Review | Is Different Actually Better?",
+   "title": "The Most Unique Pickleball Paddle I’ve Ever Tested? | RPM Diesel Review",
    "link": "https://www.youtube.com/watch?v=zingVxtb3GE",
    "video_id": "zingVxtb3GE",
    "date": "2026-12-20"
@@ -78,14 +86,6 @@
    "title": "Spartus Spitfire Hybrid Review: Was It Worth the Wait? | Pickleball Paddle Review",
    "link": "https://www.youtube.com/watch?v=rl8OwuVM70A",
    "video_id": "rl8OwuVM70A",
-   "date": "2026-12-18"
-  },
-  {
-   "channel": "Matthew K Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "The BEST $100 Paddle? | Spartus Spitfire Flat Top Hybrid | #PodClip ✂️",
-   "link": "https://www.youtube.com/watch?v=_5gL6whjZSs",
-   "video_id": "_5gL6whjZSs",
    "date": "2026-12-18"
   },
   {
@@ -377,14 +377,6 @@
    "date": "2026-11-30"
   },
   {
-   "channel": "John Kew Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
-   "title": "Top 3 Budget Pickleball Paddles of 2026 (Q4) | Elite Spin for $100",
-   "link": "https://www.youtube.com/watch?v=5JGt3ARqhKQ",
-   "video_id": "5JGt3ARqhKQ",
-   "date": "2026-11-27"
-  },
-  {
    "channel": "Enhance Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCb6veypzEzufZ38NaY3fd_w",
    "title": "I Tested BANNED Pickleball Paddles",
@@ -479,9 +471,25 @@
    "link": "https://www.youtube.com/watch?v=6LnJUaN8_Zw",
    "video_id": "6LnJUaN8_Zw",
    "date": "2026-11-18"
+  },
+  {
+   "channel": "Pickleball Playbook Paddles",
+   "channel_url": "https://www.youtube.com/channel/UCikz-D2j4_jMVYZrQuPin6A",
+   "title": "RPM Jade Pickleball Paddle Review",
+   "link": "https://www.youtube.com/watch?v=EWnpEpvN5bM",
+   "video_id": "EWnpEpvN5bM",
+   "date": "2026-11-17"
   }
  ],
  "all_items": [
+  {
+   "channel": "Enhance Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCb6veypzEzufZ38NaY3fd_w",
+   "title": "New Pickleball Rules for 2027 (Must Know)",
+   "link": "https://www.youtube.com/watch?v=2WmGnSCj1vE",
+   "video_id": "2WmGnSCj1vE",
+   "date": "2026-12-23"
+  },
   {
    "channel": "Matt's Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
@@ -517,7 +525,7 @@
   {
    "channel": "The Kitchen Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
-   "title": "RPM Diesel Review | Is Different Actually Better?",
+   "title": "The Most Unique Pickleball Paddle I’ve Ever Tested? | RPM Diesel Review",
    "link": "https://www.youtube.com/watch?v=zingVxtb3GE",
    "video_id": "zingVxtb3GE",
    "date": "2026-12-20"
@@ -560,14 +568,6 @@
    "title": "Spartus Spitfire Hybrid Review: Was It Worth the Wait? | Pickleball Paddle Review",
    "link": "https://www.youtube.com/watch?v=rl8OwuVM70A",
    "video_id": "rl8OwuVM70A",
-   "date": "2026-12-18"
-  },
-  {
-   "channel": "Matthew K Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "The BEST $100 Paddle? | Spartus Spitfire Flat Top Hybrid | #PodClip ✂️",
-   "link": "https://www.youtube.com/watch?v=_5gL6whjZSs",
-   "video_id": "_5gL6whjZSs",
    "date": "2026-12-18"
   },
   {
@@ -897,14 +897,6 @@
    "link": "https://www.youtube.com/watch?v=RQTXXSX6bkk",
    "video_id": "RQTXXSX6bkk",
    "date": "2026-11-30"
-  },
-  {
-   "channel": "John Kew Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
-   "title": "Top 3 Budget Pickleball Paddles of 2026 (Q4) | Elite Spin for $100",
-   "link": "https://www.youtube.com/watch?v=5JGt3ARqhKQ",
-   "video_id": "5JGt3ARqhKQ",
-   "date": "2026-11-27"
   },
   {
    "channel": "Enhance Pickleball",
@@ -1597,12 +1589,12 @@
  ],
  "sources": {
   "Pickleball Studio": "ok (3)",
-  "John Kew Pickleball": "ok (5)",
+  "John Kew Pickleball": "ok (4)",
   "Pickleball Effect": "ok (9)",
   "Zane Navratil Pickleball": "ok (1)",
   "ThatPickleballGuy": "ok (1)",
   "The Kitchen Pickleball": "ok (1)",
-  "Enhance Pickleball": "ok (2)",
+  "Enhance Pickleball": "ok (3)",
   "PickleballPlaybook - Austin Hardy": "ok (11)",
   "Pickleball Kitchen": "ok (0)",
   "PickleballCentral": "ok (4)",
@@ -1611,7 +1603,7 @@
   "Rackets & Runners - Pickleball": "ok (14)",
   "Pickleball Pursuit": "ok (7)",
   "All Drive No Drop Pickleball": "ok (7)",
-  "Matthew K Pickleball": "ok (3)",
+  "Matthew K Pickleball": "ok (2)",
   "Tickle My Pickleball": "ok (9)",
   "PickleBaller": "ok (8)",
   "Farmer Lanky Pickleball": "ok (12)",
@@ -1620,5 +1612,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (9)"
  },
- "updated": "2026-12-22T17:54"
+ "updated": "2026-12-23T17:47"
 }
