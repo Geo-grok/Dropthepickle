@@ -6,6 +6,7 @@ Rule statements follow the USA Pickleball rulebook. Nothing here is a playtest r
 from paddle_pages import slug, weights, cores, money
 import gift_pages
 import round_robin
+import etiquette_page
 
 # Newest uploads on https://www.youtube.com/@pickleball_breakdowns as of 2026-10-16.
 # A post titled "Test V44" from that same feed is left out.
@@ -54,6 +55,7 @@ GUIDES = [
     ("guides/pickleball-kitchen-rules.html", "Pickleball kitchen rules"),
     ("guides/how-to-keep-score-in-pickleball.html", "How to keep score in pickleball"),
     ("guides/pickleball-round-robin.html", "Pickleball round robin charts"),
+    ("guides/pickleball-etiquette.html", "Pickleball etiquette"),
     ("guides/third-shot-drop.html", "Third shot drop"),
     ("guides/pickleball-stacking.html", "Pickleball stacking"),
     ("guides/pickleball-doubles-strategy.html", "Pickleball doubles strategy"),
@@ -388,6 +390,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li><a href="pickleball-drills.html">Pickleball drills</a> — USA Pickleball's four beginner drills, plus partner and solo wall work.</li>
 <li><a href="pickleball-court-dimensions.html">Pickleball court dimensions</a> — court size, kitchen depth, net height and layout tolerances.</li>
 <li><a href="how-to-dink.html">How to dink</a> — the soft kitchen shot after the two bounces.</li>
+<li><a href="pickleball-etiquette.html">Pickleball etiquette</a> — paddle lines, line calls and court manners for your first open play.</li>
 <li><a href="how-to-choose-a-paddle.html">How to choose a paddle</a> — specs from our database once the rules make sense. Or browse <a href="../best-paddles-for-beginners.html">best paddles for beginners</a>.</li>
 </ul>
 <p>Want the calendar after that? See <a href="../tournaments.html">which pro events are upcoming</a>.</p>
@@ -4003,6 +4006,9 @@ def make(page, e, fmt, PP, cur, ph):
 
     # ----- Pickleball round robin charts and generator (Dec 22, 2026) -----
     round_robin.make_page(page, e, faq, sources, money_links, more)
+
+    # ----- Pickleball etiquette (Dec 23, 2026) -----
+    etiquette_page.make_page(page, e, faq, sources, money_links, more)
 
     # ----- How to watch pro pickleball (Oct 29, 2026) -----
     # Every fact below was read on the linked official page on WT_CHECKED. Broadcast windows move; no invented times.

@@ -1314,7 +1314,8 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
     # Dec 21, 2026 indexing audit (P0): the guides hub gets an editorial intro, section groupings, the 3 guides it did
     # not link (best Volair paddles, how to watch pro pickleball, indoor vs outdoor balls), a descriptive title and a
     # current meta description.
-    gl = gl + [("guides/best-volair-paddles.html", "Best Volair paddle by player type", "Power, control, all-court, beginner"),
+    gl = gl + [("guides/pickleball-etiquette.html", "Pickleball etiquette", "Open play, line calls, court manners"),
+               ("guides/best-volair-paddles.html", "Best Volair paddle by player type", "Power, control, all-court, beginner"),
                ("guides/how-to-watch-pro-pickleball.html", "How to watch pro pickleball", "Where and when to watch the pros"),
                ("guides/indoor-vs-outdoor-pickleball-balls.html", "Indoor vs outdoor pickleball balls", "Holes, specs and pro balls")]
     cards = []
@@ -1325,7 +1326,8 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
     GROUPS = [
         ("Start here: rules and basics", "New to pickleball? Start with the rules, the words players use and how scoring works.",
          ["guides/pickleball-rules-for-beginners.html", "guides/pickleball-terms.html", "guides/how-to-keep-score-in-pickleball.html",
-          "guides/pickleball-kitchen-rules.html", "guides/pickleball-rules-cheat-sheet-2026.html", "guides/tennis-vs-pickleball.html",
+          "guides/pickleball-kitchen-rules.html", "guides/pickleball-rules-cheat-sheet-2026.html", "guides/pickleball-etiquette.html",
+          "guides/tennis-vs-pickleball.html",
           "guides/pickleball-court-dimensions.html", "guides/how-to-read-dupr-ratings.html", "guides/pickleball-skill-levels.html"]),
         ("Shots and technique", "How to hit the main shots, from the serve and return to the dink, drop, reset and overhead.",
          ["guides/how-to-serve-in-pickleball.html", "guides/pickleball-return-of-serve.html", "guides/how-to-dink.html",
