@@ -1,11 +1,130 @@
 {
- "updated": "2026-12-23T06:00-06:00",
- "date": "2026-12-23",
- "source_file": "dtp-newsroom/buzz-2026-12-23.json",
+ "updated": "2026-12-24T06:00-06:00",
+ "date": "2026-12-24",
+ "source_file": "dtp-newsroom/buzz-2026-12-24.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Hong Kong Cannons Win MLP Asia",
  "seo_desc": "Collin Johns' retirement, USA Pickleball's 2027 rulebook, PPA Malibu's champions, the 2027 MLP schedule, Hong Kong's MLP Asia title, and The Picklr's bankruptcy plan, all sourced.",
  "items": [
+  {
+   "title": "Pickleball World Cup 2027: 20 pros are now listed as eligible for 12 countries, with Alix Truong down for Vietnam, and the host will be named by Jan. 10",
+   "summary": "The Pickleball World Cup has named five more players eligible for its 2027 event: Alix Truong (Vietnam), Mari Humberg (Brazil), Pablo Tellez (Colombia), Parris Todd (United States) and George Wall (Australia), Pickle361 reports. That makes 20 names from 12 countries since Dec. 16, including Ben Johns, Anna Leigh Waters and Anna Bright for the United States, Federico Staksrud for Argentina, Gabriel Tardio for Bolivia and Catherine Parenteau for Canada. Eligible does not mean selected or confirmed to play. PPA Tour pros can take part from 2027 because Pickleball Inc., the tour's parent company, lifted its restriction in July. The Philippines, Australia, Canada and the United States are the four host finalists. The 2026 edition was held in Da Nang, Vietnam.",
+   "status": "confirmed",
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "label": "Pickle361: Five more named eligible for the 2027 Pickleball World Cup, including Vietnam's Alix Truong",
+     "url": "https://www.pickle361.com/blogs/tournaments/five-more-named-eligible-for-the-2027-pickleball-world-cup-including-vietnams-al"
+    },
+    {
+     "label": "Pickle361: Philippines makes the final four to host the 2027 Pickleball World Cup",
+     "url": "https://www.pickle361.com/blogs/tournaments/philippines-makes-the-final-four-to-host-the-2027-pickleball-world-cup"
+    },
+    {
+     "label": "PPA Tour: Pickleball Inc. and Pickleball World Cup unite (July 22)",
+     "url": "https://ppatour.com/pickleball-inc-and-pickleball-world-cup-unite/"
+    }
+   ],
+   "embeds": [
+    "https://x.com/PPAtour/status/2135903284800188916"
+   ],
+   "social_angle": "Johns and Waters for the U.S., Staksrud for Argentina, Truong for Vietnam. Which country would have the scariest World Cup team?",
+   "tags": [
+    "World Cup",
+    "Pros",
+    "International",
+    "Alix Truong"
+   ]
+  },
+  {
+   "title": "National Junior Pickleball's 2027 tour starts in Las Vegas on New Year's Eve, with stops from the Bay Area to a Champions Cup in St. Louis",
+   "summary": "National Junior Pickleball (NJP) will run a nine-stop tour in 2027 for players ages 8 to 18, The Dink reports. The first Regional is Dec. 31 to Jan. 3 at Dill Dinkers Henderson in Nevada, after a camp on Dec. 29-31, and NJP's site lists registration as open. Regionals follow in the Bay Area (Feb. 12-15), Dallas (March 4-7), Raleigh (April 8-11), Las Vegas (May 28-31), Seattle (July 15-18) and Columbus (Aug. 12-15). A September stop has no location yet, and the Champions Cup is Oct. 14-17 in the St. Louis area. Divisions run from no DUPR rating through 5.5. The Dink says more than 1,600 juniors have competed since the first NJP event in October 2023, and 18 who played NJP events now have pro contracts.",
+   "status": "confirmed",
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "label": "The Dink: National Junior Pickleball is going bigger in 2027",
+     "url": "https://www.thedinkpickleball.com/national-junior-pickleball-is-going-bigger-in-2027/"
+    },
+    {
+     "label": "National Junior Pickleball: 2027 schedule",
+     "url": "https://www.nationaljuniorpickleball.com/events"
+    }
+   ],
+   "social_angle": "Junior-only events, ages 8 to 18, no rating needed to start. Tag a kid who'd beat you at the kitchen line.",
+   "tags": [
+    "Juniors",
+    "Tournaments",
+    "Schedule"
+   ]
+  },
+  {
+   "title": "Naples' National Pickleball Center opens Jay Devilliers' academy Jan. 4 and is adding a fitness facility and a paddle testing lab",
+   "summary": "The National Pickleball Center in Naples, Florida, home of the US Open, has started a three-phase expansion, WINK News reports. Phase one adds shade structures, a fitness facility and a lab where players can have their paddles checked. Phase two calls for more pickleball courts, a grandstand court and padel courts. A new academy led by French pro Jay Devilliers, the 2026 US Open mixed doubles champion, opens Jan. 4 with 15 weeks of training and one-, three- or five-day options. The center first hosts its Kickoff Classic on Jan. 2-3, with more than 600 players expected and US Open spots for mixed doubles division winners. The center lists the 2027 US Open for April 17-24.",
+   "status": "confirmed",
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "label": "WINK News: Naples pickleball center prepares for big 2027 with expansion, new academy",
+     "url": "https://www.winknews.com/news/collier/naples-pickleball-center-prepares-for-big-2027-with-expansion-new-academy/article_26303d77-b59d-48cd-97e8-abe82dbd6102.html"
+    },
+    {
+     "label": "USOP National Pickleball Center: The Academy",
+     "url": "https://www.usopnationalpickleballcenter.com/academy-about"
+    },
+    {
+     "label": "USOP National Pickleball Center: tournaments",
+     "url": "https://www.usopnationalpickleballcenter.com/tournaments"
+    }
+   ],
+   "social_angle": "A lab that tells you when your paddle is done. Would you want to know, or keep playing with it?",
+   "tags": [
+    "Clubs",
+    "US Open",
+    "Florida",
+    "Jay Devilliers"
+   ]
+  },
+  {
+   "title": "The Global Pickleball Federation plans its first World Championships for September or October 2027, with one national team per country and drug testing",
+   "summary": "The Global Pickleball Federation (GPF) plans to hold its first World Championships in September or October 2027, president Erika Von Heiland Strader told Times Now. She said the event will have one national team per country, picked on criteria the GPF will set, with drug testing and athlete safety among its priorities. The GPF has invited expressions of interest; the interview names no host. Strader said the GPF serves 80 member countries, has 20 more in the pipeline and sees the event as part of its bid for International Olympic Committee recognition. She also cautioned that \"no single initiative gets pickleball to the Olympics.\" This is a separate event from the Pickleball World Cup, which is planned for late 2027.",
+   "status": "confirmed",
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "label": "Times Now: GPF eyes 100 member nations as Erika Strader outlines pickleball's Olympic pathway",
+     "url": "https://www.timesnownews.com/sports/pickleball/exclusive-from-100-member-nations-to-olympic-recognition-erika-strader-reveals-gpfs-vision-for-global-pickleball-article-156716917"
+    },
+    {
+     "label": "Pickle361: 2027 Pickleball World Cup timing and host shortlist",
+     "url": "https://www.pickle361.com/blogs/tournaments/philippines-makes-the-final-four-to-host-the-2027-pickleball-world-cup"
+    }
+   ],
+   "social_angle": "A World Cup and a World Championships, both in 2027, run by different groups. Does pickleball need one or both?",
+   "tags": [
+    "GPF",
+    "International",
+    "Olympics"
+   ]
+  },
+  {
+   "title": "Mountain View, California, backs a 12-court pickleball facility on land leased from Google, next to Sunnyvale's golf course",
+   "summary": "Mountain View's City Council voted unanimously this month for a preliminary design for 12 pickleball courts at 485 and 495 Clyde Ave., the Mountain View Voice reports in a story carried by San José Spotlight. The city leases the site from Google and has an option to acquire it. Plans include lights for night play, fencing, wind screens and sound barriers, plus seating and temporary restrooms. The council also raised its design contract with Verde Design from $156,000 to $598,000, which does not include construction. Staff expect to bring the final design and construction costs to the council next fall. Some nearby business owners raised noise concerns, and the city says it will do a sound study.",
+   "status": "confirmed",
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "label": "San José Spotlight / Mountain View Voice: Mountain View to build 12-court pickleball facility by golf course",
+     "url": "https://sanjosespotlight.com/mountain-view-to-build-12-court-pickleball-facility-by-golf-course/"
+    }
+   ],
+   "social_angle": "12 dedicated courts beat 9 after dozens of residents wrote in. Has your city council heard from your group?",
+   "tags": [
+    "Courts",
+    "California",
+    "Community"
+   ]
+  },
   {
    "title": "Collin Johns retires from full-time pro pickleball at 33 with 35 PPA Tour men's doubles titles, saying Malibu was his last event as a touring pro",
    "summary": "Collin Johns announced on Instagram on Tuesday, Dec. 22 that he is retiring from full-time professional pickleball at 33. \"Malibu was my final tournament as a full-time touring professional, and it's a bittersweet end to a remarkable chapter of my life,\" he wrote. He leaves with 35 PPA Tour titles, all in men's doubles, The Dink reports; The Kitchen says 34 came with his younger brother, Ben. The brothers stopped playing as regular partners after winning the PPA Masters in January 2025, and Collin won again this May in Kuala Lumpur with Len Yang. His last tournament ended in Thursday's round of 16 in Malibu, where he and Patrick Smith lost to Michael Loyd and Luca Mack 9-11, 11-9, 11-6. Johns, known for making the right side a specialist's position, says he will keep coaching and stay involved in the sport.",
@@ -2310,306 +2429,6 @@
     "MLP Asia",
     "Podcasts",
     "APP"
-   ]
-  },
-  {
-   "title": "PPA and MLP end the Blackout Paddle Program: from Jan. 1, pro paddles need UPA-A certification and a maker with a PPA/MLP Broadcast & Media License or sponsorship",
-   "summary": "In a Dec. 8 post headed \"Per PPA & MLP,\" UPA-A president Jason Aspes announced that the PPA Tour and Major League Pickleball will sunset the Blackout Paddle Program on Jan. 1, 2027. Paddles used in U.S. professional play, including PPA Tour events, PPA Qualifiers, PPA Challengers and MLP, must be on the UPA-A Approved Paddle List, and their manufacturers must either hold a PPA/MLP Broadcast & Media License or be an official PPA Tour or MLP sponsor. Pro play in Asia, Australia, Canada and Europe follows on April 5, 2027. Blackout-designated paddles already on the list, or submitted for certification by Dec. 31, 2026, are grandfathered through all of 2027. World Pickleball Magazine counted 294 paddles from 49 brands on the UPA-A list on Wednesday morning, with 24 of those brands appearing only as blackout paddles.",
-   "status": "confirmed",
-   "date": "2026-12-09",
-   "sources": [
-    {
-     "label": "UPA-A: Update Blackout Paddles (Dec. 8, Per PPA & MLP)",
-     "url": "https://upaa.unitedpickleball.com/update-blackout-paddles/"
-    },
-    {
-     "label": "World Pickleball Magazine: From 2027 a pro paddle needs a stamp and a licence. Half the brands on the list don't have one",
-     "url": "https://worldpickleballmagazine.com/ppa-mlp-paddle-broadcast-media-license-blackout-paddles-2027/"
-    },
-    {
-     "label": "Bad Pickleball: PPA and MLP to phase out blackout paddles in 2027",
-     "url": "https://www.badpickleball.com/news/2026-12-08"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Your favorite small paddle brand may need a license to stay in pro play. Good for the sport or bad for indie brands?",
-   "tags": [
-    "Paddles",
-    "Equipment",
-    "PPA Tour",
-    "MLP",
-    "UPA-A",
-    "Business"
-   ]
-  },
-  {
-   "title": "PPA Asia 125 Tokyo: Ben Johns and Yuta Funemizu win the men's doubles conceding three points in eight games; Yufei Long and Kei Sawaki take the women's title",
-   "summary": "Top seeds Ben Johns and Yuta Funemizu won the men's doubles on the last day of the PPA Asia 125 Tokyo Challenger on Wednesday, Dec. 9 (Tokyo time), beating Eunggwon Kim of South Korea and Hong Kit Wong of Hong Kong 11-0, 11-1 in the final, World Pickleball Magazine reported. After a first-round bye they beat Hayato and Koki Nishida 11-1, 11-0, Kelvin Lam and Guangmao Wang 11-0, 11-0, and Joshua Yoo and Kenneth Lee 11-0, 11-1, three points conceded in eight games. Rain moved Wednesday's play indoors to Ariake Tennis Forest Park. It was Kim's third final in three days after winning the men's singles and reaching the mixed final. Top seeds Yufei Long and Kei Sawaki won the women's doubles, beating sixth seeds Jamie Haas and Mihae Kwon 11-3, 11-8. Per WPM, the Johns-Funemizu partnership was for this event only. Johns also won Tuesday's mixed with Anna Bright.",
-   "status": "confirmed",
-   "date": "2026-12-09",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Johns and Funemizu lose three points in eight games to win in Tokyo",
-     "url": "https://worldpickleballmagazine.com/ppa-asia-125-tokyo-challenger-final-day-johns-funemizu-kim-wong-dupr-pickleball-japan/"
-    },
-    {
-     "label": "Pickleball Japan: PPA Asia 125 event page",
-     "url": "https://japanpickleball.org/en/ppa-asia-125/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Three points in eight games. Is that the most lopsided title run you've ever seen?",
-   "tags": [
-    "PPA Tour Asia",
-    "Japan",
-    "Ben Johns",
-    "Results"
-   ]
-  },
-  {
-   "title": "Vietnam National Games: a borrowed APPROVED paddle sticker forfeits a women's doubles semifinal, and CAND win four of the five pickleball golds",
-   "summary": "Every paddle at Vietnam's 10th National Sports Games had to pass a pre-event check and carry an APPROVED sticker. In Wednesday's women's doubles semifinal in Ho Chi Minh City (Dec. 9 local time), referees found the sticker on one Hải Phòng paddle had been taken from another paddle that had passed the check, and ruled Đỗ Phương Loan and Nguyễn Thùy Linh beaten 0-11, 0-11, World Pickleball Magazine reported, citing VnExpress and Webthethao. Outlets disagree on the score when play stopped (4-3 or 6-3 to Hải Phòng). CAND's Huỳnh Phương Đài Trang and Sophia Huỳnh Trần Ngọc Nhi then beat Sĩ Bội Ngọc and Hồ Thị Trúc Tâm 2-0 for gold (Thanh Niên via Bad Pickleball), and Trương Vinh Hiển and Đỗ Minh Quân won the men's doubles final 11-6, 11-3. Per WPM, the People's Public Security (CAND) team finished with four of the five golds in the sport's first National Games.",
-   "status": "confirmed",
-   "date": "2026-12-09",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: A borrowed sticker ended a National Games semi-final, and CAND took four of Vietnam's five golds",
-     "url": "https://worldpickleballmagazine.com/vietnam-national-games-pickleball-approved-sticker-forfeit-cand-four-golds/"
-    },
-    {
-     "label": "Thanh Niên: Hải Phòng players ruled to have lost the semifinal for using a non-compliant paddle",
-     "url": "https://thanhnien.vn/dung-vot-sai-quy-dinh-vdv-pickleball-hai-phong-bi-xu-thua-o-ban-ket-dai-hoi-185261209095413731.htm"
-    },
-    {
-     "label": "Voice of Vietnam: An unusual incident in pickleball at the 2026 National Games",
-     "url": "https://vov.vn/the-thao/su-co-hy-huu-o-mon-pickleball-tai-dai-hoi-the-thao-toan-quoc-2026-post1356873.vov"
-    },
-    {
-     "label": "Bad Pickleball: Paddle ruling decides Vietnam National Games semifinal",
-     "url": "https://www.badpickleball.com/news/2026-12-08"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "A moved sticker cost a team a National Games semifinal. Should rec tournaments check paddles too?",
-   "tags": [
-    "Around the world",
-    "Vietnam",
-    "Paddles",
-    "Results"
-   ]
-  },
-  {
-   "title": "Franklin's X-44 ball goes on general sale, developed with Anna Leigh Waters; it has 44 holes, while USA Pickleball's published equipment manual allows up to 40",
-   "summary": "Franklin Sports announced on Dec. 8 that the X-44, a two-piece ball with 44 beveled holes developed with feedback from world No. 1 Anna Leigh Waters after a limited October release, is now available online and at select retailers. World Pickleball Magazine notes that USA Pickleball's Equipment Standards Manual (Revision 3.0, January 2025) says a ball must have 26 to 40 holes, that Franklin's release does not say the X-44 is USA Pickleball approved, and that Pickleball Insiders found no X-44 on USA Pickleball's approved-ball list on Nov. 22. USA Pickleball can revise its manual or list, so check the approved list before using the X-44 in a sanctioned event. The PPA and MLP's official ball, Life Time's LT Pro 48, has 48 holes.",
-   "status": "confirmed",
-   "date": "2026-12-09",
-   "sources": [
-    {
-     "label": "Franklin Sports via Business Wire: Franklin Sports Raises the Bar in Pickleball with New X-44 Ball",
-     "url": "https://www.businesswire.com/news/home/20261208441020/en/"
-    },
-    {
-     "label": "World Pickleball Magazine: Franklin's faster ball has 44 holes. USA Pickleball's published manual allows 40",
-     "url": "https://worldpickleballmagazine.com/franklin-x-44-pickleball-44-holes-usa-pickleball-40-hole-rule/"
-    },
-    {
-     "label": "Franklin Sports: X-44 Performance Pickleballs",
-     "url": "https://franklinsports.com/x44"
-    },
-    {
-     "label": "USA Pickleball: equipment submission FAQ",
-     "url": "https://equipment.usapickleball.org/equipment-submission-faq/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "44 holes vs. the 40-hole rule. Would you switch balls for your league?",
-   "tags": [
-    "Balls",
-    "Equipment",
-    "Franklin",
-    "Anna Leigh Waters",
-    "USA Pickleball"
-   ]
-  },
-  {
-   "title": "DUPR becomes the official rating of Pickleball Japan in a multi-year deal: national tournament results count toward DUPR and divisions are set by rating",
-   "summary": "DUPR announced on Dec. 8 a multi-year agreement naming it the official rating system of Pickleball Japan, the country's national governing body. Match results from Pickleball Japan national tournaments will count toward players' DUPR ratings, and tournament divisions will be set by DUPR rating, so Japanese players carry one rating between home events and DUPR-rated competition abroad. Pickleball Japan was formed in April 2026 by merging the Japan Pickleball Association and the Pickleball Japan Federation, per DUPR. DUPR did not give a separate rollout date (Bad Pickleball).",
-   "status": "confirmed",
-   "date": "2026-12-09",
-   "sources": [
-    {
-     "label": "DUPR: DUPR and Pickleball Japan sign multi-year deal",
-     "url": "https://www.dupr.com/post/dupr-and-pickleball-japan-sign-multi-year-deal-to-continue-pickleball-growth-in-japan"
-    },
-    {
-     "label": "Bad Pickleball: Pickleball Japan names DUPR its official rating",
-     "url": "https://www.badpickleball.com/news/2026-12-08"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "One rating from Tokyo to Texas. Does DUPR going global make it fairer?",
-   "tags": [
-    "DUPR",
-    "Ratings",
-    "Japan"
-   ]
-  },
-  {
-   "title": "APP Tour: the 2027 domestic season now starts in Seattle on April 1 after the Boca Raton and Palm Beaches Opens were postponed; until then APP pro events are abroad",
-   "summary": "The APP has postponed its first two 2027 U.S. stops, the Boca Raton Open (Jan. 21-24) and the Palm Beaches Open in Palm Beach Gardens (Feb. 18-21), with no new dates, as The Dink's Erik Tice first reported. A spokesperson said the APP will start 2027 with \"an optimized schedule which will include 24 US events,\" without defining them yet. World Pickleball Magazine counts ten APP Tour Opens on the APP's current schedule, starting with Seattle (April 1-4) and ending in Arizona (Dec. 9-12). Until April, APP pro events are international: this week APP Asia makes its Vietnam debut at the Ho Chi Minh City Open (Dec. 10-13), with a US$50,000 purse and a U.S. vs. Asia showdown, per APP Asia.",
-   "status": "confirmed",
-   "date": "2026-12-09",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Until April, the APP is an international tour",
-     "url": "https://worldpickleballmagazine.com/app-tour-2027-schedule-postponed-international-until-april/"
-    },
-    {
-     "label": "APP Asia: Ho Chi Minh City Open 2026",
-     "url": "https://theapp.asia/news/app-hcmc-open-2026/"
-    },
-    {
-     "label": "APP Asia: APP Asia Tour to make Vietnam debut",
-     "url": "https://theapp.asia/news/app-asia-tour-to-make-vietnam-debut-with-more-than-1500-players-expected/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "No APP Tour stop in the U.S. until April. Where will you watch pro pickleball this winter?",
-   "tags": [
-    "APP",
-    "Schedule",
-    "APP Asia",
-    "Vietnam"
-   ]
-  },
-  {
-   "title": "Philippines: Parañaque Titans win the first MPPT pro league title with a 12-10 mixed decider, as Anna Leigh Waters plays a Big Dome exhibition in Manila",
-   "summary": "The top-seeded Parañaque Titans beat Alfonso Siklab 3-1 in Bacoor, Cavite on Dec. 6 to win the first Maharlika Pilipinas Pickleball Tour (MPPT) Invitational, the team league founded by Manny Pacquiao, SPIN.ph reported. Leander Lazaro and Sarah Jane Lim-Narvasa clinched it by beating Red Directo and Meds Saraza 12-10 in mixed doubles. Twelve teams played four legs before the top eight reached the national finals (Bad Pickleball, Rally PH). World No. 1 Anna Leigh Waters is back in Manila for \"IAM Experience: Anna Leigh Waters\" at the Smart Araneta Coliseum on Dec. 9 (SunStar), and told reporters the question is not whether a Filipino will reach the PPA Tour, \"it's how many\" (World Pickleball Magazine).",
-   "status": "confirmed",
-   "date": "2026-12-09",
-   "sources": [
-    {
-     "label": "SPIN.ph: Parañaque rules MPPT Invitational",
-     "url": "https://www.spin.ph/pickleball/paranaque-rules-mppt-invitational-a1373-20261207-bsc"
-    },
-    {
-     "label": "Rally PH: Parañaque Titans are MPPT national champions",
-     "url": "https://rally.ph/scene/news/mppt-national-finals-paranaque-titans-champions-alfonso-siklab"
-    },
-    {
-     "label": "World Pickleball Magazine: The Philippines crowns its first pro pickleball champions as Anna Leigh Waters arrives",
-     "url": "https://worldpickleballmagazine.com/mppt-invitational-paranaque-titans-champions-anna-leigh-waters-philippines/"
-    },
-    {
-     "label": "SunStar: Waters takes over Big Dome",
-     "url": "https://www.sunstar.com.ph/davao/sports/waters-takes-over-big-dome"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Pacquiao's pro league crowned its first champs. Is the Philippines the next pickleball hotbed?",
-   "tags": [
-    "Around the world",
-    "Philippines",
-    "Anna Leigh Waters",
-    "Results"
-   ]
-  },
-  {
-   "title": "Asia next: PPA Tour Asia's 2027 opener in Bangkok gets a US$70,000 purse, and MLP Asia Finals semifinals start Friday in Kuala Lumpur",
-   "summary": "PPA Tour Asia confirmed on Dec. 8 that the Bangkok Open, a PPA Asia 500 at Arena Bangkok Club on Jan. 27-31, 2027 and the tour's first stop in Thailand, will offer US$70,000 across five pro divisions, with registration open. In MLP Asia, the Dec. 11 semifinal session in Kuala Lumpur starts at 2 a.m. Pacific with the Hong Kong Cannons against THE DOTS TOKYO; MLP Asia's preview highlights the Cannons' Armaan Bhatia and Hong Kit Wong, 4-0 together in men's doubles, and Yuta Funemizu, who played in all three DOTS men's doubles wins. Viet Panthers vs. Dragon Warriors follows; Bad Pickleball says its exact start time is unconfirmed.",
-   "status": "confirmed",
-   "date": "2026-12-09",
-   "sources": [
-    {
-     "label": "PPA Tour Asia: Your 2027 starts in Bangkok, registration now open",
-     "url": "https://www.ppatour-asia.com/your-2027-starts-in-bangkok-registration-now-open/"
-    },
-    {
-     "label": "MLP Asia: Preview: Can THE DOTS TOKYO spoil the Cannons' perfect season?",
-     "url": "https://mlp-asia.com/preview-can-the-dots-tokyo-spoil-the-cannons-perfect-season/"
-    },
-    {
-     "label": "MLP Asia: broadcast guide",
-     "url": "https://mlp-asia.com/broadcast/"
-    },
-    {
-     "label": "Bad Pickleball: MLP Asia semifinal preview and Bangkok purse",
-     "url": "https://www.badpickleball.com/news/2026-12-08"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Undefeated Cannons vs. Funemizu's DOTS Tokyo. Who reaches the MLP Asia final?",
-   "tags": [
-    "PPA Tour Asia",
-    "MLP Asia",
-    "Thailand",
-    "Schedule"
-   ]
-  },
-  {
-   "title": "Clubs and courts: Midland YMCA's third Picklebells tournament raises scholarship money at the Summit Center's new indoor courts, and Bosse reopens a former Picklr club in Danvers",
-   "summary": "The Midland YMCA in Midland, Texas held its third annual Picklebells tournament on Saturday, Dec. 5, raising money for its benefit scholarship program; it was the first time the event was played at the Summit Center's new indoor pickleball complex, the Midland Reporter-Telegram reported. In Massachusetts, Bosse now lists its Danvers club, a 12-court former Picklr venue, as open after a Dec. 4 reopening; it is Bosse's third Massachusetts location after Natick and Burlington (Bosse, Danvers Patch, via Bad Pickleball).",
-   "status": "confirmed",
-   "date": "2026-12-09",
-   "sources": [
-    {
-     "label": "Midland Reporter-Telegram: YMCA hosts third annual Picklebells Tournament for scholarships",
-     "url": "https://www.mrt.com/news/article/ymca-hosts-third-annual-picklebells-tournament-22571219.php"
-    },
-    {
-     "label": "Bosse: Danvers",
-     "url": "https://bosse.net/locations/danvers/"
-    },
-    {
-     "label": "Danvers Patch: North Shore pickleball venue to reopen under new ownership",
-     "url": "https://patch.com/massachusetts/danvers/north-shore-pickleball-venue-reopen-under-new-ownership"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Indoor courts and a holiday tournament for scholarships. What's your club doing this December?",
-   "tags": [
-    "Courts",
-    "Community",
-    "Texas",
-    "Picklr"
-   ]
-  },
-  {
-   "title": "Watch and listen: PPA's Malibu Showcase is next (Dec. 14-20 at Pepperdine), APPTV posts Tour Championships semifinal and bronze replays, and PicklePod asks if Ben Johns should start his own paddle company",
-   "summary": "The PPA's Veolia Malibu Showcase presented by Proton is at Pepperdine's Ralphs-Straus Tennis Center on Dec. 14-20, on PickleballTV with select rounds on Tennis Channel, per the PPA. APPTV posted full replays from the APP Tour Championships, including the mixed doubles semifinal Fudge/Schenk vs. Oshiro/Kawka, the mixed bronze Stewart/Camron vs. Oshiro/Kawka, the men's singles bronze Irizarry vs. Dussault and both doubles semifinals. On PicklePod, James Ignatowich, now in the paddle business, joins Nico to talk about why paddles sell more like sneakers than tennis rackets and whether pros should build their own brands (episode notes).",
-   "status": "confirmed",
-   "date": "2026-12-09",
-   "sources": [
-    {
-     "label": "PPA Tour on X: Malibu, you're up",
-     "url": "https://x.com/PPAtour/status/2130416207496991148"
-    },
-    {
-     "label": "APPTV on YouTube: Fudge/Schenk vs. Oshiro/Kawka | APP Mixed Pro Doubles Semifinal",
-     "url": "https://www.youtube.com/watch?v=0YGY7ejw4HY"
-    },
-    {
-     "label": "APPTV on YouTube: Stewart/Camron vs. Oshiro/Kawka | Mixed Pro Doubles Bronze Medal",
-     "url": "https://www.youtube.com/watch?v=7bysQRZK4jE"
-    },
-    {
-     "label": "APPTV on YouTube: Irizarry vs. Dussault | Men's Pro Singles Bronze Medal",
-     "url": "https://www.youtube.com/watch?v=zLTN16fgTIM"
-    },
-    {
-     "label": "PicklePod: Why Ben Johns Should Start His Own Paddle Company",
-     "url": "https://podcasts.apple.com/us/podcast/why-ben-johns-should-start-his-own-paddle-company/id1584931417?i=1000806441477"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2130416207496991148"
-   ],
-   "social_angle": "Should pros launch their own paddle brands? Tell us which pro you'd buy from.",
-   "tags": [
-    "Media",
-    "PPA Tour",
-    "APP",
-    "Podcasts"
    ]
   }
  ]
