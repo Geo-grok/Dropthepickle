@@ -1,11 +1,43 @@
 {
  "items": [
   {
+   "channel": "The Kitchen Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
+   "title": "Friday Aura Pro Tour vs RPM Jade | A Surprisingly Close Matchup",
+   "link": "https://www.youtube.com/watch?v=GJAYTyekbOc",
+   "video_id": "GJAYTyekbOc",
+   "date": "2026-12-24"
+  },
+  {
+   "channel": "Matthew K Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
+   "title": "A BUDGET Diesel?! | Plus, Skyball, Pickle Poppers, J2CR M105 & More!",
+   "link": "https://www.youtube.com/watch?v=X1jnuq72ZlQ",
+   "video_id": "X1jnuq72ZlQ",
+   "date": "2026-12-24"
+  },
+  {
    "channel": "Enhance Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCb6veypzEzufZ38NaY3fd_w",
    "title": "New Pickleball Rules for 2027 (Must Know)",
    "link": "https://www.youtube.com/watch?v=2WmGnSCj1vE",
    "video_id": "2WmGnSCj1vE",
+   "date": "2026-12-23"
+  },
+  {
+   "channel": "PickleballPlaybook - Austin Hardy",
+   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
+   "title": "Pakle Fuse+ Paddle Review",
+   "link": "https://www.youtube.com/watch?v=gtq-_enUPY4",
+   "video_id": "gtq-_enUPY4",
+   "date": "2026-12-23"
+  },
+  {
+   "channel": "Matthew K Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
+   "title": "Aireo's NEW Grit Is Legit! | Aireo Cyclone & Zeta Paddles | #PodClip ✂️",
+   "link": "https://www.youtube.com/watch?v=kBqL9-vbw5A",
+   "video_id": "kBqL9-vbw5A",
    "date": "2026-12-23"
   },
   {
@@ -19,7 +51,7 @@
   {
    "channel": "Matthew K Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "Top 10 Paddles of 2026 | Plus, Special Giveaway! | Which Paddle Should YOU Choose?",
+   "title": "[GIVEAWAY!] Top 10 Paddles of 2026 | Which Paddle Should YOU Choose?",
    "link": "https://www.youtube.com/watch?v=GKMg_FMgu0M",
    "video_id": "GKMg_FMgu0M",
    "date": "2026-12-22"
@@ -39,22 +71,6 @@
    "link": "https://www.youtube.com/watch?v=0WMrfYJApFU",
    "video_id": "0WMrfYJApFU",
    "date": "2026-12-21"
-  },
-  {
-   "channel": "The Kitchen Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
-   "title": "The Most Unique Pickleball Paddle I’ve Ever Tested? | RPM Diesel Review",
-   "link": "https://www.youtube.com/watch?v=zingVxtb3GE",
-   "video_id": "zingVxtb3GE",
-   "date": "2026-12-20"
-  },
-  {
-   "channel": "Matthew K Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "James... Really? | RPM Diesel Review | #QuickTake 📸",
-   "link": "https://www.youtube.com/watch?v=aQKFxDzlJJc",
-   "video_id": "aQKFxDzlJJc",
-   "date": "2026-12-19"
   },
   {
    "channel": "Tickle My Pickleball",
@@ -167,22 +183,6 @@
    "link": "https://www.youtube.com/watch?v=sBVY7F-XUOY",
    "video_id": "sBVY7F-XUOY",
    "date": "2026-12-15"
-  },
-  {
-   "channel": "Zane Navratil Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCAszu64fi9oHIFpexKGGxlw",
-   "title": "2026 Women's Pro Pickleball Tier List",
-   "link": "https://www.youtube.com/watch?v=qPXkjHs6vZU",
-   "video_id": "qPXkjHs6vZU",
-   "date": "2026-12-14"
-  },
-  {
-   "channel": "PickleballPlaybook - Austin Hardy",
-   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
-   "title": "Ronbus Refoam Pickleball Paddle Review",
-   "link": "https://www.youtube.com/watch?v=edEBS4MCIXA",
-   "video_id": "edEBS4MCIXA",
-   "date": "2026-12-14"
   },
   {
    "channel": "Farmer Lanky Pickleball",
@@ -483,11 +483,43 @@
  ],
  "all_items": [
   {
+   "channel": "The Kitchen Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
+   "title": "Friday Aura Pro Tour vs RPM Jade | A Surprisingly Close Matchup",
+   "link": "https://www.youtube.com/watch?v=GJAYTyekbOc",
+   "video_id": "GJAYTyekbOc",
+   "date": "2026-12-24"
+  },
+  {
+   "channel": "Matthew K Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
+   "title": "A BUDGET Diesel?! | Plus, Skyball, Pickle Poppers, J2CR M105 & More!",
+   "link": "https://www.youtube.com/watch?v=X1jnuq72ZlQ",
+   "video_id": "X1jnuq72ZlQ",
+   "date": "2026-12-24"
+  },
+  {
    "channel": "Enhance Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCb6veypzEzufZ38NaY3fd_w",
    "title": "New Pickleball Rules for 2027 (Must Know)",
    "link": "https://www.youtube.com/watch?v=2WmGnSCj1vE",
    "video_id": "2WmGnSCj1vE",
+   "date": "2026-12-23"
+  },
+  {
+   "channel": "PickleballPlaybook - Austin Hardy",
+   "channel_url": "https://www.youtube.com/channel/UCwkHWkyarHJFSQxk8SMs4zA",
+   "title": "Pakle Fuse+ Paddle Review",
+   "link": "https://www.youtube.com/watch?v=gtq-_enUPY4",
+   "video_id": "gtq-_enUPY4",
+   "date": "2026-12-23"
+  },
+  {
+   "channel": "Matthew K Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
+   "title": "Aireo's NEW Grit Is Legit! | Aireo Cyclone & Zeta Paddles | #PodClip ✂️",
+   "link": "https://www.youtube.com/watch?v=kBqL9-vbw5A",
+   "video_id": "kBqL9-vbw5A",
    "date": "2026-12-23"
   },
   {
@@ -501,7 +533,7 @@
   {
    "channel": "Matthew K Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "Top 10 Paddles of 2026 | Plus, Special Giveaway! | Which Paddle Should YOU Choose?",
+   "title": "[GIVEAWAY!] Top 10 Paddles of 2026 | Which Paddle Should YOU Choose?",
    "link": "https://www.youtube.com/watch?v=GKMg_FMgu0M",
    "video_id": "GKMg_FMgu0M",
    "date": "2026-12-22"
@@ -521,22 +553,6 @@
    "link": "https://www.youtube.com/watch?v=0WMrfYJApFU",
    "video_id": "0WMrfYJApFU",
    "date": "2026-12-21"
-  },
-  {
-   "channel": "The Kitchen Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
-   "title": "The Most Unique Pickleball Paddle I’ve Ever Tested? | RPM Diesel Review",
-   "link": "https://www.youtube.com/watch?v=zingVxtb3GE",
-   "video_id": "zingVxtb3GE",
-   "date": "2026-12-20"
-  },
-  {
-   "channel": "Matthew K Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "James... Really? | RPM Diesel Review | #QuickTake 📸",
-   "link": "https://www.youtube.com/watch?v=aQKFxDzlJJc",
-   "video_id": "aQKFxDzlJJc",
-   "date": "2026-12-19"
   },
   {
    "channel": "Tickle My Pickleball",
@@ -649,14 +665,6 @@
    "link": "https://www.youtube.com/watch?v=sBVY7F-XUOY",
    "video_id": "sBVY7F-XUOY",
    "date": "2026-12-15"
-  },
-  {
-   "channel": "Zane Navratil Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCAszu64fi9oHIFpexKGGxlw",
-   "title": "2026 Women's Pro Pickleball Tier List",
-   "link": "https://www.youtube.com/watch?v=qPXkjHs6vZU",
-   "video_id": "qPXkjHs6vZU",
-   "date": "2026-12-14"
   },
   {
    "channel": "PickleballPlaybook - Austin Hardy",
@@ -1591,11 +1599,11 @@
   "Pickleball Studio": "ok (3)",
   "John Kew Pickleball": "ok (4)",
   "Pickleball Effect": "ok (9)",
-  "Zane Navratil Pickleball": "ok (1)",
+  "Zane Navratil Pickleball": "ok (0)",
   "ThatPickleballGuy": "ok (1)",
   "The Kitchen Pickleball": "ok (1)",
   "Enhance Pickleball": "ok (3)",
-  "PickleballPlaybook - Austin Hardy": "ok (11)",
+  "PickleballPlaybook - Austin Hardy": "ok (12)",
   "Pickleball Kitchen": "ok (0)",
   "PickleballCentral": "ok (4)",
   "Pickleball Warehouse": "ok (6)",
@@ -1603,7 +1611,7 @@
   "Rackets & Runners - Pickleball": "ok (14)",
   "Pickleball Pursuit": "ok (7)",
   "All Drive No Drop Pickleball": "ok (7)",
-  "Matthew K Pickleball": "ok (2)",
+  "Matthew K Pickleball": "ok (3)",
   "Tickle My Pickleball": "ok (9)",
   "PickleBaller": "ok (8)",
   "Farmer Lanky Pickleball": "ok (12)",
@@ -1612,5 +1620,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (9)"
  },
- "updated": "2026-12-23T17:47"
+ "updated": "2026-12-24T17:36"
 }

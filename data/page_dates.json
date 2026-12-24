@@ -89,6 +89,11 @@
   "updated": "2026-12-10",
   "v": 3
  },
+ "best-paddles-for-seniors.html": {
+  "hash": "2e1120653ac5687033d96776fe61ffe09c5e3d13d4ed93696b07cde034fa6a8f",
+  "updated": "2026-12-24",
+  "v": 3
+ },
  "best-paddles-for-spin.html": {
   "hash": "8c7ff6ec674b315e2eba46d83c6375499eb8cc702e755b4a700220c538921fd8",
   "updated": "2026-12-23",
@@ -109,9 +114,19 @@
   "updated": "2026-11-11",
   "v": 3
  },
+ "best-pickleball-paddles-for-kids.html": {
+  "hash": "a9f0313d9cbda59b67c062087a6145a1c3db4095d5ab2916393fec67d9d39356",
+  "updated": "2026-12-24",
+  "v": 3
+ },
  "best-pickleball-paddles.html": {
   "hash": "830f1a14df73a07737f6c6e92968c00f3bdeef431c0ca598e16dad9b4196dd99",
   "updated": "2026-12-23",
+  "v": 3
+ },
+ "best-quiet-pickleball-paddles.html": {
+  "hash": "fe47a48fea7050618ef5d6b38145cbbe28db56c595a4ee5466269f9602422b49",
+  "updated": "2026-12-24",
   "v": 3
  },
  "best-selkirk-paddles.html": {
@@ -130,58 +145,8 @@
   "v": 3
  },
  "buzz.html": {
-  "hash": "e5e335fb27a6c8bf0180ad1fb5b053c6f8d1f47a7b13d5b39766a9279cd2391e",
-  "updated": "2026-12-23",
-  "v": 3
- },
- "buzz/2026-12-09-app-tour-2027-domestic-season-now-starts-seattle.html": {
-  "hash": "5059e23ed866d3e07a28dc8a7423c5712afeff560e8048db939a0ddc0c1e937f",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-09-asia-next-ppa-tour-asias-2027-opener-bangkok.html": {
-  "hash": "c355737b9e17af9faacf7c489cf9a4c0d5996daceb5d840c0fccae754ee0faad",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-09-clubs-courts-midland-ymcas-third-picklebells-tournament-raises.html": {
-  "hash": "76219ba5449f277ea11179610bba83d77f7db032c1a527b9bd274710b5a3593a",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-09-dupr-becomes-official-rating-pickleball-japan-multi-year.html": {
-  "hash": "c32e58d59c6fb5c4032f3d23b13aa3aa5f10739fa650252e80bc2a996c36ba11",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-09-franklins-x-44-ball-goes-general-sale-developed.html": {
-  "hash": "a5f17521d5ca76bfc6dad7f07c482a818e423f6fb5ccf0b6c78d4d0d7b2b9374",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-09-philippines-para-aque-titans-win-first-mppt-pro.html": {
-  "hash": "7b9993cd85884816167fd7ed94801baa7e1dfa9bd1cd71da3d54e4e1bbacdf6d",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-09-ppa-asia-125-tokyo-ben-johns-yuta-funemizu.html": {
-  "hash": "2825d00ab5a79a53e8fdde0a78b669b3e3b3bfc4198011db9482925f72a9ba8b",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-09-ppa-mlp-end-blackout-paddle-program-jan-1.html": {
-  "hash": "657587d59f8067f6863474453b0142dd1af4b137b6dbbf93efdfeb3d67f46cfc",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-09-vietnam-national-games-borrowed-approved-paddle-sticker-forfeits.html": {
-  "hash": "d62c5d3280f72521046a6eecad80d40610c40858d855f275bf3d948876975d3a",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-09-watch-listen-ppas-malibu-showcase-next-dec-14.html": {
-  "hash": "c5db17416d709e483aa12defc070900d5ef9073924438a71b8b51b26ac8d19e5",
-  "updated": "2026-12-12",
+  "hash": "479dcf8997a7b6028398e0197627d6707786fc22349eaac4d4de52203bb431a2",
+  "updated": "2026-12-24",
   "v": 3
  },
  "buzz/2026-12-10-anna-leigh-waters-plays-manila-crowd-iam-experience.html": {
@@ -564,9 +529,34 @@
   "updated": "2026-12-23",
   "v": 3
  },
+ "buzz/2026-12-24-global-pickleball-federation-plans-its-first-world-championships.html": {
+  "hash": "250a46dcdbcc37c1b460ef6ab84b0d6aff51f554e020912e63b1098d67028ef4",
+  "updated": "2026-12-24",
+  "v": 3
+ },
+ "buzz/2026-12-24-mountain-view-california-backs-12-court-pickleball-facility.html": {
+  "hash": "4248c8339f51e300c1877655effcc661e77655b573220f2704b8e7e8a95045ea",
+  "updated": "2026-12-24",
+  "v": 3
+ },
+ "buzz/2026-12-24-naples-national-pickleball-center-opens-jay-devilliers-academy.html": {
+  "hash": "10c845151cb78be40a53aa4a427f41067141cfa52fca63b0265414ada61162b3",
+  "updated": "2026-12-24",
+  "v": 3
+ },
+ "buzz/2026-12-24-national-junior-pickleballs-2027-tour-starts-las-vegas.html": {
+  "hash": "61fba4b0feb4869331fdc841185ada33df694e73c518eb154773a2f43316407b",
+  "updated": "2026-12-24",
+  "v": 3
+ },
+ "buzz/2026-12-24-pickleball-world-cup-2027-20-pros-are-now.html": {
+  "hash": "febb48bb36b2b1e708d42d4c5f5d0e3892dd989fd3bc85253ec31f7541840e79",
+  "updated": "2026-12-24",
+  "v": 3
+ },
  "buzz/archive.html": {
-  "hash": "e5e335fb27a6c8bf0180ad1fb5b053c6f8d1f47a7b13d5b39766a9279cd2391e",
-  "updated": "2026-12-23",
+  "hash": "479dcf8997a7b6028398e0197627d6707786fc22349eaac4d4de52203bb431a2",
+  "updated": "2026-12-24",
   "v": 3
  },
  "community.html": {
@@ -575,8 +565,8 @@
   "v": 3
  },
  "compare.html": {
-  "hash": "189df58d02ba7fef5ea22160a8af587fa1b66818e6895ddbfbf3d268616b4dbf",
-  "updated": "2026-12-23",
+  "hash": "daeb48e824045965c93177a2fae1319bb617af5de75f597f714a6651854e810e",
+  "updated": "2026-12-24",
   "v": 3
  },
  "creators.html": {
@@ -1255,13 +1245,18 @@
   "v": 3
  },
  "guides.html": {
-  "hash": "68148d2265b71225877b3bb0bb2be48cc4bb32ba2aa38318f69ef90440014111",
-  "updated": "2026-12-23",
+  "hash": "465cc8aa47ce02a31635fa965d277d0d9c56fcbd9b6b0363384e9878152db631",
+  "updated": "2026-12-24",
   "v": 3
  },
  "guides/14mm-vs-16mm-pickleball-paddles.html": {
   "hash": "79269c11f10f3a80e8b18ec341a9bde1931762f5f9b441caaecdc49a8ecc6178",
   "updated": "2026-12-08",
+  "v": 3
+ },
+ "guides/beginner-pickleball-mistakes.html": {
+  "hash": "f054e8d5e6bb3eb3e1afe414d83f66d98b5a24e878d19a4bd3a68a0514803173",
+  "updated": "2026-12-24",
   "v": 3
  },
  "guides/best-paddles-under-100.html": {
@@ -1299,6 +1294,11 @@
   "updated": "2026-11-09",
   "v": 3
  },
+ "guides/how-to-improve-your-dupr.html": {
+  "hash": "647f3ec94bf9831ed8cde3a659f5ceda5c23f095742efc7e5e539ef3f61cc265",
+  "updated": "2026-12-24",
+  "v": 3
+ },
  "guides/how-to-keep-score-in-pickleball.html": {
   "hash": "985ca4952f91e4d7b65b25832382de7a7793e955044f8fedc57f441080214b85",
   "updated": "2026-12-08",
@@ -1330,8 +1330,8 @@
   "v": 3
  },
  "guides/how-to-watch-pro-pickleball.html": {
-  "hash": "b3406157c5228546ba4612c631c9e548b19aa5f9b19005bc72a977ec18b9e2da",
-  "updated": "2026-12-21",
+  "hash": "790fb864d2a37e92f877f6cbecf17ebcd5fe00d4a2233b415ef9b1ed25e8f7c6",
+  "updated": "2026-12-24",
   "v": 3
  },
  "guides/indoor-vs-outdoor-pickleball-balls.html": {
@@ -1397,6 +1397,11 @@
  "guides/pickleball-in-cold-weather.html": {
   "hash": "412fda0a03d7ea802501245426aa22ee1452ce5a14ae25f6680da9ce695e5c9f",
   "updated": "2026-12-16",
+  "v": 3
+ },
+ "guides/pickleball-injuries.html": {
+  "hash": "b72a3d06d3345dfee7e801c7161244e52c2602ca018d003bfe37a86a3eabe1f1",
+  "updated": "2026-12-24",
   "v": 3
  },
  "guides/pickleball-kitchen-rules.html": {
@@ -1490,13 +1495,13 @@
   "v": 3
  },
  "index.html": {
-  "hash": "23bc8456002d7ce293c7a45eb442ceaf8546eddb90f7814526085cfaee9e011a",
-  "updated": "2026-12-23",
+  "hash": "84b6570c6ada52769d17c1bf8afa75c7709f281d13e1a3582f86669a46546f34",
+  "updated": "2026-12-24",
   "v": 3
  },
  "news.html": {
-  "hash": "c8856f1ea9523d94441afdc25d70eebcfa19bb0fa347c8a6fd81f18a2347555d",
-  "updated": "2026-12-23",
+  "hash": "6c9965d3778e7d44ce8ba21049e88c87776e6c71abe9a482e1433c727164632d",
+  "updated": "2026-12-24",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
@@ -1755,8 +1760,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "bfd5c713be7f29ca8502231950c6d70ff3d5956937081a48c9a172f55150a5e4",
-  "updated": "2026-12-23",
+  "hash": "2e822a3fbf9776d28fac9c33ccfe997b6e750e028629203de9e5ea4f63f04ddd",
+  "updated": "2026-12-24",
   "v": 3
  },
  "science.html": {
