@@ -7,6 +7,7 @@ from paddle_pages import slug, weights, cores, money
 import gift_pages
 import round_robin
 import etiquette_page
+import injuries_page
 
 # Newest uploads on https://www.youtube.com/@pickleball_breakdowns as of 2026-10-16.
 # A post titled "Test V44" from that same feed is left out.
@@ -69,6 +70,7 @@ GUIDES = [
     ("guides/tennis-vs-pickleball.html", "Tennis vs pickleball"),
     ("guides/pickleball-swing-weight.html", "Pickleball swing weight"),
     ("guides/pickleball-eye-protection.html", "Pickleball eye protection"),
+    ("guides/pickleball-injuries.html", "Pickleball injuries"),
     ("guides/pickleball-in-cold-weather.html", "Pickleball in cold weather"),
     ("guides/how-to-watch-pro-pickleball.html", "How to watch pro pickleball"),
     ("guides/mlp-2027-schedule.html", "MLP 2027 schedule"),
@@ -3711,6 +3713,7 @@ def make(page, e, fmt, PP, cur, ph):
 <p>Pickleball.com says static stretches held for 30 seconds or more are no longer recommended before play. On cold muscles they can temporarily reduce power and may increase acute injury risk. It suggests saving them for after play, when your muscles are warm: calf stretches, quadriceps stretches, forearm extensor stretches (it calls these particularly important for elbow health) and a posterior shoulder stretch.</p>
 <h2>Warming up in the cold</h2>
 <p>A Mayo Clinic orthopedic surgeon advises <a href="{WU_MAYO}" target="_blank" rel="noopener">doubling your warm-up time</a> in cold weather, because muscles take longer to acclimate. Pickleball.com also suggests 10 to 15 minutes when it's cold. For balls that crack, layers and wind chill, see <a href="pickleball-in-cold-weather.html">pickleball in cold weather</a>.</p>
+<p>Want to know what usually gets hurt? See <a href="pickleball-injuries.html">common pickleball injuries and how to prevent them</a>.</p>
 <p>Protecting your eyes is part of getting ready too. See <a href="pickleball-eye-protection.html">pickleball eye protection</a>, and make sure your <a href="how-to-choose-pickleball-shoes.html">shoes</a> are built for court movement.</p>
 {money_links()}
 {wu_faq_html}
@@ -4009,6 +4012,9 @@ def make(page, e, fmt, PP, cur, ph):
 
     # ----- Pickleball etiquette (Dec 23, 2026) -----
     etiquette_page.make_page(page, e, faq, sources, money_links, more)
+
+    # ----- Pickleball injuries (Dec 24, 2026) -----
+    injuries_page.make_page(page, e, faq, sources, money_links, more)
 
     # ----- How to watch pro pickleball (Oct 29, 2026) -----
     # Every fact below was read on the linked official page on WT_CHECKED. Broadcast windows move; no invented times.

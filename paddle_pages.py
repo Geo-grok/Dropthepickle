@@ -1314,7 +1314,8 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
     # Dec 21, 2026 indexing audit (P0): the guides hub gets an editorial intro, section groupings, the 3 guides it did
     # not link (best Volair paddles, how to watch pro pickleball, indoor vs outdoor balls), a descriptive title and a
     # current meta description.
-    gl = gl + [("guides/pickleball-etiquette.html", "Pickleball etiquette", "Open play, line calls, court manners"),
+    gl = gl + [("guides/pickleball-injuries.html", "Pickleball injuries", "Common injuries, statistics, prevention"),
+               ("guides/pickleball-etiquette.html", "Pickleball etiquette", "Open play, line calls, court manners"),
                ("guides/best-volair-paddles.html", "Best Volair paddle by player type", "Power, control, all-court, beginner"),
                ("guides/how-to-watch-pro-pickleball.html", "How to watch pro pickleball", "Where and when to watch the pros"),
                ("guides/indoor-vs-outdoor-pickleball-balls.html", "Indoor vs outdoor pickleball balls", "Holes, specs and pro balls")]
@@ -1344,9 +1345,9 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
           "guides/pickleball-paddles-under-30.html", "best-paddles-for-beginners.html", "best-paddles-for-intermediate.html",
           "best-widebody-paddles.html", "best-paddles-for-tennis-elbow.html", "best-paddles-for-advanced.html", "guides/six-zero-paddle-review.html", "guides/best-volair-paddles.html",
           "guides/franklin-whip-paddle.html", "price-index.html"]),
-        ("Gear, health and playing conditions", "Shoes, balls, eye protection, cold weather and gifts.",
+        ("Gear, health and playing conditions", "Shoes, balls, eye protection, injuries, cold weather and gifts.",
          ["guides/how-to-choose-pickleball-shoes.html", "guides/indoor-vs-outdoor-pickleball-balls.html",
-          "guides/pickleball-eye-protection.html", "guides/pickleball-in-cold-weather.html", "guides/pickleball-gift-guide-2026.html"]),
+          "guides/pickleball-eye-protection.html", "guides/pickleball-injuries.html", "guides/pickleball-in-cold-weather.html", "guides/pickleball-gift-guide-2026.html"]),
         ("Watching pro pickleball", "Where to watch pro events, plus tournament dates and venues.",
          ["guides/how-to-watch-pro-pickleball.html", "guides/mlp-2027-schedule.html", "events/opendoor-pickleball-world-championships.html"]),
     ]
