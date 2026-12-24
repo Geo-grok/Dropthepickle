@@ -4063,6 +4063,25 @@ def make(page, e, fmt, PP, cur, ph):
     wt_mal_checked = _dt.date.fromisoformat(WT_MAL_CHECKED).strftime("%B %-d, %Y")
     WT_MAL_EV = "https://www.ppatour.com/events/2026/veolia-malibu-showcase/"
     WT_MAL_STORY = "https://www.ppatour.com/veolia-malibu-showcase-storylines/"
+    # Dec 24, 2026 refresh: Carvana Pickleball Masters 2027 (Jan 11-17, Rancho Mirage) and Ares Pickleball Slam 5 (March 1, 2027 on ESPN).
+    # Every fact read on the linked official pages on WT_2027_CHECKED. No invented broadcast windows.
+    WT_2027_CHECKED = "2026-12-24"
+    wt_2027_checked = _dt.date.fromisoformat(WT_2027_CHECKED).strftime("%B %-d, %Y")
+    WT_MASTERS_EV = "https://www.ppatour.com/events/2027/carvana-pickleball-masters/"
+    WT_SLAM5 = "https://thepickleballslam.com/"
+    WT_MASTERS_DAYS = [
+        ("Mon, Jan. 11", "Amateur and junior brackets", "Gates 8:00 a.m. PT", "9:00 a.m. PT (noon ET / 11:00 a.m. CT)"),
+        ("Tue, Jan. 12", "Senior Open + pro qualifying", "Gates 8:00 a.m. PT", "9:00 a.m. PT (noon ET / 11:00 a.m. CT)"),
+        ("Wed, Jan. 13", "Pro round of 32", "Gates 9:00 a.m. PT", "10:00 a.m. PT (1:00 p.m. ET / noon CT)"),
+        ("Thu, Jan. 14", "Pro round of 16", "Gates 9:00 a.m. PT", "10:00 a.m. PT (1:00 p.m. ET / noon CT)"),
+        ("Fri, Jan. 15", "Pro quarterfinals", "Gates 9:00 a.m. PT", "10:00 a.m. PT (1:00 p.m. ET / noon CT)"),
+        ("Sat, Jan. 16", "Pro semifinals", "Gates 9:00 a.m. PT", "10:00 a.m. PT (1:00 p.m. ET / noon CT)"),
+        ("Sun, Jan. 17", "Championship Sunday finals", "Gates 10:00 a.m. PT", "11:00 a.m. PT (2:00 p.m. ET / 1:00 p.m. CT)"),
+    ]
+    wt_masters_rows = "".join(
+        f'<tr><th scope="row">{e(d)}</th><td>{e(r)}</td><td>{e(g)}</td><td>{e(fs)}</td></tr>'
+        for d, r, g, fs in WT_MASTERS_DAYS
+    )
     WT_MAL_DRAWS = "https://pickleball.com/news/draws-released-for-the-veolia-malibu-showcase"
     WT_MAL = [
         ("Mon Dec 14", "Amateur and junior brackets", "No stream or TV window published", "—"),
@@ -4119,6 +4138,14 @@ def make(page, e, fmt, PP, cur, ph):
     wt_mal_rows = "".join(f'<tr><th scope="row">{e(d)}</th><td>{e(w)}</td><td>{e(c)}</td><td>{e(t)}</td></tr>' for d, w, c, t in WT_MAL)
     wt_mal_seed_rows = "".join(f'<li><b>{e(d)}:</b> {e(t)}</li>' for d, t in WT_MAL_SEEDS)
     wt_faq = [
+        ("How can I watch the 2027 Carvana Pickleball Masters?",
+         "The official PPA event page (read December 24, 2026) says every court streams live on PickleballTV, with marquee rounds on national TV, and that specific broadcast windows for the January 11 to 17, 2027 tournament will be announced closer to the event."),
+        ("When and where is the 2027 PPA Masters?",
+         "January 11 to 17, 2027, at Mission Hills Country Club in Rancho Mirage, California, per the official PPA Tour event page. Pro main-draw play begins Wednesday, January 13, and Championship Sunday finals have an 11:00 a.m. PT first serve on January 17."),
+        ("How can I watch Pickleball Slam 5?",
+         "Pickleball Slam 5 airs live on ESPN on Monday, March 1, 2027, at 2:00 p.m. PST (5:00 p.m. EST, 4:00 p.m. CST), from La Quinta Resort and Club in La Quinta, California, per thepickleballslam.com."),
+        ("Who is playing in Pickleball Slam 5?",
+         "The official Pickleball Slam 5 site lists Team Tiafoe (Frances Tiafoe, Parris Todd and Mardy Fish) against Team Paul (Tommy Paul, Anna Bright and James Blake) in a charity exhibition during Desert Smash."),
         ("How can I watch the PPA Malibu Showcase 2026?",
          "Every court streams on PickleballTV, per the PPA's event page, read December 11, 2026. Broadcast coverage starts Thursday, Dec. 17, with the round of 16: PickleballTV 3–11 p.m. ET Thursday through Saturday and 1–6 p.m. ET on Championship Sunday, Dec. 20. Tennis Channel carries part of each day Thursday through Sunday. CT is one hour earlier."),
         ("Is the Veolia Malibu Showcase on Tennis Channel?",
@@ -4206,10 +4233,11 @@ def make(page, e, fmt, PP, cur, ph):
                    f'Today on the PPA\'s published schedule: {_v_days[build_day]}. Windows can move, so confirm on the {ext(WT_MAL_EV, "PPA event page")}.</p>')
         wt_bucket = "during-malibu"
     else:
-        _espn = (" The APP lists one more ESPN2 window for its Tour Championships on Sunday, December 27, 7–9 p.m. ET (6–8 p.m. CT)."
+        _espn = (" The APP also lists an ESPN2 replay window for its 2026 Tour Championships on Sunday, December 27, 7 to 9 p.m. ET (6 to 8 p.m. CT)."
                  if build_day <= _dt.date(2026, 12, 27) else "")
-        wt_lead = (f'<p><b>Page built {_built}, after the Veolia Malibu Showcase.</b> The PPA\'s Malibu Showcase, its last event of 2026, ended December 20; '
-                   f'check the {ext(WT_MAL_EV, "PPA event page")} for results and the {ext(WT_PPA_TV, "PPA TV schedule")} for the next broadcast windows.{_espn}</p>')
+        wt_lead = (f'<p><b>Page built {_built}.</b> Next major on the calendar: the <b>Carvana Pickleball Masters 2027</b>, January 11 to 17, 2027, at Mission Hills Country Club in Rancho Mirage, California. '
+                   f'Every court streams on <b>PickleballTV</b>; national TV broadcast windows have not been announced yet as of {wt_2027_checked} ({ext(WT_MASTERS_EV, "PPA event page")}). '
+                   f'Later in the winter, <b>Pickleball Slam 5</b> airs live on <b>ESPN</b> on Monday, March 1, 2027, at 5:00 p.m. ET (4:00 p.m. CT, 2:00 p.m. PT).{_espn}</p>')
         wt_bucket = "after-malibu"
     wt_mal_html = f'''<h2 id="malibu-showcase">How to watch the Veolia Malibu Showcase (Dec 14–20)</h2>
 <p>The PPA's <b>Veolia Malibu Showcase</b> is December 14–20, 2026, at <b>Pepperdine University's Ralphs-Straus Tennis Center</b> in Malibu, California, per the {ext(WT_MAL_EV, "official event page")}. It is a PPA Tour Open worth <b>500 ranking points</b> per division title, the tour's first visit to Malibu and its final tournament of 2026 ({ext(WT_MAL_DRAWS, "Pickleball.com")}). The pro draw is progressive, one round per bracket per day with no bronze matches, and all finals are best two out of three ({ext(WT_MAL_STORY, "PPA storylines")}).</p>
@@ -4220,11 +4248,27 @@ def make(page, e, fmt, PP, cur, ph):
 <ul>{wt_mal_seed_rows}</ul>
 <p>Spot a paddle you like on the broadcast? See what the pros use on our <a href="../pro-paddles.html">pro paddles page</a>, then check <a href="/discount-codes">pickleball discount codes</a> and <a href="/deals">today's paddle deals</a>.</p>
 '''
-    watch = f'''<h1>How to watch the PPA Veolia Malibu Showcase 2026 (Dec 14–20)</h1>
-<p class="meta">Where the PPA Tour, Major League Pickleball, the APP Tour, MLP Asia and USA Pickleball Nationals stream and air, from the tours' own pages, read {wt_mal_checked} for the Veolia Malibu Showcase, {wt_dec_checked} for the APP Tour Championships and MLP Asia Finals, and {wt_checked} for PickleballTV. Broadcast windows move, so confirm on the linked schedule before you tune in. Times are Eastern (ET) with Central (CT) alongside; CT is one hour earlier.</p>
+    wt_2027_html = f'''<h2 id="ppa-masters-2027">How to watch the Carvana Pickleball Masters 2027 (Jan 11-17)</h2>
+<p>The PPA Tour opens its 2027 major slate with the <b>Carvana Pickleball Masters</b>, January 11 to 17, 2027, at <b>Mission Hills Country Club</b> in Rancho Mirage, California, per the {ext(WT_MASTERS_EV, "official PPA event page")} (read {wt_2027_checked}). It is a <b>PPA Major</b> worth <b>2,000 ranking points</b> per division title, with <b>$1,648,641</b> in listed total payouts across five pro divisions (including appearance fees).</p>
+<p><b>Streaming and TV:</b> the official event page states that every court streams live on <b>PickleballTV</b>, with marquee rounds on national TV. As of {wt_2027_checked}, the PPA has not published day-by-day TV channels or start times yet; its event page states that broadcast windows are "announced closer to the event." Check the {ext(WT_MASTERS_EV, "PPA Masters event page")} and the {ext(WT_PPA_TV, "PPA TV schedule")} before match week for the final TV windows and tickets.</p>
+<div class="tbl"><table><thead><tr><th>Day</th><th>Session</th><th>Gates (local)</th><th>First serve</th></tr></thead><tbody>{wt_masters_rows}</tbody></table></div>
+<p class="meta">Source: Daily Schedule and Session Times on the {ext(WT_MASTERS_EV, "Carvana Pickleball Masters event page")}, read {wt_2027_checked}. Local times are Pacific (PT); ET is three hours later and CT is two hours later. The PPA notes that first serve is when play begins on court and live broadcast coverage can start later.</p>
+<h2 id="pickleball-slam-5">How to watch Pickleball Slam 5 (March 1, 2027 on ESPN)</h2>
+<p>The fifth <b>Ares Pickleball Slam</b> is scheduled for <b>Monday, March 1, 2027, at 2:00 p.m. PST (5:00 p.m. EST / 4:00 p.m. CST)</b> from <b>La Quinta Resort and Club</b> in La Quinta, California, as part of Desert Smash, per the {ext(WT_SLAM5, "official Pickleball Slam site")} (read {wt_2027_checked}). It broadcasts <b>live on ESPN</b>.</p>
+<p>The charity exhibition pits two three-player teams of tennis stars, Slam veterans and PPA pros against each other for a donation to the charity of the winning team's choice:</p>
+<ul>
+<li><b>Team Tiafoe:</b> Frances Tiafoe, Parris Todd and Mardy Fish</li>
+<li><b>Team Paul:</b> Tommy Paul, Anna Bright and James Blake</li>
+</ul>
+<p>For the rest of the 2027 tour calendar, see <a href="../tournaments.html">upcoming pro tournaments</a> and our <a href="mlp-2027-schedule.html">MLP 2027 schedule guide</a>.</p>
+'''
+    watch = f'''<h1>How to watch pro pickleball in 2027: PPA Masters, Pickleball Slam 5 and PickleballTV</h1>
+<p class="meta">Where the PPA Tour, Pickleball Slam 5, Major League Pickleball, the APP Tour, MLP Asia and USA Pickleball Nationals stream and air, from the events' own pages. Read {wt_2027_checked} for the Carvana Pickleball Masters 2027 and Pickleball Slam 5, {wt_mal_checked} for the Veolia Malibu Showcase, {wt_dec_checked} for the APP Tour Championships and MLP Asia Finals, and {wt_checked} for PickleballTV. Broadcast windows move, so confirm on the linked schedule before you tune in.</p>
 {wt_lead}
 <h2>The short answer</h2>
 <ul>
+<li><b>Carvana Pickleball Masters 2027 (Jan 11-17, Rancho Mirage, CA):</b> every court streams live on <b>PickleballTV</b>, with marquee rounds on national TV. Specific TV windows have not been posted yet as of {wt_2027_checked}, per the {ext(WT_MASTERS_EV, "PPA event page")}. <a href="#ppa-masters-2027">Daily session times</a>.</li>
+<li><b>Pickleball Slam 5 (March 1, 2027, La Quinta, CA):</b> live on <b>ESPN</b> at 2:00 p.m. PST (5:00 p.m. EST / 4:00 p.m. CST), featuring Team Tiafoe vs. Team Paul, per {ext(WT_SLAM5, "thepickleballslam.com")}. <a href="#pickleball-slam-5">Teams and broadcast details</a>.</li>
 <li><b>PPA Veolia Malibu Showcase (Dec 14–20, Malibu, CA):</b> every court on <b>PickleballTV</b>, from the round of 16 on Thursday, Dec. 17, 3–11 p.m. ET (2–10 p.m. CT), through Championship Sunday, Dec. 20, 1–6 p.m. ET (noon–5 p.m. CT). <b>Tennis Channel</b> has windows Thursday through Sunday, per the {ext(WT_MAL_EV, "PPA event page")}. <a href="#malibu-showcase">Day-by-day times</a>.</li>
 <li><b>APP Tour Championships (Dec 3–6, Fort Lauderdale):</b> free <b>YouTube (APPTV)</b> streams from the Chex Mix Players Court Friday through Sunday, and <b>ESPN+</b> for gold-medal matches Saturday and Sunday, per the {ext(WT_APP_EV, "APP event page")}. The <b>Atlantic Cup</b> is Friday, Dec. 4, 6–7 p.m. ET, and airs on <b>CBS</b> Saturday, Dec. 5, 4:30–5:30 p.m. ET (3:30–4:30 p.m. CT). <a href="#app-tour-championships">Full schedule</a>.</li>
 <li><b>MLP Asia Finals (Dec 11–12, Kuala Lumpur):</b> the {ext(WT_MA_TV, "MLP Asia broadcast page")} lists the <b>PPA x MLP Asia YouTube</b> channel worldwide, plus regional partners. Semifinals start at 6 p.m. local time Friday, Dec. 11 (4 a.m. CT). <a href="#mlp-asia-finals">Bracket and times</a>.</li>
@@ -4232,6 +4276,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li><b>APP Tour Championships on ESPN2:</b> Sunday, Dec. 20 and Sunday, Dec. 27, 7–9 p.m. ET (6–8 p.m. CT), per the {ext(WT_APP_EV, "APP event page")}.</li>
 <li><b>USA Pickleball Nationals 2026</b> (October 31–November 8): every match was livestreamed and recorded by <b>VS Sports</b>, per the {ext(WT_UN_LIVE, "official Nationals site")}.</li>
 </ul>
+{wt_2027_html}
 {wt_mal_html}<h2>Who streams what</h2>
 <div class="tbl"><table><thead><tr><th>Tour or event</th><th>Streaming</th><th>National TV</th><th>Source</th></tr></thead><tbody>{wt_who_rows}</tbody></table></div>
 <p>The CBS window at the Carvana Masters ran 12 to 2 p.m. ET on Championship Sunday in January 2026, per {ext(WT_CBS, "Pickleball.com")}. MLP's viewer numbers are from its {ext(WT_MLP, "October 28, 2026 release")}. The APP posts exact channels and times for each stop, like its {ext(WT_APP_OP, "Overland Park Championship Sunday post")} (APPTV, ESPN+ and ESPN2).</p>
@@ -4300,6 +4345,8 @@ def make(page, e, fmt, PP, cur, ph):
           ("PPA Tour: TV schedule", WT_PPA_TV, f"Veolia Malibu Showcase PickleballTV windows and Thursday and Saturday Tennis Channel windows, read {wt_mal_checked}"),
           ("PPA Tour: Watch pro pickleball", WT_PPA, f"PickleballTV and YouTube, read {wt_checked}"),
           ("PPA Tour: Proton Daytona Beach Open", WT_PPA_EV, f"dates and venue, read {wt_checked}"),
+          ("PPA Tour: Carvana Pickleball Masters 2027", WT_MASTERS_EV, f"Jan 11-17 dates, Mission Hills venue, daily session times and PickleballTV coverage, read {wt_2027_checked}"),
+          ("The Pickleball Slam: Pickleball Slam 5", WT_SLAM5, f"March 1, 2027 ESPN broadcast time, La Quinta Resort venue and Team Tiafoe vs. Team Paul rosters, read {wt_2027_checked}"),
           ("PickleballTV", WT_PBTV, f"free 24/7 channel, no sign-up, Prime Video, The Roku Channel, Samsung TV Plus and more, read {wt_checked}"),
           ("PickleballTV plans", WT_PLANS, f"$5.99/month or $59.99/year, read {wt_checked}"),
           ("PickleballTV on the App Store", WT_IOS, f"app prices, 30-day trial and features, read {wt_checked}"),
@@ -4313,9 +4360,9 @@ def make(page, e, fmt, PP, cur, ph):
           ("USA Pickleball Nationals: Livestream", WT_UN_LIVE, "VS Sports livestream and recordings")])}
 {gift_pages.holiday_note("watch")}
 {more("guides/how-to-watch-pro-pickleball.html")}'''
-    page("guides/how-to-watch-pro-pickleball.html", "How to watch the PPA Malibu Showcase 2026: PickleballTV and Tennis Channel", watch,
-         "Watch the PPA Veolia Malibu Showcase (Dec 14–20, Pepperdine): every court on PickleballTV from Thu Dec 17, plus Tennis Channel Thu–Sun. Times in ET and CT.",
-         fresh={"checked": WT_CHECKED, "dec_checked": WT_DEC_CHECKED, "mal_checked": WT_MAL_CHECKED, "mal": WT_MAL, "mal_seeds": WT_MAL_SEEDS, "who": WT_WHO, "app": WT_APP, "mlpa": WT_MLPA, "next": WT_NEXT, "faq": wt_faq, "weekend_bucket": wt_bucket},
+    page("guides/how-to-watch-pro-pickleball.html", "How to watch pro pickleball 2027: PPA Masters, Pickleball Slam 5 and PickleballTV", watch,
+         "Watch the 2027 Carvana Pickleball Masters (Jan 11-17, Rancho Mirage, PickleballTV) and Pickleball Slam 5 (March 1, 2027 live on ESPN), plus PPA, MLP and APP TV details.",
+         fresh={"checked": WT_CHECKED, "dec_checked": WT_DEC_CHECKED, "mal_checked": WT_MAL_CHECKED, "checked_2027": WT_2027_CHECKED, "masters_days": WT_MASTERS_DAYS, "mal": WT_MAL, "mal_seeds": WT_MAL_SEEDS, "who": WT_WHO, "app": WT_APP, "mlpa": WT_MLPA, "next": WT_NEXT, "faq": wt_faq, "weekend_bucket": wt_bucket},
          schema=[wt_faq_ld])
 
     # ----- PPA Worlds 2026 -----
