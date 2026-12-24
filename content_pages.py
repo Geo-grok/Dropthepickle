@@ -8,6 +8,7 @@ import gift_pages
 import round_robin
 import etiquette_page
 import injuries_page
+import dupr_improve_page
 
 # Newest uploads on https://www.youtube.com/@pickleball_breakdowns as of 2026-10-16.
 # A post titled "Test V44" from that same feed is left out.
@@ -43,6 +44,7 @@ GUIDES = [
     ("guides/is-my-paddle-dead.html", "Is my paddle dead? Core crush signs"),
     ("guides/pickleball-rules-cheat-sheet-2026.html", "2027 pickleball rules cheat sheet"),
     ("guides/how-to-read-dupr-ratings.html", "How to read DUPR ratings"),
+    ("guides/how-to-improve-your-dupr.html", "How to improve your DUPR rating"),
     ("guides/pickleball-skill-levels.html", "Pickleball skill levels"),
     ("guides/pickleball-paddles-under-30.html", "Pickleball paddles under $30"),
     ("guides/six-zero-paddle-review.html", "Six Zero paddle lineup and prices"),
@@ -731,7 +733,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li>Log verified matches. Club, league, and tournament results count more than self-posted games.</li>
 </ul>
 <p>For clubs and captains: the same three checks are the useful ones before you place someone in a bracket. This page does not invent a bracket formula; it restates how DUPR describes the rating itself.</p>
-<p>Need a rules refresher before a rated match? Use the <a href="pickleball-rules-cheat-sheet-2026.html">2026 rules cheat sheet</a>, <a href="pickleball-rules-for-beginners.html">rules for beginners</a>, or <a href="pickleball-kitchen-rules.html">kitchen / NVZ rules</a>.</p>
+<p>Ready to move your number up? Read <a href="how-to-improve-your-dupr.html">how to improve your DUPR rating</a> for DUPR's ranked steps and match strategy. Need a rules refresher before a rated match? Use the <a href="pickleball-rules-cheat-sheet-2026.html">2026 rules cheat sheet</a>, <a href="pickleball-rules-for-beginners.html">rules for beginners</a>, or <a href="pickleball-kitchen-rules.html">kitchen / NVZ rules</a>.</p>
 {money_links()}
 {faq_html}
 {sources([("DUPR: How it works", DUPR_HOW, ""),
@@ -4015,6 +4017,9 @@ def make(page, e, fmt, PP, cur, ph):
 
     # ----- Pickleball injuries (Dec 24, 2026) -----
     injuries_page.make_page(page, e, faq, sources, money_links, more)
+
+    # ----- How to improve your DUPR rating (Dec 24, 2026) -----
+    dupr_improve_page.make_page(page, e, faq, sources, money_links, more)
 
     # ----- How to watch pro pickleball (Oct 29, 2026) -----
     # Every fact below was read on the linked official page on WT_CHECKED. Broadcast windows move; no invented times.
