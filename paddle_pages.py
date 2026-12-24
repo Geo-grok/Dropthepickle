@@ -1321,7 +1321,8 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
     # Dec 21, 2026 indexing audit (P0): the guides hub gets an editorial intro, section groupings, the 3 guides it did
     # not link (best Volair paddles, how to watch pro pickleball, indoor vs outdoor balls), a descriptive title and a
     # current meta description.
-    gl = gl + [("guides/how-to-improve-your-dupr.html", "How to improve your DUPR rating", "Verified play, 0.5 rule, coaching"),
+    gl = gl + [("guides/beginner-pickleball-mistakes.html", "Beginner pickleball mistakes", "8 common habits and how to fix them"),
+               ("guides/how-to-improve-your-dupr.html", "How to improve your DUPR rating", "Verified play, 0.5 rule, coaching"),
                ("guides/pickleball-injuries.html", "Pickleball injuries", "Common injuries, statistics, prevention"),
                ("guides/pickleball-etiquette.html", "Pickleball etiquette", "Open play, line calls, court manners"),
                ("guides/best-volair-paddles.html", "Best Volair paddle by player type", "Power, control, all-court, beginner"),
@@ -1334,7 +1335,7 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
             cards.append(("guides/mlp-2027-schedule.html", "MLP 2027 schedule", "Dates, cities, venues and tickets"))
     GROUPS = [
         ("Start here: rules and basics", "New to pickleball? Start with the rules, the words players use and how scoring works.",
-         ["guides/pickleball-rules-for-beginners.html", "guides/pickleball-terms.html", "guides/how-to-keep-score-in-pickleball.html",
+         ["guides/pickleball-rules-for-beginners.html", "guides/beginner-pickleball-mistakes.html", "guides/pickleball-terms.html", "guides/how-to-keep-score-in-pickleball.html",
           "guides/pickleball-kitchen-rules.html", "guides/pickleball-rules-cheat-sheet-2026.html", "guides/pickleball-etiquette.html",
           "guides/tennis-vs-pickleball.html",
           "guides/pickleball-court-dimensions.html", "guides/how-to-read-dupr-ratings.html", "guides/how-to-improve-your-dupr.html", "guides/pickleball-skill-levels.html"]),

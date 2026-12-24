@@ -9,6 +9,7 @@ import round_robin
 import etiquette_page
 import injuries_page
 import dupr_improve_page
+import beginner_mistakes_page
 
 # Newest uploads on https://www.youtube.com/@pickleball_breakdowns as of 2026-10-16.
 # A post titled "Test V44" from that same feed is left out.
@@ -33,6 +34,7 @@ GUIDES = [
     ("guides/how-to-choose-a-paddle.html", "How to choose a paddle"),
     ("guides/best-paddles-under-100.html", "Best paddles under $100"),
     ("guides/pickleball-rules-for-beginners.html", "Pickleball rules for beginners"),
+    ("guides/beginner-pickleball-mistakes.html", "Beginner pickleball mistakes"),
     ("guides/pickleball-terms.html", "Pickleball terms glossary"),
     ("guides/how-to-dink.html", "How to dink"),
     ("guides/how-to-stop-popping-up-pickleball.html", "How to stop popping up the ball"),
@@ -397,7 +399,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li><a href="pickleball-etiquette.html">Pickleball etiquette</a> — paddle lines, line calls and court manners for your first open play.</li>
 <li><a href="how-to-choose-a-paddle.html">How to choose a paddle</a> — specs from our database once the rules make sense. Or browse <a href="../best-paddles-for-beginners.html">best paddles for beginners</a>.</li>
 </ul>
-<p>Want the calendar after that? See <a href="../tournaments.html">which pro events are upcoming</a>.</p>
+<p>Ready to clean up early court habits? Read <a href="beginner-pickleball-mistakes.html">common beginner pickleball mistakes and how to fix them</a>. Want the calendar after that? See <a href="../tournaments.html">which pro events are upcoming</a>.</p>
 {money_links()}
 {faq_html}
 {more("guides/pickleball-rules-for-beginners.html")}'''
@@ -4020,6 +4022,9 @@ def make(page, e, fmt, PP, cur, ph):
 
     # ----- How to improve your DUPR rating (Dec 24, 2026) -----
     dupr_improve_page.make_page(page, e, faq, sources, money_links, more)
+
+    # ----- Beginner pickleball mistakes (Dec 24, 2026) -----
+    beginner_mistakes_page.make_page(page, e, faq, sources, money_links, more)
 
     # ----- How to watch pro pickleball (Oct 29, 2026) -----
     # Every fact below was read on the linked official page on WT_CHECKED. Broadcast windows move; no invented times.
