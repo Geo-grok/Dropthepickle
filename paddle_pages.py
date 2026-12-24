@@ -563,7 +563,11 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
             desc = f"{title}: spec filter of paddles in our database, using published maker specs and the latest checked maker price. Not a playtest or a scored ranking."
         schema += list(extra_schema or [])
         for p in ordered: on_list.setdefault(id(p), []).append((fn, title))
-        page(fn, title, f'<h1>{e(title)}</h1>{DISC}<p>{intro}</p>{own_codes.volair_link(OWN, "Looking at a Volair paddle?")}{SRC}{mid}{extra}',
+        # Dec 24, 2026: the /best-pickleball-paddles hub had few inbound body links. Each best-of list built by lst()
+        # (every /best-* paddle list except the hub itself) now links it once, with a .saverow button (52px min tap target).
+        hub_link = ('<div class="saverow">'
+                    '<a href="best-pickleball-paddles.html">📋 Best pickleball paddles 2026 by category</a></div>')
+        page(fn, title, f'<h1>{e(title)}</h1>{DISC}<p>{intro}</p>{hub_link}{own_codes.volair_link(OWN, "Looking at a Volair paddle?")}{SRC}{mid}{extra}',
              desc, fresh={"desc": desc, "rows": [fresh_p(p) for p in ordered]}, schema=schema or None); list_links.append((fn, title))
     beg = sorted([p for p in usd if cur(p) <= 200 and (cores(p) and max(cores(p)) >= 16 or re.search("hybrid|widebody|max", p["shape"], re.I))], key=cur)[:8]
     lst("Best pickleball paddles for beginners", "best-paddles-for-beginners.html", "Our beginner shortlist uses three spec rules: a price of $200 or less, plus a 16mm core option or a wider or hybrid face. Both are generally considered more forgiving. It's a starting point based on specs, not a test ranking.", beg,
@@ -1257,7 +1261,7 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
          'Most brands allow one code per order, and a brand may exclude sale items from a code, so a code and a sale price may not combine. Check your cart total before you pay.</p>'
          '<p>A lower price does not make a paddle the right fit. Before you buy, compare shape, core thickness, weight and grip size in <a href="guides/how-to-choose-a-paddle.html">how to choose a paddle</a>. '
          'The <a href="price-tracker.html">Paddle Price Tracker</a> shows popular paddles with their price history.</p>'
-         f'{__import__("bf_card").html("deals", OWN)}<p class="meta"><a href="discount-codes.html"><b>See current discount codes →</b></a> · <a href="price-tracker.html"><b>Paddle Price Tracker →</b></a> · <a href="guides/pickleball-gift-guide-2026.html"><b>Pickleball gift guide 2026 →</b></a> · <a href="deals/holiday-pickleball-deals-2026.html"><b>Holiday paddle deals 2026 →</b></a> · <a href="guides/best-paddles-under-100.html"><b>Best paddles under $100 (2026) →</b></a> · Shopping for touch? See <a href="best-paddles-for-control.html"><b>best paddles for control</b></a>.</p><div class="grid">{"".join(dcard(p) for p in deals) or "<p>No deals at our last check. Check back later.</p>"}</div>',
+         f'{__import__("bf_card").html("deals", OWN)}<p class="meta"><a href="discount-codes.html"><b>See current discount codes →</b></a> · <a href="price-tracker.html"><b>Paddle Price Tracker →</b></a> · <a href="guides/pickleball-gift-guide-2026.html"><b>Pickleball gift guide 2026 →</b></a> · <a href="deals/holiday-pickleball-deals-2026.html"><b>Holiday paddle deals 2026 →</b></a> · <a href="guides/best-paddles-under-100.html"><b>Best paddles under $100 (2026) →</b></a> · Shopping for touch? See <a href="best-paddles-for-control.html"><b>best paddles for control</b></a>.</p><div class="saverow"><a href="best-pickleball-paddles.html">📋 Best pickleball paddles 2026 by category</a></div><div class="grid">{"".join(dcard(p) for p in deals) or "<p>No deals at our last check. Check back later.</p>"}</div>',
          f"Pickleball paddle price drops and maker-site sales, checked on each brand's own page. {price_checked(upd, fmt, e, html=False)}",
          fresh=[fresh_p(p) for p in deals], schema=[item_list(deals)] if deals else None)
     # paddle database (re-rendered with links + badges)

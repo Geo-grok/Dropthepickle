@@ -200,6 +200,7 @@ def make(page, e, fmt, PP, cur, ph):
 <p>Makers that publish a weight in our files land between {light[0]:.1f} oz ({alink(light[2])}) and {heavy[1]:.1f} oz ({alink(heavy[2])}{", maker price in AUD" if heavy[2]["currency"] != "USD" else ""}). Lighter published weights are easier to swing at the kitchen. Heavier published weights put more mass behind the ball and can feel slower in a fast exchange. Some makers leave weight blank. If it is blank on the paddle page, we do not guess it.</p>
 <h2>5. Read one spec page before you buy</h2>
 <p>Open the <a href="../paddles.html">paddle database</a> or <a href="../compare.html">compare two paddles</a> from the same brand. Each paddle page repeats the maker's core, shape, weight, and latest checked price, and links to the maker's product page. Before you buy, measure your hand with our <a href="pickleball-grip-size.html">grip size guide</a>. Playing sanctioned tournaments? Check the model on the official list first: see <a href="usap-approved-paddles.html">USA Pickleball approved paddles</a>.</p>
+<div class="saverow"><a href="../best-pickleball-paddles.html">📋 Best pickleball paddles 2026 by category</a></div>
 {faq_html}
 {more("guides/how-to-choose-a-paddle.html")}'''
     page("guides/how-to-choose-a-paddle.html", "How to choose a pickleball paddle", choose,
@@ -316,6 +317,7 @@ def make(page, e, fmt, PP, cur, ph):
 <ul>{"".join(f"<li>{e(x)}</li>" for x in excl) or "<li>Nothing else.</li>"}</ul>
 <p>Our database is a short list of major-brand models with specs copied from the maker. It is not a catalog of every budget paddle on the market. See every recorded price on the <a href="../price-index.html">price index</a>. New to buying? Start with <a href="how-to-choose-a-paddle.html">how to choose a paddle</a> or the <a href="../best-paddles-for-beginners.html">best paddles for beginners</a> filter.</p>
 <p class="meta">Shopping now? <a href="/discount-codes"><b>Discount codes →</b></a> · <a href="../discount-codes/volair.html"><b>Volair code →</b></a> · <a href="../deals.html"><b>Paddle deals →</b></a> · <a href="pickleball-gift-guide-2026.html"><b>Gift guide 2026 →</b></a> · <a href="../deals/holiday-pickleball-deals-2026.html"><b>Holiday deals 2026 →</b></a> · <a href="../best-paddles-for-beginners.html">Beginners paddles</a> · <a href="pickleball-paddles-under-30.html">Paddles under $30</a></p>
+<div class="saverow"><a href="../best-pickleball-paddles.html">📋 Best pickleball paddles 2026: one pick per category</a></div>
 {money_links()}
 {faq_html}
 {sources([(f"{p['brand']} {p['model']} (maker product page)", p["source_url"], f"price checked {fmt(ph(p)['checked'])}") for p in ok_under + ok_near])}
