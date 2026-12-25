@@ -1399,6 +1399,7 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
     # current meta description.
     gl = gl + [("guides/beginner-pickleball-mistakes.html", "Beginner pickleball mistakes", "8 common habits and how to fix them"),
                ("guides/how-to-improve-your-dupr.html", "How to improve your DUPR rating", "Verified play, 0.5 rule, coaching"),
+               ("guides/pickleball-paddle-tuning.html", "Pickleball paddle tuning", "Where to put lead or tungsten tape"),
                ("guides/pickleball-injuries.html", "Pickleball injuries", "Common injuries, statistics, prevention"),
                ("guides/pickleball-etiquette.html", "Pickleball etiquette", "Open play, line calls, court manners"),
                ("guides/best-volair-paddles.html", "Best Volair paddle by player type", "Power, control, all-court, beginner"),
@@ -1425,7 +1426,7 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
           "guides/pickleball-round-robin.html"]),
         ("Choosing a paddle", "Shape, core, weight, swing weight and grip size, plus budget picks and brand lineups.",
          ["guides/how-to-choose-a-paddle.html", "guides/paddle-weight-and-core.html", "guides/14mm-vs-16mm-pickleball-paddles.html",
-          "guides/elongated-vs-standard-paddle.html", "guides/pickleball-swing-weight.html", "guides/pickleball-grip-size.html",
+          "guides/elongated-vs-standard-paddle.html", "guides/pickleball-swing-weight.html", "guides/pickleball-paddle-tuning.html", "guides/pickleball-grip-size.html",
           "guides/is-my-paddle-dead.html", "guides/usap-approved-paddles.html", "guides/best-paddles-under-100.html",
           "guides/pickleball-paddles-under-30.html", "best-paddles-for-beginners.html", "best-paddles-for-intermediate.html",
           "best-widebody-paddles.html", "best-paddles-for-tennis-elbow.html", "best-paddles-for-advanced.html", "best-paddles-for-seniors.html", "best-quiet-pickleball-paddles.html", "best-pickleball-paddles-for-kids.html", "guides/six-zero-paddle-review.html", "guides/best-volair-paddles.html",

@@ -8,6 +8,7 @@ import gift_pages
 import round_robin
 import etiquette_page
 import injuries_page
+import paddle_tuning_page
 import dupr_improve_page
 import beginner_mistakes_page
 
@@ -73,6 +74,7 @@ GUIDES = [
     ("guides/pickleball-erne.html", "What is an erne in pickleball"),
     ("guides/tennis-vs-pickleball.html", "Tennis vs pickleball"),
     ("guides/pickleball-swing-weight.html", "Pickleball swing weight"),
+    ("guides/pickleball-paddle-tuning.html", "Pickleball paddle tuning"),
     ("guides/pickleball-eye-protection.html", "Pickleball eye protection"),
     ("guides/pickleball-injuries.html", "Pickleball injuries"),
     ("guides/pickleball-in-cold-weather.html", "Pickleball in cold weather"),
@@ -498,7 +500,7 @@ def make(page, e, fmt, PP, cur, ph):
 <ul>{"".join(thick_bits)}</ul>
 <p>The <a href="../best-16mm-paddles.html">16mm filter</a> is every paddle whose core field includes 16mm. It is not an ordered list of the softest paddles. Choosing between the two common thicknesses? See <a href="14mm-vs-16mm-pickleball-paddles.html">14mm vs 16mm pickleball paddles</a>.</p>
 <h2>What to do with the numbers</h2>
-<p>If you mishit on the sides, look at a wider shape before you look at a heavier weight. If the ball feels too lively, look at a thicker published core before you add tape. Then open <a href="how-to-choose-a-paddle.html">how to choose a paddle</a> and the <a href="../compare.html">comparison pages</a>, which put two spec sheets side by side. The third number to check is grip circumference: see the <a href="pickleball-grip-size.html">pickleball grip size chart</a>. Two paddles with the same ounces can still swing very differently; see <a href="pickleball-swing-weight.html">pickleball swing weight</a> for what that number means and a chart of maker figures.</p>
+<p>If you mishit on the sides, look at a wider shape before you look at a heavier weight. If the ball feels too lively, look at a thicker published core before you <a href="pickleball-paddle-tuning.html">add lead or tungsten tape</a>. Then open <a href="how-to-choose-a-paddle.html">how to choose a paddle</a> and the <a href="../compare.html">comparison pages</a>, which put two spec sheets side by side. The third number to check is grip circumference: see the <a href="pickleball-grip-size.html">pickleball grip size chart</a>. Two paddles with the same ounces can still swing very differently; see <a href="pickleball-swing-weight.html">pickleball swing weight</a> for what that number means and a chart of maker figures.</p>
 {faq_html}
 {more("guides/paddle-weight-and-core.html")}'''
     page("guides/paddle-weight-and-core.html", "Paddle weight and core explained", weight,
@@ -3165,6 +3167,7 @@ def make(page, e, fmt, PP, cur, ph):
 </ul>
 <p>Next steps: browse the <a href="../best-paddles-for-control.html">control paddles</a> or <a href="../best-paddles-for-power.html">power paddles</a> filters, see which makers make <a href="../best-paddles-for-spin.html">spin claims</a>, put two spec sheets side by side on the <a href="../compare.html">comparison pages</a>, check your <a href="pickleball-grip-size.html">grip size</a>, or take the <a href="../paddle-quiz.html">paddle quiz</a>.</p>
 <h2>Changing swing weight with lead tape</h2>
+<p>For starting amounts, steps and tournament rules, see <a href="pickleball-paddle-tuning.html">where to put lead tape on a pickleball paddle</a>.</p>
 <p>The Kitchen's weight guide breaks down the common setups: tape across the top gives a very high increase in swing weight and a significant increase in power, which it says singles players often use; tape at the top corners (10 and 2 o'clock) gives a high twist-weight increase and a moderate swing-weight increase; tape at the throat, where it says many pros including Ben Johns add weight, raises twist weight with only a small swing-weight increase; and weight at the handle or end cap makes a paddle feel more maneuverable. Pickleball Effect adds that any added weight also raises total weight, so start small and change one thing at a time. Write down the maker's stock numbers first.</p>
 <p>Want a rough number for your own paddle? The Kitchen's <a href="{SW_TK_CALC}" target="_blank" rel="noopener">swing weight calculator</a> estimates it from static weight, length and balance point, and says the result can be off by 5 to 10 points, so use it to compare paddles, not as an exact spec.</p>
 {money_links()}
@@ -4021,6 +4024,8 @@ def make(page, e, fmt, PP, cur, ph):
 
     # ----- Pickleball injuries (Dec 24, 2026) -----
     injuries_page.make_page(page, e, faq, sources, money_links, more)
+    # ----- Paddle tuning and lead tape (Dec 25, 2026) -----
+    paddle_tuning_page.make_page(page, e, faq, sources, money_links, more)
 
     # ----- How to improve your DUPR rating (Dec 24, 2026) -----
     dupr_improve_page.make_page(page, e, faq, sources, money_links, more)
