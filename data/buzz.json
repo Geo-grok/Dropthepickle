@@ -1,11 +1,141 @@
 {
- "updated": "2026-12-24T06:00-06:00",
- "date": "2026-12-24",
- "source_file": "dtp-newsroom/buzz-2026-12-24.json",
+ "updated": "2026-12-25T06:00-06:00",
+ "date": "2026-12-25",
+ "source_file": "dtp-newsroom/buzz-2026-12-25.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Hong Kong Cannons Win MLP Asia",
  "seo_desc": "Collin Johns' retirement, USA Pickleball's 2027 rulebook, PPA Malibu's champions, the 2027 MLP schedule, Hong Kong's MLP Asia title, and The Picklr's bankruptcy plan, all sourced.",
  "items": [
+  {
+   "title": "Pickleball is not on the IOC's list of 38 recommended or 18 candidate disciplines for Brisbane 2032, leaving a host-city pick as its remaining route",
+   "summary": "Pickleball is missing from both lists the International Olympic Committee (IOC) released Dec. 15 for the Brisbane 2032 Games: 38 disciplines recommended for inclusion, and 18 more competing for nine places. The final nine are due to be decided at an IOC meeting in April 2027. One route is left: Brisbane's organizers may propose up to four extra sports. In a Dec. 24 Forbes column, contributor Todd Boss calls that a long shot for pickleball and points to the lack of a recognized international federation as the main obstacle. ABC News in Australia reported in November that the Brisbane committee would not consider the sport. Squash, which debuts at Los Angeles 2028, also missed both lists.",
+   "status": "confirmed",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "label": "Forbes (Todd Boss): Pickleball gets a major setback for its Brisbane 2032 Olympic dreams",
+     "url": "https://www.forbes.com/sites/toddboss/2026/12/24/pickleball-gets-a-major-setback-for-its-brisbane-2032-olympic-dreams---next-steps/"
+    },
+    {
+     "label": "The Sports Examiner: the 38 recommended and 18 candidate disciplines in full",
+     "url": "https://www.thesportsexaminer.com/brisbane-2032-ioc-announces-38-disciplines-in-18-left-to-vie-for-nine-remaining-spots-on-brisbane-2032-program/"
+    },
+    {
+     "label": "BBC Sport: Hockey and equestrian miss out on automatic 2032 Olympics spots",
+     "url": "https://www.bbc.com/sport/olympics/articles/cqgm30wx9gzno"
+    },
+    {
+     "label": "World Pickleball Magazine: Brisbane 2032 will not consider pickleball (Nov. 17)",
+     "url": "https://worldpickleballmagazine.com/brisbane-2032-will-not-consider-pickleball/"
+    }
+   ],
+   "embeds": [
+    "https://x.com/iocmedia/status/2132867079229382712"
+   ],
+   "social_angle": "Brisbane can still propose up to four extra sports. Should pickleball be one of them, or does it need to get its own house in order first?",
+   "tags": [
+    "Olympics",
+    "Brisbane 2032",
+    "International",
+    "IOC"
+   ]
+  },
+  {
+   "title": "The Picklr asks the court to let it keep signing new franchises and ending existing ones, and a Jan. 5 hearing will take up its plan paperwork",
+   "summary": "The Picklr's companies have asked the Texas bankruptcy court to approve their existing procedures for admitting new franchises and terminating existing franchisees, according to docket entries dated Dec. 23 and an amended version dated Dec. 24. A Jan. 5 hearing at 1:30 p.m. CT is set to cover that request, the franchise company's financing, and a motion to conditionally approve the plan's disclosures and set voting rules. The companies also filed a new motion on Dec. 24 to reject contracts or leases; the docket entry does not name them. An earlier lease-rejection motion was withdrawn Dec. 18, and its Dec. 21 hearing was canceled. The claims agent's calendar lists a combined hearing on Feb. 16. These are requests, not rulings.",
+   "status": "confirmed",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "label": "PacerMonitor: Picklr, Inc. docket, case 26-34687 (entries 190, 191, 198, 201, 202, 204 and 205)",
+     "url": "https://www.pacermonitor.com/public/case/67279929/Picklr,_Inc_and_Picklr_Franchise_Inc"
+    },
+    {
+     "label": "Omni Agent Solutions: Picklr case calendar",
+     "url": "https://cases.omniagentsolutions.com/calendar?clientId=3812"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Play at a Picklr? Jan. 5 is the next court date to watch. Has anything changed at your club?",
+   "tags": [
+    "The Picklr",
+    "Business",
+    "Clubs",
+    "Bankruptcy"
+   ]
+  },
+  {
+   "title": "Should tournaments drop age divisions? Only 16% of 1,398 votes in The Dink's reader poll say yes",
+   "summary": "Most votes in a reader poll by The Dink favored keeping age divisions at amateur tournaments in some form. Of 1,398 votes as of Dec. 24, 39.2% said they want to play their peers, 28.5% wanted both formats offered so players can choose, 16.3% would split only at 50 and over, and 16.0% would drop age divisions. The Dink says it is not a scientific survey: it ran in its newsletter and readers chose whether to respond. The debate began with a Dec. 12 X post by Ash (@AshAshPB) asking what separates a 45-year-old 4.0 from a 15-year-old 4.0. DUPR co-founder Brooks Wiley said the rating was designed to be \"age (and gender) agnostic.\"",
+   "status": "confirmed",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "label": "The Dink: Should pickleball tournaments drop age divisions? Dink readers have spoken",
+     "url": "https://www.thedinkpickleball.com/pickleball-age-divisions-poll/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Is a 4.0 a 4.0 at any age? Age brackets, skill only, or let players pick?",
+   "tags": [
+    "Tournaments",
+    "Amateur",
+    "DUPR",
+    "Poll"
+   ]
+  },
+  {
+   "title": "Roman Estareja applies for Filipino citizenship and says he'd love to represent the Philippines in international pickleball",
+   "summary": "California-based pro Roman Estareja has applied for Filipino citizenship, Fastbreak.com.ph reports, citing his Instagram post from the Philippine Consulate General in Los Angeles. \"I'd love to represent the Philippines internationally in a sport that's really taking off there,\" he wrote, adding that he wants to compete more often in 2027 in the country where his father was born. It is an application, not an approval, and the report does not mention a national team selection. PickleWave lists Estareja, 31, of La Mesa, with 39 pro tournaments, including PPA Asia and APP Asia events this year.",
+   "status": "confirmed",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "label": "Fastbreak.com.ph: Pickleball player Roman Estareja applies for Filipino citizenship",
+     "url": "https://fastbreak.com.ph/pickleball-player-roman-estareja-applies-for-filipino-citizenship/sports-galore/"
+    },
+    {
+     "label": "PickleWave: Roman Estareja stats and results",
+     "url": "https://www.picklewave.com/players/946864-roman-estareja"
+    }
+   ],
+   "embeds": [
+    "https://x.com/fastbreaknewsph/status/2136259481524908200"
+   ],
+   "social_angle": "If you could play for the country your parents came from, would you switch?",
+   "tags": [
+    "Pros",
+    "Philippines",
+    "International",
+    "Roman Estareja"
+   ]
+  },
+  {
+   "title": "La Cañada Flintridge, California, approves a five-week pickleball trial on two high school tennis courts in a 3-2 vote, over tennis players' objections",
+   "summary": "The La Cañada Flintridge City Council voted 3-2 on Dec. 15 for a five-week pickleball trial at La Cañada High School, the La Cañada Outlook reports. Two of the school's six tennis courts become dual-sport courts, with room for four pickleball courts marked in removable tape. Hours are 6 to 10 p.m. on weekdays and 7 a.m. to 10 p.m. on weekends. The trial was set to begin Dec. 17 and ends Jan. 25, between the girls' and boys' tennis seasons. Most public commenters opposed it, citing congestion, parking and lost practice time. Mayor Jeanne Hobson said the city has no lighted pickleball courts. Tennis players can still use the two courts when pickleball players are not on them.",
+   "status": "confirmed",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "label": "La Cañada Outlook: Despite pushback, City Council moves forward with pickleball program",
+     "url": "https://outlooknewspapers.com/lacanadaoutlook/sports/despite-pushback-la-ca-ada-flintridge-city-council-moves-forward-with-pickleball-program/article_99241c5e-b33e-4f6b-b797-0881c7302f47.html"
+    },
+    {
+     "label": "California CEQAnet: La Cañada High School pickleball court pilot project",
+     "url": "https://ceqanet.lci.ca.gov/2026120729"
+    }
+   ],
+   "embeds": [
+    "https://x.com/LCF_OutlookVS/status/2135521193285525829"
+   ],
+   "social_angle": "Shared courts: fair compromise or a fight waiting to happen? How does your town split tennis and pickleball time?",
+   "tags": [
+    "Courts",
+    "California",
+    "Tennis",
+    "Community"
+   ]
+  },
   {
    "title": "Pickleball World Cup 2027: 20 pros are now listed as eligible for 12 countries, with Alix Truong down for Vietnam, and the host will be named by Jan. 10",
    "summary": "The Pickleball World Cup has named five more players eligible for its 2027 event: Alix Truong (Vietnam), Mari Humberg (Brazil), Pablo Tellez (Colombia), Parris Todd (United States) and George Wall (Australia), Pickle361 reports. That makes 20 names from 12 countries since Dec. 16, including Ben Johns, Anna Leigh Waters and Anna Bright for the United States, Federico Staksrud for Argentina, Gabriel Tardio for Bolivia and Catherine Parenteau for Canada. Eligible does not mean selected or confirmed to play. PPA Tour pros can take part from 2027 because Pickleball Inc., the tour's parent company, lifted its restriction in July. The Philippines, Australia, Canada and the United States are the four host finalists. The 2026 edition was held in Da Nang, Vietnam.",
@@ -2157,278 +2287,6 @@
     "Podcasts",
     "MLP Asia",
     "PPA Tour"
-   ]
-  },
-  {
-   "title": "The Picklr bankruptcy: the court grants both lease-rejection motions at the Dec. 8 hearing, including the Naperville club, and approves interim pay procedures for professionals",
-   "summary": "At the Dec. 8 hearing in The Picklr's Chapter 11 case (U.S. Bankruptcy Court, Northern District of Texas), the court granted the debtors' two motions to reject unexpired leases, the docket entry shows. Per Bad Pickleball, one covered the Naperville, Ill., club and the other five already-closed clubs in Utah and Illinois. The court also granted the motion setting procedures for interim compensation of the debtors' professionals and the final utilities adequate-assurance motion. A separate second omnibus lease-rejection motion, covering two Texas clubs per Bad Pickleball, is set for a hearing on Dec. 21 at 2 p.m. Proofs of claim are due Dec. 18.",
-   "status": "confirmed",
-   "date": "2026-12-10",
-   "sources": [
-    {
-     "label": "BKAlerts: Picklr, Inc. docket (No. 163, hearing held Dec. 8)",
-     "url": "https://www.bkalerts.com/recent-bankruptcy-cases/texas-northern-bankruptcy-court/3:26-bk-34687/bankruptcy-case-picklr-inc"
-    },
-    {
-     "label": "U.S. Bankruptcy Court, N.D. Texas: Dec. 8 hearing calendar",
-     "url": "https://www.txnb.uscourts.gov/sites/txnb/files/hearings/December%208%2C%202026_8.pdf#page=2"
-    },
-    {
-     "label": "Bad Pickleball: Bankruptcy court grants The Picklr's motions to reject six club leases",
-     "url": "https://www.badpickleball.com/news/2026-12-09"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Six more Picklr leases are gone. Is your local Picklr still open? Tell us how it's going.",
-   "tags": [
-    "The Picklr",
-    "Business",
-    "Clubs",
-    "Bankruptcy"
-   ]
-  },
-  {
-   "title": "Franklin's WHIP, Anna Leigh Waters' 'question mark' paddle, goes on sale at $259.99 in three versions: Hybrid 14mm, Elongated 14mm and Elongated 16mm",
-   "summary": "The Franklin WHIP, the blacked-out \"?\" paddle Anna Leigh Waters has used since the August MLP Finals, went on sale on Dec. 9, The Dink reported. It comes as a Hybrid 14mm, Elongated 14mm and Elongated 16mm, all listed at $259.99, about $30 more than her C45 Aurelius signature paddle. Unlike the honeycomb-core C45 line, the WHIP uses a three-layer EPP foam core with a T700 carbon layer over fiberglass. Per the retailer listing cited by The Dink, Waters plays the Hybrid and both thicknesses are approved by USA Pickleball and UPA-A; Bad Pickleball says all three are on both lists. Lab tester Pickleball Effect rates both 14mm models much more powerful than the C45, but says the Hybrid's sweet spot is small. Check your exact model on the USAP list before a sanctioned event.",
-   "status": "confirmed",
-   "date": "2026-12-10",
-   "sources": [
-    {
-     "label": "The Dink: Franklin WHIP Paddle, 5 things to know (Dec. 9)",
-     "url": "https://www.thedinkpickleball.com/franklin-whip-paddle-anna-leigh-waters/"
-    },
-    {
-     "label": "Franklin Sports: WHIP",
-     "url": "https://franklinsports.com/whip"
-    },
-    {
-     "label": "Bad Pickleball: Franklin releases Anna Leigh Waters' WHIP paddle in three configurations",
-     "url": "https://www.badpickleball.com/news/2026-12-09"
-    },
-    {
-     "label": "Pickleball Effect: Franklin WHIP Hybrid 14 (review; affiliate links)",
-     "url": "https://pickleballeffect.com/paddles/franklin-whip-hybrid-14/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "$259.99 for the world No. 1's paddle. Would you pay it, or stick with what you've got?",
-   "tags": [
-    "Paddles",
-    "Equipment",
-    "Anna Leigh Waters",
-    "Franklin"
-   ]
-  },
-  {
-   "title": "APP Asia Ho Chi Minh City Open, day one: Quang Duong and Ly Hoang Nam reach the men's doubles last 16, and seven Indians are left in the men's singles",
-   "summary": "The first APP Asia Tour event in Vietnam began on Thursday, Dec. 10 at VIAS Pickleball Academy in Ho Chi Minh City (US$50,000 prize pool, Dec. 10-13). Neither home star is in the singles: Quang Duong and Harsh Mehta, the APP Asia Penang Open champions, beat Ka Wei Ng and Charles Yong 11-6, 11-1, and Ly Hoang Nam and Tong Nhat Minh beat Kim Hyunjun and Minsung Kim 11-0, 11-3, World Pickleball Magazine reported from the official SportsSync brackets. India had 12 of the 32 men in the singles second round, and seven reached the last 16. Per the APP preview, regular partners Roos van Reek and Vivian Glozman split up for this event (Van Reek with Megan Fudge, Glozman with Nicola Schoeman). FPT Play carries it in Vietnam and APPTV on YouTube internationally; quarterfinals through finals are on the last two days.",
-   "status": "confirmed",
-   "date": "2026-12-10",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Duong and Nam both reach the HCMC Open doubles last 16 as seven Indians stay in the singles",
-     "url": "https://worldpickleballmagazine.com/app-asia-ho-chi-minh-city-open-2026-day-one-draws-duong-nam/"
-    },
-    {
-     "label": "APP: Preview, Novaland APP Asia Ho Chi Minh City Open 2026",
-     "url": "https://theapp.global/news/preview-ho-chi-minh-city-open-2026"
-    },
-    {
-     "label": "APP Tour on X: Quang Duong returns this week in Vietnam",
-     "url": "https://x.com/OfficialAPPTour/status/2130713749921419448"
-    }
-   ],
-   "embeds": [
-    "https://x.com/OfficialAPPTour/status/2130713749921419448"
-   ],
-   "social_angle": "Quang Duong at home in Vietnam: can he and Mehta repeat their Penang title?",
-   "tags": [
-    "APP",
-    "APP Asia",
-    "Vietnam",
-    "Results"
-   ]
-  },
-  {
-   "title": "Anna Leigh Waters plays to a Manila crowd at the IAM Experience showcase and says a future Filipino PPA star is probably 'a little kiddo running around right now'",
-   "summary": "World No. 1 Anna Leigh Waters held her IAM Experience exhibition at Araneta Coliseum in Manila on Wednesday, Dec. 9, with celebrities including Marian Rivera and Alden Richards joining her for exhibition games, Rappler reported. Asked about the Philippines, she said: \"The fact that pickleball is so huge here and a lot of people are starting to play, especially from a young age, I think probably the people that are going to be best in the Philippines are, you know, little kiddos running around right now that will eventually be the top of our sport.\" She added that \"everybody knows that the PPA Tour is where the best of the best play\" and that more fans need to watch the pro game for it to grow.",
-   "status": "confirmed",
-   "date": "2026-12-10",
-   "sources": [
-    {
-     "label": "Rappler: World No. 1 Anna Leigh Waters sees a future Filipino pickleball star",
-     "url": "https://www.rappler.com/people/athletes/pickleball-anna-leigh-waters-sees-future-filipino-star/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Waters says the next star is a kid picking up a paddle right now. Who's the best junior at your courts?",
-   "tags": [
-    "Anna Leigh Waters",
-    "Philippines",
-    "Around the world"
-   ]
-  },
-  {
-   "title": "Eunggwon Kim, South Korea's top pro, leaves for compulsory military service after his Tokyo week and says he'll be back in 2028",
-   "summary": "Eunggwon Kim, 27, made his last event before South Korean military service the PPA Asia 125 Tokyo Challenger, where he won the men's singles and lost the mixed and men's doubles finals to Ben Johns, World Pickleball Magazine reported, citing Pickleball.com. \"I think I will be back in 2028. I will be back stronger,\" he told Pickleball.com. His doubles partner Hong Kit Wong said, \"I will see you in two years.\" Kim has not given an enlistment date or branch; Korean army service is 18 months, and pickleball players cannot earn the sports exemption because it applies only to Olympic medals and Asian Games golds. Per WPM, Kim has 26 medals and six titles at international PPA Tour events and was the Malayan Stripes' No. 2 MLP Asia draft pick.",
-   "status": "confirmed",
-   "date": "2026-12-10",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Eunggwon Kim's last week before military service shows what Korean law will not count",
-     "url": "https://worldpickleballmagazine.com/eunggwon-kim-military-service-korea-pickleball-exemption-law/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Two years away at his peak. Send Eunggwon Kim a good-luck message.",
-   "tags": [
-    "PPA Tour Asia",
-    "South Korea",
-    "Players"
-   ]
-  },
-  {
-   "title": "APP Tour Championships by the numbers: Megan Fudge's record 34th gold, Kat Stewart's 11 golds this season, Ammar Wazir 7-0 in finals, and 183 players aged 50-59",
-   "summary": "The APP's \"Numbers Game\" recap of its Dec. 3-6 Tour Championships in Fort Lauderdale says Megan Fudge's mixed doubles title with Aidan Schenk was her 34th career APP gold, passing Simone Jardim's 33 for the most by a woman. Kat Stewart won the women's singles and the women's doubles (with Bobbi Oshiro) and leads all APP pros with 11 golds in 2026. Ammar Wazir beat Bakó Bálint, the 15th seed, for his fourth men's singles title of the season and is 7-0 in championship matches. Randy Blanco won his first APP gold with Patrick Kawka in men's doubles. Nineteen countries were represented, 30 USA Pickleball referees worked the event, and the biggest amateur age group was 50-59, with 183 players.",
-   "status": "confirmed",
-   "date": "2026-12-10",
-   "sources": [
-    {
-     "label": "APP: Numbers Game, 2026 APP Tour Championships",
-     "url": "https://theapp.global/news/numbers-game-2026-app-tour-championships"
-    },
-    {
-     "label": "APP Tour on X: The APP Tour Championship came with a few milestones",
-     "url": "https://x.com/OfficialAPPTour/status/2130789767264514175"
-    }
-   ],
-   "embeds": [
-    "https://x.com/OfficialAPPTour/status/2130789767264514175"
-   ],
-   "social_angle": "183 players in their 50s, the biggest group at the APP finale. 50+ players, are you entering tournaments?",
-   "tags": [
-    "APP",
-    "Results",
-    "Seniors"
-   ]
-  },
-  {
-   "title": "Business and clubs: Pickleball Kingdom's 13-court Ocala club closes Dec. 24 after 10 months, and Professional Pickleball Partners buys the Deal & Dink card game",
-   "summary": "Pickleball Kingdom will permanently close its 37,000-square-foot, 13-court indoor club at 2800 SW 24th Ave. in Ocala, Fla., on Dec. 24, about 10 months after its February grand opening, owner Tim Campbell said in a Dec. 8 letter. He cited the economy, the high cost of the lease, and membership and participation that \"never reached the level needed to sustain a facility of this size,\" Ocala-News.com and 352Today reported. Details on final days and memberships are to follow. Separately, Professional Pickleball Partners (P3) of Leawood, Kan., announced on Dec. 9 that it has acquired Deal & Dink, the on-court challenge card game founded by Canaan Kimball, who will keep working on the brand. Deal & Dink reports more than 15,000 decks sold.",
-   "status": "confirmed",
-   "date": "2026-12-10",
-   "sources": [
-    {
-     "label": "Ocala-News.com: Pickleball Kingdom closing Ocala facility less than one year after opening",
-     "url": "https://www.ocala-news.com/2026/12/09/pickleball-kingdom-closing-ocala-facility-less-than-one-year-after-opening/"
-    },
-    {
-     "label": "352Today: Pickleball Kingdom in Ocala to close permanently on Dec. 24",
-     "url": "https://352today.com/news/257752-pickleball-kingdom-in-ocala-to-close-permanently-on-dec-24/"
-    },
-    {
-     "label": "EIN Presswire: Professional Pickleball Partners Acquires Deal & Dink",
-     "url": "https://www.einpresswire.com/article/961466425/professional-pickleball-partners-acquires-deal-dink"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Another big indoor club can't cover its lease. What keeps your indoor club alive: leagues, open play, or price?",
-   "tags": [
-    "Clubs",
-    "Business",
-    "Florida"
-   ]
-  },
-  {
-   "title": "Around the world: Japan's federation doubles to about 7,000 members, 24 Ukrainian veterans qualify as coaches before Invictus, and Spain's Madrid Master Final lists leave out Sabrina Méndez",
-   "summary": "Pickleball Japan grew from about 3,300 registered members in June to about 7,000 in November, director Chiharu Hachiya Lorenzoni told GetNews; World Pickleball Magazine counted 950 pairs at this week's PJ Championships at Ariake, two-thirds in 35+ brackets and 44% in 50+ or 60+ brackets. The Invictus Games Foundation said on Dec. 9 that its grant has helped train 24 Ukrainian military veterans as pickleball coaches, seven months before adaptive pickleball debuts at the Invictus Games in Birmingham (WPM). In Spain, Sabrina Méndez, the 2026 Pickle Pro Tour's No. 1 woman in singles, is not on the provisional entry lists for the Madrid Master Final on Dec. 12-13; the tour has given no reason, WPM reported.",
-   "status": "confirmed",
-   "date": "2026-12-10",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Japan's pickleball federation doubled its members in five months",
-     "url": "https://worldpickleballmagazine.com/japan-pickleball-federation-members-ariake-championships-sponsors-entry-lists/"
-    },
-    {
-     "label": "World Pickleball Magazine: Ukraine's wounded veterans are becoming pickleball coaches before the sport's Invictus Games debut",
-     "url": "https://worldpickleballmagazine.com/ukraine-veterans-pickleball-coaches-invictus-games-foundation-24/"
-    },
-    {
-     "label": "World Pickleball Magazine: Sabrina Méndez is not on the Madrid Master Final lists",
-     "url": "https://worldpickleballmagazine.com/madrid-master-final-2026-pickle-pro-tour-mendez-de-rueda-entries/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "In Japan, 44% of tournament pairs are 50+. Is it the same at your courts?",
-   "tags": [
-    "Around the world",
-    "Japan",
-    "Ukraine",
-    "Spain"
-   ]
-  },
-  {
-   "title": "Health: a social player in Hải Phòng, Vietnam breaks her leg lunging for a drop shot, and how club players can avoid that fall",
-   "summary": "Early on Wednesday, Dec. 9, a woman playing a regular social doubles game in Hải Phòng ran forward for a drop shot near the net, lost her balance, fell and broke her left leg; she was taken to Việt Đức hospital in Hanoi, local authorities told Dân trí, as reported by World Pickleball Magazine. A Hanoi coach who watched the footage said her shoe toe appeared to catch the court surface. WPM's guide stresses not chasing short balls you can't reach under control: split-step, move early, and let a lost drop shot go.",
-   "status": "confirmed",
-   "date": "2026-12-10",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: The drop shot you should let go, what a broken leg in Hải Phòng teaches club players",
-     "url": "https://worldpickleballmagazine.com/pickleball-falls-drop-shot-injury-hai-phong-how-to-avoid/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Have you ever hit the deck chasing a drop shot? Know when to let it go.",
-   "tags": [
-    "Health",
-    "Injuries",
-    "Vietnam",
-    "Tips"
-   ]
-  },
-  {
-   "title": "Watch & listen: MLP Asia Finals semifinals Friday in Kuala Lumpur, Jack Sock on Pickleballers, Pickleball Studio on Selkirk's Boomstik at Costco, and APP mixed quarterfinal replays",
-   "summary": "MLP Asia's Finals semifinals are on Friday, Dec. 11 at Tomaz Pickleball Club in Kuala Lumpur: Hong Kong Cannons vs. THE DOTS TOKYO at 6 p.m. local (4 a.m. CT), then Viet Panthers vs. Dragon Warriors at 7:30 p.m. local (5:30 a.m. CT); the championship match is Saturday, Dec. 12 at 7:30 p.m. local (5:30 a.m. CT). MLP Asia's preview notes the Warriors' Lingwei Kong and Grayson Goldin (3-0 in the second mixed slot) might not play if one team wins the first three games. New on Pickleballers (Dec. 10): Jack Sock on leaving tennis for pickleball, why he finds it more fun and why he wants a say in the rules. Pickleball Studio episode 187 (Dec. 9) covers Selkirk's Boomstik selling at Costco for $200 (per the show), the Spartus Spitfire Hybrid and Friday Aura Pro Tour EPP vs MPP. APPTV posted three Tour Championships mixed quarterfinal replays.",
-   "status": "confirmed",
-   "date": "2026-12-10",
-   "sources": [
-    {
-     "label": "MLP Asia: Viet Panthers vs. Dragon Warriors, revenge or repeat?",
-     "url": "https://mlp-asia.com/viet-panthers-vs-dragon-warriors-revenge-or-repeat/"
-    },
-    {
-     "label": "MLP Asia: How to watch",
-     "url": "https://mlp-asia.com/broadcast/"
-    },
-    {
-     "label": "Pickleballers: Jack Sock, the real story behind why a Wimbledon champion left tennis for pickleball (S5 E10)",
-     "url": "https://podcasters.spotify.com/pod/show/pickleballers"
-    },
-    {
-     "label": "Pickleball Studio Podcast 187: Spartus Spitfire Hybrid, Paddle Prototype Rant & Friday Aura Pro Tour EPP vs MPP",
-     "url": "https://www.buzzsprout.com/1997851/episodes/20248305"
-    },
-    {
-     "label": "APPTV on YouTube: Oshiro/Kawka vs. Maddon/Lane, Mixed Pro Doubles QF",
-     "url": "https://www.youtube.com/watch?v=vKaxTHpYWFY"
-    },
-    {
-     "label": "APPTV on YouTube: Braverman/Munro vs. Turkovic/Devilliers, Mixed Pro Doubles QF",
-     "url": "https://www.youtube.com/watch?v=mgQ4rrvPQis"
-    },
-    {
-     "label": "APPTV on YouTube: Fudge/Schenk vs. Harris/Dussault, Mixed Pro Doubles QF",
-     "url": "https://www.youtube.com/watch?v=WnNLYY9aTOk"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Jack Sock says pickleball is more fun than tennis. Agree? Tell us what made you switch.",
-   "tags": [
-    "Media",
-    "MLP Asia",
-    "Podcasts",
-    "APP"
    ]
   }
  ]
