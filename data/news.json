@@ -2,10 +2,31 @@
  "items": [
   {
    "source": "The Dink",
+   "title": "Should Pickleball Tournaments Drop Age Divisions? Dink Readers Have Spoken",
+   "link": "https://www.thedinkpickleball.com/pickleball-age-divisions-poll/",
+   "date": "2026-12-24",
+   "summary": "The Dink story from 2026-12-24, filed under News and Stories, DUPR, Amateur Pickleball."
+  },
+  {
+   "source": "The Dink",
    "title": "5 Fixes to Stop Popping Up Your Dinks at the Kitchen",
    "link": "https://www.thedinkpickleball.com/stop-pop-up-your-dink-5-fixes-for-the-kitchen/",
    "date": "2026-12-24",
    "summary": "The Dink story from 2026-12-24. Read the full piece at the source."
+  },
+  {
+   "source": "The Kitchen Pickle",
+   "title": "Paddle Battle: Friday Aura Pro Tour vs RPM Jade",
+   "link": "https://thekitchenpickle.com/blogs/gear/friday-aura-pro-tour-vs-rpm-jade-pickleball-paddle-comparison/",
+   "date": "2026-12-24",
+   "summary": "The Kitchen Pickle story from 2026-12-24, filed under Gear, pickleball gear, pickleball paddles."
+  },
+  {
+   "source": "Pickleball Effect (site)",
+   "title": "6 Things I Think Will Happen in the Paddle Industry in 2027",
+   "link": "https://pickleballeffect.com/resources/paddle-industry-predictions-2027/",
+   "date": "2026-12-24",
+   "summary": "Pickleball Effect (site) story from 2026-12-24, filed under Field Notes, Resources."
   },
   {
    "source": "The Dink",
@@ -69,13 +90,6 @@
    "link": "https://www.thedinkpickleball.com/fitbit-air-pickleball/",
    "date": "2026-12-22",
    "summary": "The Dink story from 2026-12-22, filed under News and Stories, Fitness, Recreational Play."
-  },
-  {
-   "source": "The Dink",
-   "title": "You Only Have 60 Seconds to Warm Up. Here's the One Shot a PPA Pro Would Hit.",
-   "link": "https://www.thedinkpickleball.com/pickleball-warm-up-60-seconds/",
-   "date": "2026-12-22",
-   "summary": "The Dink story from 2026-12-22, filed under up your game, Instruction, Eric Roddy."
   },
   {
    "source": "Pickleball Union",
@@ -160,13 +174,6 @@
    "link": "https://thekitchenpickle.com/blogs/gear/rpm-diesel-pickleball-paddle-review-2026/",
    "date": "2026-12-21",
    "summary": "The Kitchen Pickle story from 2026-12-21, filed under Gear, pickleball gear, pickleball paddles."
-  },
-  {
-   "source": "The Kitchen Pickle",
-   "title": "Changing the way players see the game: How PILLA became the leader in pickleball eyewear",
-   "link": "https://thekitchenpickle.com/blogs/gear/pilla-eyewear-pickleball-lenses-technology-company-history/",
-   "date": "2026-12-18",
-   "summary": "The Kitchen Pickle story from 2026-12-18, filed under Gear, pickleball gear."
   },
   {
    "source": "Pickleball Effect (site)",
@@ -272,13 +279,6 @@
    "link": "https://pickleballeffect.com/equipment-reviews/bread-butter-loco-2-in-depth-review/",
    "date": "2026-11-18",
    "summary": "Pickleball Effect (site) story from 2026-11-18, filed under Equipment Reviews, Performance Paddles, Bread & Butter."
-  },
-  {
-   "source": "Pickleball Effect (site)",
-   "title": "RPM Jade Elongated 16mm In-Depth Review: Exceptional Spin, Lightweight Power, and a $270 Question",
-   "link": "https://pickleballeffect.com/equipment-reviews/rpm-jade-elongated-16mm-in-depth-review/",
-   "date": "2026-11-17",
-   "summary": "Pickleball Effect (site) story from 2026-11-17, filed under Equipment Reviews, Performance Paddles, Power Paddles."
   },
   {
    "source": "The Pickler – Inside the Den",
@@ -403,5 +403,5 @@
   "The Pickler – Inside the Den": "ok (8)",
   "Pickleball England": "ok (8)"
  },
- "updated": "2026-12-24T17:36"
+ "updated": "2026-12-25T17:33"
 }

@@ -17,6 +17,22 @@
    "date": "2026-12-24"
   },
   {
+   "channel": "Tickle My Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC5Txk5Su1Qv1AUVaXJ5FbzA",
+   "title": "Top 5 Pickleball Paddles of 2026 (What’s Actually In My 2027 Bag)",
+   "link": "https://www.youtube.com/watch?v=9QEpSlFE7HA",
+   "video_id": "9QEpSlFE7HA",
+   "date": "2026-12-24"
+  },
+  {
+   "channel": "Pickleball Advocate",
+   "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
+   "title": "Facolos Elite X V2.0 Review -  Gabe Tardio Signature Paddle",
+   "link": "https://www.youtube.com/watch?v=NE4zfsokWWc",
+   "video_id": "NE4zfsokWWc",
+   "date": "2026-12-24"
+  },
+  {
    "channel": "Enhance Pickleball",
    "channel_url": "https://www.youtube.com/channel/UCb6veypzEzufZ38NaY3fd_w",
    "title": "New Pickleball Rules for 2027 (Must Know)",
@@ -385,14 +401,6 @@
    "date": "2026-11-27"
   },
   {
-   "channel": "Tickle My Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC5Txk5Su1Qv1AUVaXJ5FbzA",
-   "title": "Friday Aura Pro Tour (EPP vs MPP) First Look: Top-Tier Spin, Surprising Feel",
-   "link": "https://www.youtube.com/watch?v=UqallC8gYt8",
-   "video_id": "UqallC8gYt8",
-   "date": "2026-11-27"
-  },
-  {
    "channel": "PickleBaller",
    "channel_url": "https://www.youtube.com/channel/UCvTXVCFzDzF8Po0JvVAtdrg",
    "title": "Best Pickleball Paddles in 2026  - UPDATED Rankings!",
@@ -471,14 +479,6 @@
    "link": "https://www.youtube.com/watch?v=6LnJUaN8_Zw",
    "video_id": "6LnJUaN8_Zw",
    "date": "2026-11-18"
-  },
-  {
-   "channel": "Pickleball Playbook Paddles",
-   "channel_url": "https://www.youtube.com/channel/UCikz-D2j4_jMVYZrQuPin6A",
-   "title": "RPM Jade Pickleball Paddle Review",
-   "link": "https://www.youtube.com/watch?v=EWnpEpvN5bM",
-   "video_id": "EWnpEpvN5bM",
-   "date": "2026-11-17"
   }
  ],
  "all_items": [
@@ -496,6 +496,22 @@
    "title": "A BUDGET Diesel?! | Plus, Skyball, Pickle Poppers, J2CR M105 & More!",
    "link": "https://www.youtube.com/watch?v=X1jnuq72ZlQ",
    "video_id": "X1jnuq72ZlQ",
+   "date": "2026-12-24"
+  },
+  {
+   "channel": "Tickle My Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC5Txk5Su1Qv1AUVaXJ5FbzA",
+   "title": "Top 5 Pickleball Paddles of 2026 (What’s Actually In My 2027 Bag)",
+   "link": "https://www.youtube.com/watch?v=9QEpSlFE7HA",
+   "video_id": "9QEpSlFE7HA",
+   "date": "2026-12-24"
+  },
+  {
+   "channel": "Pickleball Advocate",
+   "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
+   "title": "Facolos Elite X V2.0 Review -  Gabe Tardio Signature Paddle",
+   "link": "https://www.youtube.com/watch?v=NE4zfsokWWc",
+   "video_id": "NE4zfsokWWc",
    "date": "2026-12-24"
   },
   {
@@ -1171,14 +1187,6 @@
    "date": "2026-11-02"
   },
   {
-   "channel": "Pickleball Advocate",
-   "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
-   "title": "I Fit 20 Paddles in This Pickleball Tote?! 🎒 Team Pickleball RePlay Backpack & Tote Review",
-   "link": "https://www.youtube.com/watch?v=3zY98wR_95Y",
-   "video_id": "3zY98wR_95Y",
-   "date": "2026-11-02"
-  },
-  {
    "channel": "PickleBaller",
    "channel_url": "https://www.youtube.com/channel/UCvTXVCFzDzF8Po0JvVAtdrg",
    "title": "CPX Hyper+ vs Honolulu J6CR vs Spartus Spitfire vs Vatic V Sol Tour vs Friday Aura Pro",
@@ -1612,7 +1620,7 @@
   "Pickleball Pursuit": "ok (7)",
   "All Drive No Drop Pickleball": "ok (7)",
   "Matthew K Pickleball": "ok (3)",
-  "Tickle My Pickleball": "ok (9)",
+  "Tickle My Pickleball": "ok (10)",
   "PickleBaller": "ok (8)",
   "Farmer Lanky Pickleball": "ok (12)",
   "Pickleball Playbook Paddles": "ok (10)",
@@ -1620,5 +1628,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (9)"
  },
- "updated": "2026-12-24T17:36"
+ "updated": "2026-12-25T17:33"
 }
