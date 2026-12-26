@@ -1,11 +1,105 @@
 {
- "updated": "2026-12-25T06:00-06:00",
- "date": "2026-12-25",
- "source_file": "dtp-newsroom/buzz-2026-12-25.json",
+ "updated": "2026-12-26T06:00-06:00",
+ "date": "2026-12-26",
+ "source_file": "dtp-newsroom/buzz-2026-12-26.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Hong Kong Cannons Win MLP Asia",
  "seo_desc": "Collin Johns' retirement, USA Pickleball's 2027 rulebook, PPA Malibu's champions, the 2027 MLP schedule, Hong Kong's MLP Asia title, and The Picklr's bankruptcy plan, all sourced.",
  "items": [
+  {
+   "title": "The New York Times asks 'Do We Really Need All Those Pickleball Courts?' as The Picklr's bankruptcy and club closures test the indoor boom",
+   "summary": "The New York Times published a business story on Dec. 26 titled \"Do We Really Need All Those Pickleball Courts?\" Its published summary points to The Picklr's bankruptcy, says clubs have closed and consolidated across the country, and describes a shakeout after an expansion that left some places flooded with courts. A recent local example is Pickleball Kingdom in Ocala, Florida. Its owner told members on Dec. 8 that the 13-court club would close for good on Dec. 24, about 10 months after opening, citing the economy, a costly lease and membership that never reached the level needed. An earlier analysis by The Dink blamed bad leases, oversized facilities and flawed business models, and said the boom itself isn't dead.",
+   "status": "confirmed",
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "label": "The New York Times: Do We Really Need All Those Pickleball Courts? (subscription may be required)",
+     "url": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html"
+    },
+    {
+     "label": "Ocala-News.com: Pickleball Kingdom closing Ocala facility less than one year after opening",
+     "url": "https://www.ocala-news.com/2026/12/09/pickleball-kingdom-closing-ocala-facility-less-than-one-year-after-opening/"
+    },
+    {
+     "label": "The Dink: Why pickleball clubs are closing",
+     "url": "https://www.thedinkpickleball.com/why-pickleball-clubs-are-closing-the-real-brutal-math/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Too many courts, or not enough where you live? Tell us your town and how long you wait to play.",
+   "tags": [
+    "Business",
+    "Clubs",
+    "Courts",
+    "The Picklr"
+   ]
+  },
+  {
+   "title": "NPL Malaysia names all 11 teams for its first season, which runs January to June 2027 and is free for selected players",
+   "summary": "Malaysia's National Pickleball League has named the 11 teams for Season 1, each with a home venue, Pickle361 reports from the league's Instagram announcements of Dec. 11-13. The season is due to run from January to June 2027 over 110 legs. The teams include the Kuala Lumpur Hammers, Shah Alam Wolfpack, Puchong Phoenix and Putrajaya Buayas. Players picked by a team play for free, and no DUPR rating is required. The league has also set up a DUPR club that gives Malaysian players a chance to try out. Fixtures had not been published when Pickle361 reported on Dec. 16.",
+   "status": "confirmed",
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "label": "Pickle361: NPL Malaysia Season 1 confirms all 11 teams for a January 2027 start",
+     "url": "https://www.pickle361.com/blogs/news/npl-malaysia-season-1-confirms-all-11-teams-for-a-january-2027-start"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "A national league with no rating needed to try out. Would you play for your town?",
+   "tags": [
+    "Malaysia",
+    "Leagues",
+    "International",
+    "NPL Malaysia"
+   ]
+  },
+  {
+   "title": "A Beverly Hills-area mansion with a rooftop pickleball court sells for $50 million, among L.A. County's priciest deals of the year",
+   "summary": "A newly built 19,100-square-foot mansion with a rooftop pickleball court sold for $50 million on Dec. 22, the New York Post reports. The home, called Opal, is at 1360 Laurel Way and had been listed at $53 million. It has six bedrooms, two infinity pools and an eight-car gallery, and the Post says the court has 360-degree views. The Wall Street Journal, which also covered the sale, called it one of L.A. County's priciest deals of the year. The developer is Ramtin Ray Nosrati, and the Post says the buyer has not been disclosed.",
+   "status": "confirmed",
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "label": "New York Post: 2 LA mansions sell for a combined $82M",
+     "url": "https://nypost.com/2026/12/24/real-estate/2-la-mansions-sell-for-a-combined-82m/"
+    },
+    {
+     "label": "The Wall Street Journal: L.A. mansion with rooftop pickleball court and car gallery sells for $50 million (subscription may be required)",
+     "url": "https://www.wsj.com/real-estate/luxury-homes/ramtin-ray-nosrati-los-angeles-spec-mansions-a82805cd"
+    }
+   ],
+   "embeds": [
+    "https://x.com/WSJ/status/2135865541927600271"
+   ],
+   "social_angle": "Rooftop court with a view, or your local courts with your regular crew? Be honest.",
+   "tags": [
+    "Courts",
+    "Real estate",
+    "California",
+    "Lifestyle"
+   ]
+  },
+  {
+   "title": "Nottingham, England: White Lines plans an early 2027 opening with three indoor pickleball courts and seven padel courts",
+   "summary": "White Lines, a padel, pickleball and reformer Pilates club, is due to open on Lenton Lane in Nottingham in early 2027, West Bridgford Wire reports. It will have three cushioned acrylic pickleball courts with fixed nets and seven padel courts, all indoors. Emma Owen, who started The Pickleball Collective in West Bridgford in January, is Head of Pickleball, and her group's members will move to the new club. It will offer memberships from £39.99 a month as well as pay and play, with booking through Playtomic. No exact opening date was given.",
+   "status": "confirmed",
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "label": "West Bridgford Wire: Two West Bridgford women join forces at new Nottingham padel, pickleball and reformer club",
+     "url": "https://westbridgfordwire.com/two-west-bridgford-women-join-forces-at-new-nottingham-padel-and-pickleball-and-reformer-club/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Padel and pickleball under one roof: which court are you booking first?",
+   "tags": [
+    "Clubs",
+    "UK",
+    "Padel",
+    "Courts"
+   ]
+  },
   {
    "title": "Pickleball is not on the IOC's list of 38 recommended or 18 candidate disciplines for Brisbane 2032, leaving a host-city pick as its remaining route",
    "summary": "Pickleball is missing from both lists the International Olympic Committee (IOC) released Dec. 15 for the Brisbane 2032 Games: 38 disciplines recommended for inclusion, and 18 more competing for nine places. The final nine are due to be decided at an IOC meeting in April 2027. One route is left: Brisbane's organizers may propose up to four extra sports. In a Dec. 24 Forbes column, contributor Todd Boss calls that a long shot for pickleball and points to the lack of a recognized international federation as the main obstacle. ABC News in Australia reported in November that the Brisbane committee would not consider the sport. Squash, which debuts at Los Angeles 2028, also missed both lists.",
@@ -2003,289 +2097,6 @@
     "Watch",
     "MLP Asia",
     "APP",
-    "PPA Tour"
-   ]
-  },
-  {
-   "title": "USA Pickleball names Barnes Tennis Center in San Diego its official National Center, and the 2027 National Championships return there Oct. 16-24",
-   "summary": "USA Pickleball announced on Dec. 10 a multi-year agreement with Youth Tennis San Diego, the nonprofit that owns and runs Barnes Tennis Center, making Barnes's pickleball facility an official USA Pickleball National Center. Barnes becomes a host venue for USA Pickleball's premier national events, and the 2027 Oceanview USA Pickleball National Championships will be played there Oct. 16-24, 2027, the third straight year in San Diego. Per the release, the deal includes \"the opportunity for investment in facility infrastructure\" plus commercial and sponsorship collaboration; programming and Nationals registration details come later. CEO Mike Nealy said it would \"create greater continuity for our athletes and members.\" World Pickleball Magazine notes the release gives no length or dollar figures and that published court counts differ (Barnes's site lists 27 dedicated pickleball courts; this year's Nationals used 54 competition courts, per WPM).",
-   "status": "confirmed",
-   "date": "2026-12-11",
-   "sources": [
-    {
-     "label": "USA Pickleball: Barnes Tennis Center named an official USA Pickleball National Center",
-     "url": "https://usapickleball.org/usap-news/usa-pickleball-announces-barnes-tennis-center-as-an-official-usa-pickleball-national-center/"
-    },
-    {
-     "label": "World Pickleball Magazine: USA Pickleball finally has a home. It belongs to a youth tennis charity",
-     "url": "https://worldpickleballmagazine.com/usa-pickleball-national-center-barnes-tennis-center-san-diego-2027-nationals/"
-    },
-    {
-     "label": "Bad Pickleball: USA Pickleball names Barnes Tennis Center a National Center",
-     "url": "https://www.badpickleball.com/news/2026-12-10"
-    }
-   ],
-   "embeds": [
-    "https://x.com/USAPickleball/status/2131056966214815966"
-   ],
-   "social_angle": "Nationals finally has a permanent address. Have you played Barnes, and is San Diego the right home?",
-   "tags": [
-    "USA Pickleball",
-    "Nationals",
-    "San Diego",
-    "Venues"
-   ]
-  },
-  {
-   "title": "Pickleball Slam 5: Frances Tiafoe and Tommy Paul captain teams with Parris Todd and Anna Bright on March 1 in La Quinta, and the $1 million prize gives way to a charity donation",
-   "summary": "The fifth Pickleball Slam will be played March 1, 2027 at Desert Smash in La Quinta, Calif., the lead-up event to the BNP Paribas Open, and again televised on ESPN, The Athletic and the AP reported on Dec. 10. Frances Tiafoe teams with PPA pro Parris Todd and Mardy Fish; Tommy Paul teams with Anna Bright, the women's No. 2, and James Blake, who won the 2026 Slam with Andre Agassi over Anna Leigh Waters and Eugenie Bouchard. Unlike past editions there is no $1 million prize: the winning team chooses a charity for a donation whose amount has not been disclosed. Singles wins are worth one point and doubles two, per The Athletic. \"Make no mistake, I plan to win,\" Tiafoe said in the announcement. World Pickleball Magazine notes Sports Business Journal had described the earlier $1 million as a pool of appearance fees and prize money.",
-   "status": "confirmed",
-   "date": "2026-12-11",
-   "sources": [
-    {
-     "label": "The Athletic: The Pickleball Slam wants to be the sport's crown jewel",
-     "url": "https://www.nytimes.com/athletic/7852273/2026/12/10/pickleball-slam-2027-lineup-tennis-players/"
-    },
-    {
-     "label": "ESPN (AP): Frances Tiafoe to face Tommy Paul in pickleball tournament",
-     "url": "https://www.espn.com/tennis/story/_/id/50741636/frances-tiafoe-face-tommy-paul-pickleball-tournament"
-    },
-    {
-     "label": "Reuters: Tennis stars Frances Tiafoe, Tommy Paul to compete in pickleball event",
-     "url": "https://www.reuters.com/sports/tennis/tennis-stars-frances-tiafoe-tommy-paul-compete-pickleball-event--flm-2026-12-10/"
-    },
-    {
-     "label": "World Pickleball Magazine: The Pickleball Slam has dropped its $1 million prize",
-     "url": "https://worldpickleballmagazine.com/pickleball-slam-5-tiafoe-paul-no-prize-money-charity/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Team Tiafoe (Todd, Fish) or Team Paul (Bright, Blake)? Pick your side for March 1.",
-   "tags": [
-    "Pickleball Slam",
-    "Anna Bright",
-    "Parris Todd",
-    "Tennis",
-    "ESPN"
-   ]
-  },
-  {
-   "title": "MLP Asia Finals: the unbeaten Hong Kong Cannons sweep THE DOTS TOKYO 3-0 in the first semifinal in Kuala Lumpur and reach Saturday's final",
-   "summary": "The Hong Kong Cannons, unbeaten in the regular season, beat THE DOTS TOKYO 3-0 in the first MLP Asia Finals semifinal on Friday, Dec. 11 at Tomaz Pickleball Club in Subang Jaya, official broadcaster TBS Sports posted. Chao Yi Wang and Nok Yiu Tang won the women's doubles 11-7 over Aiko Yoshitomi and Mihae Kwon, Hong Kit Wong and Armaan Bhatia won the men's doubles 11-5 over Yuta Funemizu and Daniel Moore, and the Cannons then took the first mixed (Tang/Bhatia v Yoshitomi/Funemizu) to close it out. Under the Finals format, first to three wins and a 3-0 lead means the second mixed is not played, World Pickleball Magazine explained. The second semifinal, the Viet Panthers v the Dragon Warriors, was under way at the time of writing (about 6 a.m. CT); WPM reported a pinned league comment saying Ho Tam replaces Sophia Nhi Huynh for the Panthers. The final is Saturday, Dec. 12 after the bronze match; the champions take US$71,175, per Pickle361 via WPM.",
-   "status": "confirmed",
-   "date": "2026-12-11",
-   "sources": [
-    {
-     "label": "TBS Sports (official broadcaster) on X: Hong Kong Cannons beat THE DOTS TOKYO 3-0",
-     "url": "https://x.com/tbs_sports/status/2131346144953577818"
-    },
-    {
-     "label": "TBS Sports on X: men's doubles result",
-     "url": "https://x.com/tbs_sports/status/2131340909744967695"
-    },
-    {
-     "label": "TBS Sports on X: women's doubles result",
-     "url": "https://x.com/tbs_sports/status/2131336878662295660"
-    },
-    {
-     "label": "World Pickleball Magazine: MLP Asia semi-finals preview",
-     "url": "https://worldpickleballmagazine.com/mlp-asia-finals-2026-semi-finals-cannons-dots-panthers-dragon-warriors/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/tbs_sports/status/2131346144953577818"
-   ],
-   "social_angle": "The Cannons are still unbeaten. Can anyone stop Hong Kong in Saturday's final?",
-   "tags": [
-    "MLP Asia",
-    "Hong Kong",
-    "Japan",
-    "Results"
-   ]
-  },
-  {
-   "title": "APP Asia Ho Chi Minh City Open, day two: No. 2 seed Ly Hoang Nam withdraws from the singles, India has four of the eight men's singles quarterfinalists, and the No. 3 men's doubles seeds go out",
-   "summary": "Lý Hoàng Nam, the No. 2 men's singles seed, withdrew from the singles at the Novaland APP Asia Ho Chi Minh City Open \"due to overload,\" according to APP Asia's social media as reported by VOV and Kenh14, per World Pickleball Magazine; he stays in the men's doubles with Tống Nhật Minh, and they beat Bao Duong and Mikar Fisher 11-7, 10-12, 11-6 in the last 16. Men's singles quarterfinals (per WPM): Ronan Camron v Nguyễn Hữu Hùng Anh, Drake Palm v Sonu Kumar Vishwakarma, Purvansh Patel v Aman Patel and Arjun Singh v Nguyễn Đắc Tiến, so India is guaranteed a semifinalist. WPM counts India's World Cup under-18 squad at 10-3 against outside players in the pro draws, 6-0 in singles. In the men's doubles round of 32, No. 35 seeds Dang Tran Phu and Vũ Phạm beat No. 3 seeds Trịnh Linh Giang and Tanner Tomassi 6-11, 11-3, 11-7. Women's singles quarterfinals include Roos van Reek v Nicola Schoeman and Seone Mendez v Rachel Lam. The US$50,000 event runs through Sunday.",
-   "status": "confirmed",
-   "date": "2026-12-11",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Nam withdrew from the Ho Chi Minh City Open singles, and India has four of the last eight",
-     "url": "https://worldpickleballmagazine.com/app-asia-ho-chi-minh-city-open-2026-day-two-nam-withdrawal-quarter-finals/"
-    },
-    {
-     "label": "World Pickleball Magazine: India's under-18s are 10-3 in professional draws in Ho Chi Minh City",
-     "url": "https://worldpickleballmagazine.com/india-u18-juniors-app-asia-ho-chi-minh-city-open-ipa-junior-nationals/"
-    },
-    {
-     "label": "Bad Pickleball: Ly Hoang Nam exits singles, advances in doubles at APP Asia's Vietnam debut",
-     "url": "https://www.badpickleball.com/news/2026-12-10"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "India's teenagers are 6-0 in pro singles in Vietnam. Is India the next pickleball power?",
-   "tags": [
-    "APP Tour",
-    "Vietnam",
-    "India",
-    "Results"
-   ]
-  },
-  {
-   "title": "PPA's Veolia Malibu Showcase (Dec. 14-20) could crown first-time winners: John Lucian Goins and Judit Castillo top the singles seeds, and Layne Sleeth holds two No. 1 seeds",
-   "summary": "The PPA Tour's last event of 2026, and its first at Pepperdine University in Malibu, has released its pro draws, with 500 ranking points per division and best-of-three finals. With many top players taking a holiday break, the PPA's storylines piece says Malibu could produce a first-time PPA champion. Men's singles seeds: 1) John Lucian Goins, going for a third singles title this season, 2) Connor Garnett, 3) Grayson Goldin, 4) Luc Pham. Women's singles: 1) Judit Castillo, 2) Kiora Kunimoto (a possible rematch of the Daytona final, which Castillo won), 3) Isabella Dunlap, 4) Liz Truluck. Canada's Layne Sleeth is the top seed in women's doubles with Alix Truong and in mixed with Jaume Martinez Vich, their first event together; Will Howells and CJ Klinger top the men's doubles. Coverage on PickleballTV and the PickleballTV app starts Thursday, Dec. 17 with the round of 16 at 3 p.m. ET, and Tennis Channel carries Thursday-Sunday, per pickleball.com. Update (Dec. 15): The PPA's online bracket and storylines list Castillo as the No. 1 women's singles seed and Kunimoto No. 2, but the draw sheet published through PickleballBrackets has them the other way round, World Pickleball Magazine notes; either way they are in opposite halves and could meet only in Sunday's final.",
-   "status": "confirmed",
-   "date": "2026-12-11",
-   "sources": [
-    {
-     "label": "PPA Tour: Storylines for the Veolia Malibu Showcase",
-     "url": "https://www.ppatour.com/veolia-malibu-showcase-storylines/"
-    },
-    {
-     "label": "pickleball.com: Draws released for the Veolia Malibu Showcase",
-     "url": "https://pickleball.com/news/draws-released-for-the-veolia-malibu-showcase"
-    },
-    {
-     "label": "PPA Tour: Veolia Malibu Showcase event page",
-     "url": "https://www.ppatour.com/events/2026/veolia-malibu-showcase/"
-    },
-    {
-     "label": "World Pickleball Magazine: Malibu day one (seeding note)",
-     "url": "https://worldpickleballmagazine.com/ppa-veolia-malibu-showcase-day-one-top-seeds-qualifiers/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "With the big names on holiday, who wins their first PPA title in Malibu?",
-   "tags": [
-    "PPA Tour",
-    "Malibu Showcase",
-    "Preview",
-    "Layne Sleeth"
-   ]
-  },
-  {
-   "title": "Gear and tech: Google's Fitbit Air adds a pickleball workout mode, and Ronbus opens preorders for the Refoam 2 R3.16 paddle today",
-   "summary": "Google's Dec. 10 Fitbit Air update adds dedicated tracking for 12 more sports, including pickleball and padel, plus heart rate during swims and more accurate calorie and step counts, per Google's Keyword blog; 9to5Google says it installs through the Google Health app's \"Update available\" card, and Talk Android reports a staged rollout over the coming weeks. Separately, Ronbus says preorders for its Refoam 2 R3.16, an elongated 16 mm foam-core paddle, open Friday, Dec. 11 at 9 a.m. ET (6 a.m. PT). Bad Pickleball reports a $219.99 price and a USA Pickleball approval listing dated Oct. 29; Ronbus's product page currently shows $219.99 regular and $199.99 sale.",
-   "status": "confirmed",
-   "date": "2026-12-11",
-   "sources": [
-    {
-     "label": "Google: Fitbit Air adds swim heart rate and 12 new sports",
-     "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/"
-    },
-    {
-     "label": "9to5Google: Fitbit Air update adds pickleball workouts",
-     "url": "https://9to5google.com/2026/12/10/fitbit-air-december-2026-update-workouts-pickleball/"
-    },
-    {
-     "label": "Ronbus: Refoam 2 R3.16 product page",
-     "url": "https://ronbus.com/products/refoam-2-r3-16-connect-executive-xpro"
-    },
-    {
-     "label": "Bad Pickleball: Ronbus sets December 11 preorders for its Refoam 2 R3.16",
-     "url": "https://www.badpickleball.com/news/2026-12-10"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Your Fitbit now knows you played pickleball. Do you track your sessions?",
-   "tags": [
-    "Gear",
-    "Paddles",
-    "Wearables",
-    "Ronbus"
-   ]
-  },
-  {
-   "title": "Clubs and courts: The Pickle Pad plans a 56,000-square-foot, 10-court venue in Charlotte for late January, on a site once planned for The Picklr; Singapore's malls hand atriums to pop-up courts",
-   "summary": "The Pickle Pad, a franchise with clubs in Tallahassee, Port Arthur, Texas and St. George, Utah, will open a 56,000-square-foot indoor venue at 1831 North Tryon St. in Charlotte, with 10 pickleball courts, three shuffleboard courts, three golf simulators, feather bowling, arcade games and a restaurant and bar, Axios Charlotte reported via WBTV. Owners John and Deb Sack expect a late-January 2027 opening; Axios notes The Pickle Pad is separate from The Picklr, a previously planned venture at the same location. In Singapore, The Business Times reported on Dec. 11 that private investors and small family offices are putting from six figures to just under S$10 million into pickleball, much of it into courts, including pop-up courts in mall atriums; World Pickleball Magazine adds Reclub's figure that Singapore players spent more than S$5 million on meet registrations in 2026, against S$1.3 million in 2025.",
-   "status": "confirmed",
-   "date": "2026-12-11",
-   "sources": [
-    {
-     "label": "WBTV (Axios Charlotte): Massive pickleball and entertainment complex coming to Charlotte",
-     "url": "https://www.wbtv.com/2026/12/10/massive-pickleball-entertainment-complex-coming-charlotte/"
-    },
-    {
-     "label": "The Business Times: Private money, pop-up mall courts are powering the pickleball craze in Singapore",
-     "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/private-money-pop-mall-courts-are-powering-pickleball-craze-singapore"
-    },
-    {
-     "label": "World Pickleball Magazine: Singapore's malls are giving pickleball their atriums for free",
-     "url": "https://worldpickleballmagazine.com/singapore-pickleball-mall-courts-private-investment-sengkang/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Pickleball plus golf sims plus a bar: is the entertainment-club model what survives the indoor shakeout?",
-   "tags": [
-    "Clubs",
-    "Courts",
-    "Charlotte",
-    "Singapore"
-   ]
-  },
-  {
-   "title": "Around the world: Harrison Brown and Sahra Dennehy win the PPA125 Adelaide singles, Vietnam's VTV Cup pays its men's doubles champions 3.75 times the women's, and Rio's Copa do Brasil starts",
-   "summary": "At the PPA Tour Australia PPA125 Adelaide (Voyager Playford), No. 1 seeds Harrison Brown and Sahra Dennehy won the pro singles on Dec. 11 local time: Brown beat Mitchell Hargreaves 6-11, 11-4, 11-8, dropping his only game of the day, and Dennehy beat Kaitlynn Hart 11-9, 11-3, World Pickleball Magazine reported; pro doubles are Saturday and mixed Sunday. In Hanoi, state broadcaster VTV's second VTV Cup (856 players, pro finals Sunday, Dec. 13) pays VND 150 million to its pro men's doubles champions and VND 40 million to the women's, while every amateur champion pair gets VND 20 million, per VTV's prize list as reported by WPM. In Brazil, the Copa do Brasil de Pickleball began in Rio on Dec. 11 with 303 confirmed category entries on the official system; organizers APRJ say 225 athletes from 14 states and five countries made 539 entries (WPM explains the gap as doubles counting).",
-   "status": "confirmed",
-   "date": "2026-12-11",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Brown and Dennehy win the Adelaide singles",
-     "url": "https://worldpickleballmagazine.com/ppa125-adelaide-2026-singles-finals-brown-dennehy/"
-    },
-    {
-     "label": "World Pickleball Magazine: Vietnam's state broadcaster pays its men's doubles champions 3.75 times what its women get",
-     "url": "https://worldpickleballmagazine.com/vtv-cup-pickleball-2026-prize-money-gap-women/"
-    },
-    {
-     "label": "World Pickleball Magazine: Rio's Copa do Brasil: 303 entries or 539",
-     "url": "https://worldpickleballmagazine.com/copa-do-brasil-2026-rio-entries-303-pro-draws/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Equal prize money for amateurs but not pros: should every tournament pay women's and men's champions the same?",
-   "tags": [
-    "PPA Tour Australia",
-    "Vietnam",
-    "Brazil",
-    "Prize money"
-   ]
-  },
-  {
-   "title": "Watch and listen: MLP Asia Finals final Saturday in Kuala Lumpur, PPA's 'Best of 2026' rewinds (Parris Todd, Chris Haworth), APPTV Tour Championships clips, and Pickleball Therapy on mental bandwidth",
-   "summary": "MLP Asia's season final is Saturday, Dec. 12 at Tomaz Pickleball Club in Subang Jaya, Kuala Lumpur, after the bronze match; World Pickleball Magazine (citing Pickle361) puts the season prize pool at US$219,000, US$71,175 to the champions. On YouTube, the PPA Tour has started a #BestOf2026 shorts series with Parris Todd's 2026 winners and Chris Haworth's year (Carvana Masters singles gold, another title in Atlanta), and APPTV posted Tour Championships and Atlantic Cup shorts, including Eduardo Irizarry in the bronze medal match. In podcasts, Pickleball Therapy episode 325 (Coach Tony Roig) covers avoiding overwhelm by managing mental bandwidth on court.",
-   "status": "confirmed",
-   "date": "2026-12-11",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: MLP Asia semi-finals preview (format, prize pool)",
-     "url": "https://worldpickleballmagazine.com/mlp-asia-finals-2026-semi-finals-cannons-dots-panthers-dragon-warriors/"
-    },
-    {
-     "label": "PPA Tour (YouTube): Parris Todd in 2026",
-     "url": "https://www.youtube.com/shorts/NLg2OjTyCKI"
-    },
-    {
-     "label": "PPA Tour (YouTube): Chris Haworth in 2026",
-     "url": "https://www.youtube.com/shorts/raPtcSKSOhY"
-    },
-    {
-     "label": "APPTV (YouTube): Eduardo Irizarry stretches the court in the bronze medal match",
-     "url": "https://www.youtube.com/shorts/d5W9RAqcx84"
-    },
-    {
-     "label": "Pickleball Therapy: Ep. 325, Avoid Overwhelm by Opening Bandwidth",
-     "url": "https://share.transistor.fm/s/e382c40c"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2131178484814770180"
-   ],
-   "social_angle": "Whose 2026 rewind should the PPA post next?",
-   "tags": [
-    "Watch",
-    "Podcasts",
-    "MLP Asia",
     "PPA Tour"
    ]
   }
