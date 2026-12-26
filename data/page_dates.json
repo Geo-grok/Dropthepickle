@@ -145,53 +145,8 @@
   "v": 3
  },
  "buzz.html": {
-  "hash": "885f32d7ce387ca32d6cb5434afb66e92411ff6cb6e90f3fbc5b69118c5d6ac3",
-  "updated": "2026-12-25",
-  "v": 3
- },
- "buzz/2026-12-11-app-asia-ho-chi-minh-city-open-day.html": {
-  "hash": "5ed568c8aa26b21e73b3407be0c739429941608da1277927a8e6f10cea7450a1",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-11-around-world-harrison-brown-sahra-dennehy-win-ppa125.html": {
-  "hash": "08f8edfa70539cd8b7008ec6d8140f1a9700bfce065ebfdc9d51e96e60601918",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-11-clubs-courts-pickle-pad-plans-56-000-square.html": {
-  "hash": "8bb42e7f48acfe92980e959464c957f1db6d81377691824cc1832b2f4c42c9e3",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-11-gear-tech-googles-fitbit-air-adds-pickleball-workout.html": {
-  "hash": "77a1bf3d641df08d909035eb44daea15d0588c3b588a4916c75ea8be1159f790",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-11-mlp-asia-finals-unbeaten-hong-kong-cannons-sweep.html": {
-  "hash": "466eaa61466a13742b6e0fc0dc38d83d9ebb589fdef374ef6edffbc5d6d3fc89",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-11-pickleball-slam-5-frances-tiafoe-tommy-paul-captain.html": {
-  "hash": "c84b73d3e9f21bb7552a11e9422299062992ccf0788881194c4c529641d5f879",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-11-ppas-veolia-malibu-showcase-dec-14-20-could.html": {
-  "hash": "eb68803ebcab264c7699c6abfa88f3d10e5898fd3ea257013eafb756b1f6f5be",
-  "updated": "2026-12-16",
-  "v": 3
- },
- "buzz/2026-12-11-usa-pickleball-names-barnes-tennis-center-san-diego.html": {
-  "hash": "8e253787e5f1e443e9f92ccc948e77b13d75af048ee6d549cd18f68a25eda05a",
-  "updated": "2026-12-12",
-  "v": 3
- },
- "buzz/2026-12-11-watch-listen-mlp-asia-finals-final-saturday-kuala.html": {
-  "hash": "1952e94b23ba5a917be612828cc4c84ff16d4362192731bf4582380d1680288c",
-  "updated": "2026-12-12",
+  "hash": "0212383370639f705d8fb9773244e97d94c13c42b68ea8c2965ad544f27ff328",
+  "updated": "2026-12-26",
   "v": 3
  },
  "buzz/2026-12-12-app-asia-ho-chi-minh-city-open-ronan.html": {
@@ -529,9 +484,29 @@
   "updated": "2026-12-25",
   "v": 3
  },
+ "buzz/2026-12-26-beverly-hills-area-mansion-rooftop-pickleball-court-sells.html": {
+  "hash": "12830cf848ea29e77744affd2b983cfe929c9bcca9ed0f936bd98c6c6a34705d",
+  "updated": "2026-12-26",
+  "v": 3
+ },
+ "buzz/2026-12-26-new-york-times-asks-do-we-really-need.html": {
+  "hash": "62feae988cf8601ac632e09e8585b5a1f84fff5d666bfc859ba40f9fb4addff2",
+  "updated": "2026-12-26",
+  "v": 3
+ },
+ "buzz/2026-12-26-nottingham-england-white-lines-plans-early-2027-opening.html": {
+  "hash": "ba2551b4644d9d736142a2bafe4988becc0ef2ce616c964ec8581b03036de69a",
+  "updated": "2026-12-26",
+  "v": 3
+ },
+ "buzz/2026-12-26-npl-malaysia-names-all-11-teams-its-first.html": {
+  "hash": "40f82e0108ac3a51bab6b6eda5334794b7263798f098aeaf3d3b2652c9d52567",
+  "updated": "2026-12-26",
+  "v": 3
+ },
  "buzz/archive.html": {
-  "hash": "885f32d7ce387ca32d6cb5434afb66e92411ff6cb6e90f3fbc5b69118c5d6ac3",
-  "updated": "2026-12-25",
+  "hash": "0212383370639f705d8fb9773244e97d94c13c42b68ea8c2965ad544f27ff328",
+  "updated": "2026-12-26",
   "v": 3
  },
  "community.html": {
@@ -1130,8 +1105,8 @@
   "v": 3
  },
  "discount-codes/volair.html": {
-  "hash": "3a27ee7a9adcd46c3f1948018cebe6281a7f2a0202087a543a8d86caa72a7c12",
-  "updated": "2026-12-21",
+  "hash": "2097394489bc934996bc6c22f67ea62eabc3500d789e87449ce1db49138c46ac",
+  "updated": "2026-12-26",
   "v": 3
  },
  "discount-codes/warping-point.html": {
@@ -1220,8 +1195,8 @@
   "v": 3
  },
  "guides.html": {
-  "hash": "465cc8aa47ce02a31635fa965d277d0d9c56fcbd9b6b0363384e9878152db631",
-  "updated": "2026-12-24",
+  "hash": "c799ea816fb8ab0015d81e786f18846cccc41ddccf7a4fada6e97f26bc4087bb",
+  "updated": "2026-12-26",
   "v": 3
  },
  "guides/14mm-vs-16mm-pickleball-paddles.html": {
@@ -1384,6 +1359,11 @@
   "updated": "2026-11-06",
   "v": 3
  },
+ "guides/pickleball-paddle-tuning.html": {
+  "hash": "8648808fc9af25dc3b30ce9abf6fcaf69d2ad3b097bfa283e2ebf4da8da50089",
+  "updated": "2026-12-26",
+  "v": 3
+ },
  "guides/pickleball-paddles-under-30.html": {
   "hash": "f2139a88b498a07dc787a16c0a1f32f2f6a7afdbd79d04c589a865d0ada8f1f6",
   "updated": "2026-10-23",
@@ -1470,13 +1450,13 @@
   "v": 3
  },
  "index.html": {
-  "hash": "7b3582ed8b1bc5659b0d7ea620a419679202ccd95326af6a0df5e7db417b2039",
-  "updated": "2026-12-25",
+  "hash": "09d95c7de621a8a95fb3df9c80bcad3197161459778f78ebb999855685fb8b60",
+  "updated": "2026-12-26",
   "v": 3
  },
  "news.html": {
-  "hash": "d2bddfafde430518f8008dcc1e2ac6ce863f3336795241ae5260f11b7850b864",
-  "updated": "2026-12-25",
+  "hash": "fffde945b524e3e313fb7492548f569ef70925711e4ee0d1f2b2c17652f1929b",
+  "updated": "2026-12-26",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
@@ -1705,8 +1685,8 @@
   "v": 3
  },
  "podcasts.html": {
-  "hash": "45a658321f00748c89de10ae554900d9b932426b2ca1831bbefc9a52e33a0f05",
-  "updated": "2026-12-22",
+  "hash": "eb79f3afe8741a0c7b2dea0322d9766c3bd85f4063274ed37134e3fad22f907f",
+  "updated": "2026-12-26",
   "v": 3
  },
  "price-index.html": {
