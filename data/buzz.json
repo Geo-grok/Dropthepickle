@@ -1,11 +1,152 @@
 {
- "updated": "2026-12-26T06:00-06:00",
- "date": "2026-12-26",
- "source_file": "dtp-newsroom/buzz-2026-12-26.json",
+ "updated": "2026-12-27T06:00-06:00",
+ "date": "2026-12-27",
+ "source_file": "dtp-newsroom/buzz-2026-12-27.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Hong Kong Cannons Win MLP Asia",
  "seo_desc": "Collin Johns' retirement, USA Pickleball's 2027 rulebook, PPA Malibu's champions, the 2027 MLP schedule, Hong Kong's MLP Asia title, and The Picklr's bankruptcy plan, all sourced.",
  "items": [
+  {
+   "title": "CPX Hyper+ 2 passes USA Pickleball certification in 16mm, seven weeks after the original Hyper+ was pulled from the approved list",
+   "summary": "CPX says USA Pickleball confirmed on Dec. 23 that its 16mm Hyper+ 2 passed certification, and Pickleball Union reports the paddle was added to USA Pickleball's approved list that day, with a Pass status, a measured depth of 15.6mm, a foam core and a T700 carbon face with CPX's HyperGrit finish. The approval covers only the Hyper+ 2, not the original Hyper+, the Hyper+ Rec Edition or the RIPSAW, which CPX says is still being tested. USA Pickleball removed the original Hyper+ 14mm and 16mm on Nov. 2 after some retail units tested more powerful than the certified spec, and that removal still stands, so the original remains fine for rec and club play but not sanctioned events. CPX lists a 14mm Hyper+ 2 too, but Pickleball Union found only the 16mm on the approved list as of Dec. 26. CPX says Hyper+ 2 orders ship from Chicago, oldest first, and it lists trade-in, refund and credit options for original Hyper+ owners.",
+   "status": "confirmed",
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "label": "CPX Pickleball: An update on the Hyper+ (Dec. 23 certification)",
+     "url": "https://cpxpickleball.com/pages/hyper-plus-update"
+    },
+    {
+     "label": "Pickleball Union: CPX Hyper+ 2 gets USA Pickleball approval, but only in 16mm",
+     "url": "https://pickleballunion.com/cpx-hyper-plus-2-usa-pickleball-approved/"
+    },
+    {
+     "label": "World Pickleball Magazine: CPX Hyper+ delisted by USA Pickleball",
+     "url": "https://worldpickleballmagazine.com/usa-pickleball-delists-cpx-hyper-paddles-fines/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Did your paddle get caught in a delisting this year? Swap, refund or keep playing rec with it?",
+   "tags": [
+    "Gear",
+    "Paddles",
+    "USA Pickleball",
+    "Rules"
+   ]
+  },
+  {
+   "title": "Capitol Hill: Sens. Bernie Moreno and Shelley Moore Capito, the Senate's pickleball 'stalwarts,' hope to add players in January",
+   "summary": "Sen. Bernie Moreno (R-Ohio) is already sizing up next year's pickleball competition on Capitol Hill, the Washington Examiner reports in a Dec. 27 story headlined 'Senate pickleball diehards hope to expand their ranks in January.' Moreno said he and Sen. Shelley Moore Capito (R-W.Va.) are the 'stalwarts' and play on Friday mornings in the Dirksen Senate Office Building gym, and that Sen. Andy Kim (D-N.J.) joins them from the Democratic side.",
+   "status": "confirmed",
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "label": "Washington Examiner: Senate pickleball diehards hope to expand their ranks in January",
+     "url": "https://www.washingtonexaminer.com/news/senate/4840377/senate-pickleball-diehards-expand-ranks-january/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Bipartisan dinking on Friday mornings. Who would you want across the net in a Senate doubles match?",
+   "tags": [
+    "Politics",
+    "Celebrities",
+    "Rec play"
+   ]
+  },
+  {
+   "title": "Clubs and courts: Lantana, Fla.'s new courts stay closed after 'additional cracks' are found, and Mega Pickleball has closed its Chanhassen, Minn. site",
+   "summary": "Lantana, Florida's new pickleball courts, converted from Sports Park's north tennis court, will stay closed until engineers complete a final inspection, CBS12 reported on Dec. 26. The town said the contractor must still provide documentation on construction materials and run a flood test, and its Facebook post cited 'additional cracks' that had been found; no opening date has been announced. In Minnesota, Mega Pickleball said on Dec. 16 that it would close its Chanhassen courts as its lease ends, with a final day of Sunday, Dec. 20, Bring Me The News reported. Its Minnetonka location at 17585 MN-7 remains open.",
+   "status": "confirmed",
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "label": "CBS12: Lantana pickleball players will have to wait longer for new courts to open",
+     "url": "https://cbs12.com/news/local/lantana-pickleball-courts-opening-update-additional-cracks-final-inspection-tennis-court-conversion-bicentennial-park-sportsmans-park-palm-beach-county-florida-news-december-26-2026"
+    },
+    {
+     "label": "Bring Me The News: Pickleball complex in Twin Cities suburbs to close this month",
+     "url": "https://bringmethenews.com/minnesota-lifestyle/pickleball-complex-in-twin-cities-suburbs-to-close-this-month"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "New courts delayed, an old club closed. How is court access changing where you play?",
+   "tags": [
+    "Clubs",
+    "Courts",
+    "Florida",
+    "Minnesota"
+   ]
+  },
+  {
+   "title": "South Korea's sports foundation names a Korean-made pickleball paddle, Nasso's Vulture, among its 10 outstanding sports products of 2026",
+   "summary": "The Korea Sports Promotion Foundation (KSPO) honored 10 sports products made by South Korean companies at a ceremony on Dec. 23 at Sports Korea Lab in Seoul's Songpa District, and Nasso's 'Pickleball Paddle Vulture' was one of them, Maeil Business Newspaper (MK) reports. MK describes pickleball paddles as increasingly popular in Korea. The 10 winners were picked from 62 entries after a document review and a hands-on evaluation; they receive plaques and bonus points in next year's support programs, and they will be shown in a special exhibition at Sports Korea Lab through March.",
+   "status": "confirmed",
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "label": "MK (Maeil Business): South Korea names 10 homegrown sports products, including pickleball paddles",
+     "url": "https://www.mk.co.kr/en/sports/12243514"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Paddle brands are popping up everywhere. Would you try a paddle from a brand you've never heard of?",
+   "tags": [
+    "Gear",
+    "Paddles",
+    "South Korea",
+    "International"
+   ]
+  },
+  {
+   "title": "Watch: the PPA posts extended replays of all five Veolia Malibu Showcase finals, plus Alex Emery's around-the-post winner, and MLP's 2026 Rewind reaches No. 7",
+   "summary": "The PPA Tour posted extended replays of all five Veolia Malibu Showcase finals on YouTube early on Dec. 27: Luc Pham vs. John Lucian Goins in men's singles, Kiora Kunimoto vs. Isabella Dunlap in women's singles, Alix Truong and Layne Sleeth vs. Carlota Trevino and Dunlap in women's doubles, Goins and Truong vs. CJ Klinger and Kunimoto in mixed, and Will MacKinnon and Alex Emery vs. Jaume Martinez Vich and Elliott Schupp in men's doubles. It also posted Emery's around-the-post match-winning moment. Major League Pickleball's #MLP2026Rewind countdown reached No. 7 with Anna Leigh Waters at MLP Austin, and the PPA's #BestOf2026 series added Catherine Parenteau and JW Johnson.",
+   "status": "confirmed",
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "label": "PPA Tour on YouTube: Pham vs Goins, extended men's singles final, Malibu Showcase 2026",
+     "url": "https://www.youtube.com/watch?v=9InYubqsnOY"
+    },
+    {
+     "label": "PPA Tour on YouTube: Kunimoto vs Dunlap, extended women's singles final",
+     "url": "https://www.youtube.com/watch?v=kwbHaTxNIzs"
+    },
+    {
+     "label": "PPA Tour on YouTube: Truong/Sleeth vs Trevino/Dunlap, extended women's doubles final",
+     "url": "https://www.youtube.com/watch?v=Gj-eIRYHXe4"
+    },
+    {
+     "label": "PPA Tour on YouTube: Goins/Truong vs Klinger/Kunimoto, extended mixed doubles final",
+     "url": "https://www.youtube.com/watch?v=7DpO5ciuOa4"
+    },
+    {
+     "label": "PPA Tour on YouTube: MacKinnon/Emery vs Martinez Vich/Schupp, extended men's doubles final",
+     "url": "https://www.youtube.com/watch?v=AdOQv6bIjk4"
+    },
+    {
+     "label": "PPA Tour on YouTube: Alex Emery goes around the post for gold",
+     "url": "https://www.youtube.com/shorts/JxsFWgVxGxg"
+    },
+    {
+     "label": "Major League Pickleball on X: #MLP2026Rewind No. 7, Anna Leigh Waters at MLP Austin",
+     "url": "https://x.com/MajorLeaguePB/status/2136843225935528228"
+    },
+    {
+     "label": "PPA Tour on X: Catherine Parenteau in 2026 (#BestOf2026)",
+     "url": "https://x.com/PPAtour/status/2136976290850763175"
+    }
+   ],
+   "embeds": [
+    "https://x.com/MajorLeaguePB/status/2136843225935528228"
+   ],
+   "social_angle": "Five finals, all went three games. Which Malibu final are you rewatching first?",
+   "tags": [
+    "Watch",
+    "PPA",
+    "MLP",
+    "Malibu"
+   ]
+  },
   {
    "title": "The New York Times asks 'Do We Really Need All Those Pickleball Courts?' as The Picklr's bankruptcy and club closures test the indoor boom",
    "summary": "The New York Times published a business story on Dec. 26 titled \"Do We Really Need All Those Pickleball Courts?\" Its published summary points to The Picklr's bankruptcy, says clubs have closed and consolidated across the country, and describes a shakeout after an expansion that left some places flooded with courts. A recent local example is Pickleball Kingdom in Ocala, Florida. Its owner told members on Dec. 8 that the 13-court club would close for good on Dec. 24, about 10 months after opening, citing the economy, a costly lease and membership that never reached the level needed. An earlier analysis by The Dink blamed bad leases, oversized facilities and flawed business models, and said the boom itself isn't dead.",
@@ -1931,173 +2072,6 @@
     "APP",
     "PPA Tour",
     "Awards"
-   ]
-  },
-  {
-   "title": "MLP Asia Finals: the Viet Panthers beat the Dragon Warriors 3-1 and meet the unbeaten Hong Kong Cannons for the first MLP Asia title, a rematch of their five-match-point DreamBreaker",
-   "summary": "The Viet Panthers beat the Dragon Warriors 3-1 in the second MLP Asia Finals semifinal on Friday, Dec. 11 in Kuala Lumpur, official broadcaster TBS Sports and MLP Asia reported. Anni Xie and Ting Chieh Wei took the women's doubles 13-11 over Kaitlyn Christian and Ho Tam, then Tama Shimabukuro and Hien Truong won the men's doubles 11-3, Christian and Shimabukuro the first mixed 11-8, and Tam and Truong the second mixed 11-8 after trailing 8-6. Shimabukuro has won nine of his 10 games this season, per MLP Asia. The final against the unbeaten Hong Kong Cannons (5-0) was played Saturday, Dec. 12 at 7:30 p.m. local (5:30 a.m. CT) and was still under way when this was written; MLP Asia lists Sophia Nhi Huynh back in the Panthers' lineup. On Nov. 26 the Cannons saved five match points and won that meeting in a DreamBreaker, 21-19.",
-   "status": "confirmed",
-   "date": "2026-12-12",
-   "sources": [
-    {
-     "label": "MLP Asia: Cannons and Panthers set up MLP Asia title showdown",
-     "url": "https://mlp-asia.com/cannons-and-panthers-set-up-mlp-asia-title-showdown/"
-    },
-    {
-     "label": "MLP Asia: Preview, who will be the first MLP Asia champions?",
-     "url": "https://mlp-asia.com/preview-who-will-be-the-first-mlp-asia-champions/"
-    },
-    {
-     "label": "TBS Sports (official broadcaster) on X: Viet Panthers beat Dragon Warriors 3-1",
-     "url": "https://x.com/tbs_sports/status/2131377883914637537"
-    },
-    {
-     "label": "Bad Pickleball: Unbeaten Hong Kong Cannons meet Viet Panthers for the MLP Asia title",
-     "url": "https://www.badpickleball.com/news/2026-12-11"
-    }
-   ],
-   "embeds": [
-    "https://x.com/tbs_sports/status/2131377883914637537"
-   ],
-   "social_angle": "Perfect season or payback? Who did you have in the first MLP Asia final, Hong Kong or the Panthers?",
-   "tags": [
-    "MLP Asia",
-    "Vietnam",
-    "Hong Kong",
-    "Results"
-   ]
-  },
-  {
-   "title": "APP Asia Ho Chi Minh City Open: Ronan Camron and Vietnam's Nguyễn Đắc Tiến reach the men's singles final, Schoeman and Mendez the women's, and Lý Hoàng Nam is out of the men's doubles",
-   "summary": "On Saturday, Dec. 12 at the Novaland APP Asia Ho Chi Minh City Open, Ronan Camron beat Drake Palm 11-2, 11-4 and Vietnam's Nguyễn Đắc Tiến beat India's Purvansh Patel 8-11, 11-9, 11-9 in the men's singles semifinals, the official SportsSync bracket shows; the final is Sunday, Dec. 13 at 10:40 a.m. local. Patel, who beat fellow Indian Aman Patel in the quarterfinals, plays Palm for bronze. In women's singles, Nicola Schoeman beat Aaliya Ebrahim 11-1, 11-3 and Seone Mendez beat Pei-Chuan Kao 11-3, 11-8. In men's doubles, Camron and Etienne Blaszkewycz beat home pair Tống Nhật Minh and Lý Hoàng Nam 8-11, 11-5, 13-11 in the quarterfinals and are into the final; Nam had already withdrawn from singles. Mixed and women's doubles semifinals were still to come at writing.",
-   "status": "confirmed",
-   "date": "2026-12-12",
-   "sources": [
-    {
-     "label": "SportsSync (official bracket): men's singles",
-     "url": "https://www.sportssync.asia/tournament/390/matches/brackets?category=2798"
-    },
-    {
-     "label": "SportsSync (official bracket): women's singles",
-     "url": "https://www.sportssync.asia/tournament/390/matches/brackets?category=2808"
-    },
-    {
-     "label": "SportsSync (official bracket): men's doubles",
-     "url": "https://www.sportssync.asia/tournament/390/matches/brackets?category=2810"
-    },
-    {
-     "label": "Bad Pickleball: Camron, Palm and Nguyễn Đắc Tiến advance at Vietnam's APP Asia Open",
-     "url": "https://www.badpickleball.com/news/2026-12-11"
-    },
-    {
-     "label": "World Pickleball Magazine: Nam withdrew from the HCMC Open singles, and India has four of the last eight",
-     "url": "https://worldpickleballmagazine.com/app-asia-ho-chi-minh-city-open-2026-day-two-nam-withdrawal-quarter-finals/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "An American and a Vietnamese home hope in Sunday's singles final. Who takes Ho Chi Minh City?",
-   "tags": [
-    "APP",
-    "APP Asia",
-    "Vietnam",
-    "Results"
-   ]
-  },
-  {
-   "title": "Tennis and pickleball: Pickleball Slam 5 will crown a team without Andre Agassi for the first time, and Roger Federer laughs off a question about taking up pickleball",
-   "summary": "Andre Agassi, who won all four previous Pickleball Slams, is not in the announced lineup for Slam 5 on March 1, 2027 at Desert Smash in La Quinta, so for the first time the event will produce a champion team without him, World Pickleball Magazine and The Dink noted. James Blake, his partner in April, now plays with Tommy Paul and Anna Bright, and Mardy Fish joins Frances Tiafoe and Parris Todd; the winners pick a charity for a donation instead of the old $1 million prize. Meanwhile, asked in a video posted Dec. 11 whether he would play pickleball now that he's retired, Roger Federer answered: \"No, no. What are you talking about? What! Racket sports, one big family,\" the Daily Express reported.",
-   "status": "confirmed",
-   "date": "2026-12-12",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: The Pickleball Slam has dropped its $1 million prize",
-     "url": "https://worldpickleballmagazine.com/pickleball-slam-5-tiafoe-paul-no-prize-money-charity/"
-    },
-    {
-     "label": "The Dink: Frances Tiafoe and Tommy Paul take their rivalry to Pickleball Slam 5",
-     "url": "https://www.thedinkpickleball.com/pickleball-slam-5-tiafoe-paul/"
-    },
-    {
-     "label": "Daily Express: Roger Federer rules out career change as Rafael Nadal enjoys new sport",
-     "url": "https://www.express.co.uk/sport/tennis/2273457/roger-federer-rafael-nadal-golf"
-    },
-    {
-     "label": "EssentiallySports: Federer's response to a pickleball pitch",
-     "url": "https://www.essentiallysports.com/tennis-news-what-is-that-roger-federer-gives-snarky-response-to-career-switch-as-rafael-nadal-embraces-new-sport/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Agassi's out and Federer says no thanks. Which tennis legend do you most want to see on a pickleball court?",
-   "tags": [
-    "Pickleball Slam",
-    "Tennis",
-    "Media"
-   ]
-  },
-  {
-   "title": "Clubs and courts: an Oklahoma City mall turns its old movie theater into 12-court NorthPark Pickleball, Lob Haus signs for seven indoor courts in Jessup, Md., and a Sacramento-area kids' league launches",
-   "summary": "NorthPark Pickleball, with six indoor and six outdoor courts, a pizza restaurant and a self-serve bar, held its grand opening Nov. 3 in the former AMC theater space at The Shoppes at NorthPark in Oklahoma City, which closed in 2019, The Oklahoman reported Dec. 12; tenants say mall foot traffic is picking up. In Maryland, Lob Haus USA signed a 20,000-square-foot lease at 8268 Preston Court in Jessup for a seven-court indoor club targeted for the second quarter of 2027, landlord Kenwood Management announced. And the nonprofit NorCal Youth Pickleball Association said its first league for ages 6 to 12 runs Fridays Feb. 26 to April 16, 2027 at ACE Pickleball Club (Folsom), The Picklr (Rancho Cordova) and Pickleball Kingdom (Roseville), $195 per child.",
-   "status": "confirmed",
-   "date": "2026-12-12",
-   "sources": [
-    {
-     "label": "The Oklahoman: NorthPark mall finding new life as pickleball venue replaces empty theater",
-     "url": "https://www.oklahoman.com/story/business/economy/2026/12/12/northpark-mall-finding-new-life-as-pickleball-venue-new-developments-open/93173792007/"
-    },
-    {
-     "label": "Kenwood Management: Lease with Lob Haus USA in Jessup, MD",
-     "url": "https://www.kenwoodmgt.com/press-room/kenwood-management-company-signs-lease-with-lob-haus-usa-in-jessup-md"
-    },
-    {
-     "label": "NorCal Youth Pickleball Association (press release via GetNews): first league at three Sacramento-area clubs",
-     "url": "https://www.getnews.info/1616978/norcal-youth-pickleball-association-to-launch-its-first-league-at-three-sacramentoarea-clubs.html"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "A mall movie theater turned into pickleball courts. What empty building in your town should get courts next?",
-   "tags": [
-    "Clubs",
-    "Venues",
-    "Youth",
-    "Business"
-   ]
-  },
-  {
-   "title": "Watch: the MLP Asia final on TBS and MLP Asia's channels, APPTV's Ho Chi Minh City Open day-one replay and Megan Fudge's record moment, and PPA's 'Best of 2026' on John Lucian Goins",
-   "summary": "MLP Asia's championship match, the Hong Kong Cannons vs. the Viet Panthers, streamed Saturday, Dec. 12 from Kuala Lumpur after the THE DOTS TOKYO vs. Dragon Warriors bronze match; MLP Asia lists where to watch and TBS Sports carried it live in Japan. APPTV posted the full day-one stream of the Novaland APP Ho Chi Minh City Open (round of 64 and 32) and a short on the moment Megan Fudge made history with her record APP gold. The PPA Tour's #BestOf2026 series continued with John Lucian Goins, whose year was capped by the men's singles title at the Pickleball World Championships. No new episodes from the podcast watchlist since Friday's run.",
-   "status": "confirmed",
-   "date": "2026-12-12",
-   "sources": [
-    {
-     "label": "MLP Asia: How to watch",
-     "url": "https://mlp-asia.com/broadcast/"
-    },
-    {
-     "label": "TBS Sports on X: MLP Asia final night live",
-     "url": "https://x.com/tbs_sports/status/2131584847952990570"
-    },
-    {
-     "label": "APPTV (YouTube): Day 1, Novaland APP Ho Chi Minh City Open, round of 64 and 32",
-     "url": "https://www.youtube.com/watch?v=42SgDfCv0AU"
-    },
-    {
-     "label": "APPTV (YouTube): The moment Megan Fudge made history",
-     "url": "https://www.youtube.com/shorts/OYRHKGEIHug"
-    },
-    {
-     "label": "PPA Tour (YouTube): John Lucian Goins in 2026",
-     "url": "https://www.youtube.com/shorts/M_MOY8CEfwE"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2131540379656753615"
-   ],
-   "social_angle": "Goins' 2026 in one clip. Who's your pick for PPA player of the year?",
-   "tags": [
-    "Watch",
-    "MLP Asia",
-    "APP",
-    "PPA Tour"
    ]
   }
  ]
