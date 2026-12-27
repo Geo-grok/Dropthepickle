@@ -145,33 +145,8 @@
   "v": 3
  },
  "buzz.html": {
-  "hash": "0212383370639f705d8fb9773244e97d94c13c42b68ea8c2965ad544f27ff328",
-  "updated": "2026-12-26",
-  "v": 3
- },
- "buzz/2026-12-12-app-asia-ho-chi-minh-city-open-ronan.html": {
-  "hash": "638dd64cfe4468e627cdb41d4469439f1a81733cd16fa8f3e8f6b0894ab78290",
-  "updated": "2026-12-13",
-  "v": 3
- },
- "buzz/2026-12-12-clubs-courts-oklahoma-city-mall-turns-its-old.html": {
-  "hash": "9c070cfefb532386d177b2ee3ebb3e7c5daf721d1b45dc6ffcae841abbc8e3d9",
-  "updated": "2026-12-13",
-  "v": 3
- },
- "buzz/2026-12-12-mlp-asia-finals-viet-panthers-beat-dragon-warriors.html": {
-  "hash": "3b0f2c151d31c1bdc995b91461df6fdcde7ab33838643bdddf2412eb1beb51c0",
-  "updated": "2026-12-13",
-  "v": 3
- },
- "buzz/2026-12-12-tennis-pickleball-pickleball-slam-5-will-crown-team.html": {
-  "hash": "efdbf572bb5937fe64d361f97314102a7d64cadb1e54fd419c850c7d38afd345",
-  "updated": "2026-12-13",
-  "v": 3
- },
- "buzz/2026-12-12-watch-mlp-asia-final-tbs-mlp-asias-channels.html": {
-  "hash": "9265c926b19c41be3d2695b7fb16998b46b1ac7472b95e5d8afffc2282769c3c",
-  "updated": "2026-12-13",
+  "hash": "d1b5ae1df788985caad3e2d5e021d7a74f4892a9f23c1edd60505247f0f3972f",
+  "updated": "2026-12-27",
   "v": 3
  },
  "buzz/2026-12-13-app-asia-ho-chi-minh-city-open-finals.html": {
@@ -504,9 +479,34 @@
   "updated": "2026-12-26",
   "v": 3
  },
+ "buzz/2026-12-27-capitol-hill-sens-bernie-moreno-shelley-moore-capito.html": {
+  "hash": "cbf543d829071b3803c156d8721b0892545518d1dc48139bb371ef7c812a13e1",
+  "updated": "2026-12-27",
+  "v": 3
+ },
+ "buzz/2026-12-27-clubs-courts-lantana-fla-s-new-courts-stay.html": {
+  "hash": "c4430476af2cfd615ce6c082909e1799acb38ba52f052a6425dd47f28cb3fac0",
+  "updated": "2026-12-27",
+  "v": 3
+ },
+ "buzz/2026-12-27-cpx-hyper-2-passes-usa-pickleball-certification-16mm.html": {
+  "hash": "b1c58292a541b76503ffddf653e0260d274fd557613009ed870ae184dcfe6f88",
+  "updated": "2026-12-27",
+  "v": 3
+ },
+ "buzz/2026-12-27-south-koreas-sports-foundation-names-korean-made-pickleball.html": {
+  "hash": "af361c856acd1b0392ca3359c90017aa395c44360737340a6b43c1637660bcd0",
+  "updated": "2026-12-27",
+  "v": 3
+ },
+ "buzz/2026-12-27-watch-ppa-posts-extended-replays-all-five-veolia.html": {
+  "hash": "0cdf5a47a917073f6460438c570f3dfcec854eeaaf0df2ac45fded141e607a8d",
+  "updated": "2026-12-27",
+  "v": 3
+ },
  "buzz/archive.html": {
-  "hash": "0212383370639f705d8fb9773244e97d94c13c42b68ea8c2965ad544f27ff328",
-  "updated": "2026-12-26",
+  "hash": "d1b5ae1df788985caad3e2d5e021d7a74f4892a9f23c1edd60505247f0f3972f",
+  "updated": "2026-12-27",
   "v": 3
  },
  "community.html": {
@@ -1450,8 +1450,8 @@
   "v": 3
  },
  "index.html": {
-  "hash": "09d95c7de621a8a95fb3df9c80bcad3197161459778f78ebb999855685fb8b60",
-  "updated": "2026-12-26",
+  "hash": "18c5312d54a4d8250db19671534b903fffb80346ac1d7905064ab7ead078a9b7",
+  "updated": "2026-12-27",
   "v": 3
  },
  "news.html": {
@@ -1715,8 +1715,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "59c894ae56db511baba2cc8cbbffa86a394d3b153dfc5d258d0f67fbaffeeca1",
-  "updated": "2026-12-25",
+  "hash": "61e5749e2d897fc23859d5de10778ecbcc97b7d43284326234287279432d87dd",
+  "updated": "2026-12-27",
   "v": 3
  },
  "science.html": {
