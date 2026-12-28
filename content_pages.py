@@ -9,6 +9,7 @@ import round_robin
 import etiquette_page
 import injuries_page
 import paddle_tuning_page
+import lob_serve_page
 import dupr_improve_page
 import beginner_mistakes_page
 
@@ -70,6 +71,7 @@ GUIDES = [
     ("guides/pickleball-return-of-serve.html", "Pickleball return of serve"),
     ("guides/how-to-serve-in-pickleball.html", "How to serve in pickleball"),
     ("guides/how-to-lob-in-pickleball.html", "How to lob in pickleball"),
+    ("guides/lob-serve-pickleball.html", "Lob serve in pickleball"),
     ("guides/how-to-smash-in-pickleball.html", "How to smash in pickleball"),
     ("guides/pickleball-erne.html", "What is an erne in pickleball"),
     ("guides/tennis-vs-pickleball.html", "Tennis vs pickleball"),
@@ -1926,7 +1928,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li><b>Toward the backhand,</b> or away from the receiver. USA Pickleball's power lesson suggests making the returner take a step or two sideways, so they can't move forward into the return and reach the kitchen line as easily.</li>
 <li><b>Topspin over raw speed.</b> Roddy uses topspin to roll the serve deeper and says a higher, looping topspin serve that lands deep can be as effective as a fast one. Don't overspin it, or you'll miss in the net, wide or long.</li>
 <li><b>Slice as a change-up.</b> In singles, Roddy keeps the slice serve as an occasional mix-up because overusing it helps the returner.</li>
-<li><b>Variety once you're consistent.</b> USA Pickleball lists drive, lob, inside-out and wide serves as variations to add after the basic serve is reliable.</li>
+<li><b>Variety once you're consistent.</b> USA Pickleball lists drive, lob, inside-out and wide serves as variations to add after the basic serve is reliable. Rules and technique for the high one: <a href="lob-serve-pickleball.html">the lob serve</a>.</li>
 <li><b>Beginners: aim at the middle.</b> Parfait's first target is the middle of the service box, which leaves room for small misses. Add depth later.</li>
 </ul>
 <p>Doubles vs singles: Roddy's advice is a consistent, unattackable serve in doubles and a more aggressive, deep serve in singles, where shorter returns set up easier third shots. After the serve, the serving team stays back for the return because of the two-bounce rule. What comes next: <a href="third-shot-drop.html">the third shot drop</a> and <a href="pickleball-doubles-strategy.html">doubles strategy</a>. The other side of the rally: <a href="pickleball-return-of-serve.html">pickleball return of serve</a>.</p>
@@ -4026,6 +4028,8 @@ def make(page, e, fmt, PP, cur, ph):
     injuries_page.make_page(page, e, faq, sources, money_links, more)
     # ----- Paddle tuning and lead tape (Dec 25, 2026) -----
     paddle_tuning_page.make_page(page, e, faq, sources, money_links, more)
+    # ----- Lob serve (Dec 28, 2026) -----
+    lob_serve_page.make_page(page, e, faq, sources, money_links, more)
 
     # ----- How to improve your DUPR rating (Dec 24, 2026) -----
     dupr_improve_page.make_page(page, e, faq, sources, money_links, more)
