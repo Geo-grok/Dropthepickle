@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "channel": "All Drive No Drop Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
+   "title": "The Fang 1 First Impressions: What You Need to Know",
+   "link": "https://www.youtube.com/watch?v=e2lf-FmKAhs",
+   "video_id": "e2lf-FmKAhs",
+   "date": "2026-12-28"
+  },
+  {
+   "channel": "Farmer Lanky Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCk4QHrMaOo8a3LQ2fs3xEeQ",
+   "title": "Hudef H-BLITZ 16mm Pickleball Paddle Review: $89 For This?!?",
+   "link": "https://www.youtube.com/watch?v=zqE5mWv6BC8",
+   "video_id": "zqE5mWv6BC8",
+   "date": "2026-12-28"
+  },
+  {
+   "channel": "Farmer Lanky Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCk4QHrMaOo8a3LQ2fs3xEeQ",
+   "title": "LUZZ Inferno 2 M3 Pickleball Paddle Review: A New Elongated Shape?",
+   "link": "https://www.youtube.com/watch?v=2lMPy-nAWD0",
+   "video_id": "2lMPy-nAWD0",
+   "date": "2026-12-27"
+  },
+  {
    "channel": "The Kitchen Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
    "title": "Friday Aura Pro Tour vs RPM Jade | A Surprisingly Close Matchup",
@@ -46,14 +70,6 @@
    "title": "Pakle Fuse+ Paddle Review",
    "link": "https://www.youtube.com/watch?v=gtq-_enUPY4",
    "video_id": "gtq-_enUPY4",
-   "date": "2026-12-23"
-  },
-  {
-   "channel": "Matthew K Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "Aireo's NEW Grit Is Legit! | Aireo Cyclone & Zeta Paddles | #PodClip ✂️",
-   "link": "https://www.youtube.com/watch?v=kBqL9-vbw5A",
-   "video_id": "kBqL9-vbw5A",
    "date": "2026-12-23"
   },
   {
@@ -353,22 +369,6 @@
    "date": "2026-12-01"
   },
   {
-   "channel": "John Kew Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
-   "title": "Does More Grit Really Mean More Pickleball Spin? | KewCast 132",
-   "link": "https://www.youtube.com/watch?v=mYdP79bvbo8",
-   "video_id": "mYdP79bvbo8",
-   "date": "2026-11-30"
-  },
-  {
-   "channel": "All Drive No Drop Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
-   "title": "Paddle of the Year Talk, Franklin Whip, Friday Aura Pro Tours and Thrive Fury 2 + DUPR Changes",
-   "link": "https://www.youtube.com/watch?v=bGKuU-ie7Og",
-   "video_id": "bGKuU-ie7Og",
-   "date": "2026-11-30"
-  },
-  {
    "channel": "Tickle My Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC5Txk5Su1Qv1AUVaXJ5FbzA",
    "title": "Engage Axiom vs Proton Coyote vs Mehau S5: Paddle Battles Ep. 3",
@@ -483,6 +483,30 @@
  ],
  "all_items": [
   {
+   "channel": "All Drive No Drop Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC6XF2LqwvzbRYmaC1_RdD-w",
+   "title": "The Fang 1 First Impressions: What You Need to Know",
+   "link": "https://www.youtube.com/watch?v=e2lf-FmKAhs",
+   "video_id": "e2lf-FmKAhs",
+   "date": "2026-12-28"
+  },
+  {
+   "channel": "Farmer Lanky Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCk4QHrMaOo8a3LQ2fs3xEeQ",
+   "title": "Hudef H-BLITZ 16mm Pickleball Paddle Review: $89 For This?!?",
+   "link": "https://www.youtube.com/watch?v=zqE5mWv6BC8",
+   "video_id": "zqE5mWv6BC8",
+   "date": "2026-12-28"
+  },
+  {
+   "channel": "Farmer Lanky Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCk4QHrMaOo8a3LQ2fs3xEeQ",
+   "title": "LUZZ Inferno 2 M3 Pickleball Paddle Review: A New Elongated Shape?",
+   "link": "https://www.youtube.com/watch?v=2lMPy-nAWD0",
+   "video_id": "2lMPy-nAWD0",
+   "date": "2026-12-27"
+  },
+  {
    "channel": "The Kitchen Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
    "title": "Friday Aura Pro Tour vs RPM Jade | A Surprisingly Close Matchup",
@@ -528,14 +552,6 @@
    "title": "Pakle Fuse+ Paddle Review",
    "link": "https://www.youtube.com/watch?v=gtq-_enUPY4",
    "video_id": "gtq-_enUPY4",
-   "date": "2026-12-23"
-  },
-  {
-   "channel": "Matthew K Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "Aireo's NEW Grit Is Legit! | Aireo Cyclone & Zeta Paddles | #PodClip ✂️",
-   "link": "https://www.youtube.com/watch?v=kBqL9-vbw5A",
-   "video_id": "kBqL9-vbw5A",
    "date": "2026-12-23"
   },
   {
@@ -881,14 +897,6 @@
    "link": "https://www.youtube.com/watch?v=IMGVy-JomTU",
    "video_id": "IMGVy-JomTU",
    "date": "2026-12-01"
-  },
-  {
-   "channel": "John Kew Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCIZfb6Kaorky0xrb_v7Yt4g",
-   "title": "Does More Grit Really Mean More Pickleball Spin? | KewCast 132",
-   "link": "https://www.youtube.com/watch?v=mYdP79bvbo8",
-   "video_id": "mYdP79bvbo8",
-   "date": "2026-11-30"
   },
   {
    "channel": "All Drive No Drop Pickleball",
@@ -1355,22 +1363,6 @@
    "date": "2026-09-02"
   },
   {
-   "channel": "Farmer Lanky Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCk4QHrMaOo8a3LQ2fs3xEeQ",
-   "title": "Vatic Pro V-Soul Tour Series Pickleball Paddle Review: The POP is INSANE!",
-   "link": "https://www.youtube.com/watch?v=Okpj-5p0euM",
-   "video_id": "Okpj-5p0euM",
-   "date": "2026-08-31"
-  },
-  {
-   "channel": "Farmer Lanky Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCk4QHrMaOo8a3LQ2fs3xEeQ",
-   "title": "The Perfect Paddle for YOU? Ronbus Quanta Pro Pickleball Paddle Review",
-   "link": "https://www.youtube.com/watch?v=PM0Z5a6Hpk0",
-   "video_id": "PM0Z5a6Hpk0",
-   "date": "2026-08-27"
-  },
-  {
    "channel": "Rackets & Runners - Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC-CTKnZZwrGMdVGWW34c22A",
    "title": "SixZero Boulder Opal Review | Rackets & Runners",
@@ -1597,7 +1589,7 @@
  ],
  "sources": {
   "Pickleball Studio": "ok (3)",
-  "John Kew Pickleball": "ok (4)",
+  "John Kew Pickleball": "ok (3)",
   "Pickleball Effect": "ok (9)",
   "Zane Navratil Pickleball": "ok (0)",
   "ThatPickleballGuy": "ok (1)",
@@ -1610,8 +1602,8 @@
   "Matt's Pickleball": "ok (2)",
   "Rackets & Runners - Pickleball": "ok (14)",
   "Pickleball Pursuit": "ok (7)",
-  "All Drive No Drop Pickleball": "ok (7)",
-  "Matthew K Pickleball": "ok (2)",
+  "All Drive No Drop Pickleball": "ok (8)",
+  "Matthew K Pickleball": "ok (1)",
   "Tickle My Pickleball": "ok (10)",
   "PickleBaller": "ok (8)",
   "Farmer Lanky Pickleball": "ok (12)",
@@ -1620,5 +1612,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (9)"
  },
- "updated": "2026-12-27T17:19"
+ "updated": "2026-12-28T21:25"
 }

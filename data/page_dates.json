@@ -145,33 +145,8 @@
   "v": 3
  },
  "buzz.html": {
-  "hash": "d1b5ae1df788985caad3e2d5e021d7a74f4892a9f23c1edd60505247f0f3972f",
-  "updated": "2026-12-27",
-  "v": 3
- },
- "buzz/2026-12-13-app-asia-ho-chi-minh-city-open-finals.html": {
-  "hash": "b881ec6c4fbbcf3872923683a309307733d271f14ffe964cec63be34cb7bb1b5",
-  "updated": "2026-12-14",
-  "v": 3
- },
- "buzz/2026-12-13-clubs-courts-manatee-county-fla-opens-44-million.html": {
-  "hash": "9956eb58575d1453dd61b5ccd1d20906b8d2f890d68c61834efadf61956cacd0",
-  "updated": "2026-12-14",
-  "v": 3
- },
- "buzz/2026-12-13-hong-kong-cannons-win-first-mlp-asia-title.html": {
-  "hash": "f3a769d871edfe263512e1f814bf3cc0bea8fe37e32210d39c7bae2afc580bf4",
-  "updated": "2026-12-14",
-  "v": 3
- },
- "buzz/2026-12-13-ppa125-adelaide-wraps-up-harrison-brown-sahra-dennehy.html": {
-  "hash": "857ef4e074b1bcf13cc72b36ec7d91c7f5cc787f32378c5da8e4e02cc6802fd1",
-  "updated": "2026-12-14",
-  "v": 3
- },
- "buzz/2026-12-13-watch-vote-pickleball-com-awards-voting-closes-monday.html": {
-  "hash": "496531c0a4e3c3db32bf89bf1e76dc628d1f4069525e44f4d72207995ab9cd18",
-  "updated": "2026-12-14",
+  "hash": "b08d0ec9cc835b2199be7258a847a3b1958c8dc47c4098ab090862380f586cf5",
+  "updated": "2026-12-28",
   "v": 3
  },
  "buzz/2026-12-14-app-asia-ho-chi-minh-city-open-roos.html": {
@@ -504,9 +479,24 @@
   "updated": "2026-12-27",
   "v": 3
  },
+ "buzz/2026-12-28-pickleball-union-asks-pickleball-court-boom-over-finds.html": {
+  "hash": "64d6c974691514b24084680d7f024f88bee5738532c0f18a9bb950cf658c0280",
+  "updated": "2026-12-28",
+  "v": 3
+ },
+ "buzz/2026-12-28-tallahassees-pickle-pad-brands-first-location-closes-abruptly.html": {
+  "hash": "c26f33f3aa950660990067e28a69d793d1c74dd2a4133902651d4a90308c1530",
+  "updated": "2026-12-28",
+  "v": 3
+ },
+ "buzz/2026-12-28-watch-mlps-2026-rewind-reaches-no-6-ben.html": {
+  "hash": "e3d785420029b6394fe0cbe537cd343bc744bc6b265974f219b45f32ce2bbedb",
+  "updated": "2026-12-28",
+  "v": 3
+ },
  "buzz/archive.html": {
-  "hash": "d1b5ae1df788985caad3e2d5e021d7a74f4892a9f23c1edd60505247f0f3972f",
-  "updated": "2026-12-27",
+  "hash": "b08d0ec9cc835b2199be7258a847a3b1958c8dc47c4098ab090862380f586cf5",
+  "updated": "2026-12-28",
   "v": 3
  },
  "community.html": {
@@ -1195,8 +1185,8 @@
   "v": 3
  },
  "guides.html": {
-  "hash": "c799ea816fb8ab0015d81e786f18846cccc41ddccf7a4fada6e97f26bc4087bb",
-  "updated": "2026-12-26",
+  "hash": "4da6f09d8ea64ff1e37e97c919912e38fe0a2788a3df6e57c5ebe39081388676",
+  "updated": "2026-12-28",
   "v": 3
  },
  "guides/14mm-vs-16mm-pickleball-paddles.html": {
@@ -1280,8 +1270,8 @@
   "v": 3
  },
  "guides/how-to-watch-pro-pickleball.html": {
-  "hash": "790fb864d2a37e92f877f6cbecf17ebcd5fe00d4a2233b415ef9b1ed25e8f7c6",
-  "updated": "2026-12-24",
+  "hash": "1c6c3f97e7934508b67976499f819d4f8bd79baf9a81ae2b2fa4688486c648c4",
+  "updated": "2026-12-28",
   "v": 3
  },
  "guides/indoor-vs-outdoor-pickleball-balls.html": {
@@ -1292,6 +1282,11 @@
  "guides/is-my-paddle-dead.html": {
   "hash": "fc34e5ea62ef8e44e42541b54d2b98225d565b5ec16de5b07514d119a673c170",
   "updated": "2026-10-21",
+  "v": 3
+ },
+ "guides/lob-serve-pickleball.html": {
+  "hash": "55d96b7d8a303d9195120e233ad1ad55ad26a3225bd3899f5bf0100806ab89dc",
+  "updated": "2026-12-28",
   "v": 3
  },
  "guides/mlp-2027-schedule.html": {
@@ -1450,13 +1445,13 @@
   "v": 3
  },
  "index.html": {
-  "hash": "18c5312d54a4d8250db19671534b903fffb80346ac1d7905064ab7ead078a9b7",
-  "updated": "2026-12-27",
+  "hash": "243b0f3d8e3db7a186f6f2a2900c5e13bb449b40322e276bf258e7570085a199",
+  "updated": "2026-12-28",
   "v": 3
  },
  "news.html": {
-  "hash": "fffde945b524e3e313fb7492548f569ef70925711e4ee0d1f2b2c17652f1929b",
-  "updated": "2026-12-26",
+  "hash": "c8020c89f014b60b1e9a09ccd38d36aad3ec8e3d238b67ad8e86c09dcd28f2fb",
+  "updated": "2026-12-28",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
@@ -1715,8 +1710,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "61e5749e2d897fc23859d5de10778ecbcc97b7d43284326234287279432d87dd",
-  "updated": "2026-12-27",
+  "hash": "f9124bfd24b5e969f859e97fe75d95a58852f45a6aab7734e3e994b1de523402",
+  "updated": "2026-12-28",
   "v": 3
  },
  "science.html": {
