@@ -11,6 +11,7 @@ import injuries_page
 import paddle_tuning_page
 import lob_serve_page
 import beat_banger_page
+import transition_zone_page
 import dupr_improve_page
 import beginner_mistakes_page
 
@@ -70,6 +71,7 @@ GUIDES = [
     ("guides/singles-pickleball-strategy.html", "Singles pickleball strategy"),
     ("guides/pickleball-reset.html", "Pickleball reset shot"),
     ("guides/how-to-beat-a-banger.html", "How to beat a banger"),
+    ("guides/pickleball-transition-zone.html", "Pickleball transition zone"),
     ("guides/pickleball-return-of-serve.html", "Pickleball return of serve"),
     ("guides/how-to-serve-in-pickleball.html", "How to serve in pickleball"),
     ("guides/how-to-lob-in-pickleball.html", "How to lob in pickleball"),
@@ -1769,7 +1771,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li><b>Serving team.</b> Both players stay back for the return, then work forward after the <a href="third-shot-drop.html">third shot</a>. USA Pickleball says you can move up aggressively right after the third shot or methodically only after a strong one.</li>
 <li><b>Read the third shot.</b> In The Dink's fixes from Shea Underwood, the partner of the player hitting the third shot watches that shot, not the opponents. If it lands around the opponents' feet, call "go." If it floats up around chest height, call "back." The earlier the call, the sooner your partner can move.</li>
 <li><b>Stay ready to go either way.</b> While you wait for that read, Underwood's tip is to turn toward your partner and shuffle sideways instead of running straight at the net, then <a href="pickleball-split-step.html">split step</a> after every move so you arrive balanced.</li>
-<li><b>Don't stall in the middle.</b> USA Pickleball calls the area between the baseline and the kitchen line the transition zone, or "no man's land." It's easy for opponents to hit hard, downward shots at your feet there, so move through it. If you get caught there, a <a href="pickleball-reset.html">reset</a> buys you time.</li>
+<li><b>Don't stall in the middle.</b> USA Pickleball calls the area between the baseline and the kitchen line the transition zone, or "no man's land." It's easy for opponents to hit hard, downward shots at your feet there, so move through it. If you get caught there, a <a href="pickleball-reset.html">reset</a> buys you time. When to move up and when to hold: <a href="pickleball-transition-zone.html">the transition zone</a>.</li>
 </ul>
 <p>You don't have to be perfectly in sync. The Dink, citing Michael Loyd, says one partner moving up a little ahead of the other is fine; what loses points is one player at the kitchen and the other stuck at the baseline, which opens a big gap in the middle.</p>
 <h2>Who covers what</h2>
@@ -4034,6 +4036,8 @@ def make(page, e, fmt, PP, cur, ph):
     lob_serve_page.make_page(page, e, faq, sources, money_links, more)
     # ----- How to beat a banger (Dec 30, 2026) -----
     beat_banger_page.make_page(page, e, faq, sources, money_links, more)
+    # ----- Transition zone (Dec 29, 2026) -----
+    transition_zone_page.make_page(page, e, faq, sources, money_links, more)
 
     # ----- How to improve your DUPR rating (Dec 24, 2026) -----
     dupr_improve_page.make_page(page, e, faq, sources, money_links, more)
