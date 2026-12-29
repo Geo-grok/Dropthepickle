@@ -1,11 +1,113 @@
 {
- "updated": "2026-12-28T06:00-06:00",
- "date": "2026-12-28",
- "source_file": "dtp-newsroom/buzz-2026-12-28.json",
+ "updated": "2026-12-29T06:00-06:00",
+ "date": "2026-12-29",
+ "source_file": "dtp-newsroom/buzz-2026-12-29.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Collin Johns Retires",
  "seo_desc": "Collin Johns' retirement, USA Pickleball's 2027 rulebook, PPA Malibu's champions, the 2027 MLP schedule, CPX Hyper+ 2's approval, and The Picklr's bankruptcy plan, all sourced.",
  "items": [
+  {
+   "title": "The New York Times' club shakeout story: a Santa Barbara-area couple quits its Picklr franchise, Pickleball Kingdom and PickleRage close clubs, and Agassi's Let's Play plans its first club for early 2027",
+   "summary": "The New York Times story asking 'Do we really need all those pickleball courts?' (Jane Margolies), republished by Boston.com on Dec. 28, opens with Ted and Trish Guggenheim, who opened a seven-court Picklr franchise in a former Bed Bath & Beyond outside Santa Barbara, Calif., in May. Members said the fee was too high in a mild climate with free public courts, and four months after opening the couple exited the franchise agreement, renamed the club (the Grove Pickleball) and lowered prices. Things have improved, they said, but they are in talks with a potential buyer. 'Would I do it again? Definitely not,' Ted Guggenheim said. The Times reports that four other Picklr franchises have closed or been folded into nearby locations, according to Store Closure Watch; that Pickleball Kingdom, the second-largest U.S. chain with 32 clubs per its website, has closed locations in Texas and Florida; and that PickleRage is down to nine open clubs after closing one in New Jersey and one in Alabama this year. It cites SFIA figures showing padel participation up 14.5% in the first half of 2026 versus 1.3% for pickleball. CBRE's Alex Sagues called it 'a market correction,' adding, 'I don't think it's a permanent decline.' A group led by an investor and franchisee has committed more than $4 million to sponsor the Picklr's reorganization. Agassi Sports Entertainment's new pickleball and padel venture, Let's Play, is led by former Picklr president Jonathan Fornaci; co-founder and CEO Ron Boreta said it has fielded a 'fire hose' of inquiries from operators who want out and expects its first club, a repurposed pickleball facility in California, to open in the first quarter of 2027. The Dink's David Selig responded on Dec. 28 that the Times 'found a real estate problem, not a pickleball problem,' estimating by rough math that pickleball still added about 316,000 players to padel's 160,000. Sports Business Journal also summarized the Times story on Dec. 28.",
+   "status": "confirmed",
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "label": "Boston.com (New York Times): Do we really need all those pickleball courts?",
+     "url": "https://www.boston.com/news/national-news/2026/12/28/do-we-really-need-all-those-pickleball-courts/"
+    },
+    {
+     "label": "Sports Business Journal: Pickleball boom cools as clubs close amid market correction",
+     "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/28/pickleball-boom-cools-as-clubs-close-amid-market-correction/"
+    },
+    {
+     "label": "The Dink: The New York Times Found a Real Estate Problem, Not a Pickleball Problem",
+     "url": "https://www.thedinkpickleball.com/new-york-times-pickleball-growth/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Would you buy into a pickleball club right now, or is this just a shakeout before the next wave?",
+   "tags": [
+    "Industry",
+    "Clubs",
+    "The Picklr",
+    "Padel"
+   ]
+  },
+  {
+   "title": "AP: Pickleball is surging across Asia, from Beijing clubs to Hanoi courts, and online sales of pickleball gear in China topped $33 million in 2026",
+   "summary": "An Associated Press report from Beijing, published Dec. 28, says pickleball is booming across Asia as the game expands beyond the United States. World Pickleball Federation founder Seymour Rifkind said courts and clubs are proliferating in Vietnam, Malaysia and the Philippines and that 'the fastest development right now clearly is in Asia.' In Beijing, former auditor Zou Yu left her job to coach, and her club now runs from 8 a.m. to 10 p.m.; she called pickleball 'still a blue-ocean market in China.' Searches for pickleball on Xiaohongshu (RedNote) rose 519% in 2025, according to a company report, and one first-time player told the AP she got interested after watching a vlog by Kai Trump. Alex Yuen, president of China's Pickleball Championship League, described an emerging ecosystem of tournaments, coaching, equipment, athlete management and sponsorship, and Long Yufei, who played college tennis in the U.S., became a professional pickleball player in China. In Hanoi, soccer fields have been converted to courts, and the Vietnam Tennis Federation has stepped up youth support amid concerns about players leaving tennis. Sales of pickleball products on China's three major e-commerce platforms rose from less than 10 million yuan (about $1.5 million) in 2024 to more than 226 million yuan (about $33.5 million) in 2026, according to WPIC Marketing + Technologies.",
+   "status": "confirmed",
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "label": "The Canadian Press / AP on Yahoo: Pickleball surges in Asia with online cool, personal connections and financial incentives",
+     "url": "https://ca.finance.yahoo.com/news/pickleball-surges-asia-online-cool-010057116.html"
+    },
+    {
+     "label": "The Manila Times (AP): Pickleball surges in Asia",
+     "url": "https://www.manilatimes.net/2026/12/29/sports/pickleball-surges-in-asia-with-online-cool-personal-connections-and-financial-incentives/2498493"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Asia is where the growth is right now. Would you travel for a pickleball trip to Vietnam or the Philippines?",
+   "tags": [
+    "International",
+    "Asia",
+    "Growth",
+    "Industry"
+   ]
+  },
+  {
+   "title": "Watch: The Carvana Pickleball Masters is two weeks out, MLP's 2026 Rewind hits No. 5 with the Orlando-Miami rivalry, and the PPA's #BestOf2026 adds Andrei Daescu and Kaitlyn Christian",
+   "summary": "The PPA Tour said on Dec. 28 that the Carvana Pickleball Masters, with its all-white dress code, returns to Mission Hills in Rancho Mirage, Calif., on Jan. 11-17; Pickleball.com reported on Dec. 17 that the Masters will air on CBS on Sunday, Jan. 17. Major League Pickleball's #MLP2026Rewind countdown reached No. 5 with the Florida rivalry between the hometown Orlando Squeeze and Miami Pickleball Club. The PPA's #BestOf2026 series added Andrei Daescu ('From men's doubles to mixed') and Kaitlyn Christian, and the tour kept posting Veolia Malibu Showcase finals clips, including Kiora Kunimoto threading a backhand past Dunlap for match point and a seven-save rally. The Kitchen also posted its top 10 pro 'crash outs' of 2026.",
+   "status": "confirmed",
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "label": "PPA Tour on X: Carvana Pickleball Masters, Jan. 11-17, Rancho Mirage",
+     "url": "https://x.com/PPAtour/status/2137685035532882113"
+    },
+    {
+     "label": "Pickleball.com: PPA Tour, Major League Pickleball deliver record-breaking 2026 season (Masters on CBS, Jan. 17)",
+     "url": "https://pickleball.com/news/ppa-tour-major-league-pickleball-deliver-record-breaking-2026-season"
+    },
+    {
+     "label": "Major League Pickleball on X: #MLP2026Rewind No. 5, Orlando vs. Miami",
+     "url": "https://x.com/MajorLeaguePB/status/2137565486778847319"
+    },
+    {
+     "label": "PPA Tour on X: Andrei Daescu in 2026 (#BestOf2026)",
+     "url": "https://x.com/PPAtour/status/2137640489289453793"
+    },
+    {
+     "label": "PPA Tour on X: Kaitlyn Christian in 2026 (#BestOf2026)",
+     "url": "https://x.com/PPAtour/status/2137700843730207084"
+    },
+    {
+     "label": "PPA Tour on X: Kiora Kunimoto's match-point backhand in Malibu",
+     "url": "https://x.com/PPAtour/status/2137718996795535807"
+    },
+    {
+     "label": "PPA Tour on X: Seven saves in one rally (Malibu final)",
+     "url": "https://x.com/PPAtour/status/2137737874128634326"
+    },
+    {
+     "label": "The Kitchen on X: Top 10 pro pickleball crash outs of 2026",
+     "url": "https://x.com/TheKitchenPB/status/2137751312767013177"
+    }
+   ],
+   "embeds": [
+    "https://x.com/PPAtour/status/2137685035532882113"
+   ],
+   "social_angle": "Two weeks to the Masters. Who's your pick to win in the all-whites?",
+   "tags": [
+    "Watch",
+    "PPA",
+    "MLP",
+    "Masters"
+   ]
+  },
   {
    "title": "Tallahassee's Pickle Pad, the brand's first location, closes abruptly with refunds promised, and Jasper, Tenn., approves bidding to rebuild courts for tennis, basketball and pickleball",
    "summary": "The Pickle Pad Tallahassee is permanently closed, according to notices posted Saturday, Dec. 26, on the facility's four front doors, the Tallahassee Democrat reported on Dec. 27. The indoor venue at 1925 N. Monroe St. opened in late spring 2024 as the nation's first Pickle Pad, and the company's Tallahassee page now says it 'Has Closed.' The notice called it 'an unfortunate situation that came together quickly' and gave no reason for the closure, said upcoming reservations had been canceled and would be refunded in 3-5 business days, and mentioned prorated membership refunds. It also said that, despite rumors, The Pickle Pad has not filed for bankruptcy and has locations open in Texas and Utah. The Tallahassee Pickleball Association called it 'a tough loss for the local pickleball community.' In Tennessee, Jasper's Board of Mayor and Aldermen approved open bidding to remove and revitalize the Corry Sharp Memorial Tennis Courts behind the fire department, Sequatchie Valley Now reported on Dec. 27. At the city's December meeting, Mayor Jason Turner proposed replacing the asphalt to create new tennis, basketball and pickleball courts, a project discussed alongside plans for a public pavilion at the city park.",
@@ -1789,205 +1891,6 @@
     "India",
     "Juniors",
     "International"
-   ]
-  },
-  {
-   "title": "APP Asia Ho Chi Minh City Open: Roos van Reek and Richard Livornese win the mixed 6-11, 13-11, 11-1 over Ronan Camron and Megan Fudge, so van Reek leaves with two titles and Camron loses all three of his finals",
-   "summary": "The last final of the Novaland APP Asia Ho Chi Minh City Open, the first APP Asia event held in Vietnam, went to Roos van Reek and Richard Livornese, who beat Ronan Camron and Megan Fudge 6-11, 13-11, 11-1 in the mixed doubles on Sunday evening, Dec. 13 local time, the official SportsSync bracket shows. Earlier that evening van Reek and Fudge had won the women's doubles 9-11, 11-9, 11-1, so van Reek takes two titles. Top seed Camron, who World Pickleball Magazine says had won his first 12 matches of the week, lost all three of his finals: men's singles to Nguyễn Đắc Tiến 11-9, 11-9, men's doubles with Etienne Blaszkewycz to Quang Duong and Harsh Mehta 11-3, 11-1, and the mixed. Tiến also took men's doubles bronze with Phạm Hoài Anh, per WPM.",
-   "status": "confirmed",
-   "date": "2026-12-14",
-   "sources": [
-    {
-     "label": "SportsSync (official bracket): Pro mixed doubles",
-     "url": "https://www.sportssync.asia/tournament/390/matches/brackets?category=2828"
-    },
-    {
-     "label": "World Pickleball Magazine: Nguyễn Đắc Tiến beats top seed Camron, and Roos van Reek wins two titles in Ho Chi Minh City",
-     "url": "https://worldpickleballmagazine.com/app-asia-ho-chi-minh-city-open-2026-finals-tien-camron-van-reek/"
-    },
-    {
-     "label": "Bad Pickleball: Dương and Mehta win again as van Reek takes two doubles titles",
-     "url": "https://www.badpickleball.com/news/2026-12-13"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Twelve straight wins, then three lost finals in one day. Was it fatigue, or did Ho Chi Minh City just have Ronan Camron figured out?",
-   "tags": [
-    "APP",
-    "APP Asia",
-    "Vietnam",
-    "Results"
-   ]
-  },
-  {
-   "title": "PPA's Veolia Malibu Showcase starts today at Pepperdine: no top-10 player is in the pro draws, and only 12 of the 84 players entered have ever won a PPA title",
-   "summary": "The PPA Tour's last event of 2026, the Veolia Malibu Showcase at Pepperdine University, opens Monday, Dec. 14 with amateur and junior brackets; pro qualifying is Tuesday and the pro main draws run Wednesday, Dec. 16 to the finals on Sunday, Dec. 20 at 10 a.m. local, World Pickleball Magazine reports. Of the 84 players named in the five pro draws, only 12 have a PPA title, and Collin Johns owns 35 of the group's 62. Nobody from the PPA's top 10 is entered; the best-ranked man is CJ Klinger (No. 11) and the best-ranked woman Alix Truong (No. 18), per WPM. Pickleball.com's Jim Kloss picks top seed John Lucian Goins in men's singles, Klinger and Will Howells in men's doubles, and a Kiora Kunimoto vs. Judit Castillo women's singles final. PickleballTV coverage starts Thursday at 3 p.m. ET. Correction (Dec. 15): The PPA's order of play has pro qualifying on Monday, Dec. 14, and the pro round of 64 on Tuesday, Dec. 15, not Tuesday and Wednesday as first reported here; finals are still Sunday, Dec. 20.",
-   "status": "confirmed",
-   "date": "2026-12-14",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Malibu Showcase preview, only 12 of the 84 players in the draws have won a PPA title",
-     "url": "https://worldpickleballmagazine.com/ppa-veolia-malibu-showcase-2026-preview-first-time-champions/"
-    },
-    {
-     "label": "Pickleball.com: Veolia Malibu Showcase features wide open draws",
-     "url": "https://pickleball.com/news/veolia-malibu-showcase-features-wide-open-draws"
-    },
-    {
-     "label": "Pickleball.com: Draws released for the Veolia Malibu Showcase",
-     "url": "https://pickleball.com/news/draws-released-for-the-veolia-malibu-showcase"
-    },
-    {
-     "label": "PPA Tour: Veolia Malibu Showcase event page and order of play",
-     "url": "https://www.ppatour.com/events/2026/veolia-malibu-showcase/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "No Waters, no Johns brothers at the top, no top-10 players. Who wins their first PPA gold in Malibu this week?",
-   "tags": [
-    "PPA Tour",
-    "Malibu",
-    "Preview"
-   ]
-  },
-  {
-   "title": "Gear and rules: Tama Shimabukuro's first signature paddle, the $259 Luzz Inferno2 M3, ships today, and USA Pickleball and UPA-A now share a 2,100 RPM spin cap but not much else",
-   "summary": "Luzz's Inferno2 M3 Tama Shimabukuro Signature Edition, a 16mm round-shoulder elongated paddle with a new AERO-GREEN silicon carbide face, a 7.93 oz average weight and both USAP and UPA-A approval, starts shipping Monday, Dec. 14 at $259, The Dink reported; Luzz says the first batch is limited. Separately, World Pickleball Magazine notes that since Oct. 1 USA Pickleball has capped a newly certified paddle's spin at 2,100 RPM, the same figure UPA-A uses, but the two bodies differ on testing, how long approval lasts and whether the cap applies over a paddle's whole life. On Dec. 14, UPA-A's list had 297 paddle entries from 49 brands and USA Pickleball's 5,470, WPM counted. From Jan. 1, pros at PPA Europe events need a paddle on UPA-A's list; amateurs do not.",
-   "status": "confirmed",
-   "date": "2026-12-14",
-   "sources": [
-    {
-     "label": "The Dink: It's Tama Time, Luzz unveils Tama Shimabukuro's first signature paddle",
-     "url": "https://www.thedinkpickleball.com/tama-shimabukuro-luzz-signature-paddle/"
-    },
-    {
-     "label": "Luzz Pickleball: Tama Shimabukuro Inferno2 M3 (product page)",
-     "url": "https://luzzpickleball.com/products/luzz-tama-shimabukuro-inferno2-m3"
-    },
-    {
-     "label": "World Pickleball Magazine: Pickleball's two paddle rulebooks now share a spin cap. What happens after the lab still differs",
-     "url": "https://worldpickleballmagazine.com/usap-upa-a-paddle-rules-spin-cap-2100-rpm-europe-2027/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Would you pay $259 to play with Tama Shimabukuro's paddle, or does a 2,100 RPM cap make every paddle the same now?",
-   "tags": [
-    "Gear",
-    "Paddles",
-    "Rules",
-    "UPA-A"
-   ]
-  },
-  {
-   "title": "Around the world: Egberto Caldas wins six medals at Brazil's Copa do Brasil, Ignasi de Rueda takes both Madrid Master titles, two former table-tennis players win the VTV Cup's top prize, and India stages two rival nationals Dec. 18-20",
-   "summary": "At the Copa do Brasil in Rio, which ended Sunday, Dec. 13, Egberto Caldas won a medal in all six of his events, including the open pro men's singles (15-6, 15-6 over Artur Garcia) and all three 50+ pro titles, and Sofia Kelbert won the women's singles and, with Deborah Gebara, the women's doubles, World Pickleball Magazine reported. In Spain, Ignasi de Rueda won the Pickle Pro Tour's Madrid Master Final in men's singles and, with Pep Canyadell, men's doubles; Marina Alcaide won women's singles. In Hanoi, former international table-tennis players Nguyễn Đức Tuân and Lê Tiến Đạt won the VTV Cup's pro men's doubles 11-10, 5-11, 11-0 and VND 150 million. And WPM notes India's two federations hold rival national events on Dec. 18-20: the IPA Junior Nationals in Ahmedabad and AIPA's championship in Hyderabad.",
-   "status": "confirmed",
-   "date": "2026-12-14",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Egberto Caldas wins six medals in six events at the Copa do Brasil",
-     "url": "https://worldpickleballmagazine.com/copa-do-brasil-2026-results-egberto-caldas-kelbert/"
-    },
-    {
-     "label": "World Pickleball Magazine: Ignasi de Rueda wins Spain's triple crown twice over",
-     "url": "https://worldpickleballmagazine.com/madrid-master-final-2026-results-de-rueda-alcaide/"
-    },
-    {
-     "label": "Mundo Deportivo: Pickle Pro Tour completes its 2026 map of champions (Spanish)",
-     "url": "https://www.mundodeportivo.com/otros-deportes/20261213/1004262641/cervezas-victoria-pickle-pro-tour-completa-mapa-campeones-2026.html"
-    },
-    {
-     "label": "World Pickleball Magazine: Two table-tennis veterans take the VTV Cup's 150 million",
-     "url": "https://worldpickleballmagazine.com/vtv-cup-2026-finals-duc-tuan-tien-dat-prize-gap/"
-    },
-    {
-     "label": "Tuổi Trẻ: Nguyễn Đức Tuân at the VTV Cup 2026 (Vietnamese)",
-     "url": "https://tuoitre.vn/nguyen-duc-tuan-out-trinh-giai-pickleball-vtv-cup-2026-1002612132016079.htm"
-    },
-    {
-     "label": "World Pickleball Magazine: India has two national pickleball championships on the same three days",
-     "url": "https://worldpickleballmagazine.com/india-rival-pickleball-national-championships-ipa-aipa-18-20-december/"
-    },
-    {
-     "label": "Bad Pickleball: Dec. 13 daily court report",
-     "url": "https://www.badpickleball.com/news/2026-12-13"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "A 50+ player winning the open singles at a national cup. Would that happen in your region's open draw?",
-   "tags": [
-    "International",
-    "Brazil",
-    "Spain",
-    "Vietnam",
-    "India",
-    "Results"
-   ]
-  },
-  {
-   "title": "Clubs and courts: Columbia, Tenn. opens 12 new pickleball courts at Ridley Sports Complex, and Utah Tech's world collegiate champion Liam Duffin raises money for a covered court in Guatemala",
-   "summary": "The City of Columbia, Tennessee opened 12 new pickleball courts at Ridley Sports Complex, 6148 Trotwood Avenue, with a ribbon cutting on Dec. 7, the city said. The courts are open 6:30 a.m. to 8 p.m. on weekdays (from 5:30 a.m. on Tuesdays and Thursdays) and 8 a.m. to 8 p.m. on weekends, and can accommodate tournaments. In Utah, world collegiate champion Liam Duffin of Utah Tech University is working with the Orange Couch Foundation to raise $25,000 for a covered 50-by-80-foot pickleball court and community pavilion at a school in Patzicía, Guatemala, where he served a Latter-day Saint mission, The Salt Lake Tribune reported Dec. 13. Less than $5,000 had been raised, but construction has started, with completion hoped for by January.",
-   "status": "confirmed",
-   "date": "2026-12-14",
-   "sources": [
-    {
-     "label": "City of Columbia, Tenn.: Grand opening of pickleball courts at Ridley Sports Complex",
-     "url": "https://www.columbiatn.gov/m/newsflash/Home/Detail/387"
-    },
-    {
-     "label": "Maury County Source: Columbia opens 12 new pickleball courts at Ridley Sports Complex",
-     "url": "https://maurycountysource.com/columbia-opens-12-new-pickleball-courts-at-ridley-sports-complex/"
-    },
-    {
-     "label": "The Salt Lake Tribune: World champ from Utah brings pickleball to the place he served an LDS mission",
-     "url": "https://www.sltrib.com/religion/2026/12/10/world-champ-utah-brings-pickleball/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Twelve new courts with 5:30 a.m. sunrise hours. What time does your group get on court?",
-   "tags": [
-    "Courts",
-    "Tennessee",
-    "Community",
-    "College"
-   ]
-  },
-  {
-   "title": "Watch and vote: Pickleball.com Awards voting closes tonight at 6 p.m. CT, Emilia Schmidt and Tristan Dussault top APP Next Fort Lauderdale, APPTV posts Ho Chi Minh City day three, and PPA's 'Best of 2026' on CJ Klinger",
-   "summary": "Voting for the 2026 Pickleball.com Awards, 13 categories, closes Monday, Dec. 14 at 6 p.m. CT, Pickleball.com says. The APP Tour said Emilia Schmidt led the way at APP Next Fort Lauderdale, ahead of Averry Chew, Averee Beck, Abigail O'kelly and Brooke Revuelta, and that Tristan Dussault won it, followed by Jae Centonze, Jake Bower, Alec LeMacchio and Ben Slive. APPTV posted the full day-three stream (quarterfinals and semifinals) of the Novaland APP Asia Ho Chi Minh City Open, and the PPA Tour's #BestOf2026 series continued with CJ Klinger, the top-ranked man in this week's Malibu draws: \"Fast hands and big finishes.\" No new episodes from the podcast watchlist and no new MLP YouTube uploads since Sunday's run.",
-   "status": "confirmed",
-   "date": "2026-12-14",
-   "sources": [
-    {
-     "label": "Pickleball.com: Voting open for the 2026 Pickleball.com Awards",
-     "url": "https://pickleball.com/culture/voting-open-for-the-2026-pickleball-com-awards"
-    },
-    {
-     "label": "APP Tour on X: Emilia Schmidt led the way at APP Next Fort Lauderdale",
-     "url": "https://x.com/OfficialAPPTour/status/2132275346636501175"
-    },
-    {
-     "label": "APP Tour on X: Tristan Dussault wins APP Next Fort Lauderdale",
-     "url": "https://x.com/OfficialAPPTour/status/2132271346222596462"
-    },
-    {
-     "label": "APPTV (YouTube): Day 3, Novaland APP Ho Chi Minh City Open, quarterfinals and semifinals",
-     "url": "https://www.youtube.com/watch?v=_y7_fVhsLmk"
-    },
-    {
-     "label": "PPA Tour (YouTube): CJ Klinger in 2026",
-     "url": "https://www.youtube.com/shorts/WrXeW7qTPgY"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2132265444274765929"
-   ],
-   "social_angle": "Last call: awards voting closes at 6 p.m. CT. Who's your 2026 player of the year?",
-   "tags": [
-    "Watch",
-    "APP",
-    "PPA Tour",
-    "Awards"
    ]
   }
  ]
