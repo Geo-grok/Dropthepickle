@@ -12,6 +12,7 @@ import paddle_tuning_page
 import lob_serve_page
 import beat_banger_page
 import transition_zone_page
+import speed_up_page
 import dupr_improve_page
 import beginner_mistakes_page
 
@@ -76,6 +77,7 @@ GUIDES = [
     ("guides/how-to-serve-in-pickleball.html", "How to serve in pickleball"),
     ("guides/how-to-lob-in-pickleball.html", "How to lob in pickleball"),
     ("guides/lob-serve-pickleball.html", "Lob serve in pickleball"),
+    ("guides/pickleball-speed-up.html", "Pickleball speed up"),
     ("guides/how-to-smash-in-pickleball.html", "How to smash in pickleball"),
     ("guides/pickleball-erne.html", "What is an erne in pickleball"),
     ("guides/tennis-vs-pickleball.html", "Tennis vs pickleball"),
@@ -4038,6 +4040,9 @@ def make(page, e, fmt, PP, cur, ph):
     beat_banger_page.make_page(page, e, faq, sources, money_links, more)
     # ----- Transition zone (Dec 29, 2026) -----
     transition_zone_page.make_page(page, e, faq, sources, money_links, more)
+
+    # ----- Pickleball speed up (Dec 29, 2026) -----
+    speed_up_page.make_page(page, e, faq, sources, money_links, more)
 
     # ----- How to improve your DUPR rating (Dec 24, 2026) -----
     dupr_improve_page.make_page(page, e, faq, sources, money_links, more)
