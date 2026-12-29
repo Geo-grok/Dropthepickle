@@ -10,12 +10,14 @@ C = json.loads((ROOT / "config.json").read_text())
 # longer waits on a third-party CSS file. Each URL carries ?v=<content hash> so the Worker can cache it for a year.
 # Inter's variable axis is trimmed to wght 400-800 (the only weights fonts.css declares) by scripts/trim_fonts.py: same glyphs,
 # features and look, ~11KB less on the preloaded inter-latin file. Re-run it if the Inter files are ever replaced.
+# Page speed (2026-12-29): scripts/split_fonts.py splits Inter and Oswald latin into preloaded core files (common characters)
+# and remainder files loaded only for rarer characters. Original latin files remain published for cached stylesheets.
 FONT_DIR = ROOT / "assets" / "fonts"
 FONT_V = {f.name: hashlib.sha256(f.read_bytes()).hexdigest()[:10] for f in sorted(FONT_DIR.glob("*.woff2"))}
 def font_url(name): return f"/fonts/{name}?v={FONT_V[name]}"
 FONT_CSS = re.sub(r"url\(/fonts/([\w.-]+\.woff2)\)", lambda m: f"url({font_url(m.group(1))})", (FONT_DIR / "fonts.css").read_text())
 # Preload the two latin faces every page paints above the fold: Inter (body, home h1) and Oswald (h1-h3).
-FONT_PRELOAD = "".join(f'<link rel="preload" as="font" type="font/woff2" href="{font_url(n)}" crossorigin>' for n in ("inter-latin.woff2", "oswald-latin.woff2"))
+FONT_PRELOAD = "".join(f'<link rel="preload" as="font" type="font/woff2" href="{font_url(n)}" crossorigin>' for n in ("inter-latin-core.woff2", "oswald-latin-core.woff2"))
 
 def D(n):
     p = ROOT / "data" / n
