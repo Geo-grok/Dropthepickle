@@ -145,38 +145,8 @@
   "v": 3
  },
  "buzz.html": {
-  "hash": "b08d0ec9cc835b2199be7258a847a3b1958c8dc47c4098ab090862380f586cf5",
-  "updated": "2026-12-28",
-  "v": 3
- },
- "buzz/2026-12-14-app-asia-ho-chi-minh-city-open-roos.html": {
-  "hash": "91fb4ec38444813694a4c97c8e84f16b3828bbd1ee589216eb05ffeff1b134c5",
-  "updated": "2026-12-15",
-  "v": 3
- },
- "buzz/2026-12-14-around-world-egberto-caldas-wins-six-medals-brazils.html": {
-  "hash": "7aeda758ea0e86e5709b6d9ba425a8f0ddb89c20167865582fd85aca5962c976",
-  "updated": "2026-12-15",
-  "v": 3
- },
- "buzz/2026-12-14-clubs-courts-columbia-tenn-opens-12-new-pickleball.html": {
-  "hash": "d2aebfeb7bf23a0baec45a26324c1690f39ff3d25b096e75da76397f6d078131",
-  "updated": "2026-12-15",
-  "v": 3
- },
- "buzz/2026-12-14-gear-rules-tama-shimabukuros-first-signature-paddle-259.html": {
-  "hash": "6d89d87e4f7f76b48016e963cba0e646dc43b02bd5ea17cbb97bc35c3690b8cc",
-  "updated": "2026-12-15",
-  "v": 3
- },
- "buzz/2026-12-14-ppas-veolia-malibu-showcase-starts-today-pepperdine-no.html": {
-  "hash": "2b07bec6c6a4884c3cf65c2aed554d47bf37f0c14cf21682ff6947cb694378fb",
-  "updated": "2026-12-16",
-  "v": 3
- },
- "buzz/2026-12-14-watch-vote-pickleball-com-awards-voting-closes-tonight.html": {
-  "hash": "68687b791a803943d426ba472b9359e77311433f78b99e670d5ad55edf200322",
-  "updated": "2026-12-15",
+  "hash": "089e41e5facf417d7b45bf2ca4f82780b6f27e30aaa0ac7b009556c8f662b55d",
+  "updated": "2026-12-29",
   "v": 3
  },
  "buzz/2026-12-15-courts-clubs-oxford-miss-mayor-defends-7-6.html": {
@@ -494,9 +464,24 @@
   "updated": "2026-12-28",
   "v": 3
  },
+ "buzz/2026-12-29-ap-pickleball-surging-across-asia-beijing-clubs-hanoi.html": {
+  "hash": "351f90b4f68200ab89e9a6964af8db9fd3c95791fa47d02e93da763098a5af44",
+  "updated": "2026-12-29",
+  "v": 3
+ },
+ "buzz/2026-12-29-new-york-times-club-shakeout-story-santa-barbara.html": {
+  "hash": "359ff1e294f44adb9760fe446bf876b254aadbb6c8e109889fb480f1614c8f89",
+  "updated": "2026-12-29",
+  "v": 3
+ },
+ "buzz/2026-12-29-watch-carvana-pickleball-masters-two-weeks-out-mlps.html": {
+  "hash": "d5129191c1d55d15038422a0f88f1c5b41b8138525338c1ac344e0a291341cf8",
+  "updated": "2026-12-29",
+  "v": 3
+ },
  "buzz/archive.html": {
-  "hash": "b08d0ec9cc835b2199be7258a847a3b1958c8dc47c4098ab090862380f586cf5",
-  "updated": "2026-12-28",
+  "hash": "089e41e5facf417d7b45bf2ca4f82780b6f27e30aaa0ac7b009556c8f662b55d",
+  "updated": "2026-12-29",
   "v": 3
  },
  "community.html": {
@@ -1150,8 +1135,8 @@
   "v": 3
  },
  "events/newport-beach-open.html": {
-  "hash": "b71b65aaf659753a640906ab6c87790649400e08566f0827ce78b257b587b62d",
-  "updated": "2026-11-17",
+  "hash": "48efc1a25758891b584c29f76f544495b3886cdf94eac16972dc7273b4a3bc1f",
+  "updated": "2026-12-29",
   "v": 3
  },
  "events/opendoor-pickleball-world-championships.html": {
@@ -1445,13 +1430,13 @@
   "v": 3
  },
  "index.html": {
-  "hash": "243b0f3d8e3db7a186f6f2a2900c5e13bb449b40322e276bf258e7570085a199",
-  "updated": "2026-12-28",
+  "hash": "a554a220dcb76a001cc51d1a4379afdbfc4b91a157cec7362165711ad68b271f",
+  "updated": "2026-12-29",
   "v": 3
  },
  "news.html": {
-  "hash": "c8020c89f014b60b1e9a09ccd38d36aad3ec8e3d238b67ad8e86c09dcd28f2fb",
-  "updated": "2026-12-28",
+  "hash": "64f4e8ac55fd407cf75b09ff1e5c26377a9f6d0b6f7e0349dfe30b3c777f8eee",
+  "updated": "2026-12-29",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
@@ -1710,8 +1695,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "f9124bfd24b5e969f859e97fe75d95a58852f45a6aab7734e3e994b1de523402",
-  "updated": "2026-12-28",
+  "hash": "719d85f725d52aed466881b10a8b69baadfbd8245c7f2dfde025deb6ae6055d0",
+  "updated": "2026-12-29",
   "v": 3
  },
  "science.html": {
@@ -1725,8 +1710,8 @@
   "v": 3
  },
  "tournaments.html": {
-  "hash": "74d039c7c916215f8d7d54b6881ccfe04874cd421f0491a0638045b764ba6262",
-  "updated": "2026-12-23",
+  "hash": "2015dfbaf6c4dab1796df5f064ce90afb29e319521145714f46e4d120c0dc807",
+  "updated": "2026-12-29",
   "v": 3
  },
  "vs-crbn-crbn1-trufoam-barrage-vs-crbn-crbn1-trufoam-genesis.html": {

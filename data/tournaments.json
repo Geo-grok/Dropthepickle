@@ -39,8 +39,8 @@
   {
    "source": "Carvana PPA Tour",
    "name": "Newport Beach Open",
-   "link": "https://www.ppatour.com/events/2027/newport-beach-open-2027-03-02/",
-   "start": "2027-03-02",
+   "link": "https://www.ppatour.com/events/2027/newport-beach-open/",
+   "start": "2027-03-01",
    "end": "2027-03-07",
    "location": "Tennis Club at Newport Beach, 11 Clubhouse Dr, Newport Beach, CA 92660",
    "tickets": "https://www.tixr.com/groups/ppa/events/ppa-newport-beach-211406"
@@ -103,5 +103,5 @@
  "sources": {
   "Carvana PPA Tour": "ok (11)"
  },
- "updated": "2026-12-28T21:25"
+ "updated": "2026-12-29T18:40"
 }

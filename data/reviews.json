@@ -25,22 +25,6 @@
    "date": "2026-12-27"
   },
   {
-   "channel": "The Kitchen Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
-   "title": "Friday Aura Pro Tour vs RPM Jade | A Surprisingly Close Matchup",
-   "link": "https://www.youtube.com/watch?v=GJAYTyekbOc",
-   "video_id": "GJAYTyekbOc",
-   "date": "2026-12-24"
-  },
-  {
-   "channel": "Matthew K Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "A BUDGET Diesel?! | Plus, Skyball, Pickle Poppers, J2CR M105 & More!",
-   "link": "https://www.youtube.com/watch?v=X1jnuq72ZlQ",
-   "video_id": "X1jnuq72ZlQ",
-   "date": "2026-12-24"
-  },
-  {
    "channel": "Tickle My Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC5Txk5Su1Qv1AUVaXJ5FbzA",
    "title": "Top 5 Pickleball Paddles of 2026 (What’s Actually In My 2027 Bag)",
@@ -479,6 +463,22 @@
    "link": "https://www.youtube.com/watch?v=EWnpEpvN5bM",
    "video_id": "EWnpEpvN5bM",
    "date": "2026-11-17"
+  },
+  {
+   "channel": "Pickleball Playbook Paddles",
+   "channel_url": "https://www.youtube.com/channel/UCikz-D2j4_jMVYZrQuPin6A",
+   "title": "Gherkin Draco OP Review & Drilling Test",
+   "link": "https://www.youtube.com/watch?v=treEKDQIffs",
+   "video_id": "treEKDQIffs",
+   "date": "2026-11-16"
+  },
+  {
+   "channel": "Pickleball Playbook Paddles",
+   "channel_url": "https://www.youtube.com/channel/UCikz-D2j4_jMVYZrQuPin6A",
+   "title": "B&B Loco 2 vs 11six24 Ultré Power 2 Paddle Review",
+   "link": "https://www.youtube.com/watch?v=CMj60TWz6cw",
+   "video_id": "CMj60TWz6cw",
+   "date": "2026-11-12"
   }
  ],
  "all_items": [
@@ -505,22 +505,6 @@
    "link": "https://www.youtube.com/watch?v=2lMPy-nAWD0",
    "video_id": "2lMPy-nAWD0",
    "date": "2026-12-27"
-  },
-  {
-   "channel": "The Kitchen Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
-   "title": "Friday Aura Pro Tour vs RPM Jade | A Surprisingly Close Matchup",
-   "link": "https://www.youtube.com/watch?v=GJAYTyekbOc",
-   "video_id": "GJAYTyekbOc",
-   "date": "2026-12-24"
-  },
-  {
-   "channel": "Matthew K Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
-   "title": "A BUDGET Diesel?! | Plus, Skyball, Pickle Poppers, J2CR M105 & More!",
-   "link": "https://www.youtube.com/watch?v=X1jnuq72ZlQ",
-   "video_id": "X1jnuq72ZlQ",
-   "date": "2026-12-24"
   },
   {
    "channel": "Tickle My Pickleball",
@@ -1307,14 +1291,6 @@
    "date": "2026-10-09"
   },
   {
-   "channel": "Tickle My Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC5Txk5Su1Qv1AUVaXJ5FbzA",
-   "title": "Bread & Butter Loco 2 First Look: Is the Upgrade Worth It?",
-   "link": "https://www.youtube.com/watch?v=Oh_oorKPThk",
-   "video_id": "Oh_oorKPThk",
-   "date": "2026-10-08"
-  },
-  {
    "channel": "Pickleball Blast",
    "channel_url": "https://www.youtube.com/channel/UCsPTdgkeMp68IyHd5gMFDfg",
    "title": "I Ranked EVERY Six Zero Pickleball Paddle… Here’s My Tier List",
@@ -1593,7 +1569,7 @@
   "Pickleball Effect": "ok (9)",
   "Zane Navratil Pickleball": "ok (0)",
   "ThatPickleballGuy": "ok (1)",
-  "The Kitchen Pickleball": "ok (1)",
+  "The Kitchen Pickleball": "ok (0)",
   "Enhance Pickleball": "ok (3)",
   "PickleballPlaybook - Austin Hardy": "ok (12)",
   "Pickleball Kitchen": "ok (0)",
@@ -1603,8 +1579,8 @@
   "Rackets & Runners - Pickleball": "ok (14)",
   "Pickleball Pursuit": "ok (7)",
   "All Drive No Drop Pickleball": "ok (8)",
-  "Matthew K Pickleball": "ok (1)",
-  "Tickle My Pickleball": "ok (10)",
+  "Matthew K Pickleball": "ok (0)",
+  "Tickle My Pickleball": "ok (9)",
   "PickleBaller": "ok (8)",
   "Farmer Lanky Pickleball": "ok (12)",
   "Pickleball Playbook Paddles": "ok (10)",
@@ -1612,5 +1588,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (9)"
  },
- "updated": "2026-12-28T21:25"
+ "updated": "2026-12-29T18:40"
 }
