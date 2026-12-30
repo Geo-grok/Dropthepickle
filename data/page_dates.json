@@ -145,38 +145,8 @@
   "v": 3
  },
  "buzz.html": {
-  "hash": "089e41e5facf417d7b45bf2ca4f82780b6f27e30aaa0ac7b009556c8f662b55d",
-  "updated": "2026-12-29",
-  "v": 3
- },
- "buzz/2026-12-15-courts-clubs-oxford-miss-mayor-defends-7-6.html": {
-  "hash": "b655df57bb0c6e4f6bde1dc9535b5b3cecc465d1b0ebb773d1ff3e87478fae3c",
-  "updated": "2026-12-16",
-  "v": 3
- },
- "buzz/2026-12-15-india-announces-its-first-national-inter-school-pickleball.html": {
-  "hash": "fa6f1e8f80533776deca095fe1367401150ea7858391726393415714ff4d517e",
-  "updated": "2026-12-16",
-  "v": 3
- },
- "buzz/2026-12-15-pickleball-money-two-ways-hyperspace-ventures-puts-4.html": {
-  "hash": "28b496eeda3923b07684acc9ba45b3ed53309033708e26c5e6ae3160e37cdc93",
-  "updated": "2026-12-16",
-  "v": 3
- },
- "buzz/2026-12-15-ppa-veolia-malibu-showcase-pro-round-64-starts.html": {
-  "hash": "65ef56204799e3160ced136bc63a816993a8744159d061033e774c6535d17cb7",
-  "updated": "2026-12-16",
-  "v": 3
- },
- "buzz/2026-12-15-ppa-world-rankings-dec-14-sahra-dennehy-gains.html": {
-  "hash": "d6a8f300753e3281b717a3c0b9f2a765d51858ca06db08ef908c7ef085cf7e00",
-  "updated": "2026-12-16",
-  "v": 3
- },
- "buzz/2026-12-15-pro-talk-jack-sock-says-jannik-sinner-would.html": {
-  "hash": "129879a7bab0d8a95c1032fae77e0abb3056076029b7a157fec07aa78f7027c5",
-  "updated": "2026-12-16",
+  "hash": "82858a0aaeadb1a6b530249ca2a00ddb421c7c0deb347bf5a6c7925ce1152657",
+  "updated": "2026-12-30",
   "v": 3
  },
  "buzz/2026-12-16-anz-will-present-ao-pickleball-slam-2027-australian.html": {
@@ -479,9 +449,34 @@
   "updated": "2026-12-29",
   "v": 3
  },
+ "buzz/2026-12-30-2026-pickleball-com-awards-ben-johns-edges-jw.html": {
+  "hash": "acc6889b739c32ff27993d6e76a06826be199087f4dd7bfb14aaa02303eb5736",
+  "updated": "2026-12-30",
+  "v": 3
+ },
+ "buzz/2026-12-30-draymond-green-says-he-lebron-james-got-into.html": {
+  "hash": "13fb372afad6df6b6b7bf63880cbc52e82933fc80e3ce917b1ef722a39fb97f8",
+  "updated": "2026-12-30",
+  "v": 3
+ },
+ "buzz/2026-12-30-new-indoor-clubs-mountain-view-calif-pairs-six.html": {
+  "hash": "f2441c36140b9b83b8a2bbe08dd504099550630c6e492a2f858ec2f77bc75fcf",
+  "updated": "2026-12-30",
+  "v": 3
+ },
+ "buzz/2026-12-30-usa-pickleballs-2026-year-review-membership-nears-145.html": {
+  "hash": "f5a143a9614e94015336ed1e5d8e89917418101b2b8f6f786fc553e65c39442e",
+  "updated": "2026-12-30",
+  "v": 3
+ },
+ "buzz/2026-12-30-watch-ppa-counts-down-collin-johns-top-10.html": {
+  "hash": "13a0f569eb825f13d1d53daa6e97e586836a00fb338a42e4011501ccbfbfc764",
+  "updated": "2026-12-30",
+  "v": 3
+ },
  "buzz/archive.html": {
-  "hash": "089e41e5facf417d7b45bf2ca4f82780b6f27e30aaa0ac7b009556c8f662b55d",
-  "updated": "2026-12-29",
+  "hash": "82858a0aaeadb1a6b530249ca2a00ddb421c7c0deb347bf5a6c7925ce1152657",
+  "updated": "2026-12-30",
   "v": 3
  },
  "community.html": {
@@ -1430,13 +1425,13 @@
   "v": 3
  },
  "index.html": {
-  "hash": "a554a220dcb76a001cc51d1a4379afdbfc4b91a157cec7362165711ad68b271f",
-  "updated": "2026-12-29",
+  "hash": "be831f7b2af7fdc678c2da3b7ba37e02ed3bd9d3619c669d573a8d796ade655c",
+  "updated": "2026-12-30",
   "v": 3
  },
  "news.html": {
-  "hash": "64f4e8ac55fd407cf75b09ff1e5c26377a9f6d0b6f7e0349dfe30b3c777f8eee",
-  "updated": "2026-12-29",
+  "hash": "00f99c68db948915d0f40897f21c1961d4a2d9e19428f07f45da18137bfe25df",
+  "updated": "2026-12-30",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
@@ -1665,8 +1660,8 @@
   "v": 3
  },
  "podcasts.html": {
-  "hash": "eb79f3afe8741a0c7b2dea0322d9766c3bd85f4063274ed37134e3fad22f907f",
-  "updated": "2026-12-26",
+  "hash": "d1decbf354e0c29a15f2dc825ab790e3566d2613c94166df7d26e6f545d6c619",
+  "updated": "2026-12-30",
   "v": 3
  },
  "price-index.html": {
@@ -1695,8 +1690,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "719d85f725d52aed466881b10a8b69baadfbd8245c7f2dfde025deb6ae6055d0",
-  "updated": "2026-12-29",
+  "hash": "da077455a56d18b0aae05f5100711a6df2ecb5a768a7e7575b5def1f90bd7f9b",
+  "updated": "2026-12-30",
   "v": 3
  },
  "science.html": {

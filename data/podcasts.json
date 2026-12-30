@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "show": "PicklePod (The Dink)",
+   "title": "What Pickleball's Biggest Names Told Us in 2026 | PicklePod's Best Moments",
+   "link": "https://podcasts.apple.com/us/podcast/picklepod/id1584931417",
+   "date": "2026-12-29"
+  },
+  {
    "show": "Everything But The Kitchen Dink",
    "title": "Episode 155: Ball, Bounce, Hit",
    "link": "https://podcasters.spotify.com/pod/show/ebtkd/episodes/Episode-155-Ball--Bounce--Hit-e3v14ks",
@@ -53,12 +59,6 @@
    "title": "Jack Sock: The Real Story Behind Why a Wimbledon Champion Left Tennis for Pickleball | S5 E10",
    "link": "https://podcasters.spotify.com/pod/show/pickleballers",
    "date": "2026-12-10"
-  },
-  {
-   "show": "PicklePod (The Dink)",
-   "title": "Why Ben Johns Should Start His Own Paddle Company",
-   "link": "https://podcasts.apple.com/us/podcast/picklepod/id1584931417",
-   "date": "2026-12-08"
   },
   {
    "show": "Cracked Paddles Podcast",
@@ -346,5 +346,5 @@
   "Balls Deep Pickleball Podcast": "failed: 404 Client Error: Not Found for url: https://feed.podbean.com/ballsdeeppb/feed.xml",
   "The Drop (Anna Bright & Dylan Frazier)": "ok (3)"
  },
- "updated": "2026-12-29T18:40"
+ "updated": "2026-12-30T23:21"
 }
