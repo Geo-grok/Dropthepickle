@@ -348,6 +348,33 @@ CSS += """
 .tbl.pin caption{position:sticky;left:0;width:100cqi;box-sizing:border-box;text-align:left;padding:.45rem .9rem;white-space:normal}
 }
 """
+# Mobile UX (2026-12-30), phones only (<=720px): the /paddles database table was 810px wide in a 338px box at 375px,
+# hiding every price and store link behind a sideways scroll. Each paddle is now a card: name, price and store link first,
+# then the specs. Text stays at least 16px and links at least 48px tall; desktop is unchanged.
+CSS += """
+@media(max-width:720px){
+.pdb,.pdb tbody{display:block;width:100%}
+.pdb tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.35rem .75rem;padding:.55rem .8rem .7rem;border-bottom:1px solid var(--line)}
+.pdb tr:first-child{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.pdb tr:last-child{border-bottom:0}
+.pdb td{display:block;min-width:0;padding:0;border:0;font-size:16px;line-height:1.35;overflow-wrap:break-word}
+.pdb td:first-child{grid-column:1/-1;order:0}
+.pdb td:nth-child(5){grid-column:1;order:1;align-self:center}
+.pdb td:nth-child(6){grid-column:2;order:2}
+.pdb td:nth-child(2){grid-column:1/-1;order:3;margin-top:.2rem}
+.pdb td:nth-child(3),.pdb td:nth-child(4){order:4}
+.pdb td:nth-child(4){border-left:1px solid var(--line);padding-left:.75rem}
+.pdb td[data-label]::before{content:attr(data-label) ": ";color:var(--mut);font-weight:600}
+main .pdb td:first-child>a{display:inline-flex;flex-wrap:wrap;vertical-align:middle;max-width:100%;min-height:48px;min-width:48px;font-size:18px;line-height:1.3;color:var(--navy);font-weight:700;padding:.2rem 0;gap:0 .3em}
+main .pdb td:first-child>a br{display:none}
+.pdb td:first-child .tag{margin:.15rem .15rem .15rem 0}
+.pdb td:nth-child(5)::before{display:block}
+.pdb td:nth-child(5)>b{font-size:20px;font-weight:800;color:var(--navy)}
+.pdb td:nth-child(6){align-self:stretch;display:grid;align-content:center;gap:.4rem}
+.pdb td:nth-child(6)::before{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+main .pdb td:nth-child(6)>a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;min-width:48px;padding:.35rem .4rem;border-radius:10px;background:var(--navy);color:var(--neon);font-weight:700;text-decoration:none}
+}
+"""
 # Mobile UX pass (2026-11-04): phone-only (<=720px). Event-week strip text was 14-15px and cut off with "..." on 320-390px phones
 # (incl. the Volair code discount at 320px); now 16px and wraps instead. Thumb-size (44px) hit areas for the brand-page Shop link,
 # code chips, breadcrumbs and Buzz "watch" links. Sizes only grow; no copy, price or link changes.
