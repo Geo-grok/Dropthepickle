@@ -10,6 +10,7 @@ import etiquette_page
 import injuries_page
 import paddle_tuning_page
 import lob_serve_page
+import beat_banger_page
 import dupr_improve_page
 import beginner_mistakes_page
 
@@ -68,6 +69,7 @@ GUIDES = [
     ("guides/pickleball-doubles-strategy.html", "Pickleball doubles strategy"),
     ("guides/singles-pickleball-strategy.html", "Singles pickleball strategy"),
     ("guides/pickleball-reset.html", "Pickleball reset shot"),
+    ("guides/how-to-beat-a-banger.html", "How to beat a banger"),
     ("guides/pickleball-return-of-serve.html", "Pickleball return of serve"),
     ("guides/how-to-serve-in-pickleball.html", "How to serve in pickleball"),
     ("guides/how-to-lob-in-pickleball.html", "How to lob in pickleball"),
@@ -1376,7 +1378,7 @@ def make(page, e, fmt, PP, cur, ph):
 <p>Take a basket of balls and serve from one side until it's empty, focusing on consistency and placement. Collect the balls and repeat from the other side. This is the one you can do alone. Need a refresher on where a legal serve has to land? See the <a href="pickleball-rules-for-beginners.html">rules for beginners</a>, or our guide on <a href="how-to-serve-in-pickleball.html">how to serve in pickleball</a> for technique and where to aim.</p>
 <h2>Five 2-person drills from PlayPickleball</h2>
 <h3>5. Dink Dink Bang</h3>
-<p>Both players at the kitchen line. Hit three dinks, then the fourth shot is a speed-up and the fifth is a reset, then go back to dinking. The pattern is "dink, dink, dink, bang, reset," and PlayPickleball says it covers almost every kitchen-line shot. For the soft block after the bang, see <a href="pickleball-reset.html">how to hit a reset</a>.</p>
+<p>Both players at the kitchen line. Hit three dinks, then the fourth shot is a speed-up and the fifth is a reset, then go back to dinking. The pattern is "dink, dink, dink, bang, reset," and PlayPickleball says it covers almost every kitchen-line shot. For the soft block after the bang, see <a href="pickleball-reset.html">how to hit a reset</a>. Facing hard hitters in games? See <a href="how-to-beat-a-banger.html">how to beat a banger</a>.</p>
 <h3>6. Fast Hands</h3>
 <p>Volley back and forth from the kitchen line, aiming at each other's hips. Both players then step one step into the kitchen and keep volleying, adding a step at a time until someone faults. It's a drill, not a game: in a real point, you can't volley while you're touching the kitchen. PlayPickleball says the ball seems much slower once you're back at the line.</p>
 <h3>7. Slinky</h3>
@@ -4030,6 +4032,8 @@ def make(page, e, fmt, PP, cur, ph):
     paddle_tuning_page.make_page(page, e, faq, sources, money_links, more)
     # ----- Lob serve (Dec 28, 2026) -----
     lob_serve_page.make_page(page, e, faq, sources, money_links, more)
+    # ----- How to beat a banger (Dec 30, 2026) -----
+    beat_banger_page.make_page(page, e, faq, sources, money_links, more)
 
     # ----- How to improve your DUPR rating (Dec 24, 2026) -----
     dupr_improve_page.make_page(page, e, faq, sources, money_links, more)
