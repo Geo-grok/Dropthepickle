@@ -1,11 +1,149 @@
 {
- "updated": "2026-12-29T06:00-06:00",
- "date": "2026-12-29",
- "source_file": "dtp-newsroom/buzz-2026-12-29.json",
+ "updated": "2026-12-30T06:00-06:00",
+ "date": "2026-12-30",
+ "source_file": "dtp-newsroom/buzz-2026-12-30.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Collin Johns Retires",
  "seo_desc": "Collin Johns' retirement, USA Pickleball's 2027 rulebook, PPA Malibu's champions, the 2027 MLP schedule, CPX Hyper+ 2's approval, and The Picklr's bankruptcy plan, all sourced.",
  "items": [
+  {
+   "title": "2026 Pickleball.com Awards: Ben Johns edges JW Johnson for men's player of the year, Anna Leigh Waters takes the women's award, and Tama Shimabukuro is breakout player",
+   "summary": "Pickleball.com announced the winners of its 2026 awards on Dec. 29 after fans voted across 13 categories. Ben Johns won men's player of the year by half a percentage point, 37.4% to JW Johnson's 36.9%, while Anna Leigh Waters won women's player of the year with 66.8%, ahead of Anna Bright (16.9%). Waters also won women's singles player of the year and fan favorite, and she and Bright were voted doubles partnership of the year; Chris Haworth was men's singles player of the year. Tama Shimabukuro won breakout player of the year with 50.7%, and his partnership with JW Johnson was named funnest new doubles pairing. Fans chose the World Championships men's doubles final, in which Johnson and Shimabukuro came back from two games down to beat Christian Alshon and Andrei Daescu, as match of the year; The Kitchen featured the same match in its own Dec. 29 look back at the season. Upset of the year went to Anna Bright and Hayden Patriquin's mixed doubles win over Waters and Ben Johns at the Mesa Cup. Anna Bright was voted biggest personality. Among the editors' choice awards, Grayson Goldin winning his first PPA title in Shenzhen six months after suffering multiple strokes was comeback of the year, and Anna Leigh Waters reaching 200 career PPA titles in Chicago was milestone of the year.",
+   "status": "confirmed",
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "label": "Pickleball.com: Winners announced for the 2026 Pickleball.com Awards",
+     "url": "https://pickleball.com/news/winners-announced-for-the-2026-pickleball-com-awards"
+    },
+    {
+     "label": "The Kitchen: Best PPA Tour matches of 2026",
+     "url": "https://thekitchenpickle.com/blogs/news/best-ppa-tour-matches-2026/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Ben Johns beat JW Johnson by half a point for men's player of the year. Who would you have picked?",
+   "tags": [
+    "PPA",
+    "Awards",
+    "Players",
+    "2026"
+   ]
+  },
+  {
+   "title": "USA Pickleball's 2026 year in review: membership nears 145,000, up more than 38%, and its charitable arm has reached 1.11 million people since 2024",
+   "summary": "USA Pickleball published its 2026 year in review on Dec. 29. The national governing body said it reached nearly 145,000 members, more than 38% growth from 104,828 in 2025. USA Pickleball Serves, its charitable arm, has impacted 1,110,700 individuals, including 406,025 youth, since it was established in April 2024, and has supplied 25,685 paddles and 29,185 pickleballs. The organization announced a strategic partnership with JOOLA that includes a commitment of up to $150,000 in equipment annually for USA Pickleball Serves. Its Play It Forward grants gave two $25,000 awards, to Pickleball Iowa County and the city of Hillsboro, Kansas, for nine planned outdoor courts. Nearly 2,500 athletes and about 10,000 spectators attended the 2026 Oceanview USA Pickleball National Championships in San Diego from Oct. 31 to Nov. 8, where 11 tennis courts were turned into 30 pickleball courts.",
+   "status": "confirmed",
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "label": "USA Pickleball: 2026 USA Pickleball Year in Review: Serving the Sport. Strengthening Its Future.",
+     "url": "https://usapickleball.org/usap-news/2026-usa-pickleball-year-in-review-serving-the-sport-strengthening-its-future/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "USA Pickleball says its membership grew more than 38% in 2026. Did you start playing this year, or have you been at it for a while?",
+   "tags": [
+    "USA Pickleball",
+    "Growth",
+    "Community",
+    "Youth"
+   ]
+  },
+  {
+   "title": "Draymond Green says he and LeBron James got into Major League Pickleball early, made a little money and got out",
+   "summary": "Basketball Network reported on Dec. 29 that Draymond Green discussed his Major League Pickleball investment on Kyle Kuzma's 'Read the Room' podcast. In 2022, Green joined an ownership group led by LeBron James' LRMR Ventures and including Kevin Love, among others, that bought one of the franchises that later became the New York Hustlers. Green said accessibility was a reason they invested: pickleball is about 'the number of people that can play this sport.' He added, 'we didn't stay in it very long. Actually made a little money and got out.' Basketball Network said it is unclear when the exit happened or whether Green was speaking only about himself.",
+   "status": "confirmed",
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "label": "Basketball Network: \"I made money and got out\" - Draymond Green shares how he and LeBron James invested in pickleball",
+     "url": "https://www.basketballnetwork.net/off-the-court/draymond-green-shares-how-he-and-lebron-james-invested-in-pickleball"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Do you think pro athletes still see pickleball as a good investment going into 2027?",
+   "tags": [
+    "MLP",
+    "Business",
+    "Celebrities",
+    "Investment"
+   ]
+  },
+  {
+   "title": "New indoor clubs: Mountain View, Calif. pairs six pickleball courts with cricket lanes, and Ace Pickleball Club plans its first Washington location in a former Big Lots",
+   "summary": "KTVU reported on Dec. 29 that Indoor Cricket & Pickleball in Mountain View, Calif., which co-founder Hemant Buch called the first cricket-pickleball center in the state, will hold its grand opening on Jan. 3, 2027. Three Silicon Valley families run the 30,000-square-foot center at 2460 E. Charleston Road, which soft-launched in April and has six standard-size pickleball courts and four cricket lanes. KTVU said there are at least three other combination cricket-pickleball centers in the U.S., in Lewisville, Texas; Piscataway, N.J.; and Hillsboro, Ore. The owners hope to add other activities, such as indoor golf and table tennis. The same day, the Kent Reporter reported that Ace Pickleball Club Renton will open in a former Big Lots building at 14215 SE Petrovitsky Road in Fairwood, Wash. Owner Chris Brestle said the club is waiting for county permits and that the build-out would take four months after that, with a grand opening expected in spring 2027.",
+   "status": "confirmed",
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "label": "KTVU: California's 1st cricket-pickleball center opens in Mountain View",
+     "url": "https://www.ktvu.com/news/californias-1st-cricket-pickleball-combo-center-opens-mountain-view"
+    },
+    {
+     "label": "Kent Reporter: Ace Pickleball Club taking over Fairwood Big Lots building",
+     "url": "https://www.kentreporter.com/2026/12/29/ace-pickleball-club-taking-over-fairwood-big-lots-building/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Would you rather play at a club that does only pickleball, or one that combines it with other sports?",
+   "tags": [
+    "Clubs",
+    "Courts",
+    "California",
+    "Washington"
+   ]
+  },
+  {
+   "title": "Watch: The PPA counts down Collin Johns' top 10 men's doubles points, MLP's 2026 Rewind hits No. 4 with Pablo Tellez, and #BestOf2026 adds Eric Oncins, Anna Bright and Gabriel Tardio",
+   "summary": "The PPA Tour posted a countdown of Collin Johns' ten best men's doubles points on Dec. 29, including 'the scorpion in Singapore.' Major League Pickleball's #MLP2026Rewind reached No. 4 with Pablo Tellez's highlights for the California Black Bears. The PPA's #BestOf2026 series added Eric Oncins at the kitchen line, Anna Bright and Gabriel Tardio, and the tour continued to share clips from the Veolia Malibu Showcase finals. The Kitchen also published its favorite PPA Tour matches of 2026.",
+   "status": "confirmed",
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "label": "PPA Tour on X: Collin Johns' Top 10 points",
+     "url": "https://x.com/PPAtour/status/2138057349713756244"
+    },
+    {
+     "label": "PPA Tour on YouTube: Collin Johns’ Top 10 Pickleball Points | PPA Tour Men’s Doubles",
+     "url": "https://www.youtube.com/watch?v=pIeu29y5LBw"
+    },
+    {
+     "label": "Major League Pickleball on X: #MLP2026Rewind No. 4, Pablo Tellez",
+     "url": "https://x.com/MajorLeaguePB/status/2137930391507931177"
+    },
+    {
+     "label": "PPA Tour on X: Eric Oncins in 2026 (#BestOf2026)",
+     "url": "https://x.com/PPAtour/status/2137943508052820107"
+    },
+    {
+     "label": "PPA Tour on X: Anna Bright in 2026 (#BestOf2026)",
+     "url": "https://x.com/PPAtour/status/2138003324469121441"
+    },
+    {
+     "label": "PPA Tour on X: Gabriel Tardio in 2026 (#BestOf2026)",
+     "url": "https://x.com/PPAtour/status/2138063513268437141"
+    },
+    {
+     "label": "PPA Tour on X: Alex Emery finishes an exchange in Malibu",
+     "url": "https://x.com/PPAtour/status/2138100261994598717"
+    },
+    {
+     "label": "The Kitchen: Best PPA Tour matches of 2026",
+     "url": "https://thekitchenpickle.com/blogs/news/best-ppa-tour-matches-2026/"
+    }
+   ],
+   "embeds": [
+    "https://x.com/PPAtour/status/2138057349713756244"
+   ],
+   "social_angle": "Which Collin Johns point would you put at No. 1?",
+   "tags": [
+    "Watch",
+    "PPA",
+    "MLP",
+    "Collin Johns"
+   ]
+  },
   {
    "title": "The New York Times' club shakeout story: a Santa Barbara-area couple quits its Picklr franchise, Pickleball Kingdom and PickleRage close clubs, and Agassi's Let's Play plans its first club for early 2027",
    "summary": "The New York Times story asking 'Do we really need all those pickleball courts?' (Jane Margolies), republished by Boston.com on Dec. 28, opens with Ted and Trish Guggenheim, who opened a seven-court Picklr franchise in a former Bed Bath & Beyond outside Santa Barbara, Calif., in May. Members said the fee was too high in a mild climate with free public courts, and four months after opening the couple exited the franchise agreement, renamed the club (the Grove Pickleball) and lowered prices. Things have improved, they said, but they are in talks with a potential buyer. 'Would I do it again? Definitely not,' Ted Guggenheim said. The Times reports that four other Picklr franchises have closed or been folded into nearby locations, according to Store Closure Watch; that Pickleball Kingdom, the second-largest U.S. chain with 32 clubs per its website, has closed locations in Texas and Florida; and that PickleRage is down to nine open clubs after closing one in New Jersey and one in Alabama this year. It cites SFIA figures showing padel participation up 14.5% in the first half of 2026 versus 1.3% for pickleball. CBRE's Alex Sagues called it 'a market correction,' adding, 'I don't think it's a permanent decline.' A group led by an investor and franchisee has committed more than $4 million to sponsor the Picklr's reorganization. Agassi Sports Entertainment's new pickleball and padel venture, Let's Play, is led by former Picklr president Jonathan Fornaci; co-founder and CEO Ron Boreta said it has fielded a 'fire hose' of inquiries from operators who want out and expects its first club, a repurposed pickleball facility in California, to open in the first quarter of 2027. The Dink's David Selig responded on Dec. 28 that the Times 'found a real estate problem, not a pickleball problem,' estimating by rough math that pickleball still added about 316,000 players to padel's 160,000. Sports Business Journal also summarized the Times story on Dec. 28.",
@@ -1705,192 +1843,6 @@
     "Schedule",
     "Watch",
     "PPA"
-   ]
-  },
-  {
-   "title": "PPA Veolia Malibu Showcase: the pro round of 64 starts today, but 17 of the 20 top-four seeds, including Judit Castillo, Kiora Kunimoto and John Lucian Goins, have byes until Thursday",
-   "summary": "Pro qualifying at the Veolia Malibu Showcase was Monday, Dec. 14, and the pro round of 64 starts today at 9 a.m. local at Pepperdine's Ralphs-Straus Tennis Center, the PPA's order of play shows, followed by the round of 32 Wednesday, round of 16 Thursday, quarterfinals Friday and finals Sunday, Dec. 20. Today's 30 matches are in women's singles (4), men's singles (12) and mixed (14), and 17 of the 20 top-four seeds start Thursday, World Pickleball Magazine counts; Castillo, Kunimoto and Goins have byes in all three of their draws. Monday's qualifying had upsets: Vasyl Yazadzhiev beat third seed Daniel Miron 11-8, 8-11, 11-6, per WPM. The PPA says Dec. 15-16 matches are on the PickleballTV app only, with Championship Sunday at 10 a.m. PT (1 p.m. ET).",
-   "status": "confirmed",
-   "date": "2026-12-15",
-   "sources": [
-    {
-     "label": "PPA Tour: Veolia Malibu Showcase event page and order of play",
-     "url": "https://www.ppatour.com/events/2026/veolia-malibu-showcase/"
-    },
-    {
-     "label": "World Pickleball Magazine: Malibu day one, 17 of the 20 top-four seeds do not play until Thursday",
-     "url": "https://worldpickleballmagazine.com/ppa-veolia-malibu-showcase-day-one-top-seeds-qualifiers/"
-    },
-    {
-     "label": "PPA Tour on X: Updated Malibu broadcast schedule",
-     "url": "https://x.com/PPAtour/status/2132533162865475751"
-    },
-    {
-     "label": "PPA Tour on YouTube: Draws are SET for the Veolia Malibu Showcase (Draw Reveal Show)",
-     "url": "https://www.youtube.com/watch?v=EAq4Gq_M5TY"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2132533299591680174"
-   ],
-   "social_angle": "The favorites sit until Thursday while qualifiers could play 17 matches in six days. Who would you rather be in Malibu: rested or match-sharp?",
-   "tags": [
-    "PPA",
-    "Malibu",
-    "Draws",
-    "Schedule"
-   ]
-  },
-  {
-   "title": "Pickleball money, two ways: Hyperspace Ventures puts $4 million more into PPA and MLP parent Pickleball Inc., and Agassi Sports Entertainment starts trading on Nasdaq as AASE without raising new money",
-   "summary": "Hyperspace Ventures announced a $4 million follow-on investment in Pickleball Inc., the parent of the PPA Tour, Major League Pickleball and PickleballTV, on Dec. 14, building on $5.3 million it invested earlier; the release's subhead puts its total there at $9.3 million and its total pickleball investment, including the Palm Beach Royals MLP team, at more than $25 million. The same day, Agassi Sports Entertainment, which owns the World Series of Pickleball trademark, moved from the over-the-counter market to the Nasdaq Capital Market as AASE with no public offering and no new shares, Pickleballer reports. Its latest quarterly filing showed no revenue and a $2.74 million third-quarter loss, per Pickleballer. World Pickleball Magazine, citing S&P Global data, says AASE closed its first day at $4.07, 29.8% below Friday's over-the-counter price.",
-   "status": "confirmed",
-   "date": "2026-12-15",
-   "sources": [
-    {
-     "label": "Hyperspace Ventures via PR Newswire: Hyperspace Ventures Triples Down on Pickleball with New $4 Million Investment",
-     "url": "https://www.prnewswire.com/news-releases/hyperspace-ventures-triples-down-on-pickleball-with-new-4-million-investment-302966700.html"
-    },
-    {
-     "label": "Pickleballer: Agassi Sports Entertainment moves to Nasdaq, raising no new money",
-     "url": "https://pickleballer.world/stories/agassi-sports-entertainment-moves-to-nasdaq-aase-no-new-money/"
-    },
-    {
-     "label": "World Pickleball Magazine: Two bets on pickleball, one Monday: $4m in private, a Nasdaq ticker in public",
-     "url": "https://worldpickleballmagazine.com/two-bets-on-pickleball-hyperspace-agassi-sports-entertainment/"
-    },
-    {
-     "label": "Bad Pickleball: Dec. 14 court report",
-     "url": "https://www.badpickleball.com/news/2026-12-14"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "One deal is private money into the PPA and MLP; the other is a Nasdaq ticker with no revenue yet. Which one tells you more about where pro pickleball is headed?",
-   "tags": [
-    "Business",
-    "PPA",
-    "MLP",
-    "Agassi"
-   ]
-  },
-  {
-   "title": "PPA world rankings, Dec. 14: Sahra Dennehy gains 116.2 points after her two Adelaide titles, Hong Kit Wong and Ben Johns also climb, and the top-20 order holds",
-   "summary": "Sahra Dennehy's PPA World Pickleball Rankings total rose from 4,103.8 to 4,220 in Monday's Dec. 14 update, after she won the singles and women's doubles at PPA 125 Adelaide, though she stays No. 13 among women, Pickleballer reports. Hong Kong Cannons captain Hong Kit Wong rose from 3,179.6 to 3,212.1 and stays No. 18 among men, and Ben Johns added 25 points after his Tokyo Challenger doubles titles to reach 17,772.5, still No. 1. Anna Leigh Waters leads the women with 22,010 ahead of Anna Bright's 17,662.5, and Gabriel Tardio is No. 2 among men at 13,716.3. The order of both top 20s was unchanged from Dec. 7. Next abroad: the PPA Asia 125 Johor Championships in Malaysia, Dec. 17-20.",
-   "status": "confirmed",
-   "date": "2026-12-15",
-   "sources": [
-    {
-     "label": "Pickleballer: Dennehy, Wong and Johns add points in Monday's world rankings",
-     "url": "https://pickleballer.world/stories/world-rankings-dec-14-dennehy-wong-johns-gain-adelaide-tokyo/"
-    },
-    {
-     "label": "PPA Tour: World Pickleball Rankings",
-     "url": "https://www.ppatour.com/rankings/"
-    },
-    {
-     "label": "Bad Pickleball: Dec. 14 court report",
-     "url": "https://www.badpickleball.com/news/2026-12-14"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Two titles in Adelaide and Sahra Dennehy still didn't move a spot. Is the 52-week ranking too slow to reward a hot streak?",
-   "tags": [
-    "PPA",
-    "Rankings"
-   ]
-  },
-  {
-   "title": "Pro talk: Jack Sock says Jannik Sinner would 'never be top three' in pickleball, and James Ignatowich says he could slide into the top 15-20 'right now'",
-   "summary": "Jack Sock, the former ATP No. 8 who now plays the PPA Tour, said on the Dec. 10 Pickleballers podcast that he would \"almost be OK saying Jannik Sinner would never be top three in singles and never be top three in doubles,\" The Kitchen reports, pointing to how hard the PPA ranking system is to break into; he added, \"I'm gonna get crushed for that.\" On The Dink's PicklePod, RPM Pickleball founder James Ignatowich, who has not played a pro event since the UPA ended his contract in December 2025, said he is \"staying ready\" and could rank \"probably 15 to 20\" if he returned tomorrow, comparing himself to Connor Garnett, while conceding Christian Alshon would be \"the favorite right now\" if they met.",
-   "status": "confirmed",
-   "date": "2026-12-15",
-   "sources": [
-    {
-     "label": "The Kitchen: Jack Sock says Jannik Sinner would 'never be Top 3' in pickleball",
-     "url": "https://thekitchenpickle.com/blogs/news/jack-sock-jannik-sinner-pickleball-top-three-pro-tennis-pickleballers"
-    },
-    {
-     "label": "The Dink: James Ignatowich Says He's Staying Ready and Could Be a Top-20 Pro Tomorrow",
-     "url": "https://www.thedinkpickleball.com/james-ignatowich-staying-ready/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Sock says even Sinner couldn't crack the top three; Ignatowich says he'd be top 20 tomorrow. Who's right, and who's just talking?",
-   "tags": [
-    "PPA",
-    "Tennis",
-    "Podcast",
-    "Players"
-   ]
-  },
-  {
-   "title": "Courts and clubs: Oxford, Miss. mayor defends the $7.6 million, 24-court Stone Park project, Mahomet, Ill. staff back a $667,000 court contract, and new indoor clubs open in Naperville (Dec. 30) and Charlotte (late January)",
-   "summary": "Oxford, Miss. Mayor Robyn Tannehill on Monday defended the city's roughly $7.6 million Stone Park project, 18 covered and six outdoor courts, funded from 2023 and 2025 bond proceeds plus $800,000 from Baptist Trust Fund money, Tippah News reports; the Oxford Eagle said in November it is expected to open in January 2028. In Mahomet, Ill., staff recommend a $667,000 contract with Stark Excavating for courts at 13 Acres Park, up for a board vote tonight, Dec. 15, with construction July-October 2027, per Mahomet Daily. Life Time Naperville opens Dec. 30, Patch reports, with four indoor and four outdoor courts, per Life Time, and Charlotte's 56,000-square-foot Pickle Pad, with 10 indoor courts, targets late January, per WBAV. In Ontario, the Sault Ste. Marie YMCA's eight-court indoor plan is on hold over costs, SooToday reports.",
-   "status": "confirmed",
-   "date": "2026-12-15",
-   "sources": [
-    {
-     "label": "Tippah News: Oxford Mayor Defends $7.6 Million Stone Park Pickleball Project, Details Funding",
-     "url": "https://tippahnews.com/mississippi-news/oxford-mayor-defends-7-6-million-stone-park-pickleball-project-details-funding/"
-    },
-    {
-     "label": "The Oxford Eagle: Aldermen approve $7.6M bid for pickleball facility",
-     "url": "https://oxfordeagle.com/2026/11/23/aldermen-approve-7-6m-bid-for-pickleball-facility/"
-    },
-    {
-     "label": "Mahomet Daily: Mahomet staff recommends Stark for $667,000 pickleball court contract",
-     "url": "https://mahometdaily.com/mahomet-staff-recommends-stark-for-667000-pickleball-court-contract/"
-    },
-    {
-     "label": "Patch: Life Time Naperville To Host Grand Opening Dec. 30",
-     "url": "https://patch.com/illinois/naperville/life-time-naperville-host-grand-opening-dec-30"
-    },
-    {
-     "label": "Life Time Experience Life: Step Inside Life Time Naperville",
-     "url": "https://experiencelife.lifetime.life/article/step-inside-life-time-naperville/"
-    },
-    {
-     "label": "V 101.9 WBAV: Pickle Pad Sets Late January Opening for 56,000-Square-Foot Charlotte Complex",
-     "url": "https://charlottenewsroom.com/2026/12/14/pickle-pad-sets-late-january-opening-for-56000-square-foot-charlotte-complex/"
-    },
-    {
-     "label": "SooToday: YMCA shelves plan for new Sault facility",
-     "url": "https://www.sootoday.com/local-news/ymca-shelves-plan-for-new-sault-facility-13127435"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "$7.6 million for 24 courts in Oxford, $667,000 in Mahomet. What would your town's dream court project cost, and would you vote for it?",
-   "tags": [
-    "Courts",
-    "Clubs",
-    "Local"
-   ]
-  },
-  {
-   "title": "India announces its first National Inter-School Pickleball Championship: under-16 zonal events in four cities in January and All India Finals in Ahmedabad, Feb. 13-14",
-   "summary": "The Indian Pickleball Association and The Sports Gurukul have announced India's first National Inter-School Pickleball Championship, Times Now reports. The first season has under-16 boys' and girls' categories, with school teams of three to four players, and zonal events in Mumbai and Kolkata (Jan. 16-17), Bengaluru (Jan. 23-24) and Delhi (Jan. 30-31), before the All India Finals in Ahmedabad on Feb. 13-14, 2027. Participants get medals and certificates and a national ranking pathway. \"Bringing pickleball under a national school banner legitimizes it for students, parents, and physical education departments, shifting it beyond private clubs,\" IPA president Suryaveer Singh Bhullar said. The news comes days before India's two rival bodies, the IPA and AIPA, hold national events on the same Dec. 18-20 weekend.",
-   "status": "confirmed",
-   "date": "2026-12-15",
-   "sources": [
-    {
-     "label": "Times Now: India's First National Inter-School Pickleball Championship to be Held in January-February 2027",
-     "url": "https://www.timesnownews.com/sports/pickleball/indias-first-national-inter-school-pickleball-championship-to-be-held-in-january-february-2027-article-156678271"
-    },
-    {
-     "label": "Times Now: Indian Pickleball Association Announces India's First-Ever National Inter-School Championship",
-     "url": "https://www.timesnownews.com/sports/pickleball/indian-pickleball-association-announces-indias-first-ever-national-inter-school-championship-article-156673244"
-    },
-    {
-     "label": "World Pickleball Magazine: India Has Two National Pickleball Championships on the Same Three Days",
-     "url": "https://worldpickleballmagazine.com/india-rival-pickleball-national-championships-ipa-aipa-18-20-december/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "India is putting pickleball in schools nationwide. Should U.S. school PE programs be next?",
-   "tags": [
-    "India",
-    "Juniors",
-    "International"
    ]
   }
  ]
