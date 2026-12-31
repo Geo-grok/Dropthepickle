@@ -1,11 +1,145 @@
 {
- "updated": "2026-12-30T06:00-06:00",
- "date": "2026-12-30",
- "source_file": "dtp-newsroom/buzz-2026-12-30.json",
+ "updated": "2026-12-31T06:00-06:00",
+ "date": "2026-12-31",
+ "source_file": "dtp-newsroom/buzz-2026-12-31.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Collin Johns Retires",
  "seo_desc": "Collin Johns' retirement, USA Pickleball's 2027 rulebook, PPA Malibu's champions, the 2027 MLP schedule, CPX Hyper+ 2's approval, and The Picklr's bankruptcy plan, all sourced.",
  "items": [
+  {
+   "title": "Pickleball.com picks 10 unforgettable moments of pro pickleball in 2026, a season with more than 4,000 matches across 31 PPA and MLP domestic events",
+   "summary": "Pickleball.com published its list of 10 moments that made professional pickleball unforgettable in 2026, a year in which over 4,000 matches were played across 31 domestic events on the PPA Tour and in Major League Pickleball alone. The list starts in late April, when 15-year-old Tama Shimabukuro reached his first career singles final at the Atlanta Pickleball Championships, and includes a rally of more than 100 shots between Anna Leigh Waters and Noe Khlif and Jade Kawamoto and Ben Johns at MLP Orlando on Aug. 1. It also features Grayson Goldin's first PPA Tour title in Shenzhen six months after he suffered multiple strokes, and the New Jersey 5s beating the St. Louis Shock in the MLP Finals to give Waters her first season-long MLP title. Waters won her 200th PPA Tour title at the Chicago Cup on Oct. 11, along with her 45th PPA Tour Triple Crown. The last entry is Dec. 20, when Will MacKinnon and Alex Emery won men's doubles at the Malibu Showcase, the first time a No. 20 seed has won gold on the PPA Tour.",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "label": "Pickleball.com: 10 moments that made professional pickleball unforgettable in 2026",
+     "url": "https://pickleball.com/news/10-moments-that-made-professional-pickleball-unforgettable-in-2026"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Which moment from the 2026 pro pickleball season would you add to Pickleball.com's top 10?",
+   "tags": [
+    "PPA",
+    "MLP",
+    "Players",
+    "2026"
+   ]
+  },
+  {
+   "title": "College pickleball in 2026: the College Pickleball Tour draws 4,351 players from 198 schools, and Utah Tech repeats as world champion",
+   "summary": "The Dink published its review of the College Pickleball Tour's 2026 season on Dec. 30. The tour drew 4,351 players on 877 teams from 198 schools in 42 states and three countries, up from 4,018 players and 794 teams in 2025. Utah Tech won back-to-back College World Championship titles by beating Florida Atlantic University 3-2 in the final; Utah Tech trailed 20-11 in the dreambreaker in what DUPR calls the largest comeback in college tour history. FAU had beaten Utah Tech 3-1 at The Nationals. FAU's Jayden Broderick (5.971) and Utah Tech's Ella Boydston (5.380) finished the fall as the top-rated players by DUPR. The Dink said 52% of fall players had never played a tour event, and Hawaii won its first Super Regional title at the Arizona Super Regional.",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "label": "The Dink: College Pickleball Tour 2026 Year in Review: Champions, Records and Rankings",
+     "url": "https://www.thedinkpickleball.com/college-pickleball-tour-2026-year-in-review-champions-records-and-rankings/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Utah Tech erased a nine-point deficit to win another college world title. What's the biggest comeback you've had on the court?",
+   "tags": [
+    "College",
+    "DUPR",
+    "Players",
+    "2026"
+   ]
+  },
+  {
+   "title": "Selkirk looks back on its 2026: first outside investment, two acquisitions, and Asia now about 30% of revenue",
+   "summary": "Selkirk president and chief marketing officer Doug Thielen walked The Dink through the company's 2026 in an interview published Dec. 30. The Coeur d'Alene, Idaho-based company took its first outside investment in January, $30 million from Bluestone Equity Partners, which valued Selkirk at about $200 million. It acquired Bread & Butter in May and LevelUp Pickleball Camps in November; LevelUp runs more than 400 camps a year in more than 35 states. Thielen said Asia now accounts for roughly 30% of Selkirk's revenue, and the Philippines is second only to the U.S. in orders. Selkirk shipped orders to all 50 states and its gear reached 59 countries, while its Growth Program donated 13,500 paddles. Thielen declined to say whether the company met the target of at least $100 million in 2026 revenue that it gave in January. For 2027, Selkirk plans to gradually add more hybrid paddle shapes, expand camps and continue growing in Southeast Asia and Europe, and Thielen said further acquisitions are possible.",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "label": "The Dink: The Boomstik Was Just the Beginning: 7 Moves That Defined Selkirk's 2026",
+     "url": "https://www.thedinkpickleball.com/selkirk-2026-year-in-review/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Selkirk says it's slowly moving away from widebody paddles. Do you play with a widebody, an elongated paddle or a hybrid?",
+   "tags": [
+    "Gear",
+    "Selkirk",
+    "Business",
+    "2026"
+   ]
+  },
+  {
+   "title": "Courts and costs: Epic Pickleball nears a January opening with 15 indoor courts in Lincoln, Neb., and Tucson's Kino Sports Complex keeps $5 court rentals into 2027",
+   "summary": "The Lincoln Journal Star reported on Dec. 31 that Epic Pickleball is nearly ready to open its 15-court facility at the Speedway Sports Complex, 315 Speedway Circle, in Lincoln, Neb. Owners Spencer Doyle and Vienna Frykholm expect the courts to be ready sometime in January. Three of them will be championship courts, also to be used for practice by the University of Nebraska-Lincoln club team. The courts will be open from 6 a.m. to 10 p.m. and require a monthly membership, starting at $40. The Nebraska Lasers signed a 10-year agreement to keep two basketball courts in a separate area of the complex. In Tucson, Ariz., Pima County officials announced on Dec. 30 that Kino Sports Complex is extending its $5-per-hour holiday court rental rate into 2027, KVOA reported; with four players, that is $1.25 per player at the 20 courts at Kino South. Starting Jan. 2, the courts will be open Monday through Friday from 5 p.m. to 10 p.m., and on weekends from 8 a.m. to noon and 5 p.m. to 10 p.m., ending weekday morning sessions, according to KVOA and KOLD. The courts will be closed Jan. 1.",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "label": "Lincoln Journal Star via Omaha World-Herald: Pickleball's takeover of Speedway in Lincoln is nearly complete",
+     "url": "https://omaha.com/news/state-regional/nebraska/article_a86b9d08-a94b-5e39-871e-804df76c5e37.html"
+    },
+    {
+     "label": "KVOA: Kino Sports Complex keeps cheap pickleball rates into new year",
+     "url": "https://www.kvoa.com/news/local/kino-sports-complex-keeps-cheap-pickleball-rates-into-new-year/article_c573cfbe-1430-4bc9-a450-a18259c100b5.html"
+    },
+    {
+     "label": "KOLD: Kino Sports Complex pickleball adjustments for 2027",
+     "url": "https://www.kold.com/2026/12/30/kino-sports-complex-pickleball-adjustments-2027/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "How much do you pay to play pickleball where you live?",
+   "tags": [
+    "Clubs",
+    "Courts",
+    "Nebraska",
+    "Arizona"
+   ]
+  },
+  {
+   "title": "Watch: The PPA's #BestOf2026 adds Ben Johns, Hayden Patriquin and Tama Shimabukuro, MLP's 2026 Rewind hits No. 3 with Chris Crouch, and The Kitchen shares its best amateur highlights",
+   "summary": "The PPA Tour's #BestOf2026 series added Ben Johns, Hayden Patriquin and Tama Shimabukuro on Dec. 30, with the Patriquin clip asking viewers to stick around for the finish at the Masters. Major League Pickleball's #MLP2026Rewind reached No. 3 with an around-the-post shot by Australia's Chris Crouch at the inaugural MLP Nations Cup. The PPA also shared more clips from the Veolia Malibu Showcase finals. The Kitchen published its year-end amateur highlights on Dec. 30, with Chris Cali of Sorry Not Sorry Pickleball breaking down 15 submissions from players around the world, including players in Malaysia, the Philippines, Canada and Costa Rica.",
+   "status": "confirmed",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "label": "PPA Tour on X: Ben Johns in 2026 (#BestOf2026)",
+     "url": "https://x.com/PPAtour/status/2138426048190546343"
+    },
+    {
+     "label": "PPA Tour on X: Hayden Patriquin in 2026 (#BestOf2026)",
+     "url": "https://x.com/PPAtour/status/2138365692097298793"
+    },
+    {
+     "label": "PPA Tour on X: Tama Shimabukuro in 2026 (#BestOf2026)",
+     "url": "https://x.com/PPAtour/status/2138305004108677592"
+    },
+    {
+     "label": "Major League Pickleball on X: #MLP2026Rewind No. 3, Chris Crouch",
+     "url": "https://x.com/MajorLeaguePB/status/2138291519543206010"
+    },
+    {
+     "label": "PPA Tour on X: Luc Pham's match point in the Malibu men's singles final",
+     "url": "https://x.com/PPAtour/status/2138311655209714045"
+    },
+    {
+     "label": "PPA Tour on YouTube: Right through the middle. Schupp and Martinez Vich force Game 3.",
+     "url": "https://www.youtube.com/shorts/Tee-b2hL2es"
+    },
+    {
+     "label": "The Kitchen: Best amateur pickleball highlights of 2026",
+     "url": "https://thekitchenpickle.com/blogs/news/best-amateur-pickleball-highlights-2026-compilation/"
+    }
+   ],
+   "embeds": [
+    "https://x.com/PPAtour/status/2138426048190546343"
+   ],
+   "social_angle": "Which amateur shot would make your own highlight reel for 2026?",
+   "tags": [
+    "Watch",
+    "PPA",
+    "MLP",
+    "Amateur"
+   ]
+  },
   {
    "title": "2026 Pickleball.com Awards: Ben Johns edges JW Johnson for men's player of the year, Anna Leigh Waters takes the women's award, and Tama Shimabukuro is breakout player",
    "summary": "Pickleball.com announced the winners of its 2026 awards on Dec. 29 after fans voted across 13 categories. Ben Johns won men's player of the year by half a percentage point, 37.4% to JW Johnson's 36.9%, while Anna Leigh Waters won women's player of the year with 66.8%, ahead of Anna Bright (16.9%). Waters also won women's singles player of the year and fan favorite, and she and Bright were voted doubles partnership of the year; Chris Haworth was men's singles player of the year. Tama Shimabukuro won breakout player of the year with 50.7%, and his partnership with JW Johnson was named funnest new doubles pairing. Fans chose the World Championships men's doubles final, in which Johnson and Shimabukuro came back from two games down to beat Christian Alshon and Andrei Daescu, as match of the year; The Kitchen featured the same match in its own Dec. 29 look back at the season. Upset of the year went to Anna Bright and Hayden Patriquin's mixed doubles win over Waters and Ben Johns at the Mesa Cup. Anna Bright was voted biggest personality. Among the editors' choice awards, Grayson Goldin winning his first PPA title in Shenzhen six months after suffering multiple strokes was comeback of the year, and Anna Leigh Waters reaching 200 career PPA titles in Chicago was milestone of the year.",
@@ -1639,210 +1773,6 @@
     "MLP",
     "Schedule",
     "2027"
-   ]
-  },
-  {
-   "title": "PPA Veolia Malibu Showcase round of 64: qualifiers William Hsieh, Martin Stanchev and Ram Kotnana win singles upsets, Daniel Miron gets revenge on Vasyl Yazadzhiev, and eight seeded places change hands",
-   "summary": "The pro round of 64 at the Veolia Malibu Showcase was played Tuesday at Pepperdine, and three of the eight men's singles qualifiers won: No. 33 seed William Hsieh beat No. 19 Pesa Teoni 11-3, 11-7, No. 34 Martin Stanchev beat No. 23 Indigo Dagnall 11-6, 11-6, and No. 36 Ram Kotnana beat No. 21 Eduardo Santini Ayon 11-6, 12-10, per World Pickleball Magazine and PickLM's log of the official draws. In women's singles, No. 30 E. Elenga Satuala came back to beat No. 24 CC Eleven Sacca 1-11, 11-4, 11-3. Daniel Miron, who lost to Yazadzhiev in Monday's qualifying, re-entered in Brandon French's 18th-seed place and beat him 11-7, 11-3; WPM counts new names in eight seeded places since Sunday's bracket, including the singles spots of Elsie Hendershot, Allyce Jones and Lauren Stratman, who are still playing doubles, and says the tour has published no reason. In mixed, qualifiers Ryan Camras and Chloe Igleski beat No. 19 Hannah Blatt and Grayson Goldin, the No. 3 men's singles seed, 11-3, 11-7. Adelie Osher, 5-0 in qualifying to reach three main draws (Pickleballer), lost her singles 13-11 in the third game to fellow qualifier Frida Mudsam but won the mixed with Miles Hoover 11-1, 11-4. Wednesday's round of 32 has 50 matches across all five draws, with doubles starting; most top-four seeds wait until Thursday.",
-   "status": "confirmed",
-   "date": "2026-12-16",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Malibu day two, Miron lost to Yazadzhiev on Monday and beat him on Tuesday",
-     "url": "https://worldpickleballmagazine.com/ppa-veolia-malibu-showcase-day-two-miron-yazadzhiev-qualifiers/"
-    },
-    {
-     "label": "PickLM: Veolia Malibu Showcase 2026 live results (per the official draws)",
-     "url": "https://www.picklm.com/news/ppa-malibu-showcase-2026/"
-    },
-    {
-     "label": "Bad Pickleball: Stanchev, Kotnana and Satuala pull off first-round singles upsets",
-     "url": "https://www.badpickleball.com/news/2026-12-15/ppa-malibu-showcase-2026-round-of-64-singles-upsets"
-    },
-    {
-     "label": "Pickleballer: Osher goes 5-0 in Malibu qualifying and lands in three main draws",
-     "url": "https://pickleballer.world/stories/osher-stanchev-reach-three-malibu-main-draws-pro-qualifying/"
-    },
-    {
-     "label": "PPA Tour: Veolia Malibu Showcase event page",
-     "url": "https://www.ppatour.com/events/2026/veolia-malibu-showcase/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2132918977072332965"
-   ],
-   "social_angle": "Lose in qualifying Monday, get back in the draw and beat the same guy Tuesday. Has a lucky loser ever had a better 24 hours?",
-   "tags": [
-    "PPA",
-    "Malibu",
-    "Results",
-    "Upsets"
-   ]
-  },
-  {
-   "title": "The Picklr's franchisor files for Chapter 11 too: Picklr Franchise Inc., which holds the agreements for 82 of the chain's roughly 90 clubs, joins its parent in Dallas bankruptcy court",
-   "summary": "Picklr Franchise Inc., the Kaysville, Utah, company that signs and supports The Picklr's franchisees, filed a voluntary Chapter 11 petition under Subchapter V on Dec. 15 in the U.S. Bankruptcy Court for the Northern District of Texas, case 26-35724, with a plan due by March 15, 2027, the docket shows. The parent, Picklr Inc., and Picklr Clubs filed in October; in a Nov. 12 status report the debtors said the chain has about 90 clubs, eight company-run and 82 franchised through the then non-debtor franchisor, across about 32 states. World Pickleball Magazine reports the franchisor was named as guarantor on several disputed club leases and that the rescue loan is built around a sale of franchise agreements. WPM says the filing does not close franchised clubs, which franchisees own, and members can still book courts.",
-   "status": "confirmed",
-   "date": "2026-12-16",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: The Picklr's franchisor has now filed too, and 82 of its 90 clubs run through it",
-     "url": "https://worldpickleballmagazine.com/picklr-franchise-chapter-11-82-clubs/"
-    },
-    {
-     "label": "Bankruptcy Observer: Picklr Franchise Inc. Chapter 11, case 26-35724 (N.D. Tex.) docket summary",
-     "url": "https://www.bankruptcyobserver.com/bankruptcy-case/picklr-franchise"
-    },
-    {
-     "label": "Picklr debtors' Nov. 12 status report (Case 26-34687, Doc 117)",
-     "url": "https://casedocs.omniagentsolutions.com/cmsvol2/pub_47622/f69511b4-b0fc-402c-bae3-6a7d26854fb3_117.pdf"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "82 Picklr clubs now have a franchisor in bankruptcy court. If your local indoor club is a Picklr, has anything changed for you yet?",
-   "tags": [
-    "Business",
-    "Picklr",
-    "Clubs",
-    "Bankruptcy"
-   ]
-  },
-  {
-   "title": "ANZ will present the AO Pickleball Slam at the 2027 Australian Open: six teams, more than $100,000 in prize money, Jan. 29-31 at ANZ Arena",
-   "summary": "Tennis Australia and ANZ announced on Dec. 16 in Melbourne that the bank will present the third AO Pickleball Slam, Jan. 29-31, 2027, at ANZ Arena, formerly Show Court 3, at Melbourne Park, with more than $100,000 in prize money, B&T and Mi3 report. Six teams will play a round robin, with the top two meeting for the title on finals day; there is also a celebrity showdown, and all of it is open to anyone with an Australian Open ground pass. ANZ's Tennis Australia partnership spans 17 years. World Pickleball Magazine notes the 2026 Slam also used six teams, a round robin and a top-two final, that its advertised $100,000 purse paid $104,000 in total, and that the 2027 teams and prize split have not been announced.",
-   "status": "confirmed",
-   "date": "2026-12-16",
-   "sources": [
-    {
-     "label": "B&T: ANZ Serves Up New Pickleball Partnership At Australian Open",
-     "url": "https://www.bandt.com.au/anz-serves-up-new-pickleball-partnership-at-australian-open/"
-    },
-    {
-     "label": "Mi3: ANZ unveils AO Pickleball Slam at Australian Open 2027",
-     "url": "https://www.mi-3.com.au/16-12-2026/anz-unveils-ao-pickleball-slam-australian-open-2027"
-    },
-    {
-     "label": "World Pickleball Magazine: The AO Pickleball Slam gets a bank's name, and a 'new' format that looks familiar",
-     "url": "https://worldpickleballmagazine.com/ao-pickleball-slam-2027-anz-format/"
-    },
-    {
-     "label": "Pickleball Surge: ANZ to present AO Pickleball Slam at Australian Open 2027",
-     "url": "https://pickleballsurge.com/ao-pickleball-slam-2027-anz-australian-open-six-team-format/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Pickleball at a tennis Grand Slam for a third straight year, now with a bank's name on it. Would you watch pickleball at the Australian Open?",
-   "tags": [
-    "Australia",
-    "Australian Open",
-    "Events",
-    "Sponsorship"
-   ]
-  },
-  {
-   "title": "Courts and clubs: Life Time expects its 1,000th pickleball court in early 2027, Mahomet, Ill. lines up a $667,000 build of four courts at 13 Acres Park, and Essex, Ont. approves four courts in Harrow",
-   "summary": "Life Time expects to open its 1,000th pickleball court in early 2027 and runs 93 courts in Minnesota, while some pickleball-only businesses have struggled, the Minneapolis/St. Paul Business Journal reported Dec. 15; the chain opened its 200th club, Life Time Durango in Las Vegas with six indoor courts, on Dec. 14. In Mahomet, Ill., Tuesday's village board agenda included the $667,000 Stark Excavating contract for four courts plus parking and drainage at 13 Acres Park, funded by $425,000 in park capital money, $125,000 in drainage funds and about $117,000 in fundraising, with construction July to October 2027, The News-Gazette reports; lighting could be deferred if fundraising falls short. Essex, Ont., council approved a C$717,000 plan for two tennis and four pickleball courts at the Harrow Soccer Complex, backed by a C$315,000 grant, AM800 reports.",
-   "status": "confirmed",
-   "date": "2026-12-16",
-   "sources": [
-    {
-     "label": "Minneapolis/St. Paul Business Journal on X: Life Time expects to open its 1,000th pickleball court in early 2027",
-     "url": "https://x.com/MSPBJnews/status/2133075937235267603"
-    },
-    {
-     "label": "Life Time via PR Newswire: Life Time Durango opens as the 200th athletic country club",
-     "url": "https://www.prnewswire.com/news-releases/december-14-marks-life-times-200th-athletic-country-club-with-opening-of-life-time-durango-in-las-vegas-302966713.html"
-    },
-    {
-     "label": "The News-Gazette: Mahomet pickleball project slated for '27 construction",
-     "url": "https://www.news-gazette.com/news/local/parks-recreation/mahomet-pickleball-project-slated-for-27-construction/article_eaeac184-2004-42b7-87fc-8bca9504ed17.html"
-    },
-    {
-     "label": "AM800 CKLW: Essex council opts for smaller tennis and pickleball project in Harrow",
-     "url": "https://www.am800cklw.com/news/essex-council-opts-for-smaller-tennis-and-pickleball-project-in-harrow/"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "Life Time is about to pass 1,000 courts while pickleball-only clubs struggle. Where do you play most: a big gym, a dedicated club or the park?",
-   "tags": [
-    "Courts",
-    "Clubs",
-    "Life Time",
-    "Community"
-   ]
-  },
-  {
-   "title": "Around the world: a record 556 entries for India's IPA Junior Nationals in Ahmedabad, Dec. 18-20, and 372 entries for Bangkok's LJA International Championships the same weekend",
-   "summary": "The Indian Pickleball Association's 2026 Junior Nationals run Dec. 18-20 at Dinkers Pickleball Academy in Ahmedabad with a record 556 entries across boys' and girls' under-12, under-14, under-16 and under-18 divisions and a 5 lakh rupee prize purse; per the IPA, it is the first Indian junior event with official Asian Pickleball Association continental ranking status, and it also carries PWR 2000 points, Gujarat Samachar reports. IPA president Suryaveer Singh Bhullar called crossing 550 entries a landmark. In Thailand, the fifth LJA International Championships, presented by Heritage Group and ASICS, run Dec. 18-20 at BEAT Discovery in Bangkok with 372 entries across 18 events, eight of them pro events, organizer Arise Pickleball says.",
-   "status": "confirmed",
-   "date": "2026-12-16",
-   "sources": [
-    {
-     "label": "Gujarat Samachar: Ahmedabad to host Asia's largest junior pickleball tournament as 556 players enter IPA Nationals",
-     "url": "https://english.gujaratsamachar.com/news/ahmedabad/ahmedabad-to-host-asias-largest-junior-pickleball-tournament-as-556-players-enter-ipa-nationals-59638789544"
-    },
-    {
-     "label": "Times Now: IPA Junior Nationals set new benchmark with record 556 entries",
-     "url": "https://www.timesnownews.com/sports/pickleball/beyond-the-boom-ipa-junior-nationals-set-new-benchmark-with-record-556-entries-article-156649877"
-    },
-    {
-     "label": "Arise Pickleball: LJA International Championships 2026 attracts 372 player entries across 18 events",
-     "url": "https://pickleballth.com/th/blogs/news/lja-international-championships-2026-presented-by-heritage-group-and-asics-attracts-372-player-entries-across-18-events"
-    },
-    {
-     "label": "Bad Pickleball: Bangkok's fifth LJA championship draws 372 entries",
-     "url": "https://www.badpickleball.com/news/2026-12-15/bangkok-lja-international-championships-asics-2026"
-    }
-   ],
-   "embeds": [],
-   "social_angle": "556 juniors in one Indian tournament. Is Asia's next wave of pros already here?",
-   "tags": [
-    "India",
-    "Thailand",
-    "Juniors",
-    "International"
-   ]
-  },
-  {
-   "title": "Watch and coming up: MLP says its first look at the 2027 season schedule drops today on a redesigned website at a new URL, and Malibu's 50-match round of 32 starts at 10 a.m. PT",
-   "summary": "Major League Pickleball said on Dec. 15 that its first look at the 2027 MLP season schedule drops today, Dec. 16, on a redesigned MLP website at a new URL, thanking Hyperspace Ventures for securing the domain; the schedule was not yet posted at 6 a.m. CT. MLP also posted a Jr. MLP 2027 video, with registration open on its site. In Malibu, Wednesday's round of 32 starts at 10 a.m. PT, World Pickleball Magazine reports, and the PPA says Dec. 15-16 matches are on the PickleballTV app only. The PPA posted Tuesday's FireFight Zone stream and a 'Santa Dave' Fleming breakdown of all five draws on YouTube, and APPTV posted the 2026 APP Tour Championships mixed pro doubles final.",
-   "status": "confirmed",
-   "date": "2026-12-16",
-   "sources": [
-    {
-     "label": "Major League Pickleball on X: 2027 season schedule coming Dec. 16 on the redesigned MLP website",
-     "url": "https://x.com/MajorLeaguePB/status/2132898489998737849"
-    },
-    {
-     "label": "Major League Pickleball on YouTube: Jr. MLP 2027 | Team Pickleball Starts Here",
-     "url": "https://www.youtube.com/watch?v=ydgTLMd4wRY"
-    },
-    {
-     "label": "PPA Tour on YouTube: FireFight Zone (Tuesday) - Veolia Malibu Showcase",
-     "url": "https://www.youtube.com/watch?v=iLPKyNgjuqU"
-    },
-    {
-     "label": "PPA Tour on X: Dave Fleming breaks down all five Malibu draws",
-     "url": "https://x.com/PPAtour/status/2132960123400155409"
-    },
-    {
-     "label": "APPTV on YouTube: 2026 APP Tour Champs Mixed Pro Doubles Final",
-     "url": "https://www.youtube.com/watch?v=pDuPlQq3dJA"
-    },
-    {
-     "label": "World Pickleball Magazine: Malibu day two (Wednesday order of business)",
-     "url": "https://worldpickleballmagazine.com/ppa-veolia-malibu-showcase-day-two-miron-yazadzhiev-qualifiers/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/MajorLeaguePB/status/2132898489998737849"
-   ],
-   "social_angle": "MLP's 2027 schedule drops today. Which city do you want an MLP event in next year?",
-   "tags": [
-    "MLP",
-    "Schedule",
-    "Watch",
-    "PPA"
    ]
   }
  ]
