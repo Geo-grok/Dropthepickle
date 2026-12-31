@@ -13,6 +13,7 @@ import lob_serve_page
 import beat_banger_page
 import transition_zone_page
 import speed_up_page
+import footwork_page
 import dupr_improve_page
 import beginner_mistakes_page
 
@@ -62,6 +63,7 @@ GUIDES = [
     ("guides/pickleball-drills.html", "Pickleball drills"),
     ("guides/pickleball-warmup.html", "Pickleball warm-up routine"),
     ("guides/pickleball-split-step.html", "Pickleball split step"),
+    ("guides/pickleball-footwork.html", "Pickleball footwork drills"),
     ("guides/pickleball-kitchen-rules.html", "Pickleball kitchen rules"),
     ("guides/how-to-keep-score-in-pickleball.html", "How to keep score in pickleball"),
     ("guides/pickleball-round-robin.html", "Pickleball round robin charts"),
@@ -2153,6 +2155,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li><b>Work-Up.</b> The Work-Up drill in our <a href="pickleball-drills.html">pickleball drills</a> guide has you working forward from the baseline while a net player tries to keep you back. Split step before every one of their shots.</li>
 </ul>
 <p>All that hopping and pushing off is easier in proper court shoes: see <a href="how-to-choose-pickleball-shoes.html">how to choose pickleball shoes</a>. A paddle that suits your game: <a href="how-to-choose-a-paddle.html">how to choose a paddle</a>.</p>
+<p>For shuffling, spacing and recovery, see <a href="pickleball-footwork.html">pickleball footwork drills for beginners</a>.</p>
 {money_links()}
 {ss_faq_html}
 {sources([("USA Pickleball: How to master the split step for faster reactions", SS_USAP1, f"definition, stopping momentum, changing direction, timing to the opponent's contact, read {ss_checked}"),
@@ -4043,6 +4046,9 @@ def make(page, e, fmt, PP, cur, ph):
 
     # ----- Pickleball speed up (Dec 29, 2026) -----
     speed_up_page.make_page(page, e, faq, sources, money_links, more)
+
+    # ----- Pickleball footwork (Dec 31, 2026) -----
+    footwork_page.make_page(page, e, faq, sources, money_links, more)
 
     # ----- How to improve your DUPR rating (Dec 24, 2026) -----
     dupr_improve_page.make_page(page, e, faq, sources, money_links, more)
