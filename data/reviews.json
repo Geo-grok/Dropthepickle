@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "channel": "Matt's Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
+   "title": "I Called the RPM Jade the Biggest Bust of 2026. It's Still in My Top 10.",
+   "link": "https://www.youtube.com/watch?v=ZRscA6vPzsE",
+   "video_id": "ZRscA6vPzsE",
+   "date": "2026-12-31"
+  },
+  {
+   "channel": "Matthew K Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
+   "title": "[GIVEAWAY!] Better Than Honolulu? | Pickle Poppers Pop N Rush Review",
+   "link": "https://www.youtube.com/watch?v=e5R0gTt1Tkk",
+   "video_id": "e5R0gTt1Tkk",
+   "date": "2026-12-31"
+  },
+  {
    "channel": "The Kitchen Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
    "title": "Best Pickleball Paddles of 2026",
@@ -134,14 +150,6 @@
    "title": "Honolulu J2CR M105 Pickleball Paddle Review",
    "link": "https://www.youtube.com/watch?v=FCa9vhxORLQ",
    "video_id": "FCa9vhxORLQ",
-   "date": "2026-12-18"
-  },
-  {
-   "channel": "Matt's Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
-   "title": "Spartus Spitfire Hybrid Review: Was It Worth the Wait? | Pickleball Paddle Review",
-   "link": "https://www.youtube.com/watch?v=rl8OwuVM70A",
-   "video_id": "rl8OwuVM70A",
    "date": "2026-12-18"
   },
   {
@@ -471,17 +479,25 @@
    "link": "https://www.youtube.com/watch?v=hsl9VXjLBg8",
    "video_id": "hsl9VXjLBg8",
    "date": "2026-11-19"
-  },
-  {
-   "channel": "Pickleball Playbook Paddles",
-   "channel_url": "https://www.youtube.com/channel/UCikz-D2j4_jMVYZrQuPin6A",
-   "title": "Gruvn – MUVN PRO vs BRUZN Paddle Review",
-   "link": "https://www.youtube.com/watch?v=6LnJUaN8_Zw",
-   "video_id": "6LnJUaN8_Zw",
-   "date": "2026-11-18"
   }
  ],
  "all_items": [
+  {
+   "channel": "Matt's Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
+   "title": "I Called the RPM Jade the Biggest Bust of 2026. It's Still in My Top 10.",
+   "link": "https://www.youtube.com/watch?v=ZRscA6vPzsE",
+   "video_id": "ZRscA6vPzsE",
+   "date": "2026-12-31"
+  },
+  {
+   "channel": "Matthew K Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UCFvJjQiH3vm1b51hIjEYGEA",
+   "title": "[GIVEAWAY!] Better Than Honolulu? | Pickle Poppers Pop N Rush Review",
+   "link": "https://www.youtube.com/watch?v=e5R0gTt1Tkk",
+   "video_id": "e5R0gTt1Tkk",
+   "date": "2026-12-31"
+  },
   {
    "channel": "The Kitchen Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC8Kri-ozieZq01LLzQSNavQ",
@@ -616,14 +632,6 @@
    "title": "Honolulu J2CR M105 Pickleball Paddle Review",
    "link": "https://www.youtube.com/watch?v=FCa9vhxORLQ",
    "video_id": "FCa9vhxORLQ",
-   "date": "2026-12-18"
-  },
-  {
-   "channel": "Matt's Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
-   "title": "Spartus Spitfire Hybrid Review: Was It Worth the Wait? | Pickleball Paddle Review",
-   "link": "https://www.youtube.com/watch?v=rl8OwuVM70A",
-   "video_id": "rl8OwuVM70A",
    "date": "2026-12-18"
   },
   {
@@ -1065,14 +1073,6 @@
    "link": "https://www.youtube.com/watch?v=treEKDQIffs",
    "video_id": "treEKDQIffs",
    "date": "2026-11-16"
-  },
-  {
-   "channel": "Tickle My Pickleball",
-   "channel_url": "https://www.youtube.com/channel/UC5Txk5Su1Qv1AUVaXJ5FbzA",
-   "title": "Selkirk Boomstik ST vs Honolulu M105 vs Luzz Cannon XPP: Paddle Battles Ep. 1",
-   "link": "https://www.youtube.com/watch?v=bWfS-VBP3EQ",
-   "video_id": "bWfS-VBP3EQ",
-   "date": "2026-11-13"
   },
   {
    "channel": "Pickleball Playbook Paddles",
@@ -1563,14 +1563,6 @@
    "date": "2025-08-02"
   },
   {
-   "channel": "PickleballCentral",
-   "channel_url": "https://www.youtube.com/channel/UC-iq7lt-CKE3rgheSZ442yw",
-   "title": "CRBN TruFoam4 Paddle Review - by David Yang",
-   "link": "https://www.youtube.com/watch?v=N-PBqOgmLW0",
-   "video_id": "N-PBqOgmLW0",
-   "date": "2025-07-23"
-  },
-  {
    "channel": "The Paddle Plug",
    "channel_url": "https://www.youtube.com/channel/UClgb_PSuuUN9u7ugZEKl1qA",
    "title": "Franklin C45 Dynasty Full Review: Is this paddle for you?",
@@ -1597,14 +1589,14 @@
   "Enhance Pickleball": "ok (3)",
   "PickleballPlaybook - Austin Hardy": "ok (12)",
   "Pickleball Kitchen": "ok (0)",
-  "PickleballCentral": "ok (4)",
+  "PickleballCentral": "ok (3)",
   "Pickleball Warehouse": "ok (6)",
   "Matt's Pickleball": "ok (2)",
   "Rackets & Runners - Pickleball": "ok (14)",
   "Pickleball Pursuit": "ok (7)",
   "All Drive No Drop Pickleball": "ok (8)",
-  "Matthew K Pickleball": "ok (1)",
-  "Tickle My Pickleball": "ok (9)",
+  "Matthew K Pickleball": "ok (2)",
+  "Tickle My Pickleball": "ok (8)",
   "PickleBaller": "ok (8)",
   "Farmer Lanky Pickleball": "ok (13)",
   "Pickleball Playbook Paddles": "ok (10)",
@@ -1612,5 +1604,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (9)"
  },
- "updated": "2026-12-30T23:21"
+ "updated": "2026-12-31T18:33"
 }
