@@ -483,6 +483,25 @@ main p.watch a{display:inline-flex;align-items:center}
    and the header mascot 52px -> 40px on these widths only, so the whole button shows. Footer logo unchanged. */
 @media(max-width:405px){.bar>.logo img{width:40px;height:40px}.bar>.logo b{font-size:22px}}
 """
+# Mobile UX (2026-12-31), phones only (<=600px): the nine-column /price-index table was 871px wide in a 338px box at 375px,
+# hiding most prices and every maker link behind a sideways scroll. Each paddle is now a card; desktop and tablets are unchanged.
+CSS += """
+@media(max-width:600px){
+.pidx,.pidx tbody{display:block;width:100%;box-sizing:border-box}
+.pidx tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem .75rem;padding:0 .8rem .85rem;border-bottom:6px solid var(--bg);background:#fff;box-sizing:border-box}
+.pidx tr:first-child{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.pidx tr:last-child{border-bottom:0}
+.pidx td{display:block;min-width:0;padding:0;border:0;font-size:16px;line-height:1.35;font-weight:700;color:var(--navy);overflow-wrap:break-word}
+.pidx td[data-label]::before{display:block;content:attr(data-label);color:var(--mut);font-size:16px;font-weight:600}
+.pidx td:first-child{grid-column:1/-1;order:0;margin:0 -.8rem;padding:.25rem .8rem;background:var(--navy);color:var(--neon);border-bottom:3px solid var(--neon);font-size:18px;font-weight:700}
+main .pidx td:first-child>a{display:flex;align-items:center;width:100%;min-height:48px;min-width:48px;font-size:18px;line-height:1.3;color:var(--neon);font-weight:700;padding:.2rem 0;text-decoration:none}
+.pidx td:nth-child(3){order:1;align-self:center;font-size:22px;font-weight:800}
+.pidx td:nth-child(9){order:2;align-self:center}
+.pidx td:nth-child(9):has(a)::before{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+main .pidx td:nth-child(9)>a{display:flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;width:100%;min-height:48px;min-width:48px;padding:.35rem .4rem;border-radius:10px;background:var(--navy);color:var(--neon);font-size:16px;font-weight:700;text-decoration:none}
+.pidx td:nth-child(4),.pidx td:nth-child(5),.pidx td:nth-child(6),.pidx td:nth-child(2),.pidx td:nth-child(7),.pidx td:nth-child(8){order:3}
+}
+"""
 _FB = {"Inter": "Inter Fallback", "Oswald": "Oswald Fallback", '"Bebas Neue"': "Bebas Neue Fallback", "Anton": "Anton Fallback"}
 def _with_fallbacks(css):
     # insert the metric-matched fallback right after each web font in every font/font-family stack

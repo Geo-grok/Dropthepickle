@@ -1309,11 +1309,11 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
             delta = money_n(curcy, current - previous)
         avail = "yes" if rec.get("available") is True else "no" if rec.get("available") is False else ""
         src = f'<a href="{e(rec["source_url"])}" target="_blank" rel="noopener">Maker page</a>' if rec.get("source_url") else ""
-        trs.append(f'<tr><td>{label}</td><td>{e(curcy)}</td><td>{money_n(curcy, current)}</td><td>{money_n(curcy, previous)}</td><td>{delta}</td><td>{money_n(curcy, rec.get("low"))}</td><td>{avail}</td><td>{e(rec.get("checked") or "")}</td><td>{src}</td></tr>')
+        trs.append(f'<tr><td>{label}</td><td data-label="Currency">{e(curcy)}</td><td data-label="Current">{money_n(curcy, current)}</td><td data-label="Previous">{money_n(curcy, previous)}</td><td data-label="Change">{delta}</td><td data-label="Low">{money_n(curcy, rec.get("low"))}</td><td data-label="Available">{avail}</td><td data-label="Checked">{e(rec.get("checked") or "")}</td><td data-label="Source">{src}</td></tr>')
     usd_avg, aud_avg = mean(usd_cur), mean(aud_cur)
     page("price-index.html", "Paddle Price Index", f'''<h1>Paddle Price Index</h1>{own_codes.volair_link(OWN, "Pricing a Volair?")}<p class="meta">Every paddle in our price records (updated {e(hist.get("updated", ""))}). The USD number is the unweighted mean of {len(usd_cur)} current USD maker prices ({money_n("USD", usd_avg)}). The AUD number is the unweighted mean of {len(aud_cur)} current AUD maker prices ({money_n("AUD", aud_avg)}). The two currencies are not converted. Change is current minus previous from those records.</p>
 <p><a class="btn" href="price-index.csv">Download CSV</a></p>
-<div class="tbl"><table><tr><th>Paddle</th><th>Currency</th><th>Current</th><th>Previous</th><th>Change</th><th>Low</th><th>Available</th><th>Checked</th><th>Source</th></tr>{"".join(trs)}</table></div>''',
+<div class="tbl"><table class="pidx"><tr><th>Paddle</th><th>Currency</th><th>Current</th><th>Previous</th><th>Change</th><th>Low</th><th>Available</th><th>Checked</th><th>Source</th></tr>{"".join(trs)}</table></div>''',
          "Unweighted means of the current USD and AUD maker prices we have recorded, plus each recorded price and a CSV of the history rows.",
          fresh={"note": "recorded maker prices", "rows": {name: {k: rows_h[name].get(k) for k in ("currency", "current", "previous", "low", "compare_at", "available", "checked")} for name in sorted(rows_h)}})
     # pros' paddles
