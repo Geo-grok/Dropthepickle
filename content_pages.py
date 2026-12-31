@@ -14,6 +14,7 @@ import beat_banger_page
 import transition_zone_page
 import speed_up_page
 import footwork_page
+import wind_page
 import mixed_doubles_page
 import get_better_page
 import topspin_page
@@ -69,6 +70,7 @@ GUIDES = [
     ("guides/pickleball-warmup.html", "Pickleball warm-up routine"),
     ("guides/pickleball-split-step.html", "Pickleball split step"),
     ("guides/pickleball-footwork.html", "Pickleball footwork drills"),
+    ("guides/pickleball-in-the-wind.html", "Playing pickleball in the wind"),
     ("guides/mixed-doubles-pickleball-strategy.html", "Mixed doubles pickleball strategy"),
     ("guides/how-to-get-better-at-pickleball.html", "How to get better at pickleball"),
     ("guides/pickleball-topspin.html", "How to hit topspin in pickleball"),
@@ -4060,6 +4062,9 @@ def make(page, e, fmt, PP, cur, ph):
 
     # ----- Pickleball footwork (Dec 31, 2026) -----
     footwork_page.make_page(page, e, faq, sources, money_links, more)
+
+    # ----- Pickleball in the wind (Dec 31, 2026) -----
+    wind_page.make_page(page, e, faq, sources, money_links, more)
 
     # ----- Mixed doubles strategy (Dec 31, 2026) -----
     mixed_doubles_page.make_page(page, e, faq, sources, money_links, more)

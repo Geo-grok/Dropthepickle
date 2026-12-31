@@ -1488,6 +1488,7 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
                ("guides/pickleball-transition-zone.html", "Pickleball transition zone", "Where to stand, when to move up or reset"),
                ("guides/pickleball-speed-up.html", "Pickleball speed up", "When to attack, compact swing, where to aim"),
                ("guides/pickleball-footwork.html", "Pickleball footwork drills", "Solo and partner drills for beginners"),
+               ("guides/pickleball-in-the-wind.html", "Pickleball in the wind", "Serves, lobs and shot choices on windy days"),
                ("guides/mixed-doubles-pickleball-strategy.html", "Mixed doubles strategy", "Middle balls, roles, communication and patterns"),
                ("guides/how-to-get-better-at-pickleball.html", "How to get better at pickleball", "Skill order, practice plan and solo practice"),
                ("guides/pickleball-topspin.html", "Pickleball topspin", "Low-to-high brush, topspin shots and slice"),
@@ -1526,7 +1527,7 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
           "guides/franklin-whip-paddle.html", "price-index.html"]),
         ("Gear, health and playing conditions", "Shoes, balls, eye protection, injuries, cold weather and gifts.",
          ["guides/how-to-choose-pickleball-shoes.html", "best-mens-pickleball-shoes.html", "guides/indoor-vs-outdoor-pickleball-balls.html",
-          "guides/pickleball-eye-protection.html", "guides/pickleball-injuries.html", "guides/pickleball-in-cold-weather.html", "guides/pickleball-gift-guide-2026.html"]),
+          "guides/pickleball-eye-protection.html", "guides/pickleball-injuries.html", "guides/pickleball-in-cold-weather.html", "guides/pickleball-in-the-wind.html", "guides/pickleball-gift-guide-2026.html"]),
         ("Watching pro pickleball", "Where to watch pro events, plus tournament dates and venues.",
          ["guides/how-to-watch-pro-pickleball.html", "guides/mlp-2027-schedule.html", "events/opendoor-pickleball-world-championships.html"]),
     ]
