@@ -14,6 +14,7 @@ import beat_banger_page
 import transition_zone_page
 import speed_up_page
 import footwork_page
+import forehand_page
 import backhand_page
 import dupr_improve_page
 import beginner_mistakes_page
@@ -65,6 +66,7 @@ GUIDES = [
     ("guides/pickleball-warmup.html", "Pickleball warm-up routine"),
     ("guides/pickleball-split-step.html", "Pickleball split step"),
     ("guides/pickleball-footwork.html", "Pickleball footwork drills"),
+    ("guides/pickleball-forehand.html", "How to hit a forehand in pickleball"),
     ("guides/pickleball-backhand.html", "How to hit a backhand in pickleball"),
     ("guides/pickleball-kitchen-rules.html", "Pickleball kitchen rules"),
     ("guides/how-to-keep-score-in-pickleball.html", "How to keep score in pickleball"),
@@ -4052,6 +4054,9 @@ def make(page, e, fmt, PP, cur, ph):
 
     # ----- Pickleball footwork (Dec 31, 2026) -----
     footwork_page.make_page(page, e, faq, sources, money_links, more)
+
+    # ----- Pickleball forehand (Dec 31, 2026) -----
+    forehand_page.make_page(page, e, faq, sources, money_links, more)
 
     # ----- Pickleball backhand (Dec 31, 2026) -----
     backhand_page.make_page(page, e, faq, sources, money_links, more)

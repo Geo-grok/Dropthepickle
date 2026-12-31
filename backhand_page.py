@@ -100,6 +100,7 @@ def make_page(page, e, faq, sources, money_links, more):
 <li><b>Turning the whole body on a backhand dink,</b> which lets the paddle go behind the wrist.</li>
 </ul>
 <p>More habits that cost beginners points are in <a href="beginner-pickleball-mistakes.html">beginner pickleball mistakes</a>.</p>
+<p>The shot on your dominant side is covered in <a href="pickleball-forehand.html">how to hit a forehand in pickleball</a>.</p>
 <h2>Backhand drills</h2>
 <p><b>Kitchen to baseline, from The Dink's complete backhand guide.</b> Start at the kitchen and hit a backhand dink. Each time it lands in, take a step back, and keep going until you reach the baseline. Then reverse it and work your way back to the kitchen. The guide says this teaches the feel of the backhand drop and builds consistency.</p>
 <p><b>Non-dominant hand only, from The Dink's 3-step guide.</b> Hit backhand drives with only your non-dominant hand on the paddle. The guide suggests at least 50 shots before adding the dominant hand back, held lightly at first.</p>
