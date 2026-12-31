@@ -1061,6 +1061,7 @@ def make(page, e, fmt, PP, cur, ph):
 </ul>
 <h2>When to replace them</h2>
 <p>Selkirk says there is no single answer: it depends on how often and how long you play, your playing style and whether you play indoors or outdoors, so pickleball shoes can last from a few months to a few years. The AAOS adds that cushioning can become less effective over time, even in shoes that have sat unused on a shelf.</p>
+<p>Shopping for men's models? See <a href="../best-mens-pickleball-shoes.html">best men's pickleball shoes</a>, a list of men's pickleball shoes chosen from maker product pages, with dated maker list prices.</p>
 <h2>Shoe discount codes</h2>
 <p>{f"These brands have a tracked discount code whose terms mention shoes: {shoe_links}. Each brand page shows the code, its source and the terms." if shoe_links else "Check the brand pages on our discount code list for codes that cover shoes."} Check the terms before you buy.</p>
 <p>New player? Start with <a href="pickleball-rules-for-beginners.html">pickleball rules for beginners</a>, <a href="how-to-dink.html">how to dink</a> and <a href="how-to-choose-a-paddle.html">how to choose a paddle</a>. USA Pickleball pairs court shoes with eye protection in its safety tips: see <a href="pickleball-eye-protection.html">pickleball eye protection</a>.</p>
