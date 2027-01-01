@@ -1504,6 +1504,7 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
         cards.append((f, t, d))
         if f == "events/opendoor-pickleball-world-championships.html":
             cards.append(("guides/mlp-2027-schedule.html", "MLP 2027 schedule", "Dates, cities, venues and tickets"))
+            cards.append(("guides/ppa-2027-schedule.html", "PPA Tour 2027 schedule", "Main tour and Challenger dates and cities"))
     GROUPS = [
         ("Start here: rules and basics", "New to pickleball? Start with the rules, the words players use and how scoring works.",
          ["guides/pickleball-rules-for-beginners.html", "guides/beginner-pickleball-mistakes.html", "guides/pickleball-terms.html", "guides/how-to-keep-score-in-pickleball.html",
@@ -1529,7 +1530,7 @@ def make(page, e, fmt, buy, D, C, PD, R, P, X=None):
          ["guides/how-to-choose-pickleball-shoes.html", "best-mens-pickleball-shoes.html", "guides/indoor-vs-outdoor-pickleball-balls.html",
           "guides/pickleball-eye-protection.html", "guides/pickleball-injuries.html", "guides/pickleball-in-cold-weather.html", "guides/pickleball-in-the-wind.html", "guides/pickleball-gift-guide-2026.html"]),
         ("Watching pro pickleball", "Where to watch pro events, plus tournament dates and venues.",
-         ["guides/how-to-watch-pro-pickleball.html", "guides/mlp-2027-schedule.html", "events/opendoor-pickleball-world-championships.html"]),
+         ["guides/how-to-watch-pro-pickleball.html", "guides/mlp-2027-schedule.html", "guides/ppa-2027-schedule.html", "events/opendoor-pickleball-world-championships.html"]),
     ]
     by_fn = {c[0]: c for c in cards}
     placed = [f for _h, _d, fs in GROUPS for f in fs]

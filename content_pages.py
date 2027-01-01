@@ -8,6 +8,7 @@ import gift_pages
 import round_robin
 import etiquette_page
 import injuries_page
+import ppa_2027_page
 import paddle_tuning_page
 import lob_serve_page
 import beat_banger_page
@@ -102,6 +103,7 @@ GUIDES = [
     ("guides/pickleball-in-cold-weather.html", "Pickleball in cold weather"),
     ("guides/how-to-watch-pro-pickleball.html", "How to watch pro pickleball"),
     ("guides/mlp-2027-schedule.html", "MLP 2027 schedule"),
+    ("guides/ppa-2027-schedule.html", "PPA Tour 2027 schedule"),
     ("guides/pickleball-gift-guide-2026.html", "Pickleball gift guide 2026"),
 ]
 RULES_CHANGES = "https://usapickleball.org/docs/rules/USAP-Rulebook-Change-Document.pdf"
@@ -3690,6 +3692,9 @@ def make(page, e, fmt, PP, cur, ph):
          fresh={"checked": SL_CHECKED, "rows": SL_ROWS, "faq": sl_faq},
          schema=[sl_faq_ld])
 
+    # ----- PPA Tour 2027 schedule (Jan 1, 2027) -----
+    ppa_2027_page.make_page(page, e, faq, sources, money_links, more)
+
     # ----- Pickleball warm-up routine (Dec 17, 2026) -----
     # Growth-approved target "pickleball warm up routine" (approved 2026-12-17). The four-part sequence, times and
     # stretch advice come from Pickleball.com's two HelpGuides articles (last updated June 30, 2026), read on WU_CHECKED.
@@ -4337,6 +4342,7 @@ def make(page, e, fmt, PP, cur, ph):
 <li><b>Team Paul:</b> Tommy Paul, Anna Bright and James Blake</li>
 </ul>
 <p>For the rest of the 2027 tour calendar, see <a href="../tournaments.html">upcoming pro tournaments</a> and our <a href="mlp-2027-schedule.html">MLP 2027 schedule guide</a>.</p>
+<p>Every 2027 PPA date, including Challengers: see the <a href="ppa-2027-schedule.html">PPA Tour 2027 schedule</a>.</p>
 '''
     watch = f'''<h1>How to watch pro pickleball in 2027: PPA Masters, Pickleball Slam 5 and PickleballTV</h1>
 <p class="meta">Where the PPA Tour, Pickleball Slam 5, Major League Pickleball, the APP Tour, MLP Asia and USA Pickleball Nationals stream and air, from the events' own pages. Read {wt_2027_checked} for the Carvana Pickleball Masters 2027 and Pickleball Slam 5, {wt_mal_checked} for the Veolia Malibu Showcase, {wt_dec_checked} for the APP Tour Championships and MLP Asia Finals, and {wt_checked} for PickleballTV. Broadcast windows move, so confirm on the linked schedule before you tune in.</p>
