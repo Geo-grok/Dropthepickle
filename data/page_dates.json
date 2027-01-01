@@ -155,18 +155,8 @@
   "v": 3
  },
  "buzz.html": {
-  "hash": "a1cd3212aad509dd44010dd31ad48b6f8cbb6f247d5c095a6df2c2c0d1d5fde4",
-  "updated": "2026-12-31",
-  "v": 3
- },
- "buzz/2026-12-17-mlp-releases-its-2027-schedule-11-regular-season.html": {
-  "hash": "8a5340343c37a01666da17942344dff25a8551d426cc73a356233e772b9d5125",
-  "updated": "2026-12-17",
-  "v": 3
- },
- "buzz/2026-12-17-ppa-veolia-malibu-showcase-round-32-lower-seeds.html": {
-  "hash": "19f3ec4acd16804d3a79b160f3b430e08f5a3b67bf2843bdf89c368aaff980b5",
-  "updated": "2026-12-17",
+  "hash": "279f9758b0e5ef31f89453718f352c20b790f51a521525cf130eda7a174d3d52",
+  "updated": "2027-01-01",
   "v": 3
  },
  "buzz/2026-12-18-app-next-under-23-leaderboards-update-tristan-dussault.html": {
@@ -479,9 +469,34 @@
   "updated": "2026-12-31",
   "v": 3
  },
+ "buzz/2027-01-01-dink-looks-back-pickleballs-biggest-stories-2026-nikes.html": {
+  "hash": "efb490a769d1fbce1e01150f93ec652375f097a4bb83b63ffb70d6ac0aa07792",
+  "updated": "2027-01-01",
+  "v": 3
+ },
+ "buzz/2027-01-01-eleven-days-carvana-masters-ppas-2027-opener-starts.html": {
+  "hash": "73a7a741f3be4982c31a9db2419bef03a6dc3c52b0ed8aab786190805a493fbe",
+  "updated": "2027-01-01",
+  "v": 3
+ },
+ "buzz/2027-01-01-india-opens-its-2027-pickleball-calendar-pavilion-new.html": {
+  "hash": "bc18775e3df9d0a3a69a7c3554f6a4875a4f89d2b92c11313156a9067a5c8eb8",
+  "updated": "2027-01-01",
+  "v": 3
+ },
+ "buzz/2027-01-01-listen-pickleball-studios-episode-188-covers-luzz-inferno.html": {
+  "hash": "d95ce1a31683c7b03bf289acda43c028a2e8a0f91e5d27e7f9e2c73d589aab79",
+  "updated": "2027-01-01",
+  "v": 3
+ },
+ "buzz/2027-01-01-watch-mlps-2026-rewind-names-casey-diamonds-behind.html": {
+  "hash": "695ab698372fd37f8a9c29807885f03cb05126d22866f169a094cae8d0e78ed6",
+  "updated": "2027-01-01",
+  "v": 3
+ },
  "buzz/archive.html": {
-  "hash": "a1cd3212aad509dd44010dd31ad48b6f8cbb6f247d5c095a6df2c2c0d1d5fde4",
-  "updated": "2026-12-31",
+  "hash": "279f9758b0e5ef31f89453718f352c20b790f51a521525cf130eda7a174d3d52",
+  "updated": "2027-01-01",
   "v": 3
  },
  "community.html": {
@@ -1170,8 +1185,8 @@
   "v": 3
  },
  "guides.html": {
-  "hash": "fffdf29846695a7f619b5e0032b80a26df43be5d7720eee03981184921688160",
-  "updated": "2026-12-31",
+  "hash": "a18196f057fb8b6b3377350c78cf5accc70ba8dede566de9e03cf31ac4e8a4ad",
+  "updated": "2027-01-01",
   "v": 3
  },
  "guides/14mm-vs-16mm-pickleball-paddles.html": {
@@ -1185,8 +1200,8 @@
   "v": 3
  },
  "guides/best-paddles-under-100.html": {
-  "hash": "35966abfdfcff384c3842ac6a31b76a4f45e73059836cd95711277ebbf12511b",
-  "updated": "2026-12-31",
+  "hash": "8bcfdd714dd27be30eeec1c3a0e208739b7c0f8bee7317fcfde66b52ab56fe6c",
+  "updated": "2027-01-01",
   "v": 3
  },
  "guides/best-volair-paddles.html": {
@@ -1454,6 +1469,11 @@
   "updated": "2026-12-18",
   "v": 3
  },
+ "guides/ppa-2027-schedule.html": {
+  "hash": "d0c5cdd6a21f78c02afc337ee582a77c288185f404d503196311a61d1614c95b",
+  "updated": "2027-01-01",
+  "v": 3
+ },
  "guides/singles-pickleball-strategy.html": {
   "hash": "67ca57c02ecff149531ddae42f8270484927962ea7127d0ac40116a3c3c1f435",
   "updated": "2026-12-18",
@@ -1480,13 +1500,13 @@
   "v": 3
  },
  "index.html": {
-  "hash": "b3cd5f08016a8d393b543e458cb92ecd4599c0b2219c6c97c6fc748a7944d597",
-  "updated": "2026-12-31",
+  "hash": "82c65288027579f0e3f87da23f00d8c630b480eabe5f4aa4a330e6d03026f326",
+  "updated": "2027-01-01",
   "v": 3
  },
  "news.html": {
-  "hash": "d02d836e9dee46c3c58b4b1449d264e3776f190938b6a510a0286716f754e7d5",
-  "updated": "2026-12-31",
+  "hash": "f41142fa3332ec8f4b03aa37a583f7aa1b695147ea0b765510c7311498e0a26e",
+  "updated": "2027-01-01",
   "v": 3
  },
  "paddle-crbn-crbn1-trufoam-barrage.html": {
@@ -1745,8 +1765,8 @@
   "v": 3
  },
  "reviews.html": {
-  "hash": "7de4f4928c14020faf6459b0bb8d3c1a94ad5fbab2beff65e3fbb97d0c1c1a16",
-  "updated": "2026-12-31",
+  "hash": "98441a5490fe1153bad3a1e299303dfb09428d5e890ae5f27953dccd060d8ba4",
+  "updated": "2027-01-01",
   "v": 3
  },
  "science.html": {

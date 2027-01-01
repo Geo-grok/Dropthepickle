@@ -2,6 +2,27 @@
  "items": [
   {
    "source": "The Dink",
+   "title": "2027 Is Here, So Stop Blowing on the Pickleball",
+   "link": "https://www.thedinkpickleball.com/blowing-on-the-pickleball-rule/",
+   "date": "2027-01-01",
+   "summary": "The Dink story from 2027-01-01, filed under Pickleball Rules, News and Stories, Eric Oncins."
+  },
+  {
+   "source": "Pickleball Union",
+   "title": "Why You Keep Hitting Easy High Balls Into the Net in Pickleball",
+   "link": "https://pickleballunion.com/how-to-hit-high-balls-in-pickleball/",
+   "date": "2027-01-01",
+   "summary": "Pickleball Union story from 2027-01-01, filed under Beginner Play, Tips & Strategy, Training."
+  },
+  {
+   "source": "Pickleball Union",
+   "title": "Unwanted Pickleball Gifts? How to Return, Exchange, Sell or Regift Them",
+   "link": "https://pickleballunion.com/unwanted-pickleball-gifts/",
+   "date": "2027-01-01",
+   "summary": "Pickleball Union story from 2027-01-01, filed under Pickleball 101, Gear, Guides & Gear."
+  },
+  {
+   "source": "The Dink",
    "title": "4 Top Reviewers Named Their 2026 Paddle of the Year. Nobody Agreed.",
    "link": "https://www.thedinkpickleball.com/2026-pickleball-paddle-of-the-year/",
    "date": "2026-12-31",
@@ -169,13 +190,6 @@
    "summary": "Pickleball Effect (site) story from 2026-12-29, filed under Equipment Reviews, Gear Insights."
   },
   {
-   "source": "The Dink",
-   "title": "5 Wall Drills That Help You Stop Losing Hands Battles",
-   "link": "https://www.thedinkpickleball.com/5-wall-drills-to-win-every-hands-battle-in-pickleball/",
-   "date": "2026-12-28",
-   "summary": "The Dink story from 2026-12-28, filed under Pickleball 101, Practice Tips, pickleball tips."
-  },
-  {
    "source": "Pickleball Union",
    "title": "Cardiac Arrest on the Pickleball Court: Would Your Group Know Where the AED Is?",
    "link": "https://pickleballunion.com/pickleball-cardiac-arrest-aed/",
@@ -230,20 +244,6 @@
    "link": "https://pickleballeffect.com/resources/paddle-industry-predictions-2027/",
    "date": "2026-12-24",
    "summary": "Pickleball Effect (site) story from 2026-12-24, filed under Field Notes, Resources."
-  },
-  {
-   "source": "Pickleball Union",
-   "title": "Collin Johns, DJ Young and Zane Navratil Announce Retirement Plans in the Same Week",
-   "link": "https://pickleballunion.com/collin-johns-dj-young-zane-navratil-retirement/",
-   "date": "2026-12-23",
-   "summary": "Pickleball Union story from 2026-12-23, filed under Pickleball News, Professional Pickleball."
-  },
-  {
-   "source": "Pickleball Union",
-   "title": "How Often Should You Speed Up in Pickleball? Here’s What the Data Says",
-   "link": "https://pickleballunion.com/how-often-to-attack-in-pickleball/",
-   "date": "2026-12-23",
-   "summary": "Pickleball Union story from 2026-12-23, filed under Tips & Strategy, Beginner Play, Intermediate Play."
   },
   {
    "source": "The Kitchen Pickle",
@@ -403,5 +403,5 @@
   "The Pickler – Inside the Den": "ok (8)",
   "Pickleball England": "ok (8)"
  },
- "updated": "2026-12-31T18:33"
+ "updated": "2027-01-01T18:47"
 }

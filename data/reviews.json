@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "channel": "Pickleball Pursuit",
+   "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
+   "title": "What a Premium Paddle SHOULD Feel Like | Luzz Inferno 2 M3 Review",
+   "link": "https://www.youtube.com/watch?v=JQxHmLng0p8",
+   "video_id": "JQxHmLng0p8",
+   "date": "2027-01-01"
+  },
+  {
+   "channel": "PickleBaller",
+   "channel_url": "https://www.youtube.com/channel/UCvTXVCFzDzF8Po0JvVAtdrg",
+   "title": "RRM Diesel vs Jade vs Q2 vs V2: Which RPM Pickleball Paddle Wins?",
+   "link": "https://www.youtube.com/watch?v=F5kFqDGmE1k",
+   "video_id": "F5kFqDGmE1k",
+   "date": "2027-01-01"
+  },
+  {
    "channel": "Matt's Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
    "title": "I Called the RPM Jade the Biggest Bust of 2026. It's Still in My Top 10.",
@@ -14,6 +30,14 @@
    "title": "[GIVEAWAY!] Better Than Honolulu? | Pickle Poppers Pop N Rush Review",
    "link": "https://www.youtube.com/watch?v=e5R0gTt1Tkk",
    "video_id": "e5R0gTt1Tkk",
+   "date": "2026-12-31"
+  },
+  {
+   "channel": "Pickleball Blast",
+   "channel_url": "https://www.youtube.com/channel/UCsPTdgkeMp68IyHd5gMFDfg",
+   "title": "2026 Pickleball Paddle Awards | Best Paddles of the Year",
+   "link": "https://www.youtube.com/watch?v=h3v7qrd-lNg",
+   "video_id": "h3v7qrd-lNg",
    "date": "2026-12-31"
   },
   {
@@ -455,33 +479,25 @@
    "link": "https://www.youtube.com/watch?v=NRMlE6Tvow0",
    "video_id": "NRMlE6Tvow0",
    "date": "2026-11-20"
-  },
-  {
-   "channel": "Pickleball Advocate",
-   "channel_url": "https://www.youtube.com/channel/UCmIxk2O0tBS694eFJaWEvUQ",
-   "title": "Paddletek Tempest Veyra Review + Big Paddle Haul (RPM Diesel, Boomstik ST, Proton, Neonic)",
-   "link": "https://www.youtube.com/watch?v=9CNm_oQAjzw",
-   "video_id": "9CNm_oQAjzw",
-   "date": "2026-11-20"
-  },
-  {
-   "channel": "Pickleball Effect",
-   "channel_url": "https://www.youtube.com/channel/UC7uQuU1OFg0TFHMarvPoKAg",
-   "title": "LUZZ Cannon XPP M1 Review - I Didn't Expect to Love This Paddle",
-   "link": "https://www.youtube.com/watch?v=4kxtwlypp-s",
-   "video_id": "4kxtwlypp-s",
-   "date": "2026-11-19"
-  },
-  {
-   "channel": "Pickleball Pursuit",
-   "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
-   "title": "$99. Durable Grit. ELITE Performance. What's the Catch? | Neonic FLX NEOGRIT Review",
-   "link": "https://www.youtube.com/watch?v=hsl9VXjLBg8",
-   "video_id": "hsl9VXjLBg8",
-   "date": "2026-11-19"
   }
  ],
  "all_items": [
+  {
+   "channel": "Pickleball Pursuit",
+   "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
+   "title": "What a Premium Paddle SHOULD Feel Like | Luzz Inferno 2 M3 Review",
+   "link": "https://www.youtube.com/watch?v=JQxHmLng0p8",
+   "video_id": "JQxHmLng0p8",
+   "date": "2027-01-01"
+  },
+  {
+   "channel": "PickleBaller",
+   "channel_url": "https://www.youtube.com/channel/UCvTXVCFzDzF8Po0JvVAtdrg",
+   "title": "RRM Diesel vs Jade vs Q2 vs V2: Which RPM Pickleball Paddle Wins?",
+   "link": "https://www.youtube.com/watch?v=F5kFqDGmE1k",
+   "video_id": "F5kFqDGmE1k",
+   "date": "2027-01-01"
+  },
   {
    "channel": "Matt's Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
@@ -496,6 +512,14 @@
    "title": "[GIVEAWAY!] Better Than Honolulu? | Pickle Poppers Pop N Rush Review",
    "link": "https://www.youtube.com/watch?v=e5R0gTt1Tkk",
    "video_id": "e5R0gTt1Tkk",
+   "date": "2026-12-31"
+  },
+  {
+   "channel": "Pickleball Blast",
+   "channel_url": "https://www.youtube.com/channel/UCsPTdgkeMp68IyHd5gMFDfg",
+   "title": "2026 Pickleball Paddle Awards | Best Paddles of the Year",
+   "link": "https://www.youtube.com/watch?v=h3v7qrd-lNg",
+   "video_id": "h3v7qrd-lNg",
    "date": "2026-12-31"
   },
   {
@@ -1043,14 +1067,6 @@
    "date": "2026-11-19"
   },
   {
-   "channel": "Pickleball Pursuit",
-   "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
-   "title": "$99 Paddles Take Over, Vatic V Sol Tour, Neonic FLX, Gherkin Draco OP, Testing Grit Durability",
-   "link": "https://www.youtube.com/watch?v=GIdqudSSXfw",
-   "video_id": "GIdqudSSXfw",
-   "date": "2026-11-18"
-  },
-  {
    "channel": "Pickleball Playbook Paddles",
    "channel_url": "https://www.youtube.com/channel/UCikz-D2j4_jMVYZrQuPin6A",
    "title": "Gruvn – MUVN PRO vs BRUZN Paddle Review",
@@ -1323,14 +1339,6 @@
    "date": "2026-10-06"
   },
   {
-   "channel": "PickleBaller",
-   "channel_url": "https://www.youtube.com/channel/UCvTXVCFzDzF8Po0JvVAtdrg",
-   "title": "5 Best Pickleball Paddles in 2026",
-   "link": "https://www.youtube.com/watch?v=unpK-G5-aqw",
-   "video_id": "unpK-G5-aqw",
-   "date": "2026-09-26"
-  },
-  {
    "channel": "Rackets & Runners - Pickleball",
    "channel_url": "https://www.youtube.com/channel/UC-CTKnZZwrGMdVGWW34c22A",
    "title": "Power with Exceptional Control!! Thrive Ignite Elongated Review | Rackets & Runners",
@@ -1600,9 +1608,9 @@
   "PickleBaller": "ok (8)",
   "Farmer Lanky Pickleball": "ok (13)",
   "Pickleball Playbook Paddles": "ok (10)",
-  "Pickleball Blast": "ok (4)",
+  "Pickleball Blast": "ok (5)",
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (9)"
  },
- "updated": "2026-12-31T18:33"
+ "updated": "2027-01-01T18:47"
 }
