@@ -1,11 +1,133 @@
 {
- "updated": "2026-12-31T06:00-06:00",
- "date": "2026-12-31",
- "source_file": "dtp-newsroom/buzz-2026-12-31.json",
+ "updated": "2027-01-01T06:00-06:00",
+ "date": "2027-01-01",
+ "source_file": "dtp-newsroom/buzz-2027-01-01.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Collin Johns Retires",
- "seo_desc": "Collin Johns' retirement, USA Pickleball's 2027 rulebook, PPA Malibu's champions, the 2027 MLP schedule, CPX Hyper+ 2's approval, and The Picklr's bankruptcy plan, all sourced.",
+ "seo_desc": "Collin Johns' retirement, USA Pickleball's 2027 rulebook, PPA Malibu's champions, CPX Hyper+ 2's approval, and The Picklr's bankruptcy plan, all sourced.",
  "items": [
+  {
+   "title": "The Dink looks back at pickleball's biggest stories of 2026, from Nike's bet on Anna Leigh Waters to club closures and Apollo's $225 million, and what they could mean for 2027",
+   "summary": "The Dink Pickleball's Tyler Irvin published a New Year's Eve look at what 2026's biggest stories taught the sport and what they point to in 2027. It covers Nike building its pickleball push around Anna Leigh Waters, who debuted her signature court shoes at the Opendoor Pickleball World Championships in November, and the struggles of pickleball clubs, noting that the parent company of The Picklr filed for Chapter 11 in October. Citing PickleFitter, it says Waters went 196-3 on the PPA Tour in 2026, including 50-0 in women's singles and 70-0 in women's doubles, with 37 gold medals. It also recaps Selkirk's reported $30 million investment from Bluestone Equity Partners and Apollo Sports Capital leading a $225 million investment in Pickleball Inc. in May, and it expects more talk of acquisitions and consolidation in 2027. Other sections cover younger players, durable grit paddles and paddle patent fights.",
+   "status": "confirmed",
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "label": "The Dink Pickleball: What we learned from pickleball's biggest stories of 2026, and what's next in 2027",
+     "url": "https://www.thedinkpickleball.com/pickleball-biggest-stories-2026-lessons-2027/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "What was the biggest pickleball story of 2026 for you, and what do you expect in 2027?",
+   "tags": [
+    "2026",
+    "Business",
+    "Players"
+   ]
+  },
+  {
+   "title": "Eleven days to the Carvana Masters: the PPA's 2027 opener starts Jan. 11 in Rancho Mirage with $1.65 million and 2,000 ranking points per division on the line",
+   "summary": "World Pickleball Magazine's 2027 lookahead says the Carvana Pickleball Masters opens Monday, Jan. 11, at Mission Hills Country Club in Rancho Mirage, California. As a PPA Major it carries 2,000 ranking points per division and $1,648,641 in total payouts across five pro divisions, including appearance fees. Pro entries closed Dec. 28, qualifying entries close Jan. 6 at 5 p.m. PT, qualifying brackets are Jan. 12, and Championship Sunday is Jan. 17. In the official rankings as of Dec. 28, Ben Johns leads the men on 17,030 points, with Hayden Patriquin second, 141.2 points ahead of Gabriel Tardio, while Anna Leigh Waters leads the women on 20,380 points ahead of Anna Bright. The magazine also notes that the 2027 Pickleball World Cup is due to name its host by Jan. 10 from four finalists: the Philippines, Australia, Canada and the United States.",
+   "status": "confirmed",
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: Eleven days to Rancho Mirage, the numbers, rankings disputes and host decision shaping the start of 2027",
+     "url": "https://worldpickleballmagazine.com/2027-pickleball-season-lookahead-carvana-masters-rankings-world-cup-host/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Who leaves Rancho Mirage with men's doubles gold: Ben Johns again, or someone new?",
+   "tags": [
+    "PPA",
+    "Masters",
+    "Rankings"
+   ]
+  },
+  {
+   "title": "India opens its 2027 pickleball calendar with the Pavilion New Year Cup in Chennai on Jan. 2-3",
+   "summary": "Times Now reports that the Pavilion New Year Cup 2027, a PWR 100 tournament with a ₹25,000 prize purse, will be held Jan. 2 and 3 at The Pavilion Club in Mogappair East, Chennai, opening the Indian Pickleball Association's sanctioned calendar for the year. The club has three courts and a coaching academy affiliated with the Tamil Nadu Pickleball Association. Next on the calendar are the Vadodara Masters 2.0, a PWR 200 event on Jan. 7-10 with a ₹10 lakh purse, the Bhopal Pickleball Championship on Jan. 9-10, and the Delhi Open PWR 400 in Greater Noida on Jan. 15-17 with ₹12 lakh in prize money.",
+   "status": "confirmed",
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "label": "Times Now: Pavilion New Year Cup 2027, Chennai set to kick off India's pickleball season with PWR 100 tournament",
+     "url": "https://www.timesnownews.com/sports/pickleball/pavilion-new-year-cup-2027-chennai-set-to-kick-off-indias-pickleball-season-with-pwr-100-tournament-article-156744980"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Would you start your season at a small local ranking event or save it for a big one?",
+   "tags": [
+    "International",
+    "India",
+    "Tournaments"
+   ]
+  },
+  {
+   "title": "Watch: MLP's 2026 Rewind names Casey Diamond's behind-the-back shot No. 1, the PPA's #BestOf2026 closes with Christian Alshon and Anna Leigh Waters, and The Kitchen picks its point of the year",
+   "summary": "Major League Pickleball finished its #MLP2026Rewind on Dec. 31 with Anna Leigh Waters at MLP Austin at No. 2 and, at No. 1, Casey Diamond's behind-the-back shot in his MLP debut, which MLP says made SportsCenter's Top 10 and passed 5 million views. The PPA Tour's #BestOf2026 series added a year of Christian Alshon highlights and closed with a Waters reel asking fans to pick their favorite singles or doubles point. The Kitchen called a two-minute rally between Ben Johns and Waters on opposite sides of the net its point of the year. MLP opened 2027 with a Happy New Year post pointing fans to its 2027 schedule.",
+   "status": "confirmed",
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "label": "Major League Pickleball on X: #MLP2026Rewind No. 1, Casey Diamond",
+     "url": "https://x.com/MajorLeaguePB/status/2138758345456754996"
+    },
+    {
+     "label": "Major League Pickleball on X: #MLP2026Rewind No. 2, Anna Leigh Waters",
+     "url": "https://x.com/MajorLeaguePB/status/2138653909514093032"
+    },
+    {
+     "label": "PPA Tour on X: Christian Alshon in 2026 (#BestOf2026)",
+     "url": "https://x.com/PPAtour/status/2138728308002971813"
+    },
+    {
+     "label": "PPA Tour on X: Anna Leigh Waters in 2026 (#BestOf2026)",
+     "url": "https://x.com/PPAtour/status/2138788640775880897"
+    },
+    {
+     "label": "The Kitchen on X: Point of the year",
+     "url": "https://x.com/TheKitchenPB/status/2138676165900370008"
+    },
+    {
+     "label": "Major League Pickleball on X: Happy New Year",
+     "url": "https://x.com/MajorLeaguePB/status/2138878386642530773"
+    }
+   ],
+   "embeds": [
+    "https://x.com/MajorLeaguePB/status/2138758345456754996",
+    "https://x.com/TheKitchenPB/status/2138676165900370008"
+   ],
+   "social_angle": "Was Casey Diamond's behind-the-back the shot of the year, or does another one top it?",
+   "tags": [
+    "Watch",
+    "MLP",
+    "PPA"
+   ]
+  },
+  {
+   "title": "Listen: Pickleball Studio's episode 188 covers the Luzz Inferno 2 M3, the Mehau S6 and its paddle awards, and Pickleball Therapy posts a 2027 New Year's resolutions special",
+   "summary": "The Pickleball Studio Podcast released episode 188 on Dec. 31, covering the Luzz Inferno 2 M3 and the Mehau S6 paddles, the show's paddle awards and its 2026 paddle predictions. Tony Roig's Pickleball Therapy released a special episode on 2027 New Year's resolutions on Jan. 1.",
+   "status": "confirmed",
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "label": "Pickleball Studio Podcast: 188. Luzz Inferno 2 M3, Mehau S6, discussing our paddle awards and 2026 paddle predictions",
+     "url": "https://www.buzzsprout.com/1997851/episodes/20348088-188-luzz-inferno-2-m3-mehau-s6-discussing-our-paddle-awards-2026-paddle-predictions"
+    },
+    {
+     "label": "Pickleball Therapy: Special episode, 2027 New Year's resolutions",
+     "url": "https://share.transistor.fm/s/9754b7fa"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "What's your pickleball resolution for 2027?",
+   "tags": [
+    "Listen",
+    "Gear",
+    "Podcast"
+   ]
+  },
   {
    "title": "Pickleball.com picks 10 unforgettable moments of pro pickleball in 2026, a season with more than 4,000 matches across 31 PPA and MLP domestic events",
    "summary": "Pickleball.com published its list of 10 moments that made professional pickleball unforgettable in 2026, a year in which over 4,000 matches were played across 31 domestic events on the PPA Tour and in Major League Pickleball alone. The list starts in late April, when 15-year-old Tama Shimabukuro reached his first career singles final at the Atlanta Pickleball Championships, and includes a rally of more than 100 shots between Anna Leigh Waters and Noe Khlif and Jade Kawamoto and Ben Johns at MLP Orlando on Aug. 1. It also features Grayson Goldin's first PPA Tour title in Shenzhen six months after he suffered multiple strokes, and the New Jersey 5s beating the St. Louis Shock in the MLP Finals to give Waters her first season-long MLP title. Waters won her 200th PPA Tour title at the Chicago Cup on Oct. 11, along with her 45th PPA Tour Triple Crown. The last entry is Dec. 20, when Will MacKinnon and Alex Emery won men's doubles at the Malibu Showcase, the first time a No. 20 seed has won gold on the PPA Tour.",
@@ -1714,65 +1836,6 @@
     "APP",
     "APP Next",
     "Rankings"
-   ]
-  },
-  {
-   "title": "PPA Veolia Malibu Showcase round of 32: lower seeds win 13 of 49 matches, Frida Mudsam, Jessica Evanier and Valerie Simon knock out three top-nine women's singles seeds, and Andrew Caldarella goes 3-0 on the day",
-   "summary": "Wednesday's round of 32 at the Veolia Malibu Showcase at Pepperdine went to the lower seed in 13 of the 49 matches played, and 11 of the 13 beaten seeds were seeded 15th or higher, per World Pickleball Magazine's count from the official draws. In women's singles, No. 26 Frida Mudsam beat No. 5 Jalina Ingram 9-11, 11-9, 11-7, No. 29 Jessica Evanier beat No. 6 Hannah Blatt 11-5, 11-6, and No. 23 Valerie Simon beat No. 9 Marcela Aguila Ampon 11-4, 11-0. In mixed, Kyle Koszuta and Nicole Conard (26) beat Lingwei Kong and Max Freeman (6) 11-5, 12-10. No. 24 Andrew Caldarella won all three of his matches, including 11-3, 11-8 over No. 11 Matt Burkhardt in singles. Collin Johns and Ava Cavataio lost their mixed match 11-6, 11-0 to Carlota Trevino and Elliott Schupp, and Daniel Miron's run ended against No. 13 Mota Alhouni 11-2, 11-1. Conard advanced in singles on a walkover over Melissa Beré; the tour has given no reason. Thursday's round of 16 (40 matches, from noon PT) is when the top-four seeds start, including No. 1 Judit Castillo against Conard and No. 1 John Lucian Goins against Christopher Crouch.",
-   "status": "confirmed",
-   "date": "2026-12-17",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Malibu day three, the lower seeds won 13 of 49 matches, and the busiest players came through",
-     "url": "https://worldpickleballmagazine.com/ppa-veolia-malibu-showcase-day-three-lower-seeds-busiest-players/"
-    },
-    {
-     "label": "PPA Tour on X: Wednesday's round of 32 order of play, noon PT, PickleballTV app",
-     "url": "https://x.com/PPAtour/status/2133244631156703310"
-    },
-    {
-     "label": "PPA Tour: Veolia Malibu Showcase event page",
-     "url": "https://www.ppatour.com/events/2026/veolia-malibu-showcase/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2133244631156703310"
-   ],
-   "social_angle": "A 29th seed beat the 6th seed in straight games and a 23rd seed won 11-0 in the second. Is the Malibu draw wide open now that the top seeds finally take the court?",
-   "tags": [
-    "PPA",
-    "Malibu",
-    "Results",
-    "Upsets"
-   ]
-  },
-  {
-   "title": "MLP releases its 2027 schedule: 11 regular-season events in nine weeks from May 20 in Mesa, first-time stops in Houston, Seattle and Boca Raton, no Chicago, and the Finals back at Central Park's Wollman Rink Aug. 27-29",
-   "summary": "Major League Pickleball published its 2027 schedule on Dec. 16. The season opens May 20-23 in Mesa, Ariz., and for the first time two markets host in the same week twice: Boca Raton (Boca Paddle) and San Diego (Barnes Tennis Center) May 27-30, then New York (Sportime Randall's Island) and Seattle (Sideout Tsunami) June 17-20, per The Dink. Houston, home of the new Hammers franchise, hosts June 3-6 at Rice University's Tudor Fieldhouse. Columbus, Austin (now at Rush Austin), St. Petersburg, St. Louis and Orlando return; Chicago is off the map and Dallas keeps only a playoff weekend. The Mid-Season Tournament is back in Grand Rapids July 7-11, playoffs are Aug. 6-8 in Dallas and Aug. 13-15 in Newport Beach, and the Finals return to CityPickle at Wollman Rink Aug. 27-29. MLP says regular-season tickets go on sale Jan. 12, and The Dink says which teams play at each stop will be announced later. World Pickleball Magazine counts 11 events in nine weeks versus nine in 2026, with eight of 21 teams hosting.",
-   "status": "confirmed",
-   "date": "2026-12-17",
-   "sources": [
-    {
-     "label": "Major League Pickleball on X: the 2027 MLP schedule is here",
-     "url": "https://x.com/MajorLeaguePB/status/2133170281342456070"
-    },
-    {
-     "label": "The Dink: MLP 2027 schedule, Houston, Seattle and Boca join the map",
-     "url": "https://www.thedinkpickleball.com/mlp-2027-schedule/"
-    },
-    {
-     "label": "World Pickleball Magazine: MLP's 2027 map, 11 events, nine weeks",
-     "url": "https://worldpickleballmagazine.com/mlp-2027-schedule-map-11-events-nine-weeks/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/MajorLeaguePB/status/2133170281342456070"
-   ],
-   "social_angle": "Houston, Seattle and Boca are in, Chicago is out, and the Finals are back in Central Park. Which 2027 MLP stop are you circling?",
-   "tags": [
-    "MLP",
-    "Schedule",
-    "2027"
    ]
   }
  ]
