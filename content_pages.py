@@ -236,7 +236,12 @@ def make(page, e, fmt, PP, cur, ph):
     # ----- under $100 -----
     def verified(p):
         h = ph(p)
-        return (p["currency"] == "USD" and h.get("status") == "ok" and h.get("available") is True
+        # status "ok" = the latest check succeeded. If a later check failed or was skipped, track_prices.py keeps the
+        # last good price with its original checked date; older data may instead carry status "failed: ..." on that
+        # kept price. Either way the stored price is a real earlier maker check, shown with its own checked date.
+        st = str(h.get("status") or "")
+        kept = st.startswith(("failed:", "skipped:")) or str(h.get("last_check") or "").startswith(("failed:", "skipped:"))
+        return (p["currency"] == "USD" and (st == "ok" or kept) and h.get("available") is True
                 and isinstance(h.get("current"), (int, float)) and bool(h.get("checked")))
     ok_under = sorted([p for p in PP if verified(p) and ph(p)["current"] < 100], key=lambda p: (ph(p)["current"], p["brand"], p["model"]))
     ok_near = sorted([p for p in PP if verified(p) and 100 <= ph(p)["current"] <= 150], key=lambda p: (ph(p)["current"], p["brand"], p["model"]))

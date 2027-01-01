@@ -22,13 +22,22 @@ def allowed(url):
         except Exception: r = None
         robots[base] = r
     return bool(robots[base]) and robots[base].can_fetch(UA, url)
+def kept_last_good(rec):
+    """True if rec holds a price from an earlier successful check, so a failed/skipped check today must not erase it."""
+    # status "ok", or an older record whose latest check failed/was skipped but which still holds the earlier good price.
+    st = str(rec.get("status") or "")
+    return ((st == "ok" or st.startswith(("failed:", "skipped:")))
+            and isinstance(rec.get("current"), (int, float)) and bool(rec.get("checked")))
 ok = skipped = failed = 0
 for p in PD["paddles"]:
     key = f'{p["brand"]} {p["model"]}'
     rec = hist["paddles"].setdefault(key, {"source_url": p["source_url"], "currency": p["currency"], "history": []})
     js = p["source_url"].split("?")[0] + ".js"
     if not (allowed(js) and allowed(p["source_url"])):
-        rec["status"] = "skipped: robots.txt disallows"; skipped += 1; continue
+        # Keep the last good price (and its own checked date) instead of dropping the paddle from verified lists.
+        if kept_last_good(rec): rec["last_check"] = "skipped: robots.txt disallows"
+        else: rec["status"] = "skipped: robots.txt disallows"
+        skipped += 1; continue
     try:
         j = requests.get(js, headers=H, timeout=20).json()
         price = round(j["price"] / 100, 2); was = j.get("compare_at_price")
@@ -38,12 +47,18 @@ for p in PD["paddles"]:
         h[:] = [x for x in h if x["date"] != TODAY] + [{"date": TODAY, "price": price, "compare_at": was, "available": j.get("available")}]
         img = j.get("featured_image") or ""
         img = ("https:" + img) if img.startswith("//") else img
+        rec.pop("last_check", None)  # a fresh successful check replaces any earlier failed-check note
         rec.update(image=img, current=price, compare_at=was, available=j.get("available"), checked=TODAY, status="ok",
                    previous=prev, drop=bool(prev and price < prev), sale=bool(was and was > price),
                    low=min(x["price"] for x in h))
         ok += 1
     except Exception as ex:
-        rec["status"] = f"failed: {str(ex)[:80]}"; failed += 1
+        # A failed check is not a new price. Keep the previous good price, its original checked date and source,
+        # and leave status "ok" so pages that only list verified prices keep showing it with that older date.
+        # The failure itself is recorded in "last_check" (and printed below), and "checked" is never moved forward.
+        if kept_last_good(rec): rec["last_check"] = f"failed: {str(ex)[:80]}"
+        else: rec["status"] = f"failed: {str(ex)[:80]}"
+        failed += 1
 if ok: hist["updated"] = TODAY  # the site's "Prices last checked" date: only move it when at least one price was verified
 HF.write_text(json.dumps(hist, indent=1, ensure_ascii=False))
 print(f"prices: {ok} ok, {skipped} skipped by robots, {failed} failed; drops: {sum(v.get('drop',False) for v in hist['paddles'].values())}, on sale: {sum(v.get('sale',False) for v in hist['paddles'].values())}")
