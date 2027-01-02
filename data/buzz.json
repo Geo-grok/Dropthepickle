@@ -1,11 +1,137 @@
 {
- "updated": "2027-01-01T06:00-06:00",
- "date": "2027-01-01",
- "source_file": "dtp-newsroom/buzz-2027-01-01.json",
+ "updated": "2027-01-02T06:00-06:00",
+ "date": "2027-01-02",
+ "source_file": "dtp-newsroom/buzz-2027-01-02.json",
  "note": "Hand-curated; not touched by update.py.",
  "seo_title": "Pickleball Buzz: Collin Johns Retires",
  "seo_desc": "Collin Johns' retirement, USA Pickleball's 2027 rulebook, PPA Malibu's champions, CPX Hyper+ 2's approval, and The Picklr's bankruptcy plan, all sourced.",
  "items": [
+  {
+   "title": "USA Pickleball's 2027 rules are now in effect: blowing on or fanning a live ball at the kitchen is a fault, and the first serve-clock violation brings a warning",
+   "summary": "The Dink Pickleball explains that Rule 10.C.6 of the 2027 USA Pickleball rulebook, effective Jan. 1, makes it a fault to blow on a live ball or wave a paddle, a hat or another object at it from the kitchen or its extension past the sidelines. An unsuccessful attempt is also a fault, and the rule applies to recreational play. The article traces the change to Eric Oncins blowing a ball over the net at the MB Hanoi Cup in April 2026; a May 2026 casebook ruling had already told referees that players couldn't blow on or fan a live ball. The Kitchen Pickleball counts 48 changes in this year's rulebook and says the first violation of the 10-second serving rule in a refereed match now draws a verbal warning instead of an immediate fault. It also notes that coaching between rallies is now allowed and that the PPA Tour and Major League Pickleball operate under their own rules.",
+   "status": "confirmed",
+   "date": "2027-01-02",
+   "sources": [
+    {
+     "label": "The Dink Pickleball: Blowing on the Ball in Pickleball, the 2027 Rule Change",
+     "url": "https://www.thedinkpickleball.com/blowing-on-the-pickleball-rule/"
+    },
+    {
+     "label": "The Kitchen Pickleball: USA Pickleball rule changes for 2027, what players need to know",
+     "url": "https://thekitchenpickle.com/blogs/news/pickleball-rule-changes-2027-usa-pickleball/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Which 2027 rule change will you notice first in your own games?",
+   "tags": [
+    "Rules",
+    "USA Pickleball",
+    "2027"
+   ]
+  },
+  {
+   "title": "Dallas's Serve & Sip Pickleball Club files for Chapter 11 months after opening, according to a federal court docket",
+   "summary": "The CourtListener docket for the US Bankruptcy Court for the Northern District of Texas shows that Serve & Sip Pickleball Club OpCo, LLC filed a voluntary Chapter 11 petition on Dec. 30, 2026, under Subchapter V for small businesses. The case number is 26-35929, and the docket lists March 30, 2027, as the due date for its Chapter 11 plan. World Pickleball Magazine describes Serve & Sip as a six-court indoor club and restaurant on North Central Expressway in Dallas that opened in summer 2026 and was named Dallas Observer's Best Place to Play Pickleball in 2026.",
+   "status": "confirmed",
+   "date": "2027-01-02",
+   "sources": [
+    {
+     "label": "CourtListener: Serve & Sip Pickleball Club OpCo, LLC, 26-35929",
+     "url": "https://www.courtlistener.com/docket/75591405/serve-sip-pickleball-club-opco-llc/"
+    },
+    {
+     "label": "World Pickleball Magazine: US pickleball club closures, correction or decline?",
+     "url": "https://worldpickleballmagazine.com/us-pickleball-club-closures-correction-or-decline/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "What makes you keep a membership at a paid pickleball club when free public courts are nearby?",
+   "tags": [
+    "Business",
+    "Clubs",
+    "Bankruptcy"
+   ]
+  },
+  {
+   "title": "Genie Bouchard tells the Toronto Star that pickleball and broadcasting have given her a new purpose since her tennis retirement",
+   "summary": "In a Jan. 2 interview with the Toronto Star, Eugenie Bouchard discusses finding joy in pickleball since ending her tennis career after the 2025 National Bank Open in Montreal. The Star reports that she lost her first nine professional pickleball matches after starting to compete in 2023, is now ranked 17th in women's pickleball singles and reached a career high of No. 9 in late 2025. Bouchard also broadcasts tennis for networks including ESPN, TNT Sports, BBC, Tennis Channel and Sportsnet. Speaking about tennis and pickleball, she said she is in favor of all racket sports and thinks there is room for both.",
+   "status": "confirmed",
+   "date": "2027-01-02",
+   "sources": [
+    {
+     "label": "Toronto Star: Genie Bouchard finds new purpose after tennis, in pickleball and the broadcast booth",
+     "url": "https://www.thestar.com/sports/tennis/genie-bouchard-finds-new-purpose-after-tennis-in-pickleball-and-the-broadcast-booth/article_0f2f814f-b09e-47af-a252-3bc4a1e9e315.html"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Did you come to pickleball from tennis, or was this your first racket sport?",
+   "tags": [
+    "Players",
+    "Genie Bouchard",
+    "Tennis"
+   ]
+  },
+  {
+   "title": "Court expansion continues into 2027: Los Cab Sports Club in Fountain Valley plans a $3 million addition of 22 pickleball courts, and Austin, Minn., gets a 24/7 indoor facility",
+   "summary": "The Orange County Business Journal reports that Los Cab Sports Club in Fountain Valley, California, is making a new $3 million investment to add 22 pickleball courts. In Austin, Minnesota, the Albert Lea Tribune reports that Adam and Audrey Kruger's three-court indoor facility, Pickleballers, will open to the public on Jan. 9. The facility will operate around the clock, with players reserving court time in the CourtReserve app and receiving a keypad code by email. Austin also added eight outdoor courts at Rotary Centennial Park late last year.",
+   "status": "confirmed",
+   "date": "2027-01-02",
+   "sources": [
+    {
+     "label": "Orange County Business Journal: Inside Los Cab Sports Club's $3M pickleball upgrades",
+     "url": "https://www.ocbj.com/behind-the-scenes/inside-los-cab-sports-clubs-3m-pickleball-upgrades/"
+    },
+    {
+     "label": "Albert Lea Tribune: Wells native opening indoor pickleball facility in Austin",
+     "url": "https://www.albertleatribune.com/sports/indoor-pickleball-facility-opening-in-austin-5fda1a48"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Would you use a pickleball facility that's open 24 hours a day?",
+   "tags": [
+    "Courts",
+    "Clubs",
+    "Business"
+   ]
+  },
+  {
+   "title": "IPA National Pickleball Tournament heads to Ahmedabad Jan. 28-31 with interstate team play and ₹10 lakh in individual prize money",
+   "summary": "Times Now reports that the IPA National Pickleball Tournament 2026 will be held Jan. 28-31 at Bainbridge Pickleball Club in Ahmedabad, with interstate team competition and individual events. The IPA requires players at the event to be Indian citizens. The team event has Open, 30+, 40+, 50+ and 60+ categories, and team entries are due by 6 p.m. on Jan. 8. Individual events add a 70+ category and are open to Indian players registered with the Indian Pickleball Association; each player can enter up to three relevant categories. Times Now puts the individual events' prize money at ₹10 lakh.",
+   "status": "confirmed",
+   "date": "2027-01-02",
+   "sources": [
+    {
+     "label": "Times Now: IPA National Pickleball Tournament 2026 to be held in Ahmedabad in January",
+     "url": "https://www.timesnownews.com/sports/pickleball/ipa-national-pickleball-tournament-2026-to-be-held-in-ahmedabad-in-january-all-you-need-to-know-article-156749693"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Would you rather compete for your state in a team event or chase an individual title?",
+   "tags": [
+    "International",
+    "India",
+    "Tournaments"
+   ]
+  },
+  {
+   "title": "Swindon Pickleball Festival draws 178 players from 67 clubs and lifts a fund for two courts in Lesotho to 40% of its goal",
+   "summary": "World Pickleball Magazine reports that 178 players from 67 clubs across Britain and Europe attended the ninth Swindon Pickleball Festival on Dec. 19-20 at the Delta Tennis Centre in England. The volunteer-run club's festival had no ranking points or medals; players rotated through mixed-club play. Raffle ticket sales and donations over the weekend brought the club's appeal to 40% of its target. The campaign aims to fund and install two permanent pickleball courts in Lesotho before 2028.",
+   "status": "confirmed",
+   "date": "2027-01-02",
+   "sources": [
+    {
+     "label": "World Pickleball Magazine: From a Swindon sports hall to Lesotho, how a community festival turned social pickleball into a court-building fund",
+     "url": "https://worldpickleballmagazine.com/swindon-pickleball-festival-lesotho-courts-fundraising-2027/"
+    }
+   ],
+   "embeds": [],
+   "social_angle": "Would you travel to another city for a pickleball weekend with no medals, just social play?",
+   "tags": [
+    "International",
+    "UK",
+    "Community"
+   ]
+  },
   {
    "title": "The Dink looks back at pickleball's biggest stories of 2026, from Nike's bet on Anna Leigh Waters to club closures and Apollo's $225 million, and what they could mean for 2027",
    "summary": "The Dink Pickleball's Tyler Irvin published a New Year's Eve look at what 2026's biggest stories taught the sport and what they point to in 2027. It covers Nike building its pickleball push around Anna Leigh Waters, who debuted her signature court shoes at the Opendoor Pickleball World Championships in November, and the struggles of pickleball clubs, noting that the parent company of The Picklr filed for Chapter 11 in October. Citing PickleFitter, it says Waters went 196-3 on the PPA Tour in 2026, including 50-0 in women's singles and 70-0 in women's doubles, with 37 gold medals. It also recaps Selkirk's reported $30 million investment from Bluestone Equity Partners and Apollo Sports Capital leading a $225 million investment in Pickleball Inc. in May, and it expects more talk of acquisitions and consolidation in 2027. Other sections cover younger players, durable grit paddles and paddle patent fights.",
@@ -1710,132 +1836,6 @@
     "Paddles",
     "Gear",
     "Equipment"
-   ]
-  },
-  {
-   "title": "PPA Veolia Malibu Showcase round of 16: 19 of 20 top-four seeds reach Friday's quarterfinals, Collin Johns is out, and seven players stay alive in all three draws",
-   "summary": "Thursday's round of 16 at the Veolia Malibu Showcase at Pepperdine went heavily to the rested favorites, with 19 of the 20 top-four seeds and teams advancing to Friday's quarterfinals, per World Pickleball Magazine's draw count. The lone top-four upset came in men's doubles, where No. 20 qualifiers Will Mackinnon and Alex Emery beat No. 4 Augustus Ge and Caden Nemoff 11-8, 11-5. Lower seeds still won 10 of the 39 played matches, including four in women's singles where No. 23 Valerie Simon (11-2, 11-4 over No. 11 Valeria Montero), No. 26 Frida Mudsam (11-2, 10-12, 11-2 over No. 14 Natalia Simson) and No. 29 Jessica Evanier (11-1, 11-4 over No. 12 Chloe Igleski) all reached the last eight. No. 3 Jaume Martínez Vich and Elliott Schupp rallied from 0-4 and 4-6 down in Game 3 with seven straight points to beat Pesa Teoni and Andrew Caldarella, No. 1 Layne Sleeth and Martínez Vich topped Stratman and Arnold in mixed, and Allyce Jones and Connor Garnett edged Elsie Hendershot and Braden Jacobson 9-11, 11-6, 11-7. Collin Johns's week ended when No. 10 Michael Loyd and Luca Mack beat Johns and Patrick Smith 9-11, 11-9, 11-6. Seven players remain alive in all three draws (down from 14): John Lucian Goins, Garnett, Loyd, Judit Castillo, Kiora Kunimoto, Liz Truluck and Isabella Dunlap. Caldarella, Kelly Goodnow and Nicole Conard each went 0-3. Friday's 20 quarterfinals begin at noon PT on Pickleballtv.",
-   "status": "confirmed",
-   "date": "2026-12-18",
-   "sources": [
-    {
-     "label": "World Pickleball Magazine: Malibu day four, 19 of the 20 top-four seeds are through",
-     "url": "https://worldpickleballmagazine.com/ppa-veolia-malibu-showcase-day-four-top-seeds-quarterfinals/"
-    },
-    {
-     "label": "PPA Tour on X: Martínez Vich and Schupp's seven-point Game 3 comeback",
-     "url": "https://x.com/PPAtour/status/2133793907511066954"
-    },
-    {
-     "label": "PPA Tour on X: Sleeth and Martínez Vich advance to mixed quarterfinals",
-     "url": "https://x.com/PPAtour/status/2133730075711586422"
-    },
-    {
-     "label": "PPA Tour on X: Jones and Garnett reach mixed quarterfinals 9-11, 11-6, 11-7",
-     "url": "https://x.com/PPAtour/status/2133712736747942103"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2133793907511066954",
-    "https://x.com/PPAtour/status/2133730075711586422"
-   ],
-   "social_angle": "Down 4-6 in Game 3 and they reel off seven straight to survive—plus 23rd, 26th and 29th seeds are all in the Malibu women's singles quarterfinals. Who's your dark horse today?",
-   "tags": [
-    "PPA",
-    "Malibu",
-    "Results",
-    "Upsets"
-   ]
-  },
-  {
-   "title": "USA Pickleball and the Global Pickleball Federation launch a three-year (2027–2029) ASTM-backed push for one global paddle and equipment standard",
-   "summary": "USA Pickleball and the Global Pickleball Federation (GPF) announced on Dec. 17 a three-year strategic initiative running from 2027 through 2029 to align paddle testing, certification, regional laboratories, courtside enforcement and anti-counterfeiting worldwide. The framework will anchor testing methodologies inside ASTM International and bring together national federations, manufacturers, academics and independent labs, with USA Pickleball CEO Mike Nealy emphasizing independent, nonprofit governance. As World Pickleball Magazine notes, the joint release does not name pro pickleball certifier UPA-A as a partner—mentioning it only once in passing regarding existing lab capacity—just nine days after UPA-A president Jason Aspes publicly criticized USA Pickleball's paddle submission process.",
-   "status": "confirmed",
-   "date": "2026-12-18",
-   "sources": [
-    {
-     "label": "USA Pickleball: USA Pickleball and Global Pickleball Federation announce three-year initiative to advance global equipment standards",
-     "url": "https://usapickleball.org/usap-news/partnerships/usa-pickleball-and-global-pickleball-federation-announce-three-year-initiative-to-advance-global-equipment-standards/"
-    },
-    {
-     "label": "USA Pickleball on X: three-year global equipment standards announcement",
-     "url": "https://x.com/USAPickleball/status/2133636732549742794"
-    },
-    {
-     "label": "World Pickleball Magazine: USA Pickleball and GPF want one global paddle standard by 2029 — without naming UPA-A",
-     "url": "https://worldpickleballmagazine.com/usa-pickleball-gpf-global-paddle-standard-2029-upa-a/"
-    },
-    {
-     "label": "The Dink: USA Pickleball and GPF seek one global paddle standard by 2029",
-     "url": "https://www.thedinkpickleball.com/usa-pickleball-gpf-equipment-standards/"
-    }
-   ],
-   "embeds": [
-    "https://x.com/USAPickleball/status/2133636732549742794"
-   ],
-   "social_angle": "USA Pickleball and GPF want one global paddle standard by 2029 through ASTM—without UPA-A at the table. Will the paddle certification split ever actually end?",
-   "tags": [
-    "USA Pickleball",
-    "GPF",
-    "Equipment",
-    "Rules",
-    "Paddles"
-   ]
-  },
-  {
-   "title": "PPA Tour and MLP report record 2026 numbers in first year under Apollo: $10M+ in tickets, 1.2 billion streaming minutes, and three of pro pickleball's four most-watched TV broadcasts",
-   "summary": "Pickleball Inc.—the parent company of the Carvana PPA Tour and Major League Pickleball following Apollo Sports Capital's $225 million structured investment in May—released its combined 2026 scorecard on Dec. 17. Across 31 events, the tours reported more than $10 million in ticket revenue (up 60% from 2025), an average of 11,700 fans per event (up 24%), 1.2 billion minutes watched on Pickleballtv (up 23%), and 1.4 billion social impressions (more than double 2025) with over 23 million engagements through Nov. 30. Network TV drove the viewership records on CBS: the Jan. 18 PPA Carvana Masters averaged 791,000 viewers (peaking near 1.05 million, No. 1 all-time), the Aug. 30 MLP Finals in New York averaged 773,000 (up 55% vs. 2025, No. 2), and PPA Atlanta averaged 570,000 (No. 4), while MLP Orlando set a cable record of 146,000 on FS1. World Pickleball Magazine notes the release does not disclose event costs, margins, paid-versus-comp attendance or profitability.",
-   "status": "confirmed",
-   "date": "2026-12-18",
-   "sources": [
-    {
-     "label": "The Dink: Pro Pickleball's Record 2026, TV Breakthrough Headlines First Year Under Apollo",
-     "url": "https://www.thedinkpickleball.com/pro-pickleball-2026-numbers-apollo/"
-    },
-    {
-     "label": "World Pickleball Magazine: PPA and MLP posted $10m in tickets and 1.2 billion streaming minutes in 2026 — what Apollo's first-year numbers prove and leave out",
-     "url": "https://worldpickleballmagazine.com/ppa-mlp-2026-ticket-revenue-streaming-apollo-analysis/"
-    },
-    {
-     "label": "PPA Tour on X: 2026 year-end streaming, attendance and ticket sales announcement",
-     "url": "https://x.com/PPAtour/status/2133564343904018436"
-    },
-    {
-     "label": "Major League Pickleball on X: 2026 year-end numbers post",
-     "url": "https://x.com/MajorLeaguePB/status/2133631544103252130"
-    }
-   ],
-   "embeds": [
-    "https://x.com/PPAtour/status/2133564343904018436"
-   ],
-   "social_angle": "1.2 billion streaming minutes, $10M+ in tickets, and 791K average viewers on CBS—pro pickleball's 2026 numbers are huge, even if the profit ledger is still under wraps.",
-   "tags": [
-    "PPA",
-    "MLP",
-    "Business",
-    "TV",
-    "Apollo"
-   ]
-  },
-  {
-   "title": "APP Next under-23 leaderboards update: Tristan Dussault and Emilia Schmidt hold the No. 1 spots",
-   "summary": "The APP Tour published its updated APP Next U.S. under-23 leaderboards on Dec. 17, with Tristan Dussault and Emilia Schmidt holding the top spots in the men's and women's standings.",
-   "status": "confirmed",
-   "date": "2026-12-18",
-   "sources": [
-    {
-     "label": "APP Tour on X: APP Next under-23 leaderboards update",
-     "url": "https://x.com/OfficialAPPTour/status/2133588634490057020"
-    }
-   ],
-   "embeds": [
-    "https://x.com/OfficialAPPTour/status/2133588634490057020"
-   ],
-   "social_angle": "Tristan Dussault and Emilia Schmidt top the latest APP Next U23 leaderboards—two names to keep an eye on heading into 2027.",
-   "tags": [
-    "APP",
-    "APP Next",
-    "Rankings"
    ]
   }
  ]
