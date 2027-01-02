@@ -2,6 +2,13 @@
  "items": [
   {
    "source": "The Dink",
+   "title": "6 Ways to Beat Bangers in Pickleball Without Panicking",
+   "link": "https://www.thedinkpickleball.com/6-ways-to-beat-bangers-in-pickleball-fast/",
+   "date": "2027-01-01",
+   "summary": "The Dink story from 2027-01-01, filed under Pickleball 101, pickleball tips, pickleball strategy."
+  },
+  {
+   "source": "The Dink",
    "title": "2027 Is Here, So Stop Blowing on the Pickleball",
    "link": "https://www.thedinkpickleball.com/blowing-on-the-pickleball-rule/",
    "date": "2027-01-01",
@@ -20,6 +27,13 @@
    "link": "https://pickleballunion.com/unwanted-pickleball-gifts/",
    "date": "2027-01-01",
    "summary": "Pickleball Union story from 2027-01-01, filed under Pickleball 101, Gear, Guides & Gear."
+  },
+  {
+   "source": "The Kitchen Pickle",
+   "title": "USA Pickleball rule changes for 2027: What players need to know",
+   "link": "https://thekitchenpickle.com/blogs/news/pickleball-rule-changes-2027-usa-pickleball/",
+   "date": "2027-01-01",
+   "summary": "The Kitchen Pickle story from 2027-01-01, filed under Pickleball instruction."
   },
   {
    "source": "The Dink",
@@ -162,13 +176,6 @@
    "summary": "The Pickler – Inside the Den story from 2026-12-30, filed under Quick Tips, Strategy & Technique, Club."
   },
   {
-   "source": "The Dink",
-   "title": "9 Pickleball New Year's Resolutions Worth Making in 2027",
-   "link": "https://www.thedinkpickleball.com/pickleball-new-years-resolutions-2027/",
-   "date": "2026-12-29",
-   "summary": "The Dink story from 2026-12-29, filed under up your game, Tips & Strategy, Recreational Play."
-  },
-  {
    "source": "The Kitchen Pickle",
    "title": "The best PPA Tour matches of 2026",
    "link": "https://thekitchenpickle.com/blogs/news/best-ppa-tour-matches-2026/",
@@ -244,13 +251,6 @@
    "link": "https://pickleballeffect.com/resources/paddle-industry-predictions-2027/",
    "date": "2026-12-24",
    "summary": "Pickleball Effect (site) story from 2026-12-24, filed under Field Notes, Resources."
-  },
-  {
-   "source": "The Kitchen Pickle",
-   "title": "Could Kiora Kunimoto be the one to finally beat Anna Leigh Waters in singles?",
-   "link": "https://thekitchenpickle.com/blogs/news/kiora-kunimoto-ppa-tour-malibu-showcase-anna-leigh-waters/",
-   "date": "2026-12-23",
-   "summary": "The Kitchen Pickle story from 2026-12-23, filed under PPA, Pro pickleball."
   },
   {
    "source": "Pickleball Effect (site)",
@@ -403,5 +403,5 @@
   "The Pickler – Inside the Den": "ok (8)",
   "Pickleball England": "ok (8)"
  },
- "updated": "2027-01-01T18:47"
+ "updated": "2027-01-02T17:19"
 }

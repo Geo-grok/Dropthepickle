@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "channel": "Matt's Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
+   "title": "You Don't Need a $200 Pickleball Paddle Anymore | 4 Best $100 Hybrids",
+   "link": "https://www.youtube.com/watch?v=26wIrbkc4zc",
+   "video_id": "26wIrbkc4zc",
+   "date": "2027-01-02"
+  },
+  {
    "channel": "Pickleball Pursuit",
    "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
    "title": "What a Premium Paddle SHOULD Feel Like | Luzz Inferno 2 M3 Review",
@@ -471,17 +479,17 @@
    "link": "https://www.youtube.com/watch?v=JxRWuXC8bVs",
    "video_id": "JxRWuXC8bVs",
    "date": "2026-11-21"
-  },
-  {
-   "channel": "ThatPickleballGuy",
-   "channel_url": "https://www.youtube.com/channel/UCuHP7q94VYp-9W19pk8cjjw",
-   "title": "Friday’s NEW paddle is insane",
-   "link": "https://www.youtube.com/watch?v=NRMlE6Tvow0",
-   "video_id": "NRMlE6Tvow0",
-   "date": "2026-11-20"
   }
  ],
  "all_items": [
+  {
+   "channel": "Matt's Pickleball",
+   "channel_url": "https://www.youtube.com/channel/UC8JA18cHIr0DJfbvRE11bSA",
+   "title": "You Don't Need a $200 Pickleball Paddle Anymore | 4 Best $100 Hybrids",
+   "link": "https://www.youtube.com/watch?v=26wIrbkc4zc",
+   "video_id": "26wIrbkc4zc",
+   "date": "2027-01-02"
+  },
   {
    "channel": "Pickleball Pursuit",
    "channel_url": "https://www.youtube.com/channel/UCymbPCDl691HA0ErKcoY5EQ",
@@ -1599,7 +1607,7 @@
   "Pickleball Kitchen": "ok (0)",
   "PickleballCentral": "ok (3)",
   "Pickleball Warehouse": "ok (6)",
-  "Matt's Pickleball": "ok (2)",
+  "Matt's Pickleball": "ok (3)",
   "Rackets & Runners - Pickleball": "ok (14)",
   "Pickleball Pursuit": "ok (7)",
   "All Drive No Drop Pickleball": "ok (8)",
@@ -1612,5 +1620,5 @@
   "The Paddle Plug": "ok (11)",
   "Pickleball Advocate": "ok (9)"
  },
- "updated": "2027-01-01T18:47"
+ "updated": "2027-01-02T17:19"
 }

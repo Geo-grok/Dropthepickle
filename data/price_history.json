@@ -405,19 +405,24 @@
      "price": 299.95,
      "compare_at": 299.95,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 299.95,
+     "compare_at": 299.95,
+     "available": true
     }
    ],
    "current": 299.95,
    "compare_at": 299.95,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 299.95,
    "drop": false,
    "sale": false,
    "low": 299.95,
-   "image": "https://cdn.shopify.com/s/files/1/0685/6943/2278/files/p-wbPzIq-3_0006_2R1A9901-130.jpg?v=1788376835",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0685/6943/2278/files/p-wbPzIq-3_0006_2R1A9901-130.jpg?v=1788376835"
   },
   "JOOLA Hyperion Pro V": {
    "source_url": "https://joola.com/products/joola-hyperion-pro-v-pickleball-paddle",
@@ -824,19 +829,24 @@
      "price": 199.95,
      "compare_at": 299.95,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 299.95,
+     "compare_at": 299.95,
+     "available": true
     }
    ],
-   "current": 199.95,
+   "current": 299.95,
    "compare_at": 299.95,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 199.95,
    "drop": false,
-   "sale": true,
+   "sale": false,
    "low": 199.95,
-   "image": "https://cdn.shopify.com/s/files/1/0685/6943/2278/files/p-0N0JBh-JOOLA-Hyperion-Pro-V-16mm-Pickleball-Paddle-1.jpg?v=1788376775",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0685/6943/2278/files/p-0N0JBh-JOOLA-Hyperion-Pro-V-16mm-Pickleball-Paddle-1.jpg?v=1788376775"
   },
   "JOOLA Scorpeus Pro V": {
    "source_url": "https://joola.com/products/scorpeus-pro-v-pickleball-paddle",
@@ -1243,19 +1253,24 @@
      "price": 199.95,
      "compare_at": 299.95,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 299.95,
+     "compare_at": 299.95,
+     "available": true
     }
    ],
-   "current": 199.95,
+   "current": 299.95,
    "compare_at": 299.95,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 199.95,
    "drop": false,
-   "sale": true,
+   "sale": false,
    "low": 199.95,
-   "image": "https://cdn.shopify.com/s/files/1/0685/6943/2278/files/p-37FcGf-JOOLA-Scorpeus-Pro-V-14mm-Pickleball-Paddle-Yellow-1.jpg?v=1788376928",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0685/6943/2278/files/p-37FcGf-JOOLA-Scorpeus-Pro-V-14mm-Pickleball-Paddle-Yellow-1.jpg?v=1788376928"
   },
   "JOOLA Radius Pro V": {
    "source_url": "https://joola.com/products/joola-radius-pro-v-pickleball-paddle",
@@ -1662,19 +1677,24 @@
      "price": 199.95,
      "compare_at": 299.95,
      "available": false
+    },
+    {
+     "date": "2027-01-02",
+     "price": 299.95,
+     "compare_at": 299.95,
+     "available": false
     }
    ],
-   "current": 199.95,
+   "current": 299.95,
    "compare_at": 299.95,
    "available": false,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 199.95,
    "drop": false,
-   "sale": true,
+   "sale": false,
    "low": 199.95,
-   "image": "https://cdn.shopify.com/s/files/1/0685/6943/2278/files/1_0007_2R1A3511-114_82587a11-ad64-42b8-bf46-121c02fc9786.jpg?v=1790839700",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0685/6943/2278/files/1_0007_2R1A3511-114_82587a11-ad64-42b8-bf46-121c02fc9786.jpg?v=1790839700"
   },
   "JOOLA Kosmos Pro V": {
    "source_url": "https://joola.com/products/kosmos-pro-v-pickleball-paddle",
@@ -2081,19 +2101,24 @@
      "price": 199.95,
      "compare_at": 299.95,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 299.95,
+     "compare_at": 299.95,
+     "available": true
     }
    ],
-   "current": 199.95,
+   "current": 299.95,
    "compare_at": 299.95,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 199.95,
    "drop": false,
-   "sale": true,
+   "sale": false,
    "low": 199.95,
-   "image": "https://cdn.shopify.com/s/files/1/0685/6943/2278/files/p-ed3X93-JOOLA-Komos-Pro-V-16mm-Pickleball-Paddle-1.jpg?v=1788376797",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0685/6943/2278/files/p-ed3X93-JOOLA-Komos-Pro-V-16mm-Pickleball-Paddle-1.jpg?v=1788376797"
   },
   "Selkirk SLK ERA Power": {
    "source_url": "https://selkirk.com/products/slk-era-power",
@@ -2500,19 +2525,24 @@
      "price": 200.0,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 200.0,
+     "compare_at": null,
+     "available": true
     }
    ],
    "current": 200.0,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 200.0,
    "drop": false,
    "sale": false,
    "low": 160.0,
-   "image": "https://cdn.shopify.com/s/files/1/0152/5763/2822/files/pdp_PNG-selkirk-slk-era-pickleball-paddle-widebody-ultra-violet-purple-02.png?v=1755011783",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0152/5763/2822/files/pdp_PNG-selkirk-slk-era-pickleball-paddle-widebody-ultra-violet-purple-02.png?v=1755011783"
   },
   "Selkirk OMNI": {
    "source_url": "https://selkirk.com/products/selkirk-omni-pickleball-paddle",
@@ -2919,19 +2949,24 @@
      "price": 300.0,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 300.0,
+     "compare_at": null,
+     "available": true
     }
    ],
    "current": 300.0,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 300.0,
    "drop": false,
    "sale": false,
    "low": 300.0,
-   "image": "https://cdn.shopify.com/s/files/1/0152/5763/2822/files/vertical_PNG_3000x4000-Selkirk-Omni-Pickleball-Paddle-Elongated-Hydro-Blue-03.png?v=1778779946",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0152/5763/2822/files/vertical_PNG_3000x4000-Selkirk-Omni-Pickleball-Paddle-Elongated-Hydro-Blue-03.png?v=1778779946"
   },
   "Selkirk LUXX Control Air (InfiniGrit)": {
    "source_url": "https://selkirk.com/products/luxx-control-air-with-infinigrit",
@@ -3338,19 +3373,24 @@
      "price": 200.0,
      "compare_at": 280.0,
      "available": false
+    },
+    {
+     "date": "2027-01-02",
+     "price": 200.0,
+     "compare_at": 280.0,
+     "available": false
     }
    ],
    "current": 200.0,
    "compare_at": 280.0,
    "available": false,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 200.0,
    "drop": false,
    "sale": true,
    "low": 200.0,
-   "image": "https://cdn.shopify.com/s/files/1/0152/5763/2822/files/PDP-LUXX-Infinigrit-Control-Air-Epic-Pickleball-Paddle-Red-03_323e9967-29a1-477e-833f-d025de74b4cf.png?v=1761255947",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0152/5763/2822/files/PDP-LUXX-Infinigrit-Control-Air-Epic-Pickleball-Paddle-Red-03_323e9967-29a1-477e-833f-d025de74b4cf.png?v=1761255947"
   },
   "Selkirk LABS Project Boomstik": {
    "source_url": "https://selkirk.com/products/selkirk-labs-project-boomstik",
@@ -3757,19 +3797,24 @@
      "price": 250.0,
      "compare_at": 333.0,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 250.0,
+     "compare_at": 333.0,
+     "available": true
     }
    ],
    "current": 250.0,
    "compare_at": 333.0,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 250.0,
    "drop": false,
    "sale": true,
    "low": 250.0,
-   "image": "https://cdn.shopify.com/s/files/1/0152/5763/2822/files/vertical_1500x2000-PDP-Labs-Boomstik-Widebody-Pickleball-Paddle-01x.jpg?v=1787102091",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0152/5763/2822/files/vertical_1500x2000-PDP-Labs-Boomstik-Widebody-Pickleball-Paddle-01x.jpg?v=1787102091"
   },
   "Selkirk SLK HALO Power": {
    "source_url": "https://selkirk.com/products/slk-halo-power-pickleball-paddle",
@@ -4176,19 +4221,24 @@
      "price": 70.0,
      "compare_at": 150.0,
      "available": false
+    },
+    {
+     "date": "2027-01-02",
+     "price": 70.0,
+     "compare_at": 150.0,
+     "available": false
     }
    ],
    "current": 70.0,
    "compare_at": 150.0,
    "available": false,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 70.0,
    "drop": false,
    "sale": true,
    "low": 70.0,
-   "image": "https://cdn.shopify.com/s/files/1/0152/5763/2822/files/HALO_POWER_XL_13mm_BLUE_01_94f13935-4a81-4e79-9328-0be266bdac72.jpg?v=1724172822",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0152/5763/2822/files/HALO_POWER_XL_13mm_BLUE_01_94f13935-4a81-4e79-9328-0be266bdac72.jpg?v=1724172822"
   },
   "CRBN CRBN¹ TruFoam Genesis": {
    "source_url": "https://crbnpickleball.com/products/crbn-pickleball-trufoam-genesis-paddle-1",
@@ -4595,19 +4645,24 @@
      "price": 199.99,
      "compare_at": 279.99,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 199.99,
+     "compare_at": 279.99,
+     "available": true
     }
    ],
    "current": 199.99,
    "compare_at": 279.99,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 199.99,
    "drop": false,
    "sale": true,
    "low": 169.99,
-   "image": "https://cdn.shopify.com/s/files/1/0577/8944/8344/files/CRBN_TFG1_Sage_PaddleOnly.jpg?v=1780081055",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0577/8944/8344/files/CRBN_TFG1_Sage_PaddleOnly.jpg?v=1780081055"
   },
   "CRBN CRBN³ TruFoam Waves": {
    "source_url": "https://crbnpickleball.com/products/crbn-trufoam-waves-tfw3",
@@ -5014,19 +5069,24 @@
      "price": 199.99,
      "compare_at": 279.99,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 199.99,
+     "compare_at": 279.99,
+     "available": true
     }
    ],
    "current": 199.99,
    "compare_at": 279.99,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 199.99,
    "drop": false,
    "sale": true,
    "low": 149.99,
-   "image": "https://cdn.shopify.com/s/files/1/0577/8944/8344/files/CRBN_TFW3_Blue_PaddleOnly.jpg?v=1780081294",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0577/8944/8344/files/CRBN_TFW3_Blue_PaddleOnly.jpg?v=1780081294"
   },
   "CRBN CRBN¹ TruFoam Barrage": {
    "source_url": "https://crbnpickleball.com/products/tfb1",
@@ -5433,19 +5493,24 @@
      "price": 229.99,
      "compare_at": 279.99,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 229.99,
+     "compare_at": 279.99,
+     "available": true
     }
    ],
    "current": 229.99,
    "compare_at": 279.99,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 229.99,
    "drop": false,
    "sale": true,
    "low": 199.99,
-   "image": "https://cdn.shopify.com/s/files/1/0577/8944/8344/files/CRBN_TFB1_Rust_PaddleOnly.jpg?v=1780081421",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0577/8944/8344/files/CRBN_TFB1_Rust_PaddleOnly.jpg?v=1780081421"
   },
   "CRBN CRBN¹ X Series": {
    "source_url": "https://crbnpickleball.com/products/crbn-1x-power-series-pickleball-paddle",
@@ -5852,19 +5917,24 @@
      "price": 149.99,
      "compare_at": 229.99,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 149.99,
+     "compare_at": 229.99,
+     "available": true
     }
    ],
    "current": 149.99,
    "compare_at": 229.99,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 149.99,
    "drop": false,
    "sale": true,
    "low": 149.99,
-   "image": "https://cdn.shopify.com/s/files/1/0577/8944/8344/files/CRBN_Power_1X_AlternativeMain.jpg?v=1771601486",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0577/8944/8344/files/CRBN_Power_1X_AlternativeMain.jpg?v=1771601486"
   },
   "Six Zero Double Black Diamond Control": {
    "source_url": "https://sixzeropickleball.com/products/double-black-diamond",
@@ -6271,19 +6341,24 @@
      "price": 225.0,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 225.0,
+     "compare_at": null,
+     "available": true
     }
    ],
    "current": 225.0,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 225.0,
    "drop": false,
    "sale": false,
    "low": 78.75,
-   "image": "https://cdn.shopify.com/s/files/1/0667/7348/3824/files/Double-Black-Diamond-Control-Six-Zero-417078833.png?v=1771375300",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0667/7348/3824/files/Double-Black-Diamond-Control-Six-Zero-417078833.png?v=1771375300"
   },
   "Six Zero Black Opal 14mm": {
    "source_url": "https://sixzeropickleball.com/products/black-opal-14mm",
@@ -6690,19 +6765,24 @@
      "price": 300.0,
      "compare_at": null,
      "available": false
+    },
+    {
+     "date": "2027-01-02",
+     "price": 300.0,
+     "compare_at": null,
+     "available": false
     }
    ],
    "current": 300.0,
    "compare_at": null,
    "available": false,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 300.0,
    "drop": false,
    "sale": false,
    "low": 150.0,
-   "image": "https://cdn.shopify.com/s/files/1/0667/7348/3824/files/BlackOpalIOTYBadgeProductImage.png?v=1769724358",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0667/7348/3824/files/BlackOpalIOTYBadgeProductImage.png?v=1769724358"
   },
   "Six Zero Coral 16mm": {
    "source_url": "https://sixzeropickleball.com/products/coral-16mm",
@@ -7109,19 +7189,24 @@
      "price": 275.0,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 275.0,
+     "compare_at": null,
+     "available": true
     }
    ],
    "current": 275.0,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 275.0,
    "drop": false,
    "sale": false,
    "low": 206.25,
-   "image": "https://cdn.shopify.com/s/files/1/0667/7348/3824/files/CoralACPOTYBadgesProductImage.png?v=1769724306",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0667/7348/3824/files/CoralACPOTYBadgesProductImage.png?v=1769724306"
   },
   "Six Zero Ruby": {
    "source_url": "https://sixzeropickleball.com/products/ruby",
@@ -7528,19 +7613,24 @@
      "price": 250.0,
      "compare_at": null,
      "available": false
+    },
+    {
+     "date": "2027-01-02",
+     "price": 250.0,
+     "compare_at": null,
+     "available": false
     }
    ],
    "current": 250.0,
    "compare_at": null,
    "available": false,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 250.0,
    "drop": false,
    "sale": false,
    "low": 187.5,
-   "image": "https://cdn.shopify.com/s/files/1/0667/7348/3824/files/Ruby-Six-Zero-152745783_6c0f8641-6bfb-4cde-a761-5df8e3c6b6c6.png?v=1759968037",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0667/7348/3824/files/Ruby-Six-Zero-152745783_6c0f8641-6bfb-4cde-a761-5df8e3c6b6c6.png?v=1759968037"
   },
   "Engage Pursuit Pro2 Elongated 16mm": {
    "source_url": "https://engagepickleball.com/products/engage-pursuit-pro2-elongated-16mm-pickleball-paddle",
@@ -7947,19 +8037,24 @@
      "price": 129.99,
      "compare_at": 129.99,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 129.99,
+     "compare_at": 129.99,
+     "available": true
     }
    ],
    "current": 129.99,
    "compare_at": 129.99,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 129.99,
    "drop": false,
    "sale": false,
    "low": 97.5,
-   "image": "https://cdn.shopify.com/s/files/1/0802/6445/files/PP2_EL_Gold_8bc8e8cd-ef02-4438-be69-b119e85472cc.png?v=1791214859",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0802/6445/files/PP2_EL_Gold_8bc8e8cd-ef02-4438-be69-b119e85472cc.png?v=1791214859"
   },
   "Engage Axiom Elongated (Durable Grit)": {
    "source_url": "https://engagepickleball.com/products/engage-axiom-elongated-pickleball-paddle",
@@ -8366,19 +8461,24 @@
      "price": 199.99,
      "compare_at": 199.99,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 199.99,
+     "compare_at": 199.99,
+     "available": true
     }
    ],
    "current": 199.99,
    "compare_at": 199.99,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 199.99,
    "drop": false,
    "sale": false,
    "low": 149.99,
-   "image": "https://cdn.shopify.com/s/files/1/0802/6445/files/Axiom_Blue_Web_Swatches.jpg?v=1785937562",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0802/6445/files/Axiom_Blue_Web_Swatches.jpg?v=1785937562"
   },
   "Engage X2 Elongated": {
    "source_url": "https://engagepickleball.com/products/engage-x2-elongated-pickleball-paddle-uhspa",
@@ -8785,19 +8885,24 @@
      "price": 259.99,
      "compare_at": 259.99,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 259.99,
+     "compare_at": 259.99,
+     "available": true
     }
    ],
    "current": 259.99,
    "compare_at": 259.99,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 259.99,
    "drop": false,
    "sale": false,
    "low": 259.99,
-   "image": "https://cdn.shopify.com/s/files/1/0802/6445/files/X2.png?v=1774334934",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0802/6445/files/X2.png?v=1774334934"
   },
   "Gearbox GX2 Power Hybrid": {
    "source_url": "https://gearboxsports.com/products/gx2-power-hybrid",
@@ -9204,19 +9309,24 @@
      "price": 279.99,
      "compare_at": 279.99,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 279.99,
+     "compare_at": 279.99,
+     "available": true
     }
    ],
    "current": 279.99,
    "compare_at": 279.99,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 279.99,
    "drop": false,
    "sale": false,
    "low": 279.99,
-   "image": "https://cdn.shopify.com/s/files/1/0648/4761/0072/files/1PGX2P4-1_Gearbox_GX2-Power_Hybrid_1-min.jpg?v=1776058029",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0648/4761/0072/files/1PGX2P4-1_Gearbox_GX2-Power_Hybrid_1-min.jpg?v=1776058029"
   },
   "Gearbox Pressure X 8E": {
    "source_url": "https://gearboxsports.com/products/pressurex-8e-pickleball-paddle",
@@ -9623,19 +9733,24 @@
      "price": 279.99,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 279.99,
+     "compare_at": null,
+     "available": true
     }
    ],
    "current": 279.99,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 279.99,
    "drop": false,
    "sale": false,
    "low": 279.99,
-   "image": "https://cdn.shopify.com/s/files/1/0648/4761/0072/files/PressureX8EElongated_Ecom1700X14001.jpg?v=1788182344",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0648/4761/0072/files/PressureX8EElongated_Ecom1700X14001.jpg?v=1788182344"
   },
   "Gearbox GBX Power Elongated (Gen-3)": {
    "source_url": "https://gearboxsports.com/products/gbx-power-elongated",
@@ -10042,19 +10157,24 @@
      "price": 79.99,
      "compare_at": 179.99,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 79.99,
+     "compare_at": 179.99,
+     "available": true
     }
    ],
    "current": 79.99,
    "compare_at": 179.99,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 79.99,
    "drop": false,
    "sale": true,
    "low": 79.99,
-   "image": "https://cdn.shopify.com/s/files/1/0648/4761/0072/files/1PGBXEP3-1_Gearbox_GBX-Power_Elongated_Blue-Green-16mm-1.jpg?v=1770438120",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0648/4761/0072/files/1PGBXEP3-1_Gearbox_GBX-Power_Elongated_Blue-Green-16mm-1.jpg?v=1770438120"
   },
   "Paddletek Bantam TKO-C": {
    "source_url": "https://paddletek.com/products/bantam-tko-c",
@@ -10461,19 +10581,24 @@
      "price": 199.99,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 199.99,
+     "compare_at": null,
+     "available": true
     }
    ],
    "current": 199.99,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 199.99,
    "drop": false,
    "sale": false,
    "low": 199.99,
-   "image": "https://cdn.shopify.com/s/files/1/1096/9564/files/Paddletek_Bantam_TKO-C_Ocean_12.7_Front.png?v=1770072518",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/1096/9564/files/Paddletek_Bantam_TKO-C_Ocean_12.7_Front.png?v=1770072518"
   },
   "Paddletek Tempest Wave Pro-C": {
    "source_url": "https://paddletek.com/products/tempest-wave-pro-c",
@@ -10880,19 +11005,24 @@
      "price": 149.99,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 149.99,
+     "compare_at": null,
+     "available": true
     }
    ],
    "current": 149.99,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 149.99,
    "drop": false,
    "sale": false,
    "low": 149.99,
-   "image": "https://cdn.shopify.com/s/files/1/1096/9564/files/Paddletek_Tempest_WavePro-C_Amethyst_14.3_Front.png?v=1785871534",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/1096/9564/files/Paddletek_Tempest_WavePro-C_Amethyst_14.3_Front.png?v=1785871534"
   },
   "Paddletek Honeyfoam TKO-X": {
    "source_url": "https://paddletek.com/products/honeyfoam-tko-x",
@@ -11299,19 +11429,24 @@
      "price": 249.99,
      "compare_at": 249.99,
      "available": false
+    },
+    {
+     "date": "2027-01-02",
+     "price": 249.99,
+     "compare_at": 249.99,
+     "available": false
     }
    ],
    "current": 249.99,
    "compare_at": 249.99,
    "available": false,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 249.99,
    "drop": false,
    "sale": false,
    "low": 99.99,
-   "image": "https://cdn.shopify.com/s/files/1/1096/9564/files/Paddletek_Honeyfoam_TKO-X_Orange_14_Front.png?v=1778524006",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/1096/9564/files/Paddletek_Honeyfoam_TKO-X_Orange_14_Front.png?v=1778524006"
   },
   "Luzz Cannon XPP M1": {
    "source_url": "https://luzzpickleball.com/products/luzz-cannon-xpp-m1-paddle",
@@ -11718,19 +11853,24 @@
      "price": 179.0,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 179.0,
+     "compare_at": null,
+     "available": true
     }
    ],
    "current": 179.0,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 179.0,
    "drop": false,
    "sale": false,
    "low": 179.0,
-   "image": "https://cdn.shopify.com/s/files/1/0659/0772/0365/files/luzz-cannon-xpp-m1-pickleball-paddle-front.jpg?v=1794377019",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0659/0772/0365/files/luzz-cannon-xpp-m1-pickleball-paddle-front.jpg?v=1794377019"
   },
   "Luzz Glider 2026 Hybrid": {
    "source_url": "https://luzzpickleball.com/products/luzz-glider-2026",
@@ -12137,19 +12277,24 @@
      "price": 119.0,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 119.0,
+     "compare_at": null,
+     "available": true
     }
    ],
    "current": 119.0,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 119.0,
    "drop": false,
    "sale": false,
    "low": 119.0,
-   "image": "https://cdn.shopify.com/s/files/1/0659/0772/0365/files/luzz-glider-2026-hybrid-paddle-glider-2026-4288073.jpg?v=1792984814",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0659/0772/0365/files/luzz-glider-2026-hybrid-paddle-glider-2026-4288073.jpg?v=1792984814"
   },
   "JOOLA Perseus 3S Dual 16mm": {
    "source_url": "https://joola.com/products/joola-perseus-3s-dual-16mm-pickleball-paddle",
@@ -12556,19 +12701,24 @@
      "price": 99.95,
      "compare_at": 199.95,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 99.95,
+     "compare_at": 199.95,
+     "available": true
     }
    ],
    "current": 99.95,
    "compare_at": 199.95,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 99.95,
    "drop": false,
    "sale": true,
    "low": 99.95,
-   "image": "https://cdn.shopify.com/s/files/1/0685/6943/2278/files/3_0051_2R1A6092-93_6657000a-447e-4c94-9c41-094771baf777.jpg?v=1788368011",
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "image": "https://cdn.shopify.com/s/files/1/0685/6943/2278/files/3_0051_2R1A6092-93_6657000a-447e-4c94-9c41-094771baf777.jpg?v=1788368011"
   },
   "Volair Pro 1": {
    "source_url": "https://volair.com/products/pro-1",
@@ -12963,19 +13113,24 @@
      "price": 69.99,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 69.99,
+     "compare_at": null,
+     "available": true
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0667/7951/3064/files/Pro1-Paddle_14mm_BLUE.png?v=1771307099",
    "current": 69.99,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 69.99,
    "drop": false,
    "sale": false,
-   "low": 55.99,
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "low": 55.99
   },
   "Volair Pro 2": {
    "source_url": "https://volair.com/products/pro-2",
@@ -13370,19 +13525,24 @@
      "price": 69.99,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 69.99,
+     "compare_at": null,
+     "available": true
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0667/7951/3064/files/Pro2-Paddle_14mm_BLUE.png?v=1771307014",
    "current": 69.99,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 69.99,
    "drop": false,
    "sale": false,
-   "low": 55.99,
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "low": 55.99
   },
   "Volair Mach 1 Forza": {
    "source_url": "https://volair.com/products/forza-mach-1-pickleball-paddle",
@@ -13777,19 +13937,24 @@
      "price": 99.99,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 99.99,
+     "compare_at": null,
+     "available": true
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0667/7951/3064/files/Mach1Forza_16mm_01_v6-onscreenrecording-again.png?v=1771306904",
    "current": 99.99,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 99.99,
    "drop": false,
    "sale": false,
-   "low": 79.99,
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "low": 79.99
   },
   "Volair Mach 2 Forza": {
    "source_url": "https://volair.com/products/mach-2-forza-pickleball-paddle",
@@ -14184,19 +14349,24 @@
      "price": 99.99,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 99.99,
+     "compare_at": null,
+     "available": true
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0667/7951/3064/files/Mach2Forza_16mm_WHITEBGv3_RE_new_new2new3.png?v=1771306875",
    "current": 99.99,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 99.99,
    "drop": false,
    "sale": false,
-   "low": 79.99,
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "low": 79.99
   },
   "Volair CTRL 1 Forza": {
    "source_url": "https://volair.com/products/ctrl-1-forza-pickleball-paddle",
@@ -14591,19 +14761,24 @@
      "price": 109.99,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 109.99,
+     "compare_at": null,
+     "available": true
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0667/7951/3064/files/CTRL1FORZA_Blue_16mm_01_1.jpg?v=1747796631",
    "current": 109.99,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 109.99,
    "drop": false,
    "sale": false,
-   "low": 87.99,
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "low": 87.99
   },
   "Volair CTRL 2 Forza": {
    "source_url": "https://volair.com/products/ctrl-2-forza-pickleball-paddle",
@@ -14998,19 +15173,24 @@
      "price": 109.99,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 109.99,
+     "compare_at": null,
+     "available": true
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0667/7951/3064/files/CTRL2FORZA_Blue_16mm_01_5f806428-7e14-44e7-ae4f-88a2514adfe3.jpg?v=1747796613",
    "current": 109.99,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 109.99,
    "drop": false,
    "sale": false,
-   "low": 87.99,
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "low": 87.99
   },
   "Volair V.1F/ XL-W 16mm": {
    "source_url": "https://volair.com/products/v-1f-xl-w-paddle",
@@ -15405,19 +15585,24 @@
      "price": 49.99,
      "compare_at": 139.99,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 49.99,
+     "compare_at": 139.99,
+     "available": true
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0667/7951/3064/files/Volair_V.1F_XL-W_01_94e4dae4-3271-4ea3-8b30-0ff1ae186d36.png?v=1745431205",
    "current": 49.99,
    "compare_at": 139.99,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 49.99,
    "drop": false,
    "sale": true,
-   "low": 49.99,
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "low": 49.99
   },
   "Volair CMD EL 16mm": {
    "source_url": "https://volair.com/products/cmd-el-pickleball-paddle-16mm",
@@ -15812,19 +15997,24 @@
      "price": 179.99,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 179.99,
+     "compare_at": null,
+     "available": true
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0667/7951/3064/files/Volair_CMD-EL_02.jpg?v=1796936703",
    "current": 179.99,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 179.99,
    "drop": false,
    "sale": false,
-   "low": 179.99,
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "low": 179.99
   },
   "Volair CMD WB 16mm": {
    "source_url": "https://volair.com/products/cmd-wb-pickleball-paddle-16mm",
@@ -16219,19 +16409,24 @@
      "price": 179.99,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 179.99,
+     "compare_at": null,
+     "available": true
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0667/7951/3064/files/Volair_CMD-WB_02.jpg?v=1796936645",
    "current": 179.99,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 179.99,
    "drop": false,
    "sale": false,
-   "low": 179.99,
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "low": 179.99
   },
   "Volair CMD HYB 16mm (Dylan Frazier)": {
    "source_url": "https://volair.com/products/volair-cmd-hyb-pickleball-paddle-16mm-dylan-frazier",
@@ -16626,19 +16821,24 @@
      "price": 179.99,
      "compare_at": null,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 179.99,
+     "compare_at": null,
+     "available": true
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0667/7951/3064/files/Volair_CMD-HYB_01.jpg?v=1790884113",
    "current": 179.99,
    "compare_at": null,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 179.99,
    "drop": false,
    "sale": false,
-   "low": 179.99,
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "low": 179.99
   },
   "Volair Mach 2": {
    "source_url": "https://volair.com/products/mach-2-pickleball-paddle",
@@ -17033,32 +17233,37 @@
      "price": 69.99,
      "compare_at": 89.99,
      "available": true
+    },
+    {
+     "date": "2027-01-02",
+     "price": 69.99,
+     "compare_at": 89.99,
+     "available": true
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0667/7951/3064/files/Mach2_14mm.jpg?v=1745356173",
    "current": 69.99,
    "compare_at": 89.99,
    "available": true,
-   "checked": "2026-12-30",
-   "status": "failed: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02",
+   "status": "ok",
    "previous": 69.99,
    "drop": false,
    "sale": true,
-   "low": 69.99,
-   "last_check": "failed: Expecting value: line 1 column 1 (char 0)"
+   "low": 69.99
   },
   "Paddletek Tempest Veyra": {
    "source_url": "https://www.paddletek.com/pages/bantam-jolt-tempest-veyra",
    "currency": "USD",
    "history": [],
-   "status": "failed: Expecting value: line 1 column 1 (char 0)"
+   "status": "failed: 'price'"
   },
   "Paddletek Bantam Jolt": {
    "source_url": "https://www.paddletek.com/pages/bantam-jolt-tempest-veyra",
    "currency": "USD",
    "history": [],
-   "status": "failed: Expecting value: line 1 column 1 (char 0)"
+   "status": "failed: 'price'"
   }
  },
- "updated": "2026-12-30"
+ "updated": "2027-01-02"
 }
